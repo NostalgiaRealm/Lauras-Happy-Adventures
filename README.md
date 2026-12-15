@@ -1,0 +1,52 @@
+# Laura’s Happy Adventures
+
+[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.0.0) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.0.0)
+
+This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
+
+## Getting started
+
+Open the play link or extract the entire download for your system. Run the application inside the folder. All four downloads include the game and its languages. You need no disc, account or extra content. Browsers fetch the selected edition automatically. Allow a little time for the first load.
+
+Select a language. Press Enter or tap the check mark to open the notebook. Choose an empty slot, type a name and confirm to start. For a saved game, choose the existing name. The language button returns to the chooser. Saves are local to the app or browser profile and separate by edition.
+
+| Action | Keyboard | Standard controller |
+| --- | --- | --- |
+| Walk, turn or navigate | Arrow keys | Left stick or D-pad |
+| Confirm a menu item | Enter | South face button |
+| Talk or interact | Space | South face button |
+| Run / jump | Shift / Z | Right / left shoulder |
+| Bag | Tab | North face button |
+| Back or pause | Escape | East face button |
+| Skip the current speech or introduction | E | Square or Xbox X |
+
+On touchscreens use the stick and the actions beside it. Tap the game once to skip a line or the introduction. While entering a name, E types a letter. Use the visible skip button there. A held skip does not advance through the next choice.
+
+Graphics settings offer Auto at device resolution or 360p, 480p, 600p, 720p, 900p, 1080p and 1440p. MSAA can be Off, 2×, 4× or 8×. Check the effective size and sample count in the panel. Unsupported modes are disabled. The game remembers both settings. A current browser with WebGL 2, WebAssembly, worker canvas support and sound enabled is recommended.
+
+## Editions and checks
+
+The chooser has **Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal)**. The two English and two Portuguese recordings differ. All nine menus and opening voices were checked against the discs. The Brazilian disc's additional English voice set duplicates UK English. The Pentium III revision carries another three hardware variants of existing languages. Both are preserved in the research tree. No further PC localization was verified. The intro and ending use real-time scenes. No separate subtitle or film tracks were found. See the [edition inventory](docs/editions.md) and [voice comparisons](evidence/browser/voices/match.json).
+
+The [printing audit](evidence/print.json) found no player print command in the seven game executables, 156 localized tables or English manual. Printer calls occur in setup and configuration utilities.
+
+Version 1.0.0 was checked from the chooser through the bedroom. The [wardrobe test](docs/action.md) follows one button through the original handler, door animation and matching sound. A separate [memory test](docs/heap.md) loaded all locations including Fin directly. Progression through all errands, dialogue branches, the earned ending and credits remains unverified. Wide views can show room edges. Test coverage includes Chrome on Linux, [Android Chrome in an emulator](docs/android-touch.md), simulated controller input, native Linux and the Windows package under Wine. Native Windows and macOS launches remain untested. Windows is unsigned. Mac builds are signed ad hoc and lack notarization. OS security checks may block launch. See [desktop testing and compatibility](docs/desktop.md).
+
+## Source and development
+
+The [reconstruction](original-game-decompiled/README.md) contains original input objects, reconstructed listings and scripts with offsets. The [coverage report](original-game-decompiled/COVERAGE.md) and [research guide](original-game-decompiled/LLM_GUIDE.md) distinguish inferred behavior, unresolved details and measured results. There is no separate asset download or Git LFS step. The tagged source is large. Use a release download above to play.
+
+From the checkout on Fedora 45 x86-64, use Node 24, npm, system Python 3.15 with zlib-ng, xdelta3 3.1.0 and the [compiler prerequisites](docs/recompiler.md). For development run
+
+```bash
+npm ci
+bash tools/recomp/setup.sh
+npm run build
+npm run serve
+```
+
+Open [the local game](http://127.0.0.1:4209/playmobil_laura/). Build-time translation reconstructs the x86 engine and sound code as WebAssembly. WebGL 2, Web Audio, browser input and local storage provide the host services. See [AGENTS.md](AGENTS.md) for the execution path, reproduction commands and tests.
+
+[Prior work](docs/research.md) · [Data sharing](docs/storage.md) · [Engine packing](docs/engines.md) · [Performance](docs/mobile-performance.md) · [Loading](docs/loading.md) · [Release guide](docs/hosting.md)
+
+This independent port draws on the author's Alex on the Farm infrastructure. Laura’s Happy Adventures, Playmobil, Ubisoft and the original software and artwork belong to their respective rights holders. The bundled inflate implementation carries the [fflate MIT notice](source/host/fflate-LICENSE.txt).

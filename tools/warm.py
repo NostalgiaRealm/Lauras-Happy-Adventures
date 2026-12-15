@@ -1,8 +1,8 @@
-"""Generate verified per-edition compressed page groups from measured file offsets."""
+"""Historical page preload experiment. Pass old range traces. Current builds use shared.py."""
 from pathlib import Path
 import collections, gzip, hashlib, json, sys, concurrent.futures
 root=Path(__file__).resolve().parents[1]
-plan=root/'tools/reads.json'
+plan=root/'build/legacy-reads.json'
 assets=root/'build/assets'
 page=131072
 def sha(data):return hashlib.sha256(data).hexdigest()

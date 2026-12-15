@@ -1,0 +1,1685 @@
+{
+  "locale": "en-GB",
+  "browser": "159.0.8154.58",
+  "viewport": {
+    "width": 960,
+    "height": 720
+  },
+  "cycles": 0,
+  "sequence": [
+    "jardin",
+    "3rdfloor",
+    "jardin",
+    "3rdfloor",
+    "jardin",
+    "3rdfloor"
+  ],
+  "samples": [
+    {
+      "label": "menu",
+      "timeMs": 4701,
+      "pcm": {
+        "nodes": 26,
+        "bytes": 45760,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 231,
+        "ended": 205
+      },
+      "frames": 102,
+      "sceneToken": "dialogue-3",
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {},
+      "scene": "marelle_4",
+      "state": 9,
+      "position": [
+        -8.140741348266602,
+        -36.098384857177734,
+        10.864630699157715
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 225136,
+      "bump": 94685760,
+      "highWater": 94685760,
+      "pageBump": 255852544,
+      "live": 52126400,
+      "gap": 161166784,
+      "largeFree": 213264,
+      "smallFree": 358112,
+      "allocations": 0,
+      "releases": 0,
+      "freelistHits": 0,
+      "reusedAddresses": 0,
+      "span": {
+        "livePeak": 52126400,
+        "occupiedPeak": 64709312,
+        "lowestContiguous": 161166784,
+        "largestRequest": 0,
+        "peakFrame": null
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 1131,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 304
+      },
+      "surfaces": 1131,
+      "pixelBytes": 7236712,
+      "uploaded": 88,
+      "mipLevels": 824,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 305,
+        "root/3": 1,
+        "mip/1": 824
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 1448,
+      "vfsPages": 556,
+      "vfsBytes": 72876032,
+      "saveFiles": 4,
+      "saveBytes": 611,
+      "pendingWrites": 0
+    },
+    {
+      "label": "intro",
+      "timeMs": 15042,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 694,
+        "ended": 669
+      },
+      "frames": 421,
+      "sceneToken": "intro",
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 30,
+          "cap": 4617328,
+          "requested": 4615328,
+          "sizes": {
+            "72": 15,
+            "288": 1,
+            "large": 14
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "48f01b@intro": {
+          "blocks": 1850,
+          "cap": 266400,
+          "requested": 259000,
+          "sizes": {
+            "140": 1850
+          }
+        },
+        "48c045@intro": {
+          "blocks": 2490,
+          "cap": 11648640,
+          "requested": 11638396,
+          "sizes": {
+            "4": 247,
+            "8": 294,
+            "16": 119,
+            "32": 224,
+            "64": 118,
+            "128": 217,
+            "256": 118,
+            "512": 237,
+            "large": 916
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 3,
+          "cap": 576,
+          "requested": 576,
+          "sizes": {
+            "32": 1,
+            "160": 1,
+            "384": 1
+          }
+        }
+      },
+      "scene": "intro",
+      "state": 9,
+      "position": [
+        107.63903045654297,
+        12.776172637939453,
+        -3.175290107727051
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 104418432,
+      "highWater": 104418432,
+      "pageBump": 255852544,
+      "live": 61580480,
+      "gap": 151434112,
+      "largeFree": 443376,
+      "smallFree": 361360,
+      "allocations": 7983,
+      "releases": 5156,
+      "freelistHits": 5349,
+      "reusedAddresses": 4830,
+      "span": {
+        "livePeak": 61783872,
+        "occupiedPeak": 74366784,
+        "lowestContiguous": 151434112,
+        "largestRequest": 1818092,
+        "peakFrame": {
+          "scene": "intro",
+          "state": 5,
+          "live": 61783872,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2493,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 640
+      },
+      "surfaces": 2493,
+      "pixelBytes": 12252796,
+      "uploaded": 39,
+      "mipLevels": 1850,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 641,
+        "root/3": 1,
+        "mip/1": 1850
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 3146,
+      "vfsPages": 556,
+      "vfsBytes": 72876032,
+      "saveFiles": 4,
+      "saveBytes": 611,
+      "pendingWrites": 0
+    },
+    {
+      "label": "room",
+      "timeMs": 19475,
+      "pcm": {
+        "nodes": 27,
+        "bytes": 47520,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 991,
+        "ended": 964
+      },
+      "frames": 641,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 14,
+          "cap": 917168,
+          "requested": 916432,
+          "sizes": {
+            "72": 7,
+            "large": 7
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 14,
+          "cap": 3758880,
+          "requested": 3758264,
+          "sizes": {
+            "72": 6,
+            "160": 1,
+            "384": 1,
+            "large": 6
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 344,
+          "cap": 49536,
+          "requested": 48160,
+          "sizes": {
+            "140": 344
+          }
+        },
+        "48f01b@3rdfloor": {
+          "blocks": 1433,
+          "cap": 206352,
+          "requested": 200620,
+          "sizes": {
+            "140": 1433
+          }
+        },
+        "48c045@3rdfloor": {
+          "blocks": 2004,
+          "cap": 10786720,
+          "requested": 10776376,
+          "sizes": {
+            "4": 204,
+            "8": 219,
+            "16": 105,
+            "32": 169,
+            "64": 104,
+            "128": 159,
+            "256": 104,
+            "512": 170,
+            "large": 770
+          }
+        }
+      },
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        3.9484000205993652,
+        0.5083000063896179,
+        -0.0879996120929718
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 107238192,
+      "highWater": 107238192,
+      "pageBump": 255852544,
+      "live": 60766224,
+      "gap": 148614352,
+      "largeFree": 3987120,
+      "smallFree": 460640,
+      "allocations": 14431,
+      "releases": 12167,
+      "freelistHits": 11792,
+      "reusedAddresses": 10834,
+      "span": {
+        "livePeak": 61580544,
+        "occupiedPeak": 74163456,
+        "lowestContiguous": 148614352,
+        "largestRequest": 2852136,
+        "peakFrame": {
+          "scene": "intro",
+          "state": 6,
+          "live": 61580544,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2007,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 571
+      },
+      "surfaces": 2007,
+      "pixelBytes": 11390776,
+      "uploaded": 66,
+      "mipLevels": 1433,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 572,
+        "root/3": 1,
+        "mip/1": 1433
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2591,
+      "vfsPages": 556,
+      "vfsBytes": 72876032,
+      "saveFiles": 9,
+      "saveBytes": 19924,
+      "pendingWrites": 0
+    },
+    {
+      "label": "idle-0",
+      "timeMs": 22568,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 1300,
+        "ended": 1275
+      },
+      "frames": 831,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 14,
+          "cap": 917168,
+          "requested": 916432,
+          "sizes": {
+            "72": 7,
+            "large": 7
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 14,
+          "cap": 3758880,
+          "requested": 3758264,
+          "sizes": {
+            "72": 6,
+            "160": 1,
+            "384": 1,
+            "large": 6
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 344,
+          "cap": 49536,
+          "requested": 48160,
+          "sizes": {
+            "140": 344
+          }
+        },
+        "48f01b@3rdfloor": {
+          "blocks": 1433,
+          "cap": 206352,
+          "requested": 200620,
+          "sizes": {
+            "140": 1433
+          }
+        },
+        "48c045@3rdfloor": {
+          "blocks": 2004,
+          "cap": 10786720,
+          "requested": 10776376,
+          "sizes": {
+            "4": 204,
+            "8": 219,
+            "16": 105,
+            "32": 169,
+            "64": 104,
+            "128": 159,
+            "256": 104,
+            "512": 170,
+            "large": 770
+          }
+        }
+      },
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        4.773627758026123,
+        -1.2535964250564575,
+        -0.08799850940704346
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 107238192,
+      "highWater": 107238192,
+      "pageBump": 255852544,
+      "live": 60766224,
+      "gap": 148614352,
+      "largeFree": 3987120,
+      "smallFree": 460640,
+      "allocations": 14431,
+      "releases": 12167,
+      "freelistHits": 11792,
+      "reusedAddresses": 10834,
+      "span": {
+        "livePeak": 60766224,
+        "occupiedPeak": 73349136,
+        "lowestContiguous": 148614352,
+        "largestRequest": 0,
+        "peakFrame": null
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2007,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 571
+      },
+      "surfaces": 2007,
+      "pixelBytes": 11390776,
+      "uploaded": 98,
+      "mipLevels": 1433,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 572,
+        "root/3": 1,
+        "mip/1": 1433
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2591,
+      "vfsPages": 556,
+      "vfsBytes": 72876032,
+      "saveFiles": 9,
+      "saveBytes": 19924,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-jardin",
+      "timeMs": 28695,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 1487,
+        "ended": 1462
+      },
+      "frames": 988,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 2,
+          "cap": 470608,
+          "requested": 470588,
+          "sizes": {
+            "72": 1,
+            "large": 1
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 344,
+          "cap": 49536,
+          "requested": 48160,
+          "sizes": {
+            "140": 344
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "4a0696@jardin": {
+          "blocks": 26,
+          "cap": 12453184,
+          "requested": 12451560,
+          "sizes": {
+            "72": 12,
+            "160": 1,
+            "384": 1,
+            "large": 12
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 348,
+          "cap": 50112,
+          "requested": 48720,
+          "sizes": {
+            "140": 348
+          }
+        },
+        "48f01b@jardin": {
+          "blocks": 1661,
+          "cap": 239184,
+          "requested": 232540,
+          "sizes": {
+            "140": 1661
+          }
+        },
+        "48c045@jardin": {
+          "blocks": 2236,
+          "cap": 11201344,
+          "requested": 11186960,
+          "sizes": {
+            "4": 222,
+            "8": 273,
+            "16": 99,
+            "32": 211,
+            "64": 100,
+            "128": 203,
+            "256": 100,
+            "512": 220,
+            "large": 808
+          }
+        }
+      },
+      "scene": "jardin",
+      "state": 9,
+      "position": [
+        -8.111666679382324,
+        6.2171854972839355,
+        0.23387420177459717
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117072400,
+      "highWater": 117072400,
+      "pageBump": 255852544,
+      "live": 69936592,
+      "gap": 138780144,
+      "largeFree": 4695360,
+      "smallFree": 403200,
+      "allocations": 21592,
+      "releases": 18513,
+      "freelistHits": 18445,
+      "reusedAddresses": 17092,
+      "span": {
+        "livePeak": 70281872,
+        "occupiedPeak": 82864784,
+        "lowestContiguous": 138780144,
+        "largestRequest": 9753324,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 5,
+          "live": 70281872,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2239,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 575
+      },
+      "surfaces": 2239,
+      "pixelBytes": 11801360,
+      "uploaded": 65,
+      "mipLevels": 1661,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 576,
+        "root/3": 1,
+        "mip/1": 1661
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2827,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 10,
+      "saveBytes": 28623,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-3rdfloor",
+      "timeMs": 32277,
+      "pcm": {
+        "nodes": 26,
+        "bytes": 45760,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 1673,
+        "ended": 1647
+      },
+      "frames": 1135,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 22,
+          "cap": 4513136,
+          "requested": 4511824,
+          "sizes": {
+            "72": 10,
+            "160": 1,
+            "384": 1,
+            "large": 10
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 688,
+          "cap": 99072,
+          "requested": 96320,
+          "sizes": {
+            "140": 688
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 348,
+          "cap": 50112,
+          "requested": 48720,
+          "sizes": {
+            "140": 348
+          }
+        },
+        "48f01b@3rdfloor": {
+          "blocks": 1433,
+          "cap": 206352,
+          "requested": 200620,
+          "sizes": {
+            "140": 1433
+          }
+        },
+        "48c045@3rdfloor": {
+          "blocks": 2004,
+          "cap": 10786720,
+          "requested": 10776376,
+          "sizes": {
+            "4": 204,
+            "8": 219,
+            "16": 105,
+            "32": 169,
+            "64": 104,
+            "128": 159,
+            "256": 104,
+            "512": 170,
+            "large": 770
+          }
+        }
+      },
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        4.214657783508301,
+        0.4555553197860718,
+        -0.08799952268600464
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117090960,
+      "highWater": 117090960,
+      "pageBump": 255852544,
+      "live": 61128016,
+      "gap": 138761584,
+      "largeFree": 13478304,
+      "smallFree": 449344,
+      "allocations": 28049,
+      "releases": 25092,
+      "freelistHits": 24786,
+      "reusedAddresses": 23355,
+      "span": {
+        "livePeak": 69936656,
+        "occupiedPeak": 82519568,
+        "lowestContiguous": 138761584,
+        "largestRequest": 2852136,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 6,
+          "live": 69936656,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2007,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 571
+      },
+      "surfaces": 2007,
+      "pixelBytes": 11390776,
+      "uploaded": 66,
+      "mipLevels": 1433,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 572,
+        "root/3": 1,
+        "mip/1": 1433
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2591,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 11,
+      "saveBytes": 36432,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-jardin",
+      "timeMs": 38375,
+      "pcm": {
+        "nodes": 26,
+        "bytes": 45760,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 1859,
+        "ended": 1833
+      },
+      "frames": 1283,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 2,
+          "cap": 470608,
+          "requested": 470588,
+          "sizes": {
+            "72": 1,
+            "large": 1
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 688,
+          "cap": 99072,
+          "requested": 96320,
+          "sizes": {
+            "140": 688
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 696,
+          "cap": 100224,
+          "requested": 97440,
+          "sizes": {
+            "140": 696
+          }
+        },
+        "4a0696@jardin": {
+          "blocks": 26,
+          "cap": 12453184,
+          "requested": 12451560,
+          "sizes": {
+            "72": 12,
+            "160": 1,
+            "384": 1,
+            "large": 12
+          }
+        },
+        "48f01b@jardin": {
+          "blocks": 1661,
+          "cap": 239184,
+          "requested": 232540,
+          "sizes": {
+            "140": 1661
+          }
+        },
+        "48c045@jardin": {
+          "blocks": 2236,
+          "cap": 11201344,
+          "requested": 11186960,
+          "sizes": {
+            "4": 222,
+            "8": 273,
+            "16": 99,
+            "32": 211,
+            "64": 100,
+            "128": 203,
+            "256": 100,
+            "512": 220,
+            "large": 808
+          }
+        }
+      },
+      "scene": "jardin",
+      "state": 9,
+      "position": [
+        -7.999866962432861,
+        6.216547966003418,
+        0.1547670066356659
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117183120,
+      "highWater": 117183120,
+      "pageBump": 255852544,
+      "live": 70036240,
+      "gap": 138669424,
+      "largeFree": 4695360,
+      "smallFree": 403200,
+      "allocations": 35212,
+      "releases": 31441,
+      "freelistHits": 31373,
+      "reusedAddresses": 29942,
+      "span": {
+        "livePeak": 70381520,
+        "occupiedPeak": 82964432,
+        "lowestContiguous": 138669424,
+        "largestRequest": 9753324,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 5,
+          "live": 70381520,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2239,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 575
+      },
+      "surfaces": 2239,
+      "pixelBytes": 11801360,
+      "uploaded": 64,
+      "mipLevels": 1661,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 576,
+        "root/3": 1,
+        "mip/1": 1661
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2827,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 11,
+      "saveBytes": 34594,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-3rdfloor",
+      "timeMs": 41877,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 2043,
+        "ended": 2018
+      },
+      "frames": 1432,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 22,
+          "cap": 4513136,
+          "requested": 4511824,
+          "sizes": {
+            "72": 10,
+            "160": 1,
+            "384": 1,
+            "large": 10
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 1032,
+          "cap": 148608,
+          "requested": 144480,
+          "sizes": {
+            "140": 1032
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 696,
+          "cap": 100224,
+          "requested": 97440,
+          "sizes": {
+            "140": 696
+          }
+        },
+        "48f01b@3rdfloor": {
+          "blocks": 1433,
+          "cap": 206352,
+          "requested": 200620,
+          "sizes": {
+            "140": 1433
+          }
+        },
+        "48c045@3rdfloor": {
+          "blocks": 2004,
+          "cap": 10786720,
+          "requested": 10776376,
+          "sizes": {
+            "4": 204,
+            "8": 219,
+            "16": 105,
+            "32": 169,
+            "64": 104,
+            "128": 159,
+            "256": 104,
+            "512": 170,
+            "large": 770
+          }
+        }
+      },
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        4.214657783508301,
+        0.4555553197860718,
+        -0.08799953758716583
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117201680,
+      "highWater": 117201680,
+      "pageBump": 255852544,
+      "live": 61227664,
+      "gap": 138650864,
+      "largeFree": 13478304,
+      "smallFree": 449344,
+      "allocations": 41669,
+      "releases": 38020,
+      "freelistHits": 37714,
+      "reusedAddresses": 36283,
+      "span": {
+        "livePeak": 70036304,
+        "occupiedPeak": 82619216,
+        "lowestContiguous": 138650864,
+        "largestRequest": 2852136,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 6,
+          "live": 70036304,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2007,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 571
+      },
+      "surfaces": 2007,
+      "pixelBytes": 11390776,
+      "uploaded": 66,
+      "mipLevels": 1433,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 572,
+        "root/3": 1,
+        "mip/1": 1433
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2591,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 11,
+      "saveBytes": 36665,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-jardin",
+      "timeMs": 48428,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 2230,
+        "ended": 2205
+      },
+      "frames": 1577,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 2,
+          "cap": 470608,
+          "requested": 470588,
+          "sizes": {
+            "72": 1,
+            "large": 1
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 1032,
+          "cap": 148608,
+          "requested": 144480,
+          "sizes": {
+            "140": 1032
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 1044,
+          "cap": 150336,
+          "requested": 146160,
+          "sizes": {
+            "140": 1044
+          }
+        },
+        "4a0696@jardin": {
+          "blocks": 26,
+          "cap": 12453184,
+          "requested": 12451560,
+          "sizes": {
+            "72": 12,
+            "160": 1,
+            "384": 1,
+            "large": 12
+          }
+        },
+        "48f01b@jardin": {
+          "blocks": 1661,
+          "cap": 239184,
+          "requested": 232540,
+          "sizes": {
+            "140": 1661
+          }
+        },
+        "48c045@jardin": {
+          "blocks": 2236,
+          "cap": 11201344,
+          "requested": 11186960,
+          "sizes": {
+            "4": 222,
+            "8": 273,
+            "16": 99,
+            "32": 211,
+            "64": 100,
+            "128": 203,
+            "256": 100,
+            "512": 220,
+            "large": 808
+          }
+        }
+      },
+      "scene": "jardin",
+      "state": 9,
+      "position": [
+        -7.988501071929932,
+        6.216449737548828,
+        0.14641599357128143
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117293840,
+      "highWater": 117293840,
+      "pageBump": 255852544,
+      "live": 70135888,
+      "gap": 138558704,
+      "largeFree": 4695360,
+      "smallFree": 403200,
+      "allocations": 48832,
+      "releases": 44369,
+      "freelistHits": 44301,
+      "reusedAddresses": 42870,
+      "span": {
+        "livePeak": 70481168,
+        "occupiedPeak": 83064080,
+        "lowestContiguous": 138558704,
+        "largestRequest": 9753324,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 5,
+          "live": 70481168,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2239,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 575
+      },
+      "surfaces": 2239,
+      "pixelBytes": 11801360,
+      "uploaded": 64,
+      "mipLevels": 1661,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 576,
+        "root/3": 1,
+        "mip/1": 1661
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2827,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 11,
+      "saveBytes": 34855,
+      "pendingWrites": 0
+    },
+    {
+      "label": "diagnostic-3rdfloor",
+      "timeMs": 52027,
+      "pcm": {
+        "nodes": 25,
+        "bytes": 44000,
+        "peakNodes": 100,
+        "peakBytes": 176000,
+        "started": 2416,
+        "ended": 2391
+      },
+      "frames": 1727,
+      "sceneToken": null,
+      "fallback": false,
+      "issue": null,
+      "allocatedBySite": {
+        "4a0696@Intro": {
+          "blocks": 6,
+          "cap": 162912,
+          "requested": 162872,
+          "sizes": {
+            "72": 3,
+            "large": 3
+          }
+        },
+        "49071d@intro": {
+          "blocks": 413,
+          "cap": 59472,
+          "requested": 57820,
+          "sizes": {
+            "140": 413
+          }
+        },
+        "4a0696@intro": {
+          "blocks": 1,
+          "cap": 32,
+          "requested": 32,
+          "sizes": {
+            "32": 1
+          }
+        },
+        "4a0696@3rdfloor": {
+          "blocks": 22,
+          "cap": 4513136,
+          "requested": 4511824,
+          "sizes": {
+            "72": 10,
+            "160": 1,
+            "384": 1,
+            "large": 10
+          }
+        },
+        "49071d@3rdfloor": {
+          "blocks": 1376,
+          "cap": 198144,
+          "requested": 192640,
+          "sizes": {
+            "140": 1376
+          }
+        },
+        "999452@3rdfloor": {
+          "blocks": 1,
+          "cap": 262144,
+          "requested": 262144,
+          "sizes": {
+            "large": 1
+          }
+        },
+        "49071d@jardin": {
+          "blocks": 1044,
+          "cap": 150336,
+          "requested": 146160,
+          "sizes": {
+            "140": 1044
+          }
+        },
+        "48f01b@3rdfloor": {
+          "blocks": 1433,
+          "cap": 206352,
+          "requested": 200620,
+          "sizes": {
+            "140": 1433
+          }
+        },
+        "48c045@3rdfloor": {
+          "blocks": 2004,
+          "cap": 10786720,
+          "requested": 10776376,
+          "sizes": {
+            "4": 204,
+            "8": 219,
+            "16": 105,
+            "32": 169,
+            "64": 104,
+            "128": 159,
+            "256": 104,
+            "512": 170,
+            "large": 770
+          }
+        }
+      },
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        4.162248134613037,
+        0.6069366931915283,
+        -0.0879996120929718
+      ],
+      "bytes": 268435456,
+      "base": 41943040,
+      "limit": 268435456,
+      "lowBump": 252320,
+      "bump": 117312400,
+      "highWater": 117312400,
+      "pageBump": 255852544,
+      "live": 61327312,
+      "gap": 138540144,
+      "largeFree": 13478304,
+      "smallFree": 449344,
+      "allocations": 55289,
+      "releases": 50948,
+      "freelistHits": 50642,
+      "reusedAddresses": 49211,
+      "span": {
+        "livePeak": 70135952,
+        "occupiedPeak": 82718864,
+        "lowestContiguous": 138540144,
+        "largestRequest": 2852136,
+        "peakFrame": {
+          "scene": "jardin",
+          "state": 6,
+          "live": 70135952,
+          "pageBytes": 12582912
+        }
+      },
+      "classes": {
+        "IDirectDraw": 1,
+        "IDirectDraw4": 1,
+        "IDirect3DDevice2": 1,
+        "IDirect3DDevice3": 1,
+        "IDirect3D": 1,
+        "IDirect3D3": 1,
+        "IDirectInputA": 1,
+        "IDirectDrawSurface4": 2007,
+        "IDirectDrawPalette": 1,
+        "IDirect3DMaterial3": 1,
+        "IDirect3DViewport3": 2,
+        "IDirectInputDeviceA": 2,
+        "IDirect3DTexture2": 571
+      },
+      "surfaces": 2007,
+      "pixelBytes": 11390776,
+      "uploaded": 66,
+      "mipLevels": 1433,
+      "orphans": 0,
+      "orphanBytes": 0,
+      "refs": {
+        "root/1": 1,
+        "root/2": 572,
+        "root/3": 1,
+        "mip/1": 1433
+      },
+      "callers": {},
+      "handles": 22,
+      "objects": 2591,
+      "vfsPages": 640,
+      "vfsBytes": 83886080,
+      "saveFiles": 11,
+      "saveBytes": 36336,
+      "pendingWrites": 0
+    }
+  ],
+  "timeline": [
+    {
+      "timeMs": 3568,
+      "scene": "marelle_4",
+      "state": 9,
+      "live": 52126400,
+      "frame": 55
+    },
+    {
+      "timeMs": 4725,
+      "scene": "marelle_4",
+      "state": 19,
+      "live": 52126400,
+      "frame": 115
+    },
+    {
+      "timeMs": 14178,
+      "scene": "intro",
+      "state": 9,
+      "live": 61580480,
+      "frame": 383
+    },
+    {
+      "timeMs": 18051,
+      "scene": "3rdfloor",
+      "state": 9,
+      "live": 60766224,
+      "frame": 564
+    },
+    {
+      "timeMs": 27082,
+      "scene": "jardin",
+      "state": 9,
+      "live": 69936592,
+      "frame": 892
+    },
+    {
+      "timeMs": 30652,
+      "scene": "3rdfloor",
+      "state": 9,
+      "live": 61128016,
+      "frame": 1040
+    },
+    {
+      "timeMs": 36751,
+      "scene": "jardin",
+      "state": 9,
+      "live": 70036240,
+      "frame": 1188
+    },
+    {
+      "timeMs": 40262,
+      "scene": "3rdfloor",
+      "state": 9,
+      "live": 61227664,
+      "frame": 1336
+    },
+    {
+      "timeMs": 46805,
+      "scene": "jardin",
+      "state": 9,
+      "live": 70135888,
+      "frame": 1484
+    },
+    {
+      "timeMs": 50407,
+      "scene": "3rdfloor",
+      "state": 9,
+      "live": 61327312,
+      "frame": 1631
+    }
+  ],
+  "layout": {
+    "POP_TABLE": 65536,
+    "STACK_LOW": 1048576,
+    "STACK_TOP": 4063232,
+    "TIB_BASE": 4096000,
+    "THUNK_BASE": 4128768,
+    "N_THUNKS": 4096,
+    "CODE_MAP": 16777216,
+    "MAP_LO": 4128768,
+    "HEAP_BASE": 41943040,
+    "MEM_PAGES": 4096,
+    "IMAGE_END": 10792960
+  },
+  "wasmSha256": "5e0685e9c7c819757a03ab12c73c32de83fa5312aba955dd09415db6a0d26ae4",
+  "asyncifySha256": "96c557a2354554fc7ba611b57f77ab6ddbacbeae68a2b542f60934f0b6412643",
+  "complete": true
+}

@@ -8,7 +8,7 @@ sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
 original={r['file']:r['sha256'] for r in json.loads((folder/'manifest.json').read_text())['files']}
 assert all(sha(folder/f)==d for f,d in original.items())
 files=[p for p in (root/'tools').rglob('*') if p.is_file() and not set(p.parts).intersection({'__pycache__','out','deploy','desktop','checks'})]
-files.extend([root/'tools/desktop/icons.py',root/'tools/checks/shared.mjs',root/'tools/checks/voices.py',root/'tools/checks/print.py'])
+files.extend([root/'tools/desktop/icons.py',*(root/'tools/checks'/name for name in ('shared.mjs','voices.py','print.py','wardrobe.mjs','wardrobe-audio.py','language-audio.mjs','route.mjs'))])
 files.extend((root/'source/host'/n) for n in ('inflate.js','fflate-LICENSE.txt','vfs.js'))
 files.append(root/'source/web/engines.js')
 files.append(root/'docs/file-tools.md')

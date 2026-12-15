@@ -1,0 +1,74 @@
+{
+  "before": {
+    "supported": [
+      0,
+      2,
+      4
+    ],
+    "options": [
+      {
+        "value": "0",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "value": "2",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "value": "4",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "value": "8",
+        "disabled": true,
+        "selected": true
+      }
+    ],
+    "active": 4,
+    "label": "720 × 1392 · MSAA 4×",
+    "preference": {
+      "height": 0,
+      "msaa": 8,
+      "touch": true
+    }
+  },
+  "after": {
+    "supported": [
+      0,
+      2,
+      4
+    ],
+    "options": [
+      {
+        "value": "0",
+        "disabled": false,
+        "selected": true
+      },
+      {
+        "value": "2",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "value": "4",
+        "disabled": false,
+        "selected": false
+      },
+      {
+        "value": "8",
+        "disabled": true,
+        "selected": false
+      }
+    ],
+    "active": 0,
+    "label": "720 × 1392 · MSAA Off",
+    "preference": {
+      "height": 0,
+      "msaa": 0,
+      "touch": true
+    }
+  }
+}

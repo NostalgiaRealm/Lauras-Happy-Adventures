@@ -40,6 +40,8 @@ def check(platform):
         file = src / (label+'.webp')
         assert file.stat().st_size>10000, f'Check capture {file}'
         shutil.copyfile(file, dest / file.name)
+    if (src/'loaded-near.webp').is_file():
+        shutil.copyfile(src/'loaded-near.webp', dest/'loaded-near.webp')
     result['audio'] = [json.loads((src/(stage+'-audio.json')).read_text()) for stage in ('intro','bedroom')]
     return result
 
@@ -48,4 +50,4 @@ if __name__ == '__main__':
     report = {'version':META['version'], 'host':Path('/etc/fedora-release').read_text().strip(),
               'isolation':run(['bwrap','--version']), 'runs':[check('win'), check('linux')]}
     (EVIDENCE / 'offline.json').write_text(json.dumps(report,indent=2)+'\n')
-    print('Archived 22 offline screenshots plus both fresh launches and both relaunches')
+    print('Archived offline screenshots plus both fresh launches and both relaunches')

@@ -1,0 +1,373 @@
+{
+  "version": "1.0.0",
+  "host": "Fedora release 45 (Forty Five)",
+  "isolation": "bubblewrap 0.13.1",
+  "runs": [
+    {
+      "archive": "Lauras-Happy-Adventures-1.0.0-win-x64.zip",
+      "sha256": "09d11ed7f5cddc27f7078d8733186b8e9ebec1489ef18d602aac53cba4123489",
+      "command": "wine /game/Lauras-Happy-Adventures.exe",
+      "launches": [
+        {
+          "mode": "fresh",
+          "started": "2026-12-15T12:41:56Z",
+          "exited": "2026-12-15T12:45:20Z",
+          "status": 0,
+          "network": "lo               UNKNOWN        127.0.0.1/8 ::1/128"
+        },
+        {
+          "mode": "resume",
+          "started": "2026-12-15T12:46:08Z",
+          "exited": "2026-12-15T12:47:43Z",
+          "status": 0,
+          "network": "lo               UNKNOWN        127.0.0.1/8 ::1/128"
+        }
+      ],
+      "wine": "wine-11.23 (Staging)",
+      "captures": [
+        {
+          "time": "2026-12-15T12:42:04Z",
+          "checkpoint": "chooser",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:42:12Z",
+          "checkpoint": "menu",
+          "input": "Down Down Return wait:6300"
+        },
+        {
+          "time": "2026-12-15T12:42:22Z",
+          "checkpoint": "name",
+          "input": "Return wait:1600 Return wait:1300 t e s t"
+        },
+        {
+          "time": "2026-12-15T12:42:40Z",
+          "checkpoint": "intro",
+          "input": "Return wait:11800"
+        },
+        {
+          "time": "2026-12-15T12:43:31Z",
+          "checkpoint": "intro-room",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:43:39Z",
+          "checkpoint": "bedroom",
+          "input": "e wait:6400"
+        },
+        {
+          "time": "2026-12-15T12:43:46Z",
+          "checkpoint": "turn",
+          "input": "Down:550 Left:420 Up:730 wait:300"
+        },
+        {
+          "time": "2026-12-15T12:43:55Z",
+          "checkpoint": "move",
+          "input": "e wait:450 Left:720 Up:970 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:44:06Z",
+          "checkpoint": "move2",
+          "input": "e wait:900 Left:710 Up:800 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:44:15Z",
+          "checkpoint": "approach",
+          "input": "Left:200 Up:2300 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:44:31Z",
+          "checkpoint": "front",
+          "input": "e wait:1100 Left:210 Up:940 wait:400 space wait:1300"
+        },
+        {
+          "time": "2026-12-15T12:44:38Z",
+          "checkpoint": "open",
+          "input": "space wait:1400"
+        },
+        {
+          "time": "2026-12-15T12:44:46Z",
+          "checkpoint": "status",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:44:56Z",
+          "checkpoint": "center",
+          "input": "Down:480 Left:170 Up:850 wait:300 space wait:1800"
+        },
+        {
+          "time": "2026-12-15T12:45:04Z",
+          "checkpoint": "open",
+          "input": "Right:150 Up:330 wait:350 space wait:1700"
+        },
+        {
+          "time": "2026-12-15T12:45:11Z",
+          "checkpoint": "open",
+          "input": "space wait:1700"
+        },
+        {
+          "time": "2026-12-15T12:45:18Z",
+          "checkpoint": "pause",
+          "input": "Escape wait:500"
+        },
+        {
+          "time": "2026-12-15T12:45:19Z",
+          "checkpoint": "resume",
+          "input": "Return wait:450"
+        },
+        {
+          "time": "2026-12-15T12:46:27Z",
+          "checkpoint": "restart",
+          "input": "Down Down Return wait:5300"
+        },
+        {
+          "time": "2026-12-15T12:46:30Z",
+          "checkpoint": "saved",
+          "input": "Return wait:1600"
+        },
+        {
+          "time": "2026-12-15T12:46:41Z",
+          "checkpoint": "loaded",
+          "input": "Down Return wait:5600"
+        },
+        {
+          "time": "2026-12-15T12:46:51Z",
+          "checkpoint": "loaded-step",
+          "input": "e wait:600 Left:1270 Up:780 wait:390"
+        },
+        {
+          "time": "2026-12-15T12:46:59Z",
+          "checkpoint": "loaded-turn",
+          "input": "e wait:900 Left:890 Up:1350 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:47:08Z",
+          "checkpoint": "loaded-turn2",
+          "input": "Left:750 Up:1580 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:47:15Z",
+          "checkpoint": "loaded-align",
+          "input": "Left:525 Up:1100 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:47:24Z",
+          "checkpoint": "loaded-align2",
+          "input": "Left:720 wait:170 Up:1240 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:47:34Z",
+          "checkpoint": "loaded-near",
+          "input": "Left:95 Up:2950 wait:330 space wait:1300"
+        },
+        {
+          "time": "2026-12-15T12:47:42Z",
+          "checkpoint": "loaded-pause",
+          "input": "Escape wait:500"
+        },
+        {
+          "time": "2026-12-15T12:47:43Z",
+          "checkpoint": "loaded-resume",
+          "input": "Return wait:450"
+        }
+      ],
+      "audio": [
+        {
+          "sink": "laura_qa_win",
+          "stage": "intro",
+          "pcm": "stereo s16le 22050 Hz",
+          "seconds": 84.96,
+          "sha256": "b4dc9a7025c6a304a71385ba222baf142ef990f8a4da3aaead4987120a1bf6a0",
+          "peak_dBFS": -8.66,
+          "rms_dBFS": -29.5,
+          "correlation": [
+            {
+              "clip": "efg-English-2.wav",
+              "onset_s": 49.103,
+              "normalized_envelope_correlation": 0.9239
+            },
+            {
+              "clip": "efg-French-2.wav",
+              "onset_s": 62.997,
+              "normalized_envelope_correlation": 0.2717
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 65.756,
+              "normalized_envelope_correlation": 0.2782
+            }
+          ]
+        },
+        {
+          "sink": "laura_qa_win",
+          "stage": "bedroom",
+          "pcm": "stereo s16le 22050 Hz",
+          "seconds": 11.92,
+          "sha256": "ab38597852296c3545369079bec506201cc63d9caf629466e0df6a47905907a6",
+          "peak_dBFS": -10.47,
+          "rms_dBFS": -36.11
+        }
+      ]
+    },
+    {
+      "archive": "Lauras-Happy-Adventures-1.0.0-linux-x64.tar.gz",
+      "sha256": "e671bded560f1a4d246419aaaae2fa0be96648478f4e6f963b095de2ee06f12f",
+      "command": "/game/lauras-happy-adventures",
+      "launches": [
+        {
+          "mode": "fresh",
+          "started": "2026-12-15T12:41:42Z",
+          "exited": "2026-12-15T12:45:20Z",
+          "status": 0,
+          "network": "lo               UNKNOWN        127.0.0.1/8 ::1/128"
+        },
+        {
+          "mode": "resume",
+          "started": "2026-12-15T12:46:08Z",
+          "exited": "2026-12-15T12:46:46Z",
+          "status": 0,
+          "network": "lo               UNKNOWN        127.0.0.1/8 ::1/128"
+        }
+      ],
+      "captures": [
+        {
+          "time": "2026-12-15T12:41:57Z",
+          "checkpoint": "chooser",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:42:12Z",
+          "checkpoint": "menu",
+          "input": "Down Down Return wait:6300"
+        },
+        {
+          "time": "2026-12-15T12:42:22Z",
+          "checkpoint": "name",
+          "input": "Return wait:1600 Return wait:1300 t e s t"
+        },
+        {
+          "time": "2026-12-15T12:42:40Z",
+          "checkpoint": "intro",
+          "input": "Return wait:11800"
+        },
+        {
+          "time": "2026-12-15T12:43:31Z",
+          "checkpoint": "intro-room",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:43:39Z",
+          "checkpoint": "bedroom",
+          "input": "e wait:6400"
+        },
+        {
+          "time": "2026-12-15T12:43:46Z",
+          "checkpoint": "turn",
+          "input": "Down:550 Left:420 Up:730 wait:300"
+        },
+        {
+          "time": "2026-12-15T12:43:55Z",
+          "checkpoint": "move",
+          "input": "e wait:450 Left:720 Up:970 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:44:06Z",
+          "checkpoint": "move2",
+          "input": "e wait:900 Left:710 Up:800 wait:400"
+        },
+        {
+          "time": "2026-12-15T12:44:14Z",
+          "checkpoint": "approach",
+          "input": "Left:690 Up:1580 wait:370"
+        },
+        {
+          "time": "2026-12-15T12:44:30Z",
+          "checkpoint": "front",
+          "input": "Up:2230 wait:420 space wait:1300"
+        },
+        {
+          "time": "2026-12-15T12:44:41Z",
+          "checkpoint": "open",
+          "input": "e wait:1200 Up:950 wait:400 space wait:1400"
+        },
+        {
+          "time": "2026-12-15T12:44:46Z",
+          "checkpoint": "status",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:44:56Z",
+          "checkpoint": "center",
+          "input": "Down:480 Left:170 Up:850 wait:300 space wait:1800"
+        },
+        {
+          "time": "2026-12-15T12:45:01Z",
+          "checkpoint": "open",
+          "input": ""
+        },
+        {
+          "time": "2026-12-15T12:45:18Z",
+          "checkpoint": "pause",
+          "input": "Escape wait:500"
+        },
+        {
+          "time": "2026-12-15T12:45:19Z",
+          "checkpoint": "resume",
+          "input": "Return wait:450"
+        },
+        {
+          "time": "2026-12-15T12:46:27Z",
+          "checkpoint": "restart",
+          "input": "Down Down Return wait:5300"
+        },
+        {
+          "time": "2026-12-15T12:46:30Z",
+          "checkpoint": "saved",
+          "input": "Return wait:1600"
+        },
+        {
+          "time": "2026-12-15T12:46:41Z",
+          "checkpoint": "loaded",
+          "input": "Down Return wait:5600"
+        }
+      ],
+      "audio": [
+        {
+          "sink": "laura_qa_linux",
+          "stage": "intro",
+          "pcm": "stereo s16le 22050 Hz",
+          "seconds": 84.96,
+          "sha256": "9345669a8116f326b3b862a38da88cf5a14ccccfc429dd9a317fba108924347a",
+          "peak_dBFS": -9.34,
+          "rms_dBFS": -29.62,
+          "correlation": [
+            {
+              "clip": "efg-English-2.wav",
+              "onset_s": 49.308,
+              "normalized_envelope_correlation": 0.9318
+            },
+            {
+              "clip": "efg-French-2.wav",
+              "onset_s": 55.444,
+              "normalized_envelope_correlation": 0.2647
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 44.783,
+              "normalized_envelope_correlation": 0.2799
+            }
+          ]
+        },
+        {
+          "sink": "laura_qa_linux",
+          "stage": "bedroom",
+          "pcm": "stereo s16le 22050 Hz",
+          "seconds": 11.92,
+          "sha256": "39bb9c321c157aac2e91ff11e59c5178f87d67412ec35469ab7aeaae36be4239",
+          "peak_dBFS": -7.84,
+          "rms_dBFS": -32.35
+        }
+      ]
+    }
+  ]
+}

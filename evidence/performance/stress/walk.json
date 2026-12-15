@@ -1,0 +1,137 @@
+{
+  "browser": "159.0.8154.58",
+  "locale": "en-GB",
+  "cpu": "AMD Ryzen 9 5950X 16-Core Processor",
+  "rate": 8,
+  "controllerRate": 8,
+  "runUs": 500,
+  "calibration": "evidence/performance/worker-throttle/calibration-500-rate8.json",
+  "ratios": {
+    "js": 8.854800937730074,
+    "wasm": 8.748826290843743,
+    "wasm-short": 8.93181818416573,
+    "timer": 1,
+    "timer16": 1.0062500000931323
+  },
+  "sequence": [
+    [
+      "ArrowUp+ArrowRight",
+      5500
+    ]
+  ],
+  "loops": 4,
+  "errors": [],
+  "display": {
+    "viewport": [
+      800,
+      360
+    ],
+    "dpr": 2,
+    "touch": 1,
+    "heightSetting": "0",
+    "samplesSetting": "0",
+    "fallback": false
+  },
+  "renderer": {
+    "engine": "5e0685e9c7c819757a03ab12c73c32de83fa5312aba955dd09415db6a0d26ae4",
+    "driver": "ANGLE (AMD, AMD Radeon RX 6700 XT (radeonsi navi22 ACO), OpenGL ES 3.2)",
+    "backing": [
+      1600,
+      720
+    ],
+    "dimensions": {
+      "width": 1600,
+      "height": 720,
+      "modeWidth": 640,
+      "worldProjectionScale": 1.6666666666666667,
+      "modeHeight": 480,
+      "samples": 0,
+      "supportedSamples": [
+        0,
+        2,
+        4,
+        8
+      ],
+      "draws": 358458,
+      "vertices": 8559081,
+      "frames": 4087
+    }
+  },
+  "initial": {
+    "audio": 6490880,
+    "position": [
+      4.809014320373535,
+      -3.6426687240600586,
+      -0.09973137825727463
+    ],
+    "state": 9,
+    "scene": "3rdfloor",
+    "issue": null,
+    "cues": 15,
+    "token": null
+  },
+  "final": {
+    "audio": 8481440,
+    "position": [
+      5.209568977355957,
+      -1.5442099571228027,
+      -0.08799825608730316
+    ],
+    "state": 9,
+    "scene": "3rdfloor",
+    "issue": null,
+    "cues": 16,
+    "token": "dialogue-237"
+  },
+  "controller": {
+    "rate": 8,
+    "runUs": 500,
+    "detached": true,
+    "exitCode": 0,
+    "logs": [
+      {
+        "ready": true,
+        "renderer_pid": 2166590,
+        "worker_tid": 2166815,
+        "rate": 8,
+        "run_us": 500
+      },
+      {
+        "stopped": true,
+        "cycles": 8622,
+        "elapsed_ms": 30842.713,
+        "running_ms": 4808.03,
+        "cpu_ms": 3785.592,
+        "suspended_ms": 26022.93,
+        "failed": false
+      }
+    ]
+  },
+  "stats": {
+    "intervals": 1263,
+    "durationMs": 22374.30000000447,
+    "fps": 56.44869336693205,
+    "oneSecond": {
+      "minimum": 48,
+      "windows": 1207
+    },
+    "p50Ms": 17.399999998509884,
+    "p95Ms": 21.600000001490116,
+    "p99Ms": 25.5,
+    "maxMs": 30.69999999552965,
+    "start": [
+      4.809014320373535,
+      -3.6426687240600586,
+      -0.09973137825727463
+    ],
+    "end": [
+      5.209568977355957,
+      -1.5442099571228027,
+      -0.08799825608730316
+    ],
+    "distance": 39.67094423573744,
+    "movingIntervals": 440
+  },
+  "valid": false,
+  "pass": false
+}

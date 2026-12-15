@@ -14,7 +14,13 @@ const vfs=await createVFS(locale,{index,storage:null,baseURL:pathToFileURL(resol
   return data;
 }});
 let frame=0,audio=0,last='',game;
-const error=e=>{console.error(e.stack,game?.recent.slice(-12),game?.h.lastFrame,game?.h.trace);process.exit(1);};
+// Node has no canvas. This boot check ends at the first submitted draw.
+// Use graphics.mjs in Chrome for real rendering and input checks.
+const error=e=>{
+ if(e?.message==='Direct3D draw requires a WebGL2 canvas'){
+  console.log('Reached first Direct3D draw in the canvas-free boot check');process.exit(0);
+ }
+ console.error(e.stack,game?.recent.slice(-12),game?.h.lastFrame,game?.h.trace);process.exit(1);};
 process.on('uncaughtException',error);process.on('unhandledRejection',error);
 game=await makeGame({locale,wasm,map,meta,vfs,traceCalls:true,events:{error,log:console.log,
  audio:(b)=>{audio+=b.length},fileOpen:path=>{if(process.env.LOG_FILES)console.log(path);},

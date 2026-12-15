@@ -1,0 +1,463 @@
+{
+ "id": "prefetch-cold",
+ "browser": "134.0.6998.135",
+ "cpu": "9000 10000",
+ "rate": 1500000,
+ "latency": 80,
+ "steps": [
+  {
+   "label": "chooser",
+   "ms": 4370,
+   "requests": 8,
+   "bytes": 142013,
+   "frame": null,
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": "ref: <Node>"
+  },
+  {
+   "label": "menu",
+   "ms": 31132,
+   "requests": 69,
+   "bytes": 26090357,
+   "frame": [
+    "marelle_4",
+    9,
+    55,
+    88000,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 0,
+    "vertices": 0,
+    "frames": 53
+   }
+  },
+  {
+   "label": "notebook",
+   "ms": 32803,
+   "requests": 74,
+   "bytes": 28433269,
+   "frame": [
+    "marelle_4",
+    19,
+    57,
+    103840,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 184,
+    "vertices": 3297,
+    "frames": 57
+   }
+  },
+  {
+   "label": "confirm name",
+   "ms": 35312,
+   "requests": 76,
+   "bytes": 32204489,
+   "frame": [
+    "marelle_4",
+    19,
+    97,
+    257840,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": "dialogue-7",
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 678,
+    "vertices": 7542,
+    "frames": 97
+   }
+  },
+  {
+   "label": "intro",
+   "ms": 49841,
+   "requests": 108,
+   "bytes": 48606451,
+   "frame": [
+    "intro",
+    9,
+    160,
+    685520,
+    [
+     107.63903045654297,
+     12.776172637939453,
+     -3.170938014984131
+    ]
+   ],
+   "skippable": "intro",
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 800,
+    "vertices": 7908,
+    "frames": 157
+   }
+  },
+  {
+   "label": "skip",
+   "ms": 50622,
+   "requests": 113,
+   "bytes": 48934131,
+   "frame": [
+    "intro",
+    9,
+    165,
+    737440,
+    [
+     107.63903045654297,
+     12.776172637939453,
+     -3.158742904663086
+    ]
+   ],
+   "skippable": "intro",
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.5777777777777775,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 1103,
+    "vertices": 14541,
+    "frames": 165
+   }
+  },
+  {
+   "label": "bedroom",
+   "ms": 55360,
+   "requests": 123,
+   "bytes": 50374623,
+   "frame": [
+    "3rdfloor",
+    9,
+    284,
+    962720,
+    [
+     3.9484000205993652,
+     0.5083000063896179,
+     0.008200000040233135
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 6766,
+    "vertices": 140820,
+    "frames": 277
+   }
+  },
+  {
+   "label": "after walk-in",
+   "ms": 61571,
+   "requests": 123,
+   "bytes": 50374623,
+   "frame": [
+    "3rdfloor",
+    9,
+    577,
+    1503040,
+    [
+     4.773627758026123,
+     -1.253596544265747,
+     -0.08799850940704346
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.5777777777777775,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 35882,
+    "vertices": 853635,
+    "frames": 584
+   }
+  },
+  {
+   "label": "moved",
+   "ms": 62690,
+   "requests": 123,
+   "bytes": 50374623,
+   "frame": [
+    "3rdfloor",
+    9,
+    648,
+    1612160,
+    [
+     4.728923320770264,
+     -0.13841742277145386,
+     -0.08799909055233002
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.5777777777777775,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 40459,
+    "vertices": 968433,
+    "frames": 625
+   }
+  },
+  {
+   "label": "pause",
+   "ms": 67962,
+   "requests": 123,
+   "bytes": 50374623,
+   "frame": [
+    "3rdfloor",
+    15,
+    657,
+    1625360,
+    [
+     4.750983238220215,
+     -0.12688252329826355,
+     -0.08799909055233002
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.5777777777777775,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 44286,
+    "vertices": 1066665,
+    "frames": 658
+   }
+  },
+  {
+   "label": "resumed",
+   "ms": 69621,
+   "requests": 123,
+   "bytes": 50374623,
+   "frame": [
+    "3rdfloor",
+    9,
+    734,
+    1782000,
+    [
+     4.750983238220215,
+     -0.12688252329826355,
+     -0.08799909055233002
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    696,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1392,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.5777777777777775,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 56057,
+    "vertices": 1287339,
+    "frames": 726
+   }
+  }
+ ],
+ "rows": [
+  {
+   "at": 23411.5,
+   "fallback": true
+  },
+  {
+   "at": 30999.899999999907,
+   "scene": "marelle_4",
+   "state": 9,
+   "frames": 55
+  },
+  {
+   "at": 32700.5,
+   "scene": "marelle_4",
+   "state": 19,
+   "frames": 57
+  },
+  {
+   "at": 34348.89999999991,
+   "range": 1087580
+  },
+  {
+   "at": 37873.5,
+   "range": 2015893
+  },
+  {
+   "at": 49739.09999999998,
+   "scene": "intro",
+   "state": 9,
+   "frames": 160
+  },
+  {
+   "at": 55303.69999999995,
+   "scene": "3rdfloor",
+   "state": 9,
+   "frames": 284
+  },
+  {
+   "at": 67883.5,
+   "scene": "3rdfloor",
+   "state": 15,
+   "frames": 657
+  },
+  {
+   "at": 69169.79999999993,
+   "scene": "3rdfloor",
+   "state": 9,
+   "frames": 717
+  }
+ ]
+}

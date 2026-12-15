@@ -1,0 +1,103 @@
+# Android touch route
+
+## Reproduction
+
+The touch run used Android Emulator 37.2.13.0 with a fresh Medium Phone API 36.1 Play Store x86_64 device, 4 cores, 4 GiB, host graphics, Vulkan disabled, 720 × 1600 at 320 dpi. It ran Android Chrome 134.0.6998.135 on the WebAssembly Asyncify path. This covers touch handling and the browser UI on an emulator. It does not measure phone hardware or speaker output. The emulator ran with audio output disabled.
+
+From the project directory serve the staged browser build at port 4209. The commands below use the Android SDK, Node and the project's Playwright dependency. Start the isolated emulator in one terminal. The script reads only the installed AVD configuration, uses a disposable data directory under work and starts the device read-only. Set AVD_CONFIG for a different source config.ini. The short temporary path under /proc works around QEMU's handling of commas in path names on Linux.
+
+```bash
+bash tools/checks/android-touch.sh
+```
+
+In a second terminal connect the SDK's adb server and launch Chrome. The test used port 5637 because the distribution's adb on 5037 did not authorize this device.
+
+```bash
+d=("$HOME/Android/Sdk/platform-tools/adb" -P 5637 -s emulator-5574)
+"${d[@]}" wait-for-device
+"${d[@]}" reverse tcp:4209 tcp:4209
+"${d[@]}" forward tcp:9274 localabstract:chrome_devtools_remote
+"${d[@]}" shell am start -a android.intent.action.VIEW -d 'http://127.0.0.1:4209/playmobil_laura/?debug' com.android.chrome
+```
+
+Finish Chrome's first-run prompts on the disposable device. The check connects to that tab. It obtains the current viewport coordinates of each real DOM target before dispatching touch events. It checks every visible target for clipping, centre-point obstruction and overlap and captures both a full-device screencap and JSON containing the guest and renderer state. Set LAURA_TOUCH_OUT to keep a rerun separate. The following commands show the route, with pauses for the scripted diamond arrival and system prompts.
+
+```bash
+run_touch() { node tools/checks/android-touch.mjs "$@"; }
+export LAURA_TOUCH_OUT=work/android-retest
+run_touch reload rotate:0 shot:choose-portrait rotate:1 shot:choose-landscape en until:marelle_4 wait:2300 shot:menu-landscape ok until:19 wait:600 shot:book-voice surface wait:300 shot:book-skip
+run_touch until:silent shot:book-quiet ok until:editing wait:400 shot:edit-voice skip wait:300 shot:edit-skip type:AVA wait:700 shot:name-landscape rotate:0 shot:name-portrait ✓ until:intro wait:800 shot:intro-portrait surface until:3rdfloor wait:1600 shot:arrival-portrait
+run_touch wait:20000 shot:room-portrait rotate:1 shot:room-landscape move:up:280 shot:room-walk full wait:1800
+# Dismiss the Android fullscreen tip if it is displayed.
+run_touch shot:room-full bag:250 wait:900 shot:inventory-hold until:silent shot:inventory bag wait:800 shot:close-bag multi:run:500 shot:release rotate:0 shot:room-full-portrait pause wait:900 shot:pause-portrait until:silent back until:9 wait:800 shot:resumed full wait:1800 shot:bars-restored rotate:1 shot:bars-landscape move:left:260 wait:600 shot:turned full wait:1500 shot:room-finish
+```
+
+## Observations
+
+The initial en-GB test is under `evidence/android-touch/`. All recorded targets passed the overlap, clipping and obstruction tests. The toolbar stayed above the action cluster. The left stick and right actions could be pressed together. The game used the same bedroom actor through rotation, fullscreen changes, bag, pause and resume. The centre of the scene and the current objective remained visible. The following settled views used Auto resolution and MSAA Off.
+
+| Capture | CSS pixels | Render pixels | Check |
+| --- | --- | --- | --- |
+| menu-landscape | 800 × 280 | 1600 × 560 | Confirm opened the notebook |
+| name-portrait | 360 × 720 | 720 × 1440 | Rotation preserved Ava and confirm opened intro |
+| room-portrait | 360 × 720 | 720 × 1440 | Tap completed intro, diamond arrived |
+| room-landscape | 800 × 280 | 1600 × 560 | Up moved Y from −1.24 to −1.87 |
+| room-full | 800 × 360 | 1600 × 720 | Bag opened native inventory state 31 |
+| room-full-portrait | 360 × 800 | 720 × 1600 | Pause reached state 15, Back resumed state 9 |
+| bars-landscape | 800 × 280 | 1600 × 560 | Left turned Laura after browser bars returned |
+| room-finish | 800 × 360 | 1600 × 720 | Fullscreen restored at the same position |
+
+`multi.json` recorded the two held scan codes 42 and 200 together. Both were released in `release.json`. The speech checks confirmed that skipping kept the notebook in state 19 and preserved the typed name field. The original host implementation could retain an ended request on the menu's sound list and display a stale skip button. Checking the translated status query and excluding interface clicks fixed this. In this Android test a surface tap cleared request 7 and E cleared request 9. The name prompt has since been adjusted so E can be typed during its narration. The reproduction above uses the visible Skip button in that prompt. Both snapshots showed null skip tokens, no held keys and no accidental confirmation. The native name field accepted the virtual keys and showed Ava before and after rotation.
+
+Two rendering observations are time-specific. In `bars-restored.json` the CSS viewport was still changing after exiting fullscreen. Its 360 × 776 inner dimensions differed from the 360 × 720 canvas and previous 720 × 1600 target in this sample. The next settled landscape capture matched. The initial inventory image also showed a crop. After the framing adjustment a separate Chrome JSPI test at 800 × 360 and DPR 2 confirmed a fully visible open bag, gem and No Item text in `evidence/js-char/inventory.png`.
+
+## Independent desktop input checks
+
+`node tools/checks/control-layout.mjs` uses the real controls and styles against a stub game state in Chrome. It checks 10 viewport sizes in play, menu, inventory, notebook and typing modes. It checks simultaneous touches, release on changes of context, standard gamepad buttons including Square/X, text entry with an accent and chooser focus. The controller was simulated.
+
+A separate en-GB JSPI session skipped the intro and successive diamond speech via E. With Laura at approximately (4.77, −1.25) and facing negative Y, turn left about 175 degrees and walk to (5.64, 4.19). Space triggered a turn and step back to about (5.54, 3.68), the left wardrobe door opened and revealed the striped spinning top. See [the full action and sound trace](action.md). Compare `evidence/js-char/wardrobe-approach.png` and `wardrobe-open.png`. The exact heading and timing depend on the input cadence.
+
+`node tools/checks/name-entry.mjs nl` verified the changed name prompt on Chrome 159 JSPI at 800 × 360 then 360 × 800, both at DPR 2. In the notebook E cleared the current line. In the active name field E typed the first letter without consuming the tutorial voice. The visible Skip button then cleared the current request. Touch V, rotate and touch A produced Eva with no remaining pressed keys. Confirm entered the intro.
+
+## Late intro and speech verification
+
+The stock listener for Escape stopped receiving updates after the camera moved inside the house. The host now requests its normal motor update in the intro. A second issue affected the NL/IT family because the dynamic hierarchy can have unaligned pointers. The listener and speech reader now read those fields at their precise byte addresses. [The script guide](../original-game-decompiled/openspace/README.md) records the affected guest functions. The original code still performs its fade and level change.
+
+On the deduplicated local build in Chrome 159 JSPI, each of three independent en-GB, en-US and nl runs skipped menu narration, submitted a new player name and entered the intro. A single foreground skip was triggered after the sector change, with keyboard and virtual pad buttons held through the frame where the token cleared. The game reached 3rdfloor, paused and resumed without page or engine errors.
+
+| Profile | Input | Time from intro to cleared token | From token to bedroom | Isolated voice onset | Minimum correlation |
+| --- | --- | ---: | ---: | ---: | ---: |
+| en-GB | E | 50.619 s | 2.473 s | 46.2857 s | 0.8830 |
+| en-US | Standard gamepad 2 | 50.555 s | 2.483 s | 46.2959 s | 0.9157 |
+| nl | Tap on game surface | 50.585 s | 2.921 s | 46.2959 s | 0.9631 |
+
+The timing includes the original scripted handoff, fade, unpacking and the new map's first frame. Evidence is in `evidence/js-char/*-late.json` and `*-speech.json`. The latter compare the actual stereo browser output to three decoded retail references over three windows each. All three winning windows returned the same onset within each run. See [the audio guide](../original-game-decompiled/audio/README.md).
+
+```bash
+OUT=work/late3 CAPTURE=1 CAPTURE_MS=49000 METHOD=keyboard node tools/checks/language-audio.mjs en-GB
+OUT=work/late3 CAPTURE=1 CAPTURE_MS=49000 METHOD=pad node tools/checks/language-audio.mjs en-US
+OUT=work/late3 CAPTURE=1 CAPTURE_MS=49000 METHOD=tap node tools/checks/language-audio.mjs nl
+for locale in en-GB en-US nl; do
+  python3 tools/openspace_voice_match.py "work/late3/$locale/intro.pcm" work/editions-audio/{efg-English,nlit-Dutch,esus-US}-2.wav
+done
+```
+
+## Final Android recheck
+
+On 15 December 2026 a fresh en-GB profile ran the staged release in Android 16 Chrome 134.0.6998.135, using Asyncify. The device was the same emulator configuration as above. Only the test origin at `http://127.0.0.1:4209` had its IndexedDB and local storage cleared. Before the reload the stored `laura.display.v1` value was `{"height":0,"msaa":8,"touch":true}`.
+
+The [MSAA readout](../evidence/android-touch/final/fallback.png) showed the requested 8× and the active 4×. The [option and target check](../evidence/android-touch/final/msaa.json) confirmed that 8× was disabled. The GPU exposed Off, 2× and 4×. Selecting Off updated the active target and saved zero. The run continued without a reload through the notebook, touch name entry, intro skip and bedroom. All room captures below used Auto with MSAA Off.
+
+| Scene and action | CSS pixels | Render pixels |
+| --- | --- | --- |
+| [Portrait after the diamond arrived](../evidence/android-touch/final/portrait.png) | 360 × 696 | 720 × 1392 |
+| [Rotate to landscape](../evidence/android-touch/final/landscape.png) | 800 × 256 | 1600 × 512 |
+| [Walk and enter fullscreen](../evidence/android-touch/final/landscape-full.png) | 800 × 360 | 1600 × 720 |
+| [Open inventory](../evidence/android-touch/final/inventory.png) | 800 × 360 | 1600 × 720 |
+| [Close bag and rotate to portrait](../evidence/android-touch/final/portrait-full.png) | 360 × 800 | 720 × 1600 |
+| [Restore browser bars](../evidence/android-touch/final/bars-restored.png) | 360 × 696 | 720 × 1392 |
+| [Pause](../evidence/android-touch/final/pause.png) and [resume](../evidence/android-touch/final/resumed.png) | 360 × 696 | 720 × 1392 |
+
+The 300 ms stick press changed Y from −1.254 to −1.953. The bag button opened state 31. The entire bag, gem and No Item text fit the frame. Returning to portrait and leaving fullscreen preserved actor 60862892 and position. At five seconds after leaving fullscreen, the actual viewport, canvas and target matched. The capture was repeated once Chrome had fully settled. Pause and Back worked at the new positions, switching modes 9 → 15 → 9. All nine [capture reports](../evidence/android-touch/final/) had matching canvas and viewport dimensions, matching DPR 2 targets, no held keys and no overlap or obstruction errors.
+
+A second [fullscreen timing trace](../evidence/android-touch/final/bars-timing.json) sampled the live page approximately every 80 ms, recording changes only. On exit, Chrome briefly reported a 360 × 752 inner viewport while the canvas had already returned to 360 × 696. The target matched the canvas on the next sample, 79 ms later. The inner viewport matched the canvas 239 ms after the first exit sample and stayed aligned through the remaining 5.8-second wait. This reproduction showed a transient browser-bar transition, with no persistent stale target.

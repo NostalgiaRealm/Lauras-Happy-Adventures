@@ -34,6 +34,8 @@ if __name__=='__main__':
         for step in (['tools/coverage.py'],['tools/pack-assets.py'],['tools/shared.py'],*(
                 ['tools/recomp/build.py','--family',k,'--asyncify'] for k in ('efg','esus','nlit')),['tools/engine-pack.py']):
             compiler=root/'work/build-tools/compiler/bin/python'
-            executable=compiler if compiler.exists() else shutil.which('re-python') or sys.executable
+            executable=shutil.which('python3') or sys.executable
+            if step[0]=='tools/recomp/build.py':
+                executable=compiler if compiler.exists() else shutil.which('re-python') or sys.executable
             subprocess.run([executable,*step],cwd=root,check=True)
     stage()

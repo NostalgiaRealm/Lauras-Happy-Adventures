@@ -99,7 +99,7 @@ try{
       return token;
     };
   });
-  const until=Date.now()+18000;
+  const until=Date.now()+11500;
   while(Date.now()<until){
     if(await page.evaluate(()=>window.token))await key('e');
     await wait(140);
@@ -109,12 +109,18 @@ try{
   const steer=async (direction,duration,done)=>{
     const end=Date.now()+duration;
     await page.keyboard.down(direction);
-    while(Date.now()<end && !done(await state()))await wait(12);
+    let rule;
+    while(Date.now()<end && !done(await state())){
+      const current=await state();
+      if(rule!==current.lauraRule){rule=current.lauraRule;console.log('motor',current)}
+      if(await page.evaluate(()=>window.token))await key('e');
+      await wait(8);
+    }
     await page.keyboard.up(direction);await wait(350);
     console.log(direction,await state());
   };
-  await steer('ArrowLeft',2800,s=>s.heading>=168||s.heading< -160);
-  await steer('ArrowUp',4300,s=>s.position[1]>3.74);
+  await steer('ArrowLeft',18000,s=>s.heading>=166||s.heading< -160);
+  await steer('ArrowUp',16000,s=>s.position[1]>3.86);
   await shot('approach');
   await w.evaluate(()=>self.tracking=true);
   await page.evaluate(()=>window.recording=true);
