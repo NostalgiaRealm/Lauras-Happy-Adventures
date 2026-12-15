@@ -1,0 +1,102 @@
+German option on the English, French and German CD, Windows 11
+
+The German installer refused the tested Windows 11 machine. The original
+Direct3D build worked after a manual copy with Windows 98 / Windows Me
+compatibility and Run as administrator. This setup uses the stock
+Direct3D executable and requires no nGlide.
+
+1. Mount the multilingual ISO. Make a writable C:\Laura-DE folder. Copy
+   DLL, GameData and InstData from the CD into it, keeping their names.
+   Copy DSETUP.DLL, DSETUP16.DLL and DSETUP32.DLL from the CD root, and
+   GLI.ini and Polices.tga from Exe, to C:\Laura-DE. Copy
+   Exe\D3D\Laura.exe and the contents of Exe\UbiConfig and Exe\VidSelect
+   to that same game folder.
+2. Copy the contents of LangData\German\World\Levels to the game's
+   GameData\World\Levels folder. Copy the contents of
+   LangData\German\World\Sound_Memory to its GameData\World\Sound.
+   Clear Read-only on the copied game files.
+3. With administrator permission, add the following settings to
+   %WINDIR%\UbiSoft\ubi.ini. Back up any existing file and preserve the
+   settings for other games. Change Directory if you chose another path.
+
+   [SYSTEM]
+   3DFX (Glide3X)=0
+   Memory=255
+   MMX=1
+   Windows colors=34
+
+   [INSTALLED PRODUCTS]
+   LAURA
+
+   [LAURA]
+   SoundStream=0
+   SoundOnHD=1
+   MaxRAMForAGP=AUTO
+   MipMapping=AUTO
+   LowGraphicMode=0
+   DDDriver=0
+   ChangeMapMusic=1
+   Complete=1
+   Language=German
+   Configuration=0
+   VolumeName=LAURA
+   SrcDataPath=\
+   Directory=C:\Laura-DE\
+
+   [OSD]
+   Valid=TRUE
+
+4. In Laura.exe Properties > Compatibility, choose Windows 98 / Windows
+   Me and Run this program as an administrator. Keep the disc mounted and
+   run Laura.exe from the game folder. The German intro completed and
+   Laura could walk around her bedroom on the tested Windows 11 guest.
+
+Published fix: https://www.youtube.com/watch?v=ioskwcSvTcY&lc=UgyAxEt-KhARyJkjC954AaABAg.94zB_yQtEa_AdodbA4hM7h
+
+English option on the multilingual CD, Windows 98 SE
+
+In 86Box, configure a Voodoo3 3000 for the Windows 98 SE guest. Mount the
+English, French and German CD, choose English in Setup and install the
+game. Select the Voodoo3 when the game's video card dialog opens. The
+English intro finished and Laura could walk around her bedroom in this
+configuration.
+
+Published fallback: https://www.youtube.com/watch?v=T81wzCbCsmg&lc=Ugwxgc0T4NT_qnDLLJx4AaABAg.9kBvcADdzpcAdZiuI1h1Pa
+
+English or French option on the English, French and German CD, Windows 10
+
+Tested 1 December 2026 on 64-bit Windows 10 Enterprise LTSC 2021 (build
+19044) in a test VM without a GPU. Disc: Laura's Happy Adventures.iso
+(SHA-256 f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d).
+Tool: nGlide 2.10 (nGlide210_setup.exe, SHA-256
+3cfcd03a923386c36685a772d24797fb78762cfbe63fe5676756091cf27da7a4),
+https://www.zeus-software.com/downloads/nglide
+
+1. Install nGlide 2.10 before the game. Leave its settings at default.
+2. Mount the ISO and run setup.exe from it (no compatibility mode).
+   Choose English or Français.
+3. Click Install. With nGlide present, Setup proposes "3DFX: Full
+   installation (Optimized)" itself. Keep it and the default folder
+   C:\UbiSoft\Laura's Happy Adventures.
+4. Keep the ISO mounted and start the game with Play (or the desktop
+   shortcut).
+
+Result: English and French both went past the Ubi Soft logo to the main
+menu, played the whole intro and Laura could walk around her bedroom.
+The French game ran for about 10 minutes without closing (intro plus
+about 4 minutes of walking around) and the pause menu still opened.
+
+Notes:
+- Without nGlide, Setup on Windows 10 said no configuration fits this
+  system (it lists missing "Windows 2000" / "Different from Windows NT").
+- The "Unofficial update for Windows XP+" (fixroseeuro2.exe) is only for
+  the Direct3D Laura.exe: it NOPs an Intel (vendor 8086) graphics card
+  ID check. Its byte check does not match the 3DFX Laura.exe, so on
+  that install it changes nothing ("This version of Laura.exe does not
+  need to be fixed"). Skip it there.
+- "Laura - Restoring data... Please wait" is the window title that the
+  Direct3D Laura.exe sets when its window becomes active again
+  (WM_ACTIVATEAPP), while it restores its graphics. The Glide (3DFX)
+  Laura.exe does not contain that text.
+- The test VM renders in software; speed and GPU-driver issues on real
+  hardware were not tested.

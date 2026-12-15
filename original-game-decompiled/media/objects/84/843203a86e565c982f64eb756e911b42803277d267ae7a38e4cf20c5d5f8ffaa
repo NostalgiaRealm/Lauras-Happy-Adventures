@@ -1,0 +1,1075 @@
+; SCR 507
+; Scripts Parser Version 5.0.7
+; (c) Ubi Simulations 1997
+
+;Version directive, the version number is stored in file result 0
+;$SetCurrentFileLong(0,1.00)
+
+;--------------------------------------------------------------------
+;--- Inventor Items 3etage
+;--------------------------------------------------------------------
+{DecoInit:init
+	DecoToolBar("20","320")
+	DecoButtonWidth("100")
+	DecoButtonWidth1("85")
+	DecoReload("0")
+}
+
+{DecoRoom:chambre
+	DecoRoomName("3rdfloor\3rdfloor.spo^SuperObject:SPO_sctchildren")
+
+	CamTrans("8.9826","-3.5783","4.2082")
+	CamOrient("30.0","-132.0")
+	IndexOfInterface(0)
+;	ShowKim("1")	
+	AddObject("*^DecoObject:murs_chambre")
+	AddObject("*^DecoObject:kit_chambre")
+	AddObject("*^DecoObject:rideaux_chambre")
+	AddObject("*^DecoObject:tapis_chambre")
+}
+
+;;MURS chambre
+{DecoObject:murs_chambre
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:murs_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_chambre1")
+	AddListOfButtons("*^DecoListOfButtons:but_mur_chambre1")
+	IndexOfPropagation("4")
+}
+
+{DecoListOfTextures:tex_mur_chambre1
+;; Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za142ty")
+;;;;;
+
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za160ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za163ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za171ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za189ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za190ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za194ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za198ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za201ty")
+}
+
+{DecoListOfButtons:but_mur_chambre1
+
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za142ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za160ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za163ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za171ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za189ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za190ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za194ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za198ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za201ty.tga")
+;; --- Fin de A changer ----
+}
+
+;;TAPIS chambre
+{DecoObject:tapis_chambre
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:tapis_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_chambre1")
+	AddListOfButtons("*^DecoListOfButtons:but_tapis_chambre")
+}
+
+{DecoListOfTextures:tex_tapis_chambre1
+;;Default Tapis
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za111")
+;; --- A verifier -----
+	DecoTexture("3rdFloor\deco.tex^Texture:TEX_za213")
+	DecoTexture("3rdFloor\deco.tex^Texture:TEX_za235")
+	DecoTexture("3rdFloor\deco.tex^Texture:TEX_za236")
+	DecoTexture("3rdFloor\deco.tex^Texture:TEX_za237")
+;; --- Fin de A verifier ----
+
+}
+
+
+{DecoListOfButtons:but_tapis_chambre
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za111.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za213.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za235.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za236.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za237.tga")
+
+;; --- fin de A changer ----
+}
+
+;;RIDEAUX chambre
+{DecoObject:rideaux_chambre
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:rideaux_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_chambre1")
+	AddListOfButtons("*^DecoListOfButtons:but_rideaux_chambre")
+	IndexOfPropagation("5")
+}
+
+{DecoListOfTextures:tex_rideaux_chambre1
+;; Default rideaux
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_zc53")
+;;;;;
+;; --- A verifier ----
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc76")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc78")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc82")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc91")
+;; --- Fin de A verifier ----
+}
+
+{DecoListOfButtons:but_rideaux_chambre
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc53.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc76.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc78.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc82.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc91.tga")
+;;; --- fin de A changer ----
+}
+
+
+;KIT chambre
+{DecoObject:kit_chambre
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:kit_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_Cadre")
+	AddListOfTextures("*^DecoListOfTextures:tex_CouvreLit")
+	AddListOfTextures("*^DecoListOfTextures:tex_chaise_chambre1")
+	AddListOfTextures("*^DecoListOfTextures:tex_Table")
+	AddListOfTextures("*^DecoListOfTextures:tex_Poupee1")
+	AddListOfTextures("*^DecoListOfTextures:tex_Poupee2")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train1")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train2")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train3")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train4")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train5")
+	AddListOfTextures("*^DecoListOfTextures:tex_Train6")
+	AddListOfButtons("*^DecoListOfButtons:but_kit_chambre")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Cadre
+
+{DecoListOfTextures:tex_Cadre
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za121")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za230")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za224")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za225")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za226")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;Couvre Lit
+
+{DecoListOfTextures:tex_CouvreLit
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_od37_1c")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od37_2c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od37_3c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od37_4c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od37_5c")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Chaises
+
+{DecoListOfTextures:tex_chaise_chambre1
+;;Default
+ 	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_siegejaune")
+;;;;;
+ 	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od15_1c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od15_2c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od15_3c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od15_4c")
+}
+
+;;;;;;;;;;;;;;;;;;;;; Dessus de Table
+
+{DecoListOfTextures:tex_Table
+;;Default
+ 	;DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_od38_1a")
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_od07_2")
+;;;;;
+ 	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od38_1b")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od38_1c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od38_1d")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_od38_1e")
+}
+
+;;;;;;;;;;;;;;;;;;;;; Poupees
+
+{DecoListOfTextures:tex_Poupee1
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc45_1a")
+;;;;
+ 	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_2a")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_3a")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_4a")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_5a")
+}
+{DecoListOfTextures:tex_Poupee2
+;;Default
+ 	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc45_1b")
+;;;;
+ 	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_2b")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_3b")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_4b")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc45_5b")
+}
+
+;;;;;;;;;;;;;;;;;;; Trains
+
+{DecoListOfTextures:tex_Train1
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1anz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5anz")
+}
+
+{DecoListOfTextures:tex_Train2
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1c")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5c")
+}
+
+
+{DecoListOfTextures:tex_Train3
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1dnz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2dnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3dnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4dnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5dnz")
+	
+}
+
+{DecoListOfTextures:tex_Train4
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1e")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2e")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3e")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4e")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5e")
+}
+
+{DecoListOfTextures:tex_Train5
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1fnz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2fnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3fnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4fnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5fnz")
+}
+
+{DecoListOfTextures:tex_Train6
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nc38_1gnz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_2gnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_3gnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_4gnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nc38_5gnz")
+}
+
+;;;;;;;;;;;;; Boutons du Kit
+
+{DecoListOfButtons:but_kit_chambre
+	DecoButton("deco\3rdFloor\boutons\KitChambre\bt-train1.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambre\bt-train2.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambre\bt-train3.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambre\bt-train4.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambre\bt-train5.tga")
+}
+
+
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;; bathroom ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+{DecoRoom:bathroom
+	DecoRoomName("3rdfloor\3rdfloor.spo^SuperObject:SPO_sctbathroom")
+
+	CamTrans("-2.6774","-5.3530","4.6474")
+	CamOrient("30.0","168.0")
+	IndexOfInterface(0)
+	AddObject("*^DecoObject:murs_bathroom")
+	AddObject("*^DecoObject:kit_bathroom")
+	AddObject("*^DecoObject:rideaux_bathroom")
+	AddObject("*^DecoObject:tapis_bathroom")
+}
+
+;;MURS bathroom
+{DecoObject:murs_bathroom
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:murs_bthrm")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_bathroom1")
+	AddListOfButtons("*^DecoListOfButtons:but_mur_bathroom1")
+}
+
+{DecoListOfTextures:tex_mur_bathroom1
+;; Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za96ty")
+;;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za160ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za163ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za171ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za189ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za190ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za194ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za198ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za201ty")
+}
+
+{DecoListOfButtons:but_mur_bathroom1
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za96ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za160ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za163ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za171ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za189ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za190ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za194ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za198ty.tga")
+	DecoButton("deco\3rdFloor\boutons\tapisserie\b_za201ty.tga")
+;; --- Fin de A changer ----
+}
+
+;;TAPIS bathroom
+{DecoObject:tapis_bathroom
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:tapis_bathrm")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_bathroom1")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_bathroom2")
+	AddListOfButtons("*^DecoListOfButtons:but_tapis_bathroom")
+}
+
+{DecoListOfTextures:tex_tapis_bathroom1
+;;Default Tapis
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za107")
+;;;;;
+;; --- A verifier -----
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za231")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za233")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za244")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za246")
+;; --- Fin de A verifier ----
+}
+
+
+{DecoListOfTextures:tex_tapis_bathroom2
+;;Default Tapis
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za145")
+;;;;;
+;; --- A verifier -----
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za232")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za241")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za245")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za247")
+;;; --- Fin de A verifier ----
+
+}
+
+{DecoListOfButtons:but_tapis_bathroom
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za107.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za231.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za233.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za244.tga")
+	DecoButton("deco\3rdFloor\boutons\tapis\b_za246.tga")
+;; --- fin de A changer ----
+}
+
+;;=====================================RIDEAUX bathroom
+{DecoObject:rideaux_bathroom
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:bathroom_curtains")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_bathroom")
+	AddListOfButtons("*^DecoListOfButtons:but_rideaux_bathroom")
+}
+
+{DecoListOfTextures:tex_rideaux_bathroom
+;; Default rideaux
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_zc56nz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc56_1nz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc56_3nz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc56_2nz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc56_4nz")
+}
+
+;;=========================== boutons
+{DecoListOfButtons:but_rideaux_bathroom
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc56nz.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc86nz.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc87nz.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc88nz.tga")
+	DecoButton("deco\3rdFloor\boutons\rideaux\b_zc89nz.tga")
+}
+
+;;KIT bathroom
+{DecoObject:kit_bathroom
+	DecoObjectName("3rdfloor\3rdfloor.mod^Geometric:kit_bthrm")
+	AddListOfTextures("*^DecoListOfTextures:tex_Tuile")
+	AddListOfTextures("*^DecoListOfTextures:tex_Cadres_salle_bain")
+	AddListOfTextures("*^DecoListOfTextures:tex_ArrLavabo")
+	AddListOfTextures("*^DecoListOfTextures:tex_ArrToilette")
+	AddListOfButtons("*^DecoListOfButtons:but_kit_bathroom")
+}
+
+{DecoListOfTextures:tex_Tuile
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za117_1txy")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za117_2txy")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za117_3txy")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za117_4txy")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za117_5txy")
+}
+
+{DecoListOfTextures:tex_ArrLavabo
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nb26_1bnz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb26_2bnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb26_3bnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb26_7bnz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb26_8bnz")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb26_9bnz")
+}
+
+
+{DecoListOfTextures:tex_ArrToilette
+;;Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_nb24_1anz")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb24_2anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb24_3anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb24_7anz")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_nb24_8anz")
+}
+
+{DecoListOfTextures:tex_Cadres_salle_bain
+;; Default
+	DecoTexture("3rdfloor\3rdfloor.tex^Texture:TEX_za120")
+;;;;
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za120_a")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za120_b")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za120_c")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za120_d")
+}
+
+{DecoListOfButtons:but_kit_bathroom
+	DecoButton("deco\3rdFloor\boutons\KitChambreBain\b_za117_1txynz.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambreBain\b_za117_2txynz.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambreBain\b_za117_3txynz.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambreBain\b_za117_4txynz.tga")
+	DecoButton("deco\3rdFloor\boutons\KitChambreBain\b_za117_5txynz.tga")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;Propagation du mur du boudoir
+
+{DecoPropagation:propagation
+	AddObject("*^DecoObject:murs_boudoir")
+	AddObject("*^DecoObject:murs_grenier")
+	AddObject("*^DecoObject:rideaux_boudoir")
+	AddObject("*^DecoObject:Kim_pantalonP")
+	AddObject("*^DecoObject:Kim_chapeauP")
+	AddObject("*^DecoObject:Kim_sacdosP")
+        AddObject("*^DecoObject:Kim_chandailP")
+	AddObject("*^DecoObject:Kim_soulierP")
+}
+
+{DecoObject:murs_boudoir
+	DecoObjectName("3rdFloor\3rdFloor.mod^Geometric:murs_boudoir")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_boudoir")
+	IndexOfPropagation("2")
+}
+
+;;;; Tapisserie
+
+{DecoListOfTextures:tex_mur_boudoir
+;;Default
+	DecoTexture("3rdFloor\3rdFloor.tex^Texture:TEX_za95ty")
+;;;;;
+	DecoTexture("2etage\deco.tex^Texture:TEX_za155ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za164ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za167ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za168ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za170ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za188ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za191ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za192ty")
+}
+
+{DecoObject:murs_grenier
+	DecoObjectName("3rdFloor\3rdFloor.mod^Geometric:murs_grenier")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_grenier")
+	IndexOfPropagation("6")
+}
+
+{DecoListOfTextures:tex_mur_grenier
+;; Default
+	DecoTexture("3rdFloor\3rdFloor.tex^Texture:TEX_za94ty")
+;;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_za153ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za174ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za177ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za182ty")
+}
+
+{DecoObject:rideaux_boudoir
+	DecoObjectName("3rdFloor\3rdFloor.mod^Geometric:rideaux_boudoir01")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_boudoir")
+	IndexOfPropagation("3")
+}
+
+
+{DecoListOfTextures:tex_rideaux_boudoir
+;; Default rideaux
+	DecoTexture("3rdFloor\3rdFloor.tex^Texture:TEX_zc59")
+;;;;;
+ 	DecoTexture("2etage\deco.tex^Texture:TEX_zc57")
+
+;; --- A verifier ----
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc74")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc75")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc76")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc79")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc80")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc82")
+	DecoTexture("2etage\deco.tex^Texture:TEX_zc83")
+;; --- Fin de A verifier ----
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; fin de propagation
+
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+;*************Propagation du linge
+;{DecoPropagation:propagation
+;	AddObject("*^DecoObject:Kim_pantalonP")
+;	AddObject("*^DecoObject:Kim_chapeauP")
+;	AddObject("*^DecoObject:Kim_sacdosP")
+;       AddObject("*^DecoObject:Kim_chandailP")
+;	AddObject("*^DecoObject:Kim_soulierP")
+;}
+{DecoObject:Kim_pantalonP
+	DecoObjectName("Fe\Fe.mod^Geometric:fe02")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalonP")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalon1P")
+	IndexOfPropagation("10")
+}
+
+{DecoListOfTextures:tex_pantalonP
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert2")
+}
+{DecoListOfTextures:tex_pantalon1P
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert2")
+}
+
+;=================================================================
+;========Kim_chapeau========
+;=================================================================
+
+{DecoObject:Kim_chapeauP
+	DecoObjectName("Ib\ib.mod^Geometric:ib01")
+	AddListOfTextures("*^DecoListOfTextures:tex_chapeauP")
+	IndexOfPropagation("11")
+}
+
+{DecoListOfTextures:tex_chapeauP
+	DecoTexture("IB\IB.tex^Texture:TEX_Ib01_01a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01avert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ajaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01alila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01aorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge2")
+}	
+
+;=================================================================
+;========Kim_sacdos========
+;=================================================================
+
+{DecoObject:Kim_sacdosP
+	DecoObjectName("KC\Kc.mod^Geometric:Kc02")
+	AddListOfTextures("*^DecoListOfTextures:tex_sacdosP")
+	IndexOfPropagation("12")
+}
+
+{DecoListOfTextures:tex_sacdosP
+	DecoTexture("KC\Kc.tex^Texture:TEX_Kc02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1papill")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1arc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1cocci")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1fleur")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tourne")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1ballon")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1pomme")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1poussin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tortue")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1voiture")
+}
+
+
+;=================================================================
+;========Kim_chandail========
+;=================================================================
+
+{DecoObject:Kim_chandailP
+	DecoObjectName("Cf\cf.mod^Geometric:cf02|cf01_2")
+	AddObject("*^DecoObject:Kim_brasP")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandailP")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail1P")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail2P")
+	IndexOfPropagation("13")
+}
+
+{DecoListOfTextures:tex_chandailP
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2a_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneII")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge")
+}
+
+{DecoListOfTextures:tex_chandail1P
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2b_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune21")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge1")
+}
+{DecoListOfTextures:tex_chandail2P
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2c")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune22")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge2")
+}
+
+;=================================================================
+;========Kim_bras========
+;=================================================================
+{DecoObject:Kim_brasP
+	DecoObjectName("Dc\Dc.mod^Geometric:dc01")
+	AddListOfTextures("*^DecoListOfTextures:tex_brasP")
+	IndexOfPropagation("14")
+}
+
+{DecoListOfTextures:tex_brasP
+	DecoTexture("Dc\Dc.tex^Texture:TEX_dc01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LbleuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcarroDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcollDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2Dc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LmarinDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LneuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LorangeDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LroseDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LrougeDc")
+}
+
+;=================================================================
+;========Kim_soulier========
+;=================================================================
+
+{DecoObject:Kim_soulierP
+	DecoObjectName("Eb\Eb.mod^Geometric:Eb03")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulier3P")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulierG3P")
+	IndexOfPropagation("15")
+}
+
+{DecoListOfTextures:tex_soulier3P
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert2")
+}
+{DecoListOfTextures:tex_soulierG3P
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1b")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert2")
+}
+
+
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+; --------------------DECO LAURA LINGE---------------------------------------------
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+;----------------------------------------------------------------------------------
+
+{DecoRoom:devant_penderie
+	DecoRoomName("3rdfloor\3rdfloor.spo^SuperObject:SPO_sctpenderie")
+;	CamTrans("6", "0", "3")
+	CamTrans("3.6", "0.3", "2.3")
+
+;	CamOrient("30", "180.0")
+	CamOrient("20", "145.0")
+	IndexOfInterface(1)
+	Showkim("1")
+	
+	AddObject("*^DecoObject:Kim_chapeau")
+        AddObject("*^DecoObject:Kim_chandail")
+	AddObject("*^DecoObject:Kim_pantalon")
+	AddObject("*^DecoObject:Kim_soulier")
+	AddObject("*^DecoObject:Kim_sacdos")
+}
+;=================================================================
+;========Kim_pantalon========
+;=================================================================
+
+{DecoObject:Kim_pantalon
+	DecoObjectName("Fe\Fe.mod^Geometric:fe02")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalon")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalon1")
+	AddListOfButtons("*^DecoListOfButtons:but_pantalon")
+	IndexOfPropagation("10")
+	ChangeAnimation("Kim", "st_km_ch03")
+	ResetOnLoad()
+;	AccessAnimation("Kim","st_km_ch03")
+}
+
+{DecoListOfTextures:tex_pantalon
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert2")
+}
+{DecoListOfTextures:tex_pantalon1
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert2")
+}
+
+;-----------------------------------
+{DecoListofButtons:but_pantalon
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-original.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-vert.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-jaune.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-lila.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-rouge.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-orange.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-bleu.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-bleu2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-rose.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-jaune2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pant\bt-pant-vert2.tga")
+}
+
+;=================================================================
+;========Kim_chapeau========
+;=================================================================
+
+{DecoObject:Kim_chapeau
+	DecoObjectName("Ib\ib.mod^Geometric:ib01")
+	AddListOfTextures("*^DecoListOfTextures:tex_chapeau")
+	AddListOfButtons("*^DecoListOfButtons:but_chapeau")
+	IndexOfPropagation("11")
+	ChangeAnimation("Kim", "st_km_ch02")
+	ResetOnLoad()
+;	AccessAnimation("Kim","st_km_ch02")
+;	LeaveAnimation("Kim","st_kim_ch_at")
+}
+
+{DecoListOfTextures:tex_chapeau
+	DecoTexture("IB\IB.tex^Texture:TEX_Ib01_01a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01avert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ajaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01alila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01aorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge2")
+}	
+;-----------------------------------
+{DecoListofButtons:but_chapeau
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-original.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-vert.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-jaune.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-lila.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-rouge.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-orange.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-bleu.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-bleu2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-rose.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-chapeau\bt-chap-rouge2.tga")
+}
+
+
+;=================================================================
+;========Kim_sacdos========
+;=================================================================
+
+{DecoObject:Kim_sacdos
+	DecoObjectName("KC\Kc.mod^Geometric:Kc02")
+	AddListOfTextures("*^DecoListOfTextures:tex_sacdos")
+	AddListOfButtons("*^DecoListOfButtons:but_sacdos")
+	IndexOfPropagation("12")
+	AccessAnimation("Kim", "st_km_ch05")
+	LeaveAnimation("Kim","st_km_ch05")
+	ResetOnLoad()
+}
+
+{DecoListOfTextures:tex_sacdos
+	DecoTexture("KC\Kc.tex^Texture:TEX_Kc02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1papill")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1arc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1cocci")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1fleur")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tourne")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1ballon")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1pomme")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1poussin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tortue")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1voiture")
+}
+;-----------------------------------
+{DecoListofButtons:but_sacdos
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-original.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-papillon.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-arc-en-ciel.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-coccinelle.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-fleur.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-fleur2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-ballon.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-pomme.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-poussin.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-tortue.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-sac\bt-sac-voiture.tga")
+}
+
+
+;=================================================================
+;========Kim_chandail========
+;=================================================================
+
+{DecoObject:Kim_chandail
+	DecoObjectName("Cf\cf.mod^Geometric:cf02|cf01_2")
+	AddObject("*^DecoObject:Kim_bras")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail1")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail2")
+	AddListOfButtons("*^DecoListOfButtons:but_chandail")
+	IndexOfPropagation("13")
+	ChangeAnimation("Kim", "st_km_ch01")
+	ResetOnLoad()
+;	AccessAnimation("Kim","st_km_ch01")
+;	LeaveAnimation("Kim","st_km_ch_at")
+}
+
+{DecoListOfTextures:tex_chandail
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2a_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneII")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge")
+}
+
+{DecoListOfTextures:tex_chandail1
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2b_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune21")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge1")
+}
+{DecoListOfTextures:tex_chandail2
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2c")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune22")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge2")
+}
+
+;-----------------------------------
+{DecoListofButtons:but_chandail
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-original.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-bleu.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-carro.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-coll.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-jaune.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-jaune2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-marin.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-neu.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-orange.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-rose.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-top\bt-top-rouge.tga")
+}
+;=================================================================
+;========Kim_bras========
+;=================================================================
+{DecoObject:Kim_bras
+	DecoObjectName("Dc\Dc.mod^Geometric:dc01")
+	AddListOfTextures("*^DecoListOfTextures:tex_bras")
+	IndexOfPropagation("14")
+}
+
+{DecoListOfTextures:tex_bras
+	DecoTexture("Dc\Dc.tex^Texture:TEX_dc01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LbleuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcarroDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcollDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2Dc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LmarinDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LneuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LorangeDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LroseDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LrougeDc")
+}
+
+;=================================================================
+;========Kim_soulier========
+;=================================================================
+
+{DecoObject:Kim_soulier
+	DecoObjectName("Eb\Eb.mod^Geometric:Eb03")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulier3")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulierG3")
+	AddListOfButtons("*^DecoListOfButtons:but_soulier")
+	IndexOfPropagation("15")
+	ChangeAnimation("Kim", "st_km_ch04")
+	ResetOnLoad()
+}
+
+{DecoListOfTextures:tex_soulier3
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert2")
+}
+{DecoListOfTextures:tex_soulierG3
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1b")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert2")
+}
+
+;-----------------------------------
+{DecoListofButtons:but_soulier
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-original.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-vert.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-jaune.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-lila.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-rouge.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-orange.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-bleu.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-rose.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-rouge2.tga")
+	DecoButton("deco\3rdFloor\boutons\Laura\Bouton-pied\bt-sou-vert2.tga")
+}

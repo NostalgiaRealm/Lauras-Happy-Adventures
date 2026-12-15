@@ -1,0 +1,133 @@
+'Le felici avventure di Laura'
+
+
+Installazione di Glide3
+-----------------------
+Documentazione aggiuntiva fornita da Ubi Soft 
+25 settembre 1998
+
+
+Lo scopo di questo documento è quello di aggiungersi alla documentazione pubblicata da 3Dfx riguardante l'installazione di Glide3.
+Fai riferimento al file 'Readme.txt' fornito dal produttore della scheda per ulteriori dettagli.
+
+
+Nota: 
+1- Glide3 deve essere installato solo dietro consiglio del programma d'installazione di 'Le felici avventure di Laura'.
+2- Glide3 deve essere utilizzato solo da possessori di schede 3Dfx.
+3- Il metodo qui descritto è valido solo per l'aggiornamento di Glide, non per una sua installazione ex-novo.
+4- Glide 3 è compatibile con Windows95 e Windows98.
+
+
+------------------------------------------------------------------
+
+
+Segui attentamente queste istruzioni.
+
+** Determinare il modello della tua scheda 3Dfx **
+
+Gli utenti di schede Voodoo (Voodoo1) devono usare il file eseguibile 'rkvg.exe', mentre i possessori di schede Voodoo2 il file 'rkv2.exe'.
+
+Se non sai se la tua scheda 3D è una Voodoo1 o una Voodoo2, fai riferimento alle istruzioni riportate qui di seguito. Se invece sai quale tipo di scheda possiedi, vai direttamente al passo 1.
+
+A- Apri la finestra di 'Gestione periferiche'
+Quest'applicazione si trova alla seguente posizione:
+
+Start / Impostazioni / Pannello di controllo / Sistema, quindi il foglio 'Gestione periferiche'.
+
+B- Trova la voce relativa alla tua scheda 3D; fai un doppio click su 'Controller audio, video e gioco', quindi trova l'icona. Se nella finestra che compare trovate la parola 'Voodoo' hai una Voodoo1, se compare 'Voodoo2' la tua scheda è una 'Voodoo2'.
+
+
+** PREPARAZIONE DEI FILE PER L'INSTALLAZIONE **
+
+1- Se stai usando una scheda Voodoo in ambiente Windows 95 o 98, devi ricorrere all'eseguibile 'rkvg.exe', che si trova sul CD-ROM nella directory '\3Dfx\voodoo_95_98'. Se hai una scheda Voodoo2, devi invece scegliere il file '\3Dfx\voodoo2_95_98\rkv2dx6.exe'. Per Windows NT i driver si trovano nelle directory '\3dfx\voodoo_NT' e '\3dfx\voodoo2_NT'.
+
+Il file si trova nella directory '3Dfx' del CD di 'Le felici avventure di Laura'.
+Dopo aver scelto il giusto file eseguibile, clicca su 'OK' per aprire il menu della decompressione.
+
+2- Scegli la directory dove installare temporaneamente i file dell'installazione.
+La directory standard è C:\WINDOWS\TEMP. Clicca su 'Unzip'.
+
+3-  Leggi il file 'Readme.txt', che si apre automaticamente e che contiene informazioni supplementari utili per l'installazione dei driver.
+
+
+** DETERMINARE QUALE VERSIONE DI WINDOWS HAI **
+
+4- L'installazione varia a seconda della tua versione di Windows 95. Gli utenti di Windows 98 non si devono preoccupare della versione del loro sistema operativo. Per scoprire quale versione di Windows 95 hai, apri:
+   
+   Start / Impostazioni / Pannello di controllo / Sistema
+
+   - Se leggi 4.00.950B, hai la versione OEM SR2.
+   - In qualsiasi altro caso hai la versione standard.
+
+
+** INSTALLARE GLIDE **
+
+5- Apri la finestra di 'Gestione periferiche'
+Quest'applicazione si trova alla seguente posizione:
+
+Start / Impostazioni / Pannello di controllo / Sistema, quindi il foglio 'Gestione periferiche'.
+
+
+6- Trova la voce relativa alla tua scheda 3D; fai un doppio click su 'Controller audio, video e gioco', quindi trova l'icona. Il suo nome conterrà la parola '3Dfx', 'Voodoo' o 'Voodoo2'.
+
+
+7- Fai un doppio click sull'icona e scegli il foglio 'Driver'. Procedi con l'installazione a seconda della tua versione di Windows 95.
+
+
+** Windows95 versione standard **
+
+8- Clicca su 'Aggiorna driver...'
+9- Scegli 'Disco driver...'
+10- Nella finestra che si apre, trova la directory dove hai decompresso i file Glide3.
+11- Scegli dalla lista 'Acceleratore 3D Voodoo' o 'Acceleratore 3D Voodoo2' (a seconda della tua scheda) e clicca due volte su 'OK' per rendere permanenti le modifiche.
+12- al passo 17.
+
+
+** Windows95 versione OEM SR2 **
+
+8-  Clicca su 'Aggiorna...'
+9-  Clicca su 'Avanti', con l'opzione 'Sì' selezionata.
+10- Clicca su 'Disco driver'.
+11- Clicca su 'Esegui'.
+12- Nella finestra che si apre, trova la directory dove hai decompresso i file Glide3 e clicca due volte su 'OK'.
+13- Clicca su 'Fine'.
+14- Vai al passo 17.
+
+
+** Windows98 **
+
+8-  Clicca su 'Aggiorna driver'. 
+9-  Passa alla finestra seguente cliccando su 'Avanti'.
+10- Seleziona l'opzione 'Ricerca un driver migliore di...', quindi su 'Avanti'.
+11- Assicurati che l'opzione 'Specificare un percorso' sia l'unica a essere attiva, quindi clicca su 'Sfoglia'.
+12- Nella finestra che si apre, trova la directory dove hai decompresso i file Glide3.
+13- Clicca su 'Avanti'.
+14- Assicurati che l'opzione 'Installare un altro driver' sia l'unica selezionata, quindi clicca su 'Avanti'. 
+15- Clicca su 'Avanti'.
+16- Vai al passo 17.
+
+ 
+** FINE DELL'INSTALLAZIONE **
+
+
+17- Se ti viene richiesto di inserire il disco 'Driver per scheda grafica Voodoo per Windows 9X', seleziona 'Esegui' e specifica di nuovo la directory nella quale hai decompresso i file, quindi clicca su 'OK'.
+
+18- L'installazione si conclude automaticamente. 
+
+19- Devi riavviare il tuo computer perché le modifiche apportate divengano effettive.
+
+
+
+** INSTALLAZIONE DI DIRECTX 6.0 **
+
+Per ottimizzare le prestazioni del tuo computer e di GLIDE 3, devi ora installare Microsoft DirectX 6.0.
+
+20- Trova il file 'DXsetup.exe' nella directory 'DirectX', che si trova nella directory principale del CD di 'Le felici avventure di Laura'.
+
+21- Segui le istruzioni.
+
+
+
+
+
+** FINE **

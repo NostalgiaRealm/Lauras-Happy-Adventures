@@ -1,0 +1,221 @@
+;*****************************************************
+;***PROPAGATION POUR LE LINGE DE LAURA ***************
+;***UTILISATION DE CE FICHIER (OU DE CETTE PARTIE)****
+;***DANS TOUS LES FICHIERS DECO.INI*******************
+;*****************************************************
+;*****************************************************
+;***Création: 22 avril 1999 **************************
+;***PAR: Yannick Joly ********************************
+;***Avec l'aide de Martin Sevigny ********************
+;*****************************************************
+
+;;;;;;;;;;;;;;;
+;;; Propagation du linge
+{DecoPropagation:propagation
+	AddObject("*^DecoObject:Kim_pantalon")
+	AddObject("*^DecoObject:Kim_chapeau")
+	AddObject("*^DecoObject:Kim_sacdos")
+        AddObject("*^DecoObject:Kim_chandail")
+	AddObject("*^DecoObject:Kim_soulier")
+}
+
+;=================================================================
+;========Kim_pantalon========
+;=================================================================
+{DecoObject:kim_pantalon
+	DecoObjectName("Fe\Fe.mod^Geometric:fe02")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalon")
+	AddListOfTextures("*^DecoListOfTextures:tex_pantalon1")
+	ResetOnLoad()
+	IndexOfPropagation("10")
+}
+
+
+{DecoListOfTextures:tex_pantalon
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe02_1vert2")
+}
+{DecoListOfTextures:tex_pantalon1
+	DecoTexture("FE\FE.tex^Texture:TEX_Fe01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1lila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1orange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1bleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1rose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1jaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Fe01_1vert2")
+}
+
+;=================================================================
+;========Kim_chapeau========
+;=================================================================
+{DecoObject:Kim_chapeau
+	DecoObjectName("Ib\ib.mod^Geometric:ib01")
+	AddListOfTextures("*^DecoListOfTextures:tex_chapeau")
+	ResetOnLoad()
+	IndexOfPropagation("11")
+}
+
+{DecoListOfTextures:tex_chapeau
+	DecoTexture("IB\IB.tex^Texture:TEX_Ib01_01a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01avert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ajaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01alila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01aorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01ableu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ib01_01arouge2")
+}	
+
+;=================================================================
+;========Kim_sacdos========
+;=================================================================
+
+{DecoObject:Kim_sacdos
+	DecoObjectName("KC\Kc.mod^Geometric:Kc02")
+	AddListOfTextures("*^DecoListOfTextures:tex_sacdos")
+	ResetOnLoad()
+	IndexOfPropagation("12")
+}
+
+{DecoListOfTextures:tex_sacdos
+	DecoTexture("KC\Kc.tex^Texture:TEX_Kc02_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1papill")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1arc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1cocci")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1fleur")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tourne")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1ballon")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1pomme")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1poussin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1tortue")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Kc02_1voiture")
+}
+
+;=================================================================
+;========Kim_chandail========
+;=================================================================
+{DecoObject:Kim_chandail
+	DecoObjectName("Cf\cf.mod^Geometric:cf02|cf01_2")
+	AddObject("*^DecoObject:Kim_bras")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail1")
+	AddListOfTextures("*^DecoListOfTextures:tex_chandail2")
+	ResetOnLoad()
+	IndexOfPropagation("13")
+}
+
+{DecoListOfTextures:tex_chandail
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2a_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneII")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge")
+}
+
+{DecoListOfTextures:tex_chandail1
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2b_txy")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune21")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge1")
+}
+{DecoListOfTextures:tex_chandail2
+	DecoTexture("CF\cf.tex^Texture:TEX_cf01_2c")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lbleu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcarro2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lcoll2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune22")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lmarin2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lneu2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lorange2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrose2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Lrouge2")
+}
+
+;=================================================================
+;========Kim_bras========
+;=================================================================
+{DecoObject:Kim_bras
+	DecoObjectName("Dc\Dc.mod^Geometric:dc01")
+	AddListOfTextures("*^DecoListOfTextures:tex_bras")
+	IndexOfPropagation("14")
+}
+
+{DecoListOfTextures:tex_bras
+	DecoTexture("Dc\Dc.tex^Texture:TEX_dc01_1")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LbleuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcarroDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LcollDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LjauneDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_Ljaune2Dc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LmarinDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LneuDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LorangeDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LroseDc")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_LrougeDc")
+}
+
+;=================================================================
+;========Kim_soulier========
+;=================================================================
+
+{DecoObject:Kim_soulier
+	DecoObjectName("Eb\eb.mod^Geometric:eb03")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulier3")
+	AddListOfTextures("*^DecoListOfTextures:tex_soulierG3")
+	ResetOnLoad()
+	IndexOfPropagation("15")
+}
+
+{DecoListOfTextures:tex_soulier3
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1a")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierVert2")
+}
+{DecoListOfTextures:tex_soulierG3
+	DecoTexture("EB\EB.tex^Texture:TEX_eb03_1b")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSJaune")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSLila")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSOrange")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSBleu")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRose")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSRouge2")
+	DecoTexture("3rdfloor\Linge.tex^Texture:TEX_SoulierSVert2")
+}

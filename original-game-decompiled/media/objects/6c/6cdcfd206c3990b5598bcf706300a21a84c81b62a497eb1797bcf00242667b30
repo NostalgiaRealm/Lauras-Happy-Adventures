@@ -1,0 +1,28 @@
+; SCR 201
+; Scripts Parser Version 2.0.1
+; (c) Ubi Simulations 1997
+
+;**************************
+;* Description of a level *
+;**************************
+
+{LevelSoundBanks:
+	LoadMap("playmo_r.lcb^SndMapE:1etage")
+}
+
+{LevelDescription:
+
+	NumberOfAlways(10)
+
+}
+
+{MemoryDescription:
+
+	SuperObjectMemorySize(6384)
+	3DMemorySize(6)
+	EngineObjectMemory(6384)
+	AnimationMemory(12572)
+	AIMemory(6384)
+	ACPMemory(16384)
+}
+
