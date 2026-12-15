@@ -1,0 +1,24 @@
+{
+  "appId": "com.nostalgiarealm.playmobil.laura",
+  "productName": "Laura's Happy Adventures",
+  "directories": { "output": "../work/desktop-package", "buildResources": "icons" },
+  "artifactName": "Lauras-Happy-Adventures-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "./after-pack.mjs",
+  "files": ["main.mjs", "protocol.mjs", "wine.mjs", "icons/icon.png", "package.json", "!node_modules/**"],
+  "extraResources": [{ "from": "../work/desktop-runtime", "to": "game/playmobil_laura", "filter": ["**/*"] }],
+  "linux": {
+    "target": ["tar.gz"], "executableName": "lauras-happy-adventures",
+    "icon": "icons/linux", "category": "Game"
+  },
+  "win": {
+    "target": ["zip"], "executableName": "Lauras-Happy-Adventures",
+    "signExecutable": false, "icon": "icons/windows.ico"
+  },
+  "mac": {
+    "target": ["zip"], "icon": "icons/macos.icns",
+    "category": "public.app-category.games", "identity": null,
+    "notarize": false, "hardenedRuntime": true
+  }
+}

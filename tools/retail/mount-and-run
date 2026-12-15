@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# For researchers reproducing the stock UK run. Use a private mount namespace.
+set -euo pipefail
+source tools/retail/env
+tool="${FUSEISO:-/mnt/Storage/Cloud/Programs/Game Data Extraction/fuseiso/fuseiso}"
+mkdir -p work/retail-cd
+mount="$PWD/work/retail-cd"
+"$tool" -n working-media/images/efg/*.iso "$mount"
+trap 'fusermount3 -u "$mount"' EXIT
+ln -sfn "$mount" "$WINEPREFIX/dosdevices/d:"
+if [[ -x work/retail-disc.exe ]]; then wine work/retail-disc.exe; fi
+bash tools/retail/run-original

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laura’s Happy Adventures</title>
+<link rel="icon" href="media/laura.ico">
+<link rel="stylesheet" href="source/web/game.css">
+<script type="module" src="source/web/main.js"></script>
+</head><body>
+<main id="stage">
+  <section id="choose" aria-label="Language">
+    <div id="art"><h1>Laura’s Happy Adventures</h1><div id="languages"></div></div>
+  </section>
+  <div id="surface"></div>
+  <div id="status" role="status" hidden></div>
+  <nav id="toolbar" aria-label="Game controls">
+    <button id="unmute" aria-label="Enable audio" hidden>🔊</button>
+    <button id="skip" hidden>Skip ↠</button>
+    <button id="home" hidden title="Language" aria-label="Language">文 A</button>
+    <button id="graphics" aria-label="Settings" title="Settings">⚙</button>
+    <button id="full" aria-label="Fullscreen" title="Fullscreen">⛶</button>
+  </nav>
+  <div id="touch" hidden>
+    <div id="stick" role="group" aria-label="Move"><span></span></div>
+    <div id="actions"></div>
+  </div>
+  <dialog id="settings">
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <h2>Display</h2>
+    <label>Render resolution<select id="resolution"><option value="0">Auto · native</option></select></label>
+    <label>MSAA<select id="samples"><option value="0">Off</option></select></label>
+    <output id="actual"></output>
+    <label><input id="mobile" type="checkbox"> Touch controls</label>
+    <h2>Controls</h2>
+    <dl><dt>Move</dt><dd>Arrows / stick</dd><dt>Run</dt><dd>Shift / RB</dd>
+    <dt>Jump</dt><dd>Z / LB</dd><dt>Talk or use</dt><dd>Space / A</dd>
+    <dt>Bag</dt><dd>Tab / Y</dd><dt>Confirm</dt><dd>Enter / A</dd>
+    <dt>Pause or back</dt><dd>Esc / B</dd><dt>Skip</dt><dd>E / Square / tap</dd></dl>
+  </dialog>
+</main></body></html>

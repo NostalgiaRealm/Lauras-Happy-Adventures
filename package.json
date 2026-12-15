@@ -1,0 +1,14 @@
+{
+  "name": "playmobil-laura",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.2",
+    "playwright": "^1.58.2"
+  },
+  "version": "1.0.0"
+}

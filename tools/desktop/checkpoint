@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Send optional keys to the private QA display, then capture that display only.
+set -euo pipefail
+platform=${1:?Use win or linux}
+label=${2:?Give the checkpoint name}
+shift 2
+case "$platform" in
+  win) export DISPLAY=:791;;
+  linux) export DISPLAY=:790;;
+  *) exit 2;;
+esac
+[[ "$label" =~ ^[a-z0-9-]+$ ]]
+dir=work/desktop-qa/$platform
+test -d "$dir/game"
+test -S "/tmp/.X11-unix/X${DISPLAY#:}"
+if (( $# )); then python3 tools/retail/input.py "$@"; fi
+import -window root "$dir/$label.png"
+magick "$dir/$label.png" -strip -quality 92 "$dir/$label.webp"
+printf '%s\t%s\t%s\n' "$(date -u +%FT%TZ)" "$label" "$*" >>"$dir/route.tsv"

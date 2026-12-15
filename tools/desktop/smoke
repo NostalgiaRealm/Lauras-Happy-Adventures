@@ -1,0 +1,79 @@
+#!/usr/bin/env bash
+# Run only a released archive, Linux system files and a blank home in an
+# offline namespace. Read-only game directory, no user files or checkout.
+set -euo pipefail
+platform=${1:?Use win or linux}
+mode=${2:-fresh}
+version=$(node -p "require('./desktop/package.json').version")
+base="$PWD/work/desktop-qa/$platform"
+tag=Lauras-Happy-Adventures-$version
+case "$platform" in
+  win) package="$tag-win-x64.zip"; display=:791; stage=win-unpacked
+       cmd=(wine /game/Lauras-Happy-Adventures.exe);;
+  linux) package="$tag-linux-x64.tar.gz"; display=:790; stage=linux-unpacked
+       cmd=(/game/lauras-happy-adventures);;
+  *) exit 2;;
+esac
+export DISPLAY=$display
+if [[ "$mode" == development ]]; then
+  base="$base-dev"
+  root="$PWD/work/desktop-package/$stage"
+else
+  root="$base/game"
+fi
+mkdir -p "$base" "$base/home" "$base/rundir"
+chmod 0700 "$base/rundir"
+case "$mode" in
+  development) ;;
+  fresh)
+    if [[ -d "$root" || -n "$(ls -A "$base/home")" ]]; then
+      echo "Move existing $base first, or use resume." >&2; exit 1
+    fi
+    release="$PWD/release/$version"
+    (cd "$release" && grep -F "  $package" SHA256SUMS.txt | sha256sum --check)
+    sha256sum "$release/$package" | cut -d' ' -f1 >"$base/artifact.sha256"
+    mkdir "$root"
+    if [[ "$platform" == win ]]; then
+      unzip -q "$release/$package" -d "$root"
+    else
+      tar --strip-components=1 -C "$root" -xf "$release/$package"
+    fi;;
+  resume) test -d "$root";;
+  *) exit 2;;
+esac
+if [[ -S /tmp/.X11-unix/X${display#:} ]]; then echo "Display $display in use" >&2; exit 1; fi
+Xvfb "$display" -screen 0 1280x900x24 -nolisten tcp -noreset >"$base/xvfb.log" 2>&1 &
+xvfb=$!
+sink=laura_qa_${platform}
+module=$(pactl load-module module-null-sink sink_name="$sink")
+trap 'pactl unload-module "$module"; kill "$xvfb" || true' EXIT
+for i in {1..50}; do
+  [[ -S /tmp/.X11-unix/X${display#:} ]] && break
+  sleep .1
+done
+# Only X11, the test sink and the blank per-platform home are exposed.
+args=(--unshare-net --unshare-pid --die-with-parent --clearenv
+  --ro-bind /usr /usr --ro-bind /etc /etc --ro-bind /sys /sys
+  --symlink usr/bin /bin --symlink usr/sbin /sbin --symlink usr/lib /lib --symlink usr/lib64 /lib64
+  --dev /dev --proc /proc --tmpfs /tmp --tmpfs /run --dir /var --dir /var/tmp
+  --ro-bind "/tmp/.X11-unix/X${display#:}" "/tmp/.X11-unix/X${display#:}"
+  --bind "$base/rundir" "/run/user/$UID"
+  --ro-bind "$XDG_RUNTIME_DIR/pulse/native" "/run/user/$UID/pulse/native"
+  --bind "$base/home" /home/test --ro-bind "$root" /game --chdir /game
+  --setenv XDG_RUNTIME_DIR "/run/user/$UID" --setenv HOME /home/test --setenv USER test
+  --setenv DISPLAY "$display" --setenv PULSE_SERVER "unix:/run/user/$UID/pulse/native"
+  --setenv PULSE_SINK "$sink" --setenv PATH /usr/bin:/bin --setenv LANG en_US.UTF-8
+  --setenv WINEPREFIX /home/test/.wine --setenv WINEDEBUG -all,err+all)
+if [[ "$platform" == win && ! -d "$base/home/.wine" ]]; then
+  bwrap "${args[@]}" --setenv WINEDLLOVERRIDES 'mscoree,mshtml=' bash -c 'wineboot -u && wineserver -w'
+fi
+printf '%s\n' "${cmd[*]}" > "$base/launch.txt"
+date -u +%FT%TZ > "$base/$mode-start"
+status=0
+bwrap "${args[@]}" bash -c 'ip -brief addr show | tee "$HOME/interfaces"; exec "$@"' launch "${cmd[@]}" || status=$?
+date -u +%FT%TZ > "$base/$mode-end"
+echo "$status" > "$base/$mode-status"
+cp "$base/home/interfaces" "$base/$mode-interfaces"
+# Keep Xvfb alive long enough for the final key-up to reach its client.
+sleep 1
+exit "$status"

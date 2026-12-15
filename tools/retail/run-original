@@ -1,0 +1,3 @@
+source tools/retail/env
+export WINEDEBUG=-all,err+all,+loaddll,+debugstr,+file
+wine start /wait /d "C:\\UbiSoft\\Laura" "C:\\UbiSoft\\Laura\\laura.exe" >work/wine.log 2>&1

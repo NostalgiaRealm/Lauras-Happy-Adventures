@@ -1,0 +1,19 @@
+{
+  "name": "lauras-happy-adventures",
+  "productName": "Laura's Happy Adventures",
+  "description": "Laura's Happy Adventures for offline play",
+  "author": "NostalgiaRealm",
+  "license": "UNLICENSED",
+  "private": true,
+  "version": "1.0.0",
+  "main": "main.mjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test ../tools/desktop/protocol.test.mjs",
+    "package": "node ../tools/desktop/build.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.3.2",
+    "electron-builder": "26.18.0"
+  }
+}
