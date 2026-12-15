@@ -1,0 +1,689 @@
+; SCR 507
+; Scripts Parser Version 5.0.7
+; (c) Ubi Simulations 1997
+
+;Version directive, the version number is stored in file result 0
+;$SetCurrentFileLong(0,1.00)
+
+;--------------------------------------------------------------------
+;--- Inventor Items grenier
+;--------------------------------------------------------------------
+{DecoInit:init
+	DecoToolBar("20","320")
+	DecoButtonWidth("100")
+	DecoReload("0")
+}
+
+{DecoRoom:grenier
+	DecoRoomName("grenier\grenier.spo^SuperObject:SPO_sctgrenier")
+
+	CamTrans("5.3618","2.2395","12.531")
+	CamOrient("32.0","-64.0")
+	
+	AddObject("*^DecoObject:murs_grenier")
+	AddObject("*^DecoObject:kit_grenier")
+	AddObject("*^DecoObject:piano_grenier")
+	AddObject("*^DecoObject:tapis_grenier")
+}
+
+;;MURS grenier
+{DecoObject:murs_grenier
+	DecoObjectName("grenier\grenier.mod^Geometric:murs_grenier")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_grenier")
+	AddListOfButtons("*^DecoListOfButtons:but_mur_grenier")
+	IndexOfPropagation("6")
+}
+
+{DecoListOfTextures:tex_mur_grenier
+;; Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_za94ty")
+;;;;;
+;	DecoTexture("grenier\grenier.tex^Texture:TEX_za142ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za152ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za153ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za154ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za155ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za156ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za157ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za158ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za159ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za160ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za161ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za162ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za163ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za164ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za165ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za166ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za167ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za168ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za170ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za171ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za172ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za173ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za174ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za175ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za176ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za177ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za178ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za179ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za180ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za181ty")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za182ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za183ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za184ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za185ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za186ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za187ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za188ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za189ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za190ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za191ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za192ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za193ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za194ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za195ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za196ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za197ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za198ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za199ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za200ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za201ty")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za202ty")
+}
+
+{DecoListOfButtons:but_mur_grenier
+;; --- a Changer --- DG
+	DecoButton("deco\Grenier\Boutons\Tapisserie\b_za94ty.tga")
+	DecoButton("deco\Grenier\Boutons\Tapisserie\b_za153ty.tga")
+	DecoButton("deco\Grenier\Boutons\Tapisserie\b_za174ty.tga")
+	DecoButton("deco\Grenier\Boutons\Tapisserie\b_za177ty.tga")
+	DecoButton("deco\Grenier\Boutons\Tapisserie\b_za182ty.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;;; --- Fin de A changer ----
+}
+
+;;TAPIS grenier
+{DecoObject:tapis_grenier
+	DecoObjectName("grenier\grenier.mod^Geometric:tapis")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_grenier")
+	AddListOfButtons("*^DecoListOfButtons:but_tapis_grenier")
+}
+
+{DecoListOfTextures:tex_tapis_grenier
+;;Default Tapis
+	DecoTexture("grenier\grenier.tex^Texture:TEX_za49_2")
+;; --- A verifier -----
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za203")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za204")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za205")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za206")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za207")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za208")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za209")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za210")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za211")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za212")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za213")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za214")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za215")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za216")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za217")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za218")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za219")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za220")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za221")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za222")
+	DecoTexture("grenier\deco.tex^Texture:TEX_za223")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za248")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za249")
+;	DecoTexture("grenier\deco.tex^Texture:TEX_za250")
+;; --- Fin de A verifier ----
+
+}
+
+
+{DecoListOfButtons:but_tapis_grenier
+;; --- A changer -----
+	DecoButton("deco\Grenier\Boutons\Tapis\b_za49_2.tga")
+	DecoButton("deco\Grenier\Boutons\Tapis\b_za219.tga")
+	DecoButton("deco\Grenier\Boutons\Tapis\b_za221.tga")
+	DecoButton("deco\Grenier\Boutons\Tapis\b_za222.tga")
+	DecoButton("deco\Grenier\Boutons\Tapis\b_za223.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;; --- fin de A changer ----
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;Propagation du mur de la chambre de kim
+
+{DecoPropagation:propagation
+	AddObject("*^DecoObject:murs_chambre_kim")
+	AddObject("*^DecoObject:rideaux_chambre_kim")
+}
+
+{DecoObject:murs_chambre_kim
+	DecoObjectName("grenier\grenier.mod^Geometric:murs_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_chambre")
+	IndexOfPropagation("4")
+}
+
+;;;; Tapisserie
+
+{DecoListOfTextures:tex_mur_chambre
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_za142ty")
+;;;;;
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za94ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za152ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za153ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za154ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za155ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za156ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za157ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za158ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za159ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za160ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za161ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za162ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za163ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za164ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za165ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za166ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za167ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za168ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za170ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za171ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za172ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za173ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za174ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za175ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za176ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za177ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za178ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za179ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za180ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za181ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za182ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za183ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za184ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za185ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za186ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za187ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za188ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za189ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za190ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za191ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za192ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za193ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za194ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za195ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za196ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za197ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za198ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za199ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za200ty")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za201ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za202ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za238ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za239ty")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_za240ty")
+}
+
+{DecoObject:rideaux_chambre_kim
+	DecoObjectName("grenier\grenier.mod^Geometric:rideaux_chambrekim")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_chambre")
+	IndexOfPropagation("5")
+}
+
+
+{DecoListOfTextures:tex_rideaux_chambre
+;; Default rideaux
+	DecoTexture("grenier\grenier.tex^Texture:TEX_zc53")
+;;;;;
+;; --- A verifier ----
+; 	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc57")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc74")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc75")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc76")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc77")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc78")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc79")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc80")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc81")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc82")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc83")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc84")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc85")
+	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc91")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc92")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc93")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc94")
+;	DecoTexture("3rdfloor\deco.tex^Texture:TEX_zc95")
+;; --- Fin de A verifier ----
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; fin de propagation
+
+
+;;piano grenier
+{DecoObject:piano_grenier
+	DecoObjectName("grenier\grenier.mod^Geometric:piano")
+	AddListOfTextures("*^DecoListOfTextures:tex_piano_grenier1")
+	AddListOfTextures("*^DecoListOfTextures:tex_piano_grenier2")
+	AddListOfTextures("*^DecoListOfTextures:tex_piano_grenier3")
+	AddListOfTextures("*^DecoListOfTextures:tex_statue1")
+	AddListOfTextures("*^DecoListOfTextures:tex_statue2")
+	AddListOfTextures("*^DecoListOfTextures:tex_statue3")
+	AddListOfButtons("*^DecoListOfButtons:but_piano_grenier")
+}
+
+{DecoListOfTextures:tex_piano_grenier1
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_nb29_1a")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_2a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_3a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_4a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_5a")
+}
+
+{DecoListOfTextures:tex_piano_grenier2
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_nb29_1b")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_2b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_3b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_4b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_5b")
+}
+
+{DecoListOfTextures:tex_piano_grenier3
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_nb29_1c")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_2c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_3c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_4c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_nb29_5c")
+}
+
+{DecoListOfTextures:tex_statue1
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz83_1a")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_2a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_3a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_4a")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_5a")
+}
+
+{DecoListOfTextures:tex_statue2
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz83_1b")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_2b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_3b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_4b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_5b")
+}
+
+{DecoListOfTextures:tex_statue3
+;; Default piano
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz83_1c")
+;;;;;
+;; --- A verifier ----
+ 	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_2c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_3c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_4c")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz83_5c")
+}
+
+{DecoListOfButtons:but_piano_grenier
+	DecoButton("deco\Grenier\Boutons\piano\b_nb29_1a.tga")
+	DecoButton("deco\Grenier\Boutons\piano\b_nb29_2a.tga")
+	DecoButton("deco\Grenier\Boutons\piano\b_nb29_3a.tga")
+	DecoButton("deco\Grenier\Boutons\piano\b_nb29_4a.tga")
+	DecoButton("deco\Grenier\Boutons\piano\b_nb29_5a.tga")
+;; --- fin de A changer ----
+}
+
+
+;KIT grenier
+{DecoObject:kit_grenier
+	DecoObjectName("grenier\grenier.mod^Geometric:kit_grenier")
+	AddListOfTextures("*^DecoListOfTextures:tex_Paravent")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse1")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse2")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse3")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse4")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse5")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse6")
+	AddListOfTextures("*^DecoListOfTextures:tex_Carrosse7")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxMale")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxPlume1")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxPlume2")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxPlume3")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxPlume4")
+	AddListOfTextures("*^DecoListOfTextures:tex_ChapeauxPlumeDoree")
+	AddListOfButtons("*^DecoListOfButtons:but_kit_grenier")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Cadre
+
+{DecoListOfTextures:tex_Paravent
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_od49_1anz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_od49_2anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_od49_3anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_od49_4anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_od49_5anz")
+}
+
+{DecoListOfTextures:tex_Carrosse1
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1anz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4anz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5anz")
+}
+
+{DecoListOfTextures:tex_Carrosse2
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1b")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4b")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5b")
+}
+
+
+{DecoListOfTextures:tex_Carrosse3
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1cnz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2cnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3cnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4cnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5cnz")
+	
+}
+
+{DecoListOfTextures:tex_Carrosse4
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1enz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2enz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3enz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4enz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5enz")
+}
+
+{DecoListOfTextures:tex_Carrosse5
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1f")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2f")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3f")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4f")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5f")
+}
+
+{DecoListOfTextures:tex_Carrosse6
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1gnz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2gnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3gnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4gnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5gnz")
+}
+
+{DecoListOfTextures:tex_Carrosse7
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_oz82_1hnz")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_2hnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_3hnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_4hnz")
+	DecoTexture("grenier\deco.tex^Texture:TEX_oz82_5hnz")
+}
+
+{DecoListOfTextures:tex_ChapeauxMale
+;;Default
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia09_1")
+;;;;
+	DecoTexture("grenier\deco.tex^Texture:TEX_ia09_2")
+	DecoTexture("grenier\deco.tex^Texture:TEX_ia09_3")
+	DecoTexture("grenier\deco.tex^Texture:TEX_ia09_4")
+	DecoTexture("grenier\deco.tex^Texture:TEX_ia09_5")
+}
+
+;;Chapeaux Plume
+
+{DecoListOfTextures:tex_ChapeauxPlume1
+;;Default
+	AddTexElement("*^DecoTexElement:TEX_ia07a_1nz")
+	AddTexElement("*^DecoTexElement:TEX_ia07a_1nz1")
+	AddTexElement("*^DecoTexElement:TEX_ia07a_1nz2")
+	AddTexElement("*^DecoTexElement:TEX_ia07a_1nz3")
+	AddTexElement("*^DecoTexElement:TEX_ia07a_1nz4")
+}
+{DecoTexElement:TEX_ia07a_1nz
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07a_1nz")
+	DecoColor("111","0","0")
+}
+{DecoTexElement:TEX_ia07a_1nz1
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07a_1nz")
+	DecoColor("177","177","177")
+}
+{DecoTexElement:TEX_ia07a_1nz2
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07a_1nz")
+	DecoColor("255","117","13")
+}
+{DecoTexElement:TEX_ia07a_1nz3
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07a_1nz")
+	DecoColor("23","29","243")
+}
+{DecoTexElement:TEX_ia07a_1nz4
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07a_1nz")
+	DecoColor("255","75","108")
+}
+
+{DecoListOfTextures:tex_ChapeauxPlume2
+;;Default
+	AddTexElement("*^DecoTexElement:TEX_ia07b_1nz")
+	AddTexElement("*^DecoTexElement:TEX_ia07b_1nz1")
+	AddTexElement("*^DecoTexElement:TEX_ia07b_1nz2")
+	AddTexElement("*^DecoTexElement:TEX_ia07b_1nz3")
+	AddTexElement("*^DecoTexElement:TEX_ia07b_1nz4")
+}
+{DecoTexElement:TEX_ia07b_1nz
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07b_1nz")
+	DecoColor("177","177","177")
+}
+{DecoTexElement:TEX_ia07b_1nz1
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07b_1nz")
+	DecoColor("97","0","0")
+}
+{DecoTexElement:TEX_ia07b_1nz2
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07b_1nz")
+	DecoColor("255","99","127")
+}
+{DecoTexElement:TEX_ia07b_1nz3
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07b_1nz")
+	DecoColor("255","89","25")
+}
+{DecoTexElement:TEX_ia07b_1nz4
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07b_1nz")
+	DecoColor("255","75","108")
+}
+{DecoListOfTextures:tex_ChapeauxPlume3
+;;Default
+	AddTexElement("*^DecoTexElement:TEX_ia07_1a")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1a1")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1a2")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1a3")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1a4")
+}
+{DecoTexElement:TEX_ia07_1a
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1a")
+	DecoColor("7","37","233")
+}
+{DecoTexElement:TEX_ia07_1a1
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1a")
+	DecoColor("255","13","62")
+}
+{DecoTexElement:TEX_ia07_1a2
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1a")
+	DecoColor("124","0","135")
+}
+{DecoTexElement:TEX_ia07_1a3
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1a")
+	DecoColor("255","0","0")
+}
+{DecoTexElement:TEX_ia07_1a4
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1a")
+	DecoColor("0","91","0")
+}
+
+{DecoListOfTextures:tex_ChapeauxPlume4
+;;Default
+	AddTexElement("*^DecoTexElement:TEX_ia07_1b")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1b1")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1b2")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1b3")
+	AddTexElement("*^DecoTexElement:TEX_ia07_1b4")
+}
+{DecoTexElement:TEX_ia07_1b
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1b")
+	DecoColor("7","37","233")
+}
+{DecoTexElement:TEX_ia07_1b1
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1b")
+	DecoColor("255","13","62")
+}
+{DecoTexElement:TEX_ia07_1b2
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1b")
+	DecoColor("124","0","135")
+}
+{DecoTexElement:TEX_ia07_1b3
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1b")
+	DecoColor("255","0","0")
+}
+{DecoTexElement:TEX_ia07_1b4
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia07_1b")
+	DecoColor("0","91","0")
+}
+
+{DecoListOfTextures:tex_ChapeauxPlumeDoree
+;;Default
+	AddTexElement("*^DecoTexElement:TEX_ia12_1")
+	AddTexElement("*^DecoTexElement:TEX_ia12_11")
+	AddTexElement("*^DecoTexElement:TEX_ia12_12")
+	AddTexElement("*^DecoTexElement:TEX_ia12_13")
+	AddTexElement("*^DecoTexElement:TEX_ia12_14")
+}
+{DecoTexElement:TEX_ia12_1
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia12_1")
+	DecoColor("86","0","0")
+}
+{DecoTexElement:TEX_ia12_11
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia12_1")
+	DecoColor("247","245","102")
+}
+{DecoTexElement:TEX_ia12_12
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia12_1")
+	DecoColor("156","75","0")
+}
+{DecoTexElement:TEX_ia12_13
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia12_1")
+	DecoColor("0","60","0")
+}
+{DecoTexElement:TEX_ia12_14
+	DecoTexture("grenier\grenier.tex^Texture:TEX_ia12_1")
+	DecoColor("12","22","75")
+}
+
+
+;;;;;;;;;;;;; Boutons du Kit
+
+{DecoListOfButtons:but_kit_grenier
+	DecoButton("deco\Grenier\Boutons\paravent\b_paraBrun.tga")
+	DecoButton("deco\Grenier\Boutons\paravent\b_od49_2anz.tga")
+	DecoButton("deco\Grenier\Boutons\paravent\b_od49_3anz.tga")
+	DecoButton("deco\Grenier\Boutons\paravent\b_od49_4anz.tga")
+	DecoButton("deco\Grenier\Boutons\paravent\b_od49_5anz.tga")
+}

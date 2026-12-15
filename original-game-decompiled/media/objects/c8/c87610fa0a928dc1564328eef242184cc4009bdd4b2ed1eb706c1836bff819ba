@@ -1,0 +1,38 @@
+; SCR 201
+; Scripts Parser Version 2.0.1
+; (c) Ubi Simulations 1997
+
+;*************************************
+;*** Memory description for Game   ***
+;*** All size are given in bytes.  ***
+;*************************************
+{NewMemoryDescription:
+ 	;*** Fix memory blocks ***
+	UseMemorySnapshot(1)
+
+	ACPTextMemory(15000000) 
+	ACPFixMemory(7000000) 
+	GameFixMemorySize(3500000) 
+	AIFixMemory(1000000) 
+	TMPFixMemory(25000000) 
+	SAIFixMemorySize(1000000)
+
+	MenuMemorySize(40000) 
+	FontMemorySize(200000,180000) 
+	PositionMemorySize(150000)
+	InventoryMemory(10000, 6000) 
+	LipsSynchMemory(200000)
+	DialogMemory(5000000)
+	IPTMemory(250000)
+	ScriptMemorySize(1,30000000)
+
+ 	{LevelMemoryDescription:
+		SAIMemorySize(1200000)
+		AIMemory(1200000)
+		TMPLevelMemory(10000000)
+		ACPMemory(20000000)
+		GameLevelMemorySize(10000000)
+		ScriptMemorySize(2,200000000)
+		LipsSynchLevelMemory(300000)
+ 	}
+}

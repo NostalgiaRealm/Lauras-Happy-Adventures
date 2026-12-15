@@ -1,0 +1,170 @@
+"Laura und das Geheimnis des PLAYMOBIL-Hauses"
+
+Installation von Glide 3
+
+--------------------------------------------------------------------------------------
+Ergänzende Informationen
+Ubi Soft, 25.9.98
+
+Die vorliegende Datei ist als Ergänzung für die von 3Dfx mitgelieferte Installations-
+beschreibung für Glide 3 gedacht. Benötigen sie weitere Informationen zur Installation,
+finden Sie diese in der Datei "Readme.txt" des Herstellers. 
+
+Anmerkung : 
+1- Die Installation von Glide 3 sollte nur ausgeführt werden, wenn das Installations-
+   programm von "Laura und das Geheimnis des PLAYMOBIL-Hauses" es Ihnen empfiehlt.
+2- Glide 3 sollte nur von Benutzern einer 3Dfx Karte installiert werden. 
+3- Die hier vorgestellte Installationsmethode gilt nur für ein Update von Glide, nicht
+   aber für eine Neuinstallation.
+4- Glide 3 ist für die Betriebssysteme Windows95 und Windows98 konzipiert.
+
+
+--------------------------------------------------------------------------------------
+
+
+Folgen Sie nacheinander den folgenden Schritten.
+
+** Erkennung Ihrer 3Dfx Karte **
+
+Die Benutzer von Voodoo-Karten (Voodoo 1) müssen die Datei "rkvg.exe" ausführen, die 
+Benutzer von Voodoo2-Karten hingegen die Datei "rkv2.exe".
+
+Sollten Sie nicht wissen, ob Ihre 3D-Grafikkarte eine Voodoo1 oder eine Voodoo2- Karte ist,
+folgen Sie bitte den folgenden Anweisungen. Wenn sie Ihre Grafikkarte kennen, überspringen
+Sie die Punkt A und B. 
+
+A- Öffnen Sie in der Systemsteuerung den "Gerätemanager". Klicken Sie auf:
+    
+   	Start / Einstellungen / Systemsteuerung / System 
+   	und dort auf den "Gerätemanager". 
+
+
+B- 	Klicken Sie auf "Audio-, Video- und Game-Controller".
+   	Suchen Sie dort den Verweis auf Ihre 3D-Grafikkarte. 
+   	Wenn dort das Wort "Voodoo" steht, haben Sie eine Voodoo1-Karte, steht dort das
+        Wort "Voodoo2", haben Sie eine Voodoo2-Karte.
+
+
+** VORBEREITUNG DER INSTALLATIONSDATEIEN **
+
+1- 	Benutzer, die eine Voodoo Grafikkarte unter Windows 95 oder 98 verwenden,
+        müssen "rkvg.exe" ausführen. Diese Datei findet sich in dem Verzeichnis 
+        "\3dfx\voodoo_95_98". Die Benutzer von Voodoo2 Karten müssen
+         "\3dfx\voodoo2_95_98\rkv2dx6.exe" ausführen. 
+        Benutzer von Windows NT finden die Treiber in dem Verzeichnis 
+        "\3dfx\voodooo_NT" und "\3dfx\voodoo2_NT".	
+
+2- 	Wählen Sie ein Verzeichnis, in dem vorübergehend die Installationsdateien abgelegt
+        werden können, oder benutzen Sie alternativ das vom Programm vorgeschlagene
+        Verzeichnis: C:\WINDOWS\TEMP. Klicken Sie auf "Unzip".
+
+3-      Lesen Sie den "readme.txt", der sich automatisch öffnet. Er befindet sich im 
+        gegenwärtigen Verzeichnis und erklärt Ihnen die Installation der Treiber.
+
+
+** DIE WINDOWSVERSION BESTIMMEN **
+
+4- 	Die Installationsart hängt von Ihrer Windows95-Version ab. Benutzer von	Windows 98
+        müssen die Version ihres Betriebsystems nicht kennen. Um die Version von Windows95
+        herauszufinden, klicken Sie auf:
+   
+   	Start / Einstellungen / Systemsteuerung / System
+
+        - Steht dort 4.00.950B, haben Sie die Version OEM SR2
+        - Sonst haben Sie die herkömmliche Version.
+
+
+** DIE INSTALLATION VON GLIDE **
+
+5- 	Öffnen Sie den "Gerätemanager"
+   	So finden Sie den "Gerätemanager":
+   
+ 	Klicken Sie auf Start / Eigenschaften / Systemsteuerung / System 
+   	und dort auf den Gerätemanager.
+
+
+6- 	Klicken Sie auf "Audio-, Video- und Game-Controller".
+ 	Suchen Sie dort den Eintrag Ihrer 3D-Grafikkarte. 
+	Dort steht entweder "3Dfx", Voodoo" oder "Voodoo2".
+
+
+7- 	Doppelklicken Sie auf den Eintrag Ihrer Grafikkarte, und wählen Sie dort die 
+        Registerkarte "Treiber". Setzen Sie die Installation entsprechend Ihrer Windows 9x-
+        Version fort:
+
+
+** Standardversion von Windows95 **
+
+8-  	Klicken Sie auf "Anderer Treiber..." 
+9-  	Wählen Sie "Anderer Ort..." 
+10- 	Im Suchfenster, das sich nun öffnet, gehen Sie in das Verzeichnis, in dem Sie die
+        entpackten Dateien von GLIDE3 abgelegt haben.
+11- 	Wählen Sie in der Liste "Voodoo 3D-Beschleuniger" oder "Voodoo2 3D-Beschleuniger" 
+        (entsprechend Ihrer Karte). Klicken Sie zweimal auf "OK", um Ihre Veränderungen zu
+        speichern. 
+12- 	Gehen Sie nun zu Punkt 17.
+
+
+** Version Windows95 OEM SR2 **
+
+8-  	Klicken Sie auf "Anderer Treiber..."
+9-  	Klicken Sie dann auf "Weiter" mit der Option "ja" 
+10- 	Klicken Sie auf "Anderer Ort ..."
+11- 	Klicken Sie auf "Durchsuchen"
+12- 	Suchen Sie im Suchfenster, das sich nun öffnet, das Verzeichnis, in dem Sie die
+        entpackten Dateien von GLIDE3 abgelegt haben, und klicken Sie zweimal auf "OK".
+13- 	Klicken Sie auf "Beenden" 
+14- 	Gehen Sie nun zu Punkt 17.
+
+
+** Version Windows98 **
+
+8-  	Klicken Sie auf "Treiber aktualisieren" 
+9-  	Übergehen Sie das nächste Fenster, indem sie auf "Weiter" klicken
+10- 	Wählen Sie die Option "Den besten Treiber suchen ..." und dann 
+    	"Weiter"
+11- 	Vergewissern Sie sich, daß die Option "Einen Ort bestimmen" als einzige ausgewählt
+        ist, und klicken Sie auf "Durchsuchen"
+12- 	Suchen Sie im Suchfenster, das sich nun öffnet, das Verzeichnis, in dem Sie die
+        entpackten Dateien von GLIDE3 abgelegt haben. 
+13- 	Klicken Sie auf "Weiter"
+14- 	Versichern Sie sich, daß die Option "Treiber aktualisieren" als einzige	ausgewählt
+        ist.
+15- 	Klicken Sie auf "Weiter" 
+16- 	Gehen Sie zu Punkt 17.
+
+ 
+** ENDE DER INSTALLATION **
+
+
+17- 	Wenn Sie aufgefordert werden, die Diskette "Voodoo graphics Drivers for Windows 9X"
+        einzulegen, wählen Sie Durchsuchen, und gehen Sie erneut in das Verzeichnis, in dem
+        Sie die entpackten Dateien abgelegt haben. Klicken Sie auf "OK".
+
+
+18-     Die Installation wird automatisch abgeschlossen. 
+
+19-     Sie müssen Ihren PC neu starten, damit die Änderungen wirksam werden. 
+
+
+
+** DIE INSTALLATION VON DIRECTX 6.0 **
+
+Um die Leistung Ihres PC und von GLIDE 3 zu optimieren, müssen Sie anschließend noch
+DirectX6.0 von Microsoft installieren.
+
+20-     Suchen Sie die Datei "DXsetup.exe" im Verzeichnis "DirectX", die sich im 
+        Stammverzeichnis der CD-ROM "Laura und das Geheimnis des PLAYMOBIL-Hauses" befindet. 
+
+21-     Folgen Sie den Anweisungen. 
+
+
+
+
+
+** ENDE **
+
+
+
+
+

@@ -1,0 +1,156 @@
+
+
+Installatie van Glide3
+------------------------------------------------------------------
+Deze aanvullende documentatie wordt u aangeboden door Ubi Soft
+25 september 1998
+
+
+Dit document is bedoeld als aanvulling op de documentatie voor 
+het installeren van Glide 3, geleverd door 3Dfx. Raadpleeg de door 
+de fabrikant geleverde 'leesmij_DU.txt' voor uitgebreidere informatie.
+ 
+
+Let op :
+1- 	Glide 3 dient uitsluitend te worden geïnstalleerd indien het installatie-
+	programma van 'Laura en het Geheim van de Diamant' u dat aanbeveelt.
+2- 	Glide 3 dient uitsluitend te worden geïnstalleerd door gebruikers van 
+	een 3Dfx-kaart.
+3- 	De methode die hier wordt aangeboden is alleen geschikt om Glide bij
+	te werken en niet voor een nieuwe installatie. 
+4- 	Glide 3 is geschikt voor Windows 95 en Windows 98.
+ 
+
+--------------------------------------------------------------------------------- 
+
+
+Volg één voor één de stappen.
+ 
+**Vaststellen welke 3Dfx-kaart u heeft**
+
+Gebruikers van Voodoo Graphics-kaarten onder Windows 95 of 98 moeten 
+gebruik maken van het programma 'rkvg.exe', dat is te vinden op de cd-rom 
+in de map '\3dfx\voodoo_95_98'. Gebruikers van Voodoo 2-kaarten  moeten 
+'\3dfx\voodoo2_95_98\rkv2dx6.exe' gebruiken.
+ 
+Als u niet weet of uw 3D-kaart een Voodoo Graphics of een Voodoo 2 is,volg 
+dan de onderstaande instructies. Als u al weet welke kaart u heeft, ga dan 
+meteen naar punt 1.
+ 
+A- 	Open 'Apparaatbeheer'
+   	U vindt 'Apparaatbeheer' via de volgende weg:
+
+   	Start\Instellingen\Configuratiescherm\Systeem
+   	en vervolgens het tabblad 'Apparaatbeheer'.
+
+B- 	Kijk eerst welk type 3D-kaart u heeft.	
+   	Dit doet u door te dubbelklikken op 'Besturing voor geluid, video 
+	en spelletjes'. Als de kaart die hier wordt vermeld het woord 'Voodoo' 
+	bevat, heeft u een Voodoo Graphics-kaart. Als het woord 'Voodoo 2' 
+	verschijnt, heeft u een Voodoo2-kaart.
+ 
+
+** VOORBEREIDING VAN DE INSTALLATIEBESTANDEN** 
+  
+1- 	Gebruikers van Voodoo 1 dienen 'rkvg.exe' te gebruiken en 
+	gebruikers van Voodoo 2 moeten 'rkv2dx6.exe' gebruiken.
+   	Zoek het programma van uw keuze en dubbelklik hier op.		
+   	Het bestand is te vinden op de cd-rom 'Laura en het Geheim van de 
+        Diamant' in de map '3Dfx'. Na selectie van dit programma klikt 
+	u op 'OK' en het unzip-menu wordt geopend.
+
+2- 	Kies een map waar u de installatiebestanden tijdelijk wilt installeren.
+   	Standaard wordt de map C:\WINDOWS\TEMP aangeboden. Klik op 'Unzip'.
+ 
+3- 	Lees de 'leesmij_DU.txt' die automatisch wordt geopend. 
+	Deze is toegespitst op het aanwezige bestand en kan u dus helpen 
+	bij de installatie van de drivers.
+
+
+**VASTSTELLEN WELKE WINDOWS-VERSIE U HEEFT**
+
+4- 	De installatieprocedure variëert afhankelijk van welke versie van 
+   	Windows 95 u heeft. Gebruikers van Windows 98 hoeven alleen de versie 
+	van hun exploitatiesysteem te kennen. Om te bepalen welke versie van 
+	Windows u heeft, opent u:
+  
+   	Start\Instellingen\Configuratiescherm\Systeem.
+ 
+   - Als u 4.00.950B of 4.00.950C ziet staan, heeft u versie OEM SR2.
+   - Zo niet, heeft u de reguliere versie.
+
+
+**INSTALLATIE VAN GLIDE**
+ 
+5- 	Open 'Apparaatbeheer'.
+   	U vindt 'Apparaatbeheer' via de volgende weg:
+
+   	Start\Instellingen\Configuratiescherm\Systeem
+   	en vervolgens het tabblad 'Apparaatbeheer'.
+ 
+6- 	Ga naar de vermelding van uw 3D-kaart.
+  	Dit doet u door te dubbelklikken op 'Besturing voor geluid, video 
+	en spelletjes'. Dubbelklik op de vermelding van de 3D-kaart. Deze 
+	vermelding bevat de woorden '3Dfx', 'Voodoo' of 'Voodoo 2'.
+
+7- 	Dubbelklik op de vermelding en kies het tabblad 'Stuurprogramma's'.
+  	Vervolg de installatie afhankelijk van uw versie van Windows9X.
+ 
+
+**Reguliere versie van Windows 95**   
+
+8- 	Klik op 'Stuurprogramma bijwerken'.
+9- 	Kies 'Andere locaties'.
+10- 	In het zoekvenster dat nu geopend is, zoekt u de map waarin u de 
+    	Glide 3-bestanden heeft gedecomprimeerd.
+11- 	Kies 'Voodoo 3D accelerator' of 'Voodoo 2 3D accelerator'
+    	(afhankelijk van welke kaart u heeft). Klik twee keer op 'OK' om 
+    	uw aanpassingen te bewaren.
+12- 	Ga naar punt 17.
+
+
+**OEM SR2-versie van Windows 95**	 
+
+8- 	Klik op 'Stuurprogramma bijwerken...'.
+9- 	Klik op 'Volgende', waarbij u de optie 'Ja' heeft geselecteerd.
+10- 	Klik op 'Andere locaties...'.
+11- 	Klik op 'Bladeren...'.
+12- 	In het zoekvenster dat nu geopend is, zoekt u de map waarin u de 
+	Glide 3-bestanden heeft gedecomprimeerd. Klik vervolgens op 'OK'.
+13- 	Klik op 'Afsluiten'.
+14- 	Ga naar punt 17.
+
+
+** Versie Windows 98**
+
+8- 	Klik op 'Stuurprogramma bijwerken...'.
+9- 	Ga naar het volgende venster door op 'Volgende' te klikken.
+10- 	Selecteer de optie 'Naar een stuurprogramma zoeken dat beter 
+	is dan het huidige (aanbevolen)' en dan 'Volgende'.
+11- 	Controleer of de optie 'Een locatie specificeren' als enige is 
+	geselecteerd en klik op 'Bladeren...'.
+12- 	In het zoekvenster dat nu geopend is, zoekt u de map waarin u de 
+	Glide 3-bestanden heeft gedecomprimeerd.
+13- 	Klik op 'Volgende'.
+14- 	Controleer of de optie 'Stuurprogramma bijgewerkt' als enige is
+	aangekruist en klik dan op 'Volgende'.
+15- 	Klik op 'Volgende'.
+16- 	Ga naar punt 17 .
+
+
+**HET VOLTOOIEN VAN DE INSTALLATIE**	 
+
+17- 	Als u wordt verzocht om de diskettes 'Voodoo graphics Drivers voor 
+	Windows 9X' te plaatsen, kies dan 'Bladeren...' en specificeer 
+	opnieuw de map waarin u de bestanden heeft gedecomprimeerd. 
+	Klik op 'OK'.
+ 
+18- 	De installatie wordt automatisch voltooid.
+
+19- 	U moet uw computer opnieuw starten om de veranderingen in werking 
+	te stellen.
+ 
+
+**EINDE**
+
+
