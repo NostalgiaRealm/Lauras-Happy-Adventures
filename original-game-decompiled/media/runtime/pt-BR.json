@@ -1,0 +1,2413 @@
+{
+  "discBytes": 543016960,
+  "disc_tree": "br",
+  "edition": "br",
+  "ini": "[SYSTEM]\r\n3DFX (Glide3X)=0\r\nMemory=255\r\nMMX=1\r\nWindows colors=34\r\n\r\n[INSTALLED PRODUCTS]\r\nLAURA\r\n\r\n[LAURA]\r\nSoundStream=0\r\nSoundOnHD=1\r\nMaxRAMForAGP=AUTO\r\nMipMapping=AUTO\r\nLowGraphicMode=0\r\nDDDriver=0\r\nChangeMapMusic=1\r\nComplete=1\r\nExecutableType=D3D\r\nLanguage=Portuguese\r\nConfiguration=0\r\nVolumeName=LAURA\r\nSrcDataPath=\\\r\nDirectory=C:\\UbiSoft\\Laura\\\r\n\r\n[OSD]\r\nValid=TRUE\r\n",
+  "install": {
+    "dll/apmmxbvr.dll": {
+      "original_path": "DLL/APMmxBVR.dll",
+      "sha256": "11da9c9562354e79c7a0d5a715202dd57fa1788004805a2c10b0272ac2ed185e",
+      "tree_id": "br"
+    },
+    "dll/mpgmxbvr.dll": {
+      "original_path": "DLL/MPGMXBVR.dll",
+      "sha256": "e80f9ff70c4b0d695049f5c7db0844ff2de114ffa3b86141df0e0b486c4e266d",
+      "tree_id": "br"
+    },
+    "dll/snd_cpa.ini": {
+      "original_path": "DLL/snd_cpa.ini",
+      "sha256": "6c0b60fc55a8079eaafaf4de4dbf1172a9830e6178cf1df0316dac0b4dbd662d",
+      "tree_id": "br"
+    },
+    "dll/wavmwbvr.dll": {
+      "original_path": "DLL/WAVMWBVR.DLL",
+      "sha256": "0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693",
+      "tree_id": "br"
+    },
+    "dll/wavx2bvr.dll": {
+      "original_path": "DLL/WAVx2BVR.dll",
+      "sha256": "0e622fcb134b6448e8f74f0651dcda831b822157b903551a558264d0340facf1",
+      "tree_id": "br"
+    },
+    "dsetup.dll": {
+      "original_path": "DSETUP.DLL",
+      "sha256": "5112c736fa664cfd658c465fad781fe7ffd2753470cbcf7019b5a6ab08c4800f",
+      "tree_id": "br"
+    },
+    "dsetup16.dll": {
+      "original_path": "DSETUP16.DLL",
+      "sha256": "3f0583ae9b6b7598e76062c95d54d97265848ef383307f4f2da40872d83d7b28",
+      "tree_id": "br"
+    },
+    "dsetup32.dll": {
+      "original_path": "DSETUP32.DLL",
+      "sha256": "da8e37348fb029203ba804658b118720b19a7815ec96d101de865ecee25a0fd3",
+      "tree_id": "br"
+    },
+    "gamedata/game.fix": {
+      "original_path": "GameData/game.fix",
+      "sha256": "a760f0575731961ee06fef60640125fa049533a204901f7d91c665aeaada2b9d",
+      "tree_id": "br"
+    },
+    "gamedata/game.mem": {
+      "original_path": "GameData/game.mem",
+      "sha256": "1e8ed2c01b5ffe018d561a121cf52a08cab0cb903cbb991de9b1edc9c37bc8ed",
+      "tree_id": "br"
+    },
+    "gamedata/game.pgb": {
+      "original_path": "GameData/GAME.PGB",
+      "sha256": "57fe7693f0b6a3553aba79ec365d36d94bb64125de816ee677ed87874bbd2ed1",
+      "tree_id": "br"
+    },
+    "gamedata/game.shw": {
+      "original_path": "GameData/Game.SHW",
+      "sha256": "a085373f16826f30d0a5bbc968b2a1e00f1368091cdf645d353f05dc5b1199c5",
+      "tree_id": "br"
+    },
+    "gamedata/game.trn": {
+      "original_path": "GameData/GAME.TRN",
+      "sha256": "9701f0f3da9225efc7dd06de445a3d3c1809fe3cb416b6ac56bfee2766b9adc6",
+      "tree_id": "br"
+    },
+    "gamedata/gamedsc.bin": {
+      "original_path": "GameData/gamedsc.bin",
+      "sha256": "9343ad53f2ede03190796bb00a6194f303c8057db11a2fd9bc8d321259205389",
+      "tree_id": "br"
+    },
+    "gamedata/options/default.cfg": {
+      "original_path": "GameData/Options/Default.cfg",
+      "sha256": "a1c4e8b49cd96ae133b626c06abda1e49745000f63b7e8d1210c030a252420b0",
+      "tree_id": "br"
+    },
+    "gamedata/textures.cnt": {
+      "original_path": "GameData/Textures.cnt",
+      "sha256": "58d2c2659f9828dd8798f96b5c040e453a34208b14700c549b84a884bbb3bbcf",
+      "tree_id": "br"
+    },
+    "gamedata/vignette.cnt": {
+      "original_path": "GameData/Vignette.cnt",
+      "sha256": "d8d70237f69cfc5e9de70bfad3c121b5e122908c4ec4a05124f21290f64edffe",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.aud": {
+      "original_path": "GameData/World/Levels/1etage/1etage.aud",
+      "sha256": "73855170faaf859244bb14bc4abc507ac02e30f1890c913de39c52ab22a13cb1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.dat": {
+      "original_path": "GameData/World/Levels/1etage/1etage.dat",
+      "sha256": "b5258033c7774b61ed2d22c4725271e5bc1e8a02f26bc29c88506565e548501e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.dlg",
+      "sha256": "0dd6f23133cc78309860e094257020ff1b8623bf080cf68c4e43e2d22957d92b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.dsc": {
+      "original_path": "GameData/World/Levels/1etage/1ETAGE.DSC",
+      "sha256": "6cdcfd206c3990b5598bcf706300a21a84c81b62a497eb1797bcf00242667b30",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.gfx": {
+      "original_path": "GameData/World/Levels/1etage/1etage.gfx",
+      "sha256": "41a139f01fc592f4001b5150946285b2ec900b09d17bd69b55550a1d5981f11c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.gpt": {
+      "original_path": "GameData/World/Levels/1etage/1etage.gpt",
+      "sha256": "e905a5c336f344e09b0a3cfa0bfe95f007b79c3e361b2d5b51f7bd5ff9a215e6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.lan": {
+      "original_path": "GameData/World/Levels/1etage/1etage.lan",
+      "sha256": "1a689e57ce8c1ecf9114f618d8838d46904d3ff05be88aa90ccf69fcfa16e578",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.lng",
+      "sha256": "116b40e83b6cd5770108d9844f09cfc8eb3fd8c546ab289f91f81e713f0f2d4e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.pgb": {
+      "original_path": "GameData/World/Levels/1etage/1ETAGE.PGB",
+      "sha256": "640ab5e693f457f08470488a37b84a34d72f6e05a66b8da3c36deef7ea50070d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.ptx": {
+      "original_path": "GameData/World/Levels/1etage/1etage.ptx",
+      "sha256": "742c4a4ff5ce20ef27496e4d5bd4b018f7113af7b74543a9a13f1041c3971c95",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.raw": {
+      "original_path": "GameData/World/Levels/1etage/1etage.raw",
+      "sha256": "64d5c2da78f5151498477cc24f0bada8fedf6ff34847eb835dc8e8642ec8a005",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rtb": {
+      "original_path": "GameData/World/Levels/1etage/1etage.rtb",
+      "sha256": "e879110acec8ff24a1f12aa5db0f6a1927c87e8487892627ab4a57e7fedf660e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.rtd",
+      "sha256": "69c5f07aebb411e386435f5a7d1c3359c4ed531ef67e00f8844bc45aca4870e6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.rtg",
+      "sha256": "9437d5e8e906fe76dfab07cd031653d2bf6e22442b9f1c3a2b966757d1b0f81b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rtp": {
+      "original_path": "GameData/World/Levels/1etage/1etage.rtp",
+      "sha256": "655e3d0ac0b92ad31415e1feab19ce098053c4c30d1b949e61d3928256fc6a72",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.rts",
+      "sha256": "75c0c1d99e7a19b9dc3ee53d9e2cd8660f5b9b59f807cc86a234d3750adfa00a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.rtt": {
+      "original_path": "GameData/World/Levels/1etage/1etage.rtt",
+      "sha256": "6f99c5b9cc879e94fb6053cbc2e491d24130969a8204984ffe8bcfbafab74120",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.sda": {
+      "original_path": "GameData/World/Levels/1etage/1etage.sda",
+      "sha256": "401ef3bbad949992fce7bfc5cd781a6dba8c8decd07dc063d9e91e3a50dc9874",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.sna": {
+      "original_path": "GameData/World/Levels/1etage/1etage.sna",
+      "sha256": "134ffa4d19cda77dfb8bc1c3d341e6cb182fa458995f8d2ac19bac30116f3947",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/1etage.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/1etage.snd",
+      "sha256": "535ebebdcc5c3f8806333e9636482579744a6f0b97bafb3397e7e7c0fa503860",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/deco.ini": {
+      "original_path": "GameData/World/Levels/1etage/deco.ini",
+      "sha256": "53089ebcda18fec586e6ca7b7df53a04d7b3c11c04adabc97790a0224d65b083",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/deco.tex": {
+      "original_path": "GameData/World/Levels/1etage/deco.tex",
+      "sha256": "e5f087d100e91fb287265695b12095cd3d3faab00b4f3fc8bf978f926f1eb3b0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/1etage/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/1etage/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/gli.lvl": {
+      "original_path": "GameData/World/Levels/1etage/GLI.lvl",
+      "sha256": "2a835c29a96a6de4edb3cac542866616de0ce9bd636567ddbfc57122a5bac8de",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/1etage/stencil.vmt": {
+      "original_path": "GameData/World/Levels/1etage/STENCIL.VMT",
+      "sha256": "94cace1387a02a0c26a7878b3df56b6d9e23b4c39a8fdf26d9313f3eacbb0b27",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.aud": {
+      "original_path": "GameData/World/Levels/2etage/2etage.aud",
+      "sha256": "525d88f92588d0bdbba8d2df6e71822554c13019886c0f20da0b85d771a3ed05",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.dat": {
+      "original_path": "GameData/World/Levels/2etage/2etage.dat",
+      "sha256": "5fc8e59fd5f9856ded8b037c4d4b06c5bda1b579bbc79974af24dd0992b2db7e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.dlg",
+      "sha256": "cc7aaff3ab776c7faf1631ed24f05e7fb98aad13f87628bf36c669112b7a93d3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.dsc": {
+      "original_path": "GameData/World/Levels/2etage/2etage.dsc",
+      "sha256": "aae61204b441c5902387ef583d26d09cf1ce1814411505a3d2d59f61d204cdf1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.gfx": {
+      "original_path": "GameData/World/Levels/2etage/2etage.gfx",
+      "sha256": "a39e3a332998b8f9147b43ff0f577b2396180b6ddaf532b6e6baca141ffd5236",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.gpt": {
+      "original_path": "GameData/World/Levels/2etage/2etage.gpt",
+      "sha256": "8e15ba81694ae27de0cf8a468230b711ffef483f1190fe774d34fa2d60822169",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.lan": {
+      "original_path": "GameData/World/Levels/2etage/2etage.lan",
+      "sha256": "9d11c6d4049251279c08a2ab589730a60107bef9577ef9b66add20645b38d2c3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.lng",
+      "sha256": "4eb098ef82c15219ef3cb8f7c4a5597dbe259ced35257bf0c56a4e310bb0dfba",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.pgb": {
+      "original_path": "GameData/World/Levels/2etage/2etage.pgb",
+      "sha256": "b6e689b16988837e4f9ed261af13d5b1e12f8c5f1356726a00fa9efc2c45da45",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.ptx": {
+      "original_path": "GameData/World/Levels/2etage/2etage.ptx",
+      "sha256": "8ea7d52f913cdf8dca3aaf59795aadffea34e780ae70d8e92ecf2f6829b7ab13",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.raw": {
+      "original_path": "GameData/World/Levels/2etage/2etage.raw",
+      "sha256": "dffaec6cb6cf01cc84cb2f26c7cfaf8e82ba8ab83d2d336f126f791b86e89f08",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rtb": {
+      "original_path": "GameData/World/Levels/2etage/2etage.rtb",
+      "sha256": "06a8ab5b3b0a13b111b9a2d7e920a08e15e8cab7cda33da16aaeb8680f6fc630",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.rtd",
+      "sha256": "dd273157c30c30a04e112da23999f3771680b13686a656afa0f80e21c5d0458f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.rtg",
+      "sha256": "8d219536725d73670e47aa0dc8c4e8ecf9c40cecf4f5373db04f7b810f187bab",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rtp": {
+      "original_path": "GameData/World/Levels/2etage/2etage.rtp",
+      "sha256": "38661aa9f4da7bfc2813499ac7ff3bef77b8784d1e6eb18aacf8992cd03eed23",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.rts",
+      "sha256": "f08c8617e76b6c773b3ac007a0e48c331956fb7a1560ee849636adc3a3fe4c37",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.rtt": {
+      "original_path": "GameData/World/Levels/2etage/2etage.rtt",
+      "sha256": "7fc65501c1bdb27083e41e0567c37a4635bbc17995888a6a455f557cf223579d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.sda": {
+      "original_path": "GameData/World/Levels/2etage/2etage.sda",
+      "sha256": "49fd283286a30a8f27c311cfd36645b70a5633261fcea890d811e70dd5161c56",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.sna": {
+      "original_path": "GameData/World/Levels/2etage/2etage.sna",
+      "sha256": "26c70423642c0827d579cbdbe925f0608fe86152fcf56c8ce6e7b3a7e7bbaa6e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/2etage.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/2etage.snd",
+      "sha256": "1b4de43dba19c1e56f511470473d6e6192a3f835dd2fddc92b66d38874f90766",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/deco.ini": {
+      "original_path": "GameData/World/Levels/2etage/deco.ini",
+      "sha256": "15e466a8b6eb6595f21ee55230f61738b4fda4818ce6c2fdb717c77401b6a666",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/deco.tex": {
+      "original_path": "GameData/World/Levels/2etage/deco.tex",
+      "sha256": "0eb5f6f011553fedc4e9406ded4073fc3d49e2cc974b5f00d0b76d03afa14a3c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/2etage/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/2etage/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/gli.lvl": {
+      "original_path": "GameData/World/Levels/2etage/GLI.lvl",
+      "sha256": "1a5e8c04c66f09b52f19f6126c248ace206604f81b85669c48bc5a68d64ef7f7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/2etage/stencil.vmt": {
+      "original_path": "GameData/World/Levels/2etage/STENCIL.VMT",
+      "sha256": "81762014ed46d985804552e47a9553a3b429f7c4219b69990ae8d00666b02475",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.aud": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.aud",
+      "sha256": "ee74d30575daa1a92c54ac05bcf5c72d54613e55b8b4a134f0b874626b8269f8",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.dat": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.dat",
+      "sha256": "9bbf7d0016b0c3cfe9966875f8e9cce9f59d4aa89fdf178b8cf47d8bf3376cab",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.dlg",
+      "sha256": "185146b050d46a69697bbd209e222bddfb45cb0f88ed3d606f88a0c75125d1df",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.dsc": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.dsc",
+      "sha256": "9935c2879ac2a5a2064b2cd8f13852fad6f2e71dcc3cd6178e001fcb91dad11e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.gfx": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.gfx",
+      "sha256": "22e024045f02f31ef8c32d337098f7e2fa5d704bf83ee1f02c182625708f32f1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.gpt": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.gpt",
+      "sha256": "060e6645102b8a665bbbc3fbaf5230bb8a6031fc339d4eb1d9641636f3b61f9c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.lan": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.lan",
+      "sha256": "023411a450537d7f58b05d20ec09b95a922af14d93c7186c6116f9d07b24d2a4",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.lng",
+      "sha256": "d887d6fefad3840e931211bd1451e412df373e464d2bf0c0dff05f254a08177e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.pgb": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.pgb",
+      "sha256": "b967d601914bf1107ad27cfe4c17b1f34be8fb8d83dfa1bad9c08be5206629cd",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.ptx": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.ptx",
+      "sha256": "618ee131f550294505f363f888ac03f6afc83a122c9459f99dc637cdd17f9779",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.raw": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.raw",
+      "sha256": "673d363c12e6931cfb9b0d5e5bfff0d4d0b1e11e544f6b9d087ac34dea1fb0ec",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rtb": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.rtb",
+      "sha256": "4cf6b301fac7254fffb684f1e6f488d56231ef1c30f600d199fbc9bf12f02442",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rtd",
+      "sha256": "9a7bda74c1ca80b88b97a678ce1702bffd2685c960802f2c082ec0ff4d5b7230",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rtg",
+      "sha256": "e814ec96f836a9ad8b1d009784b26b6616bc0f96c3e2a09c919c990c13abc5a5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rtp": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.rtp",
+      "sha256": "7fce82cf24b4bb0962d22c082ac187d032600ec09dd9e36d78c31c33c75d8df0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rts",
+      "sha256": "bf9b631a525d314342b23625cd6f626234637b026ae1e338052644ec9828cadb",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.rtt": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.rtt",
+      "sha256": "205ff772fcbe1e8fd783d9ef9b3948583556fe9127e121f3ba7f69beb7994093",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.sda": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.sda",
+      "sha256": "dc5b868dfdd77cf245270e80fdf9824ceee01d61481e59db57fedf5eb65ad62c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.sna": {
+      "original_path": "GameData/World/Levels/3rdfloor/3rdfloor.sna",
+      "sha256": "cd5fef0b3fba2f6dcded62053170211312ffda140bd68e0740583f1c3834b785",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/3rdfloor.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.snd",
+      "sha256": "a59f108d7e3a71888bfdf3021003431655222981a9798bec0e6a84643058c2ba",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/deco.ini": {
+      "original_path": "GameData/World/Levels/3rdfloor/deco.ini",
+      "sha256": "17fd04a3e215e218d2fdd1abeeaa1ad34c823fdcadf66eaefec620d1b684caee",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/deco.tex": {
+      "original_path": "GameData/World/Levels/3rdfloor/deco.tex",
+      "sha256": "f8d90c4186b04042d158c728f8739356b08d1a6e5ced4d632fd63fc9959f664e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/3rdfloor/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/3rdfloor/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/gli.lvl": {
+      "original_path": "GameData/World/Levels/3rdfloor/GLI.lvl",
+      "sha256": "c22b9875faa0d802e80e658cee26eaaac50f73de2a86d6dfb5337f5e387005a7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/3rdfloor/stencil.vmt": {
+      "original_path": "GameData/World/Levels/3rdfloor/STENCIL.VMT",
+      "sha256": "6e7917b709938a26a33a758f22fe4af04baf69e445f09db74e5182f65b149db0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.aud": {
+      "original_path": "GameData/World/Levels/Cave/cave.aud",
+      "sha256": "497f724bb8801c246072c6a3524b4027f008c0db21aa60578530bada82523732",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.dat": {
+      "original_path": "GameData/World/Levels/Cave/cave.dat",
+      "sha256": "3c2ab3a52912829a4cc351c1d9d2c4f0a10448d98d62faf1e77ad572ebdb0e12",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.dlg",
+      "sha256": "a31917814540633b873758d95d81b72f09bf0f5bcc343c3e4ac8cf99e96947fa",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.dsc": {
+      "original_path": "GameData/World/Levels/Cave/cave.dsc",
+      "sha256": "ebffe15b70ea0e04c4b3ef85594cdf16f4cc14461226285a9175079af6d2f994",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.gfx": {
+      "original_path": "GameData/World/Levels/Cave/cave.gfx",
+      "sha256": "8c8a74d889eecbca2b6649e80b4baa3de3c13e4d45880041fdcfcafb99ec3c80",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.gpt": {
+      "original_path": "GameData/World/Levels/Cave/cave.gpt",
+      "sha256": "fe1c415b32c89866266b2768c5e60e1f119b8447f1205d94c2943e6c8c231d3e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.lan": {
+      "original_path": "GameData/World/Levels/Cave/cave.lan",
+      "sha256": "f995274e5944261d9b85f424ce3add756c35cf310b77a1adc68f5bbbbf2d7929",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.lng",
+      "sha256": "177b0f0addfbde4c72d2a631002eec2a8a396e7ea571ffb1083aaa111917baf2",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.pgb": {
+      "original_path": "GameData/World/Levels/Cave/cave.pgb",
+      "sha256": "d2ee3c2ebb0014ef8ea092ee99bbdb30177fea20876ed3e37a6af9099a333a84",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.ptx": {
+      "original_path": "GameData/World/Levels/Cave/cave.ptx",
+      "sha256": "385d4dcbe2d86b28e55ffd0e34f55abc89a9835335e2f3d4978257a729c2988f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.raw": {
+      "original_path": "GameData/World/Levels/Cave/cave.raw",
+      "sha256": "aeb4e24d43ef635e4a62d02154318f361d1ee9c9dc2bf472e2fa24accf549f85",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rtb": {
+      "original_path": "GameData/World/Levels/Cave/cave.rtb",
+      "sha256": "0afe16c2c1a523aafac5c73c11bbf3d17d1be46def68e6d9902bb9f4effaf526",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.rtd",
+      "sha256": "7b043f8cc8ffd7e7c990cb09a33eeafdfd1e6aa510761de81d17cbcec5708e9f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.rtg",
+      "sha256": "265d5486e997c55463e4f5dbad58be1d084ec16f4d6ece47cef2058dc1d0744b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rtp": {
+      "original_path": "GameData/World/Levels/Cave/cave.rtp",
+      "sha256": "158d9139b7af00ce4bd7e3057135f6041c9f1ac149dc277f3ece31b2d99ce5db",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.rts",
+      "sha256": "188226d23a23cb35b718e3c11c1893c5bed98632f5c2c09669a329090765e058",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.rtt": {
+      "original_path": "GameData/World/Levels/Cave/cave.rtt",
+      "sha256": "a3a844654b4e742b27081242b6d8ad535c4ec6eacf8882721250232d1782c1c1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.sda": {
+      "original_path": "GameData/World/Levels/Cave/cave.sda",
+      "sha256": "7ddf588b8108ed8169c6f850c18164e492157a9f64e066d1365dce86bd9d7023",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.sna": {
+      "original_path": "GameData/World/Levels/Cave/cave.sna",
+      "sha256": "b293922a8a69df538dfb6c78a42b114145f45e4fee05c2840f59129cb1c9615d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/cave.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/cave.snd",
+      "sha256": "c66cb533c7254c0934d1707f84fca81e61d7be8953790f306603f1de02fbd52b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Cave/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/cave/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/cave/gli.lvl": {
+      "original_path": "GameData/World/Levels/Cave/GLI.lvl",
+      "sha256": "2832bf9179f515305298994c94033af775647830b54e8b0c5855363b011235ef",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.aud": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.aud",
+      "sha256": "916bb54d9c47aa51ce00298a8adfa965eb7762529f8896cd293387fc98bd46de",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.dat": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.dat",
+      "sha256": "853c149e2a308fca1eeb58c7038ec89b9e571da4ae4589952bc8cbef61e77391",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.dlg",
+      "sha256": "dbeef69fe0c168ccc9293940f37e1b6b861bf00f85f195fa304a46e81cc25ecb",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.dsc": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.dsc",
+      "sha256": "a5670a81cc7361f5a0657c31bcc71b79cddbe9597852b33d63ea37a3e886aa70",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.gfx": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.gfx",
+      "sha256": "d4bb751b0bebce7a01b2aafdc8f5469b328ecbf7010ea3a85a22dfd057c6a7e3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.gpt": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.gpt",
+      "sha256": "b9ba6e462a9866eb0218a92c68127f0b0be025539afabf42c7eba7b21dafa75a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.lan": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.lan",
+      "sha256": "682d812225a0fe559c95482b36aa648b24b65cf21902fe8739dec820e76a73d1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.lng",
+      "sha256": "ec62101275f2209e08aec6b27529e10cccf375ba468b2f7517dc9066802666dd",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.pgb": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.pgb",
+      "sha256": "b1d39a88b7bb9e8e86b160391fb061c16cd4f395ac3b2154efb8a99aa88d4d78",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.ptx": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.ptx",
+      "sha256": "2df516f8ddfebb7300f07e27e28cfb152d58d2bdde4c8556ef27e83cc68d10e3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.raw": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.raw",
+      "sha256": "aba369b15d094b6cfe916c11ca9eac95d075091441ae90986cb45eea897ea3be",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rtb": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.rtb",
+      "sha256": "ee9f2cfa99cbf57801a2d0124ebe8d027338c91d7454543464eff3a5d2307b2f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.rtd",
+      "sha256": "35f848bae813249cacd1e9ebaa4deab2a7bce4612cd45bbf0679df9a2ae0fd93",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.rtg",
+      "sha256": "4157cfa734cafd0d01d143e83e0d70a4b102ca18f75c9f03c118504bac9953de",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rtp": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.rtp",
+      "sha256": "862d6ca85f9b7ba0c33150f849fa7bae0ebdf8cafe65a975e235677ae85f6ded",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.rts",
+      "sha256": "4d915c8b18c1caedf0dffdbeb946b2f796476c6c0e052a19a5cd39f763719e9f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.rtt": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.rtt",
+      "sha256": "1981c6046c5d7b81f5059a7d82867c0d163f748345d9de6395f5a8f6c7f6b75d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.sda": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.sda",
+      "sha256": "2915795c2ebacba65446a6ca23a41267dda4abb695691b7775745c898dd7974e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.sna": {
+      "original_path": "GameData/World/Levels/Caverne/caverne.sna",
+      "sha256": "24069198211b227cd155c39beccd885332dadec2289e21c107f24c345870c1a5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/caverne.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/caverne.snd",
+      "sha256": "051915793378c701c22a737ea31822ad59e31b7af703c759f2728bfc8a787042",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Caverne/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/caverne/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/caverne/gli.lvl": {
+      "original_path": "GameData/World/Levels/Caverne/GLI.lvl",
+      "sha256": "1a5e8c04c66f09b52f19f6126c248ace206604f81b85669c48bc5a68d64ef7f7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.aud": {
+      "original_path": "GameData/World/Levels/Fin/fin.aud",
+      "sha256": "6589eb171911ac5eb13f3afd96eec12140db8c679ee9866de44e01e524612f7f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.dat": {
+      "original_path": "GameData/World/Levels/Fin/fin.dat",
+      "sha256": "3a29f7d6129733c42f2994884da4ab3ae02f46897b12f01140fc924da3b26dfd",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.dlg",
+      "sha256": "dfb3831ce8dd04227599101d0f5740b426e09feab2f2e8a3c47401c49cde6f2e",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.dsc": {
+      "original_path": "GameData/World/Levels/Fin/Fin.dsc",
+      "sha256": "968ca99cb2e4b85d1cac704ce85981279ead68c6e8ce8b453eed993cb4300649",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.gfx": {
+      "original_path": "GameData/World/Levels/Fin/fin.gfx",
+      "sha256": "b5bbe4ea38e1ec142324a021ea520042d47b68340433a0b4fd16ef846095c1c6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.gpt": {
+      "original_path": "GameData/World/Levels/Fin/fin.gpt",
+      "sha256": "dbb3fd69d0c06a7d186c9dfc1abb526726f89f6ef98da2bf550778ca27e248c0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.lan": {
+      "original_path": "GameData/World/Levels/Fin/fin.lan",
+      "sha256": "a3aff52cf1153912974ca04b39fa515396e1259d6007e4d30c45ee0903fb8a60",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.lng",
+      "sha256": "d50accea3062b95dca83dc2993d8e9ef586c3646207512e69a975e8845b8a518",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.pgb": {
+      "original_path": "GameData/World/Levels/Fin/Fin.pgb",
+      "sha256": "0d1363f735c792faf865a2f14436a5eea3d9440d9a6d5ac11a40a24906d3e159",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.ptx": {
+      "original_path": "GameData/World/Levels/Fin/fin.ptx",
+      "sha256": "199c3f736d094365fbdf60c5b5bfad7d34f1834adb1d2b5aa682ed9f522db96a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.raw": {
+      "original_path": "GameData/World/Levels/Fin/fin.raw",
+      "sha256": "1bc182cac3f21a6b1c8f4b7800430cdb7a38b7c493ef1ae1727e9904eee051ff",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rtb": {
+      "original_path": "GameData/World/Levels/Fin/fin.rtb",
+      "sha256": "5cb803ef801c16d2649531d3ac0c1a96ef9a2f4345c9540f6ea50315aca5a902",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.rtd",
+      "sha256": "22b873063bf54408cb013516825bf219c0b8f8970414cb7c581c6bd5fcc62c29",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.rtg",
+      "sha256": "204d62fe0903b525036ddc2c19debb2538f9d3379ace8cbc073721335201fdf3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rtp": {
+      "original_path": "GameData/World/Levels/Fin/fin.rtp",
+      "sha256": "f824b3df74d14f9e50fee22a0b9d47e6ae61d9ba0e8cc203124563c26dc5ec55",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.rts",
+      "sha256": "98ed7f8d99a61681854e48d76546987b0fa20d69161d1b6049de34788e51eb42",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.rtt": {
+      "original_path": "GameData/World/Levels/Fin/fin.rtt",
+      "sha256": "fba4eca934608fefdfbac6b960af71ee45072b582e02c8c441ed6077228ee719",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.sda": {
+      "original_path": "GameData/World/Levels/Fin/fin.sda",
+      "sha256": "cb55a5560e9829121dda29de1c21188087693b6184965d83179e81b1aa32b6b7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.sna": {
+      "original_path": "GameData/World/Levels/Fin/fin.sna",
+      "sha256": "c9b2d8d60a460a5b11f9f1d4c83bbe0732652bab959a826126b4305fac3c1f34",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fin.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/fin.snd",
+      "sha256": "c7d607d3b1c6d07bd4fd1e849db3472df8c4d56fe3a156def54d297e22481ff6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Fin/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/fin/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fin/gli.lvl": {
+      "original_path": "GameData/World/Levels/Fin/GLI.lvl",
+      "sha256": "b5812377e4ed1a541bbb2e92da228cb2c33029e51f2a2e734c68e2cde89a18b6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.dlg",
+      "sha256": "ab5b5a1e13ab940d35be106d1cd99ba7140cf71d0af8ac0f0bac8e5c78d73bb5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.gpt": {
+      "original_path": "GameData/World/Levels/Fix.gpt",
+      "sha256": "ce6921d30c29623cc7a7906f1d3b3ba497a31cff33f978567714a9f7a4803b45",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.lng",
+      "sha256": "91e862514a229fb3eb1a34266533e6c6680fee7a7b808c0d7ff358993265a0d4",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.ptx": {
+      "original_path": "GameData/World/Levels/Fix.ptx",
+      "sha256": "19832b4964f986327ee20599f267db4d8419455818cfa83d4e9978aa708fd757",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtb": {
+      "original_path": "GameData/World/Levels/fix.rtb",
+      "sha256": "0511066899d3762341b386a43f46a5e94522ff2ef2379163bd8fc7186a5b39e5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.rtd",
+      "sha256": "6f909abad2719e57fc525f29f402a570aa478e9cdafc21fc722de939651204f1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.rtg",
+      "sha256": "ad969b4b96cf16ea4d8b8225040f63921d477653a5c7cac287113f068f232014",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtp": {
+      "original_path": "GameData/World/Levels/fix.rtp",
+      "sha256": "b08c3207f1cc1eddccc3153147a0504b64a1e05ac17eab1bfe8e9e41f1579403",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.rts",
+      "sha256": "c6fbaf1e0b2ec0b4c6649ddf30b2d981ab3d1600a8d0b97d7aa1564f9fe675f9",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtt": {
+      "original_path": "GameData/World/Levels/fix.rtt",
+      "sha256": "20409f7bec985f3fca06196e62b467c7c90bc71bc07633551047f223845425f3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.rtv": {
+      "original_path": "GameData/World/Levels/fix.rtv",
+      "sha256": "a13fcb2ad68ae9690e99807b01fe659bfe9f4210e86b7507c8a880f1906c7dde",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.sda": {
+      "original_path": "GameData/World/Levels/Fix.sda",
+      "sha256": "0a98481892163a5b8a754fa102331b8e68199fff55e854f1c69ce7279cf9acc8",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.sna": {
+      "original_path": "GameData/World/Levels/Fix.sna",
+      "sha256": "3eea1566c4d6658bacce3c1d3b3934a00585a0f59f16d982aa126c64d1fee399",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/fix.snd",
+      "sha256": "ecf91be4f17833d9215137b5733b7b70132032c0e929a185a04739b4c7f122be",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/fix.vgm": {
+      "original_path": "GameData/World/Levels/Fix.vgm",
+      "sha256": "41b805ea7ac014e23556e98bb374702a08344268f92489a02f0880849394a1e4",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/deco.ini": {
+      "original_path": "GameData/World/Levels/Grenier/deco.ini",
+      "sha256": "fe93106207e7c0d0554d0defade2457fc1da2de5c3aa99063cb939729eae988a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/deco.tex": {
+      "original_path": "GameData/World/Levels/Grenier/deco.tex",
+      "sha256": "85b26e9ac1c84c41226bcc9fca9f1ff386d8b96ab0bcd31e7d0d29fb1027dc8f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Grenier/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/gli.lvl": {
+      "original_path": "GameData/World/Levels/Grenier/GLI.lvl",
+      "sha256": "80114287420dae2426cfa0f054fa3321539b99f0000387759142765e748c53d6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.aud": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.aud",
+      "sha256": "65d28d734845035be16c75f663e0f40e0f198b9533fe888158b83a06f7c5cd3a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.dat": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.dat",
+      "sha256": "44632afa8f1b300b0e233b3bbc69b415a6dc1321c276d27a3ccb491ccbd43608",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.dlg",
+      "sha256": "af6da108e87b0531858386fee0eee55481e1c50aa1b4faabc863daa654202da2",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.dsc": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.dsc",
+      "sha256": "37d684e06879cb74b54e8370046a2423a6dab391574e91289527899266bca9f5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.gfx": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.gfx",
+      "sha256": "b2a3ccd3588731a1702b85dd13385b8dd8836fca77a780106dd9c8ab5be8a363",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.gpt": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.gpt",
+      "sha256": "f3d3491a0a8addf4640d6ec1d6d8253dcc8e0d45ec6b5fef2c73d69d437f1e18",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.lan": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.lan",
+      "sha256": "9dd413281d268a5cdaf69804fe74d5304f10f71b101c6afae15bb7b5960cad63",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.lng",
+      "sha256": "75229ea2710785341761c0e9cc5dd559cb0740ade237197117257657362a074d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.pgb": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.pgb",
+      "sha256": "5ba8b043268affd4d1735f9c1971e0c35bd2361ad2167676e4bb6e033be57d84",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.ptx": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.ptx",
+      "sha256": "0c410672c2de3bfb64792e8ef0f3736ace0e233ce35957422220825f3155a035",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.raw": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.raw",
+      "sha256": "4c1dbd6594eb53eb69f12482b76d503c7dc209c07241be786b1461ffacf5d677",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rtb": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.rtb",
+      "sha256": "eaf2ea91e40888fab16fb7173747cd38996527429b26bb3778bdf927d8edb0a6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.rtd",
+      "sha256": "e3d1498487647ccfdecb3bc93f8335126a3aa17bd798ad1826b614292c72fc9c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.rtg",
+      "sha256": "c0939c03f72a689f55d78602bd67680b2ad485fbbca96a36b601060bda1529f9",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rtp": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.rtp",
+      "sha256": "c413646df99ede6addc0fc0e1bcb109bf7cb685032e5e32f54c87ae96f086fee",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.rts",
+      "sha256": "e71a0f4cf7aec6c9e88e01a35f303950c290ae93cea01f30be099c45d1c1f0c2",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.rtt": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.rtt",
+      "sha256": "307edc5caf3c84e62eb9e702b0901970ed434075b91a3526c1e2837a001a58cc",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.sda": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.sda",
+      "sha256": "f5c92a7acd198a30c93486216151fc71c153ac586419a828c73c8c710542d528",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.sna": {
+      "original_path": "GameData/World/Levels/Grenier/grenier.sna",
+      "sha256": "7ec28639a55b67cb3725ded77d9e127a981a234a8d81bebcfeacad622dd2b0f0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/grenier.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/grenier/grenier.snd",
+      "sha256": "516201bb139f04590819c658876f78895a4fcfa2302d3b8f745064fbb7d67426",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/grenier/stencil.vmt": {
+      "original_path": "GameData/World/Levels/Grenier/STENCIL.VMT",
+      "sha256": "6e7917b709938a26a33a758f22fe4af04baf69e445f09db74e5182f65b149db0",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Intro/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/gli.lvl": {
+      "original_path": "GameData/World/Levels/Intro/GLI.lvl",
+      "sha256": "1a5e8c04c66f09b52f19f6126c248ace206604f81b85669c48bc5a68d64ef7f7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.aud": {
+      "original_path": "GameData/World/Levels/Intro/intro.aud",
+      "sha256": "0111dea1611a77bf3f2022a936673b0ab917e9142e60639b8e18a9e29a1d2740",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.dat": {
+      "original_path": "GameData/World/Levels/Intro/intro.dat",
+      "sha256": "b585b6469f0623302d9c256e4b899967e67d9821a1cb9db1534e29d1e14a89b3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.dlg",
+      "sha256": "87c92485167711f6eac8e183c8b19f606dbd856c860fb11748bd43a59add2db3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.dsc": {
+      "original_path": "GameData/World/Levels/Intro/intro.dsc",
+      "sha256": "ed815f2152417b62b11f95cd7960b255d7a4d6a6a31ed843108fae507622ae00",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.gfx": {
+      "original_path": "GameData/World/Levels/Intro/intro.gfx",
+      "sha256": "997ddf5c5fd5cc68815417b12b050dc4f72d77a2ecab895817e9597b60fcde2d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.gpt": {
+      "original_path": "GameData/World/Levels/Intro/intro.gpt",
+      "sha256": "c71a92d91d2976a5f0285d649d843aa046495e4d4920dcf02b75f3862fbecdd3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.lan": {
+      "original_path": "GameData/World/Levels/Intro/intro.lan",
+      "sha256": "79ab19a26bd3f8f4e49dbf6d85f8ca230f8be9d4e3eedf748edc487126567b77",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.lng",
+      "sha256": "6f26e2faad7bf1b41f868d62c81f2053fd0374c5d48043c073d906ff359f5919",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.pgb": {
+      "original_path": "GameData/World/Levels/Intro/intro.pgb",
+      "sha256": "b018e2a5c0b42328e54699b4cccf0e6ab0a912ea970982d87fac5980d4d0ff8b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.ptx": {
+      "original_path": "GameData/World/Levels/Intro/intro.ptx",
+      "sha256": "3014c4330d23885ab6748e273b2bddb2e821126c905016461e64454abee47144",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.raw": {
+      "original_path": "GameData/World/Levels/Intro/intro.raw",
+      "sha256": "8a517eef9e452aee9a5ac6f934dae62ea97156420e231819f16d7a2e9e518224",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rtb": {
+      "original_path": "GameData/World/Levels/Intro/intro.rtb",
+      "sha256": "879ddd780b363d8de246c35f98bef2efe2aca7a5ec953a787b5f4b6647110911",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.rtd",
+      "sha256": "0455941980fabb9e782e0119c9fb4b5e6e6708c25fe213566d16f91976634990",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.rtg",
+      "sha256": "dc40889f41b1c7a88f51e46d482c573f779fcc18e2001f6113b9ed205baf22af",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rtp": {
+      "original_path": "GameData/World/Levels/Intro/intro.rtp",
+      "sha256": "2e113fe8187990aaeb6cfa936e648c600fd15625de150735c7be984614615cbf",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.rts",
+      "sha256": "ff6d4577dba319c8b9354244fdd6bb01ad05243f7e0a47aea4a998b9d9e46d4d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.rtt": {
+      "original_path": "GameData/World/Levels/Intro/intro.rtt",
+      "sha256": "9cdd44826e996a218b2cb80507aae5ff186c2f8740b3e8aa8a214f342ad78004",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.sda": {
+      "original_path": "GameData/World/Levels/Intro/intro.sda",
+      "sha256": "aa559e0cb488ba86ba3edc4ccd33d051143f33867b9dfbe847599b9bcbb4f126",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.sna": {
+      "original_path": "GameData/World/Levels/Intro/intro.sna",
+      "sha256": "6484cff9359e24628b2ec173a52186b2f33a8ff2e4c870c1b6aba4994e03d603",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/intro/intro.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/intro/intro.snd",
+      "sha256": "66de96f1630604523b937fc8df82d2e0a6b888d5e0bde85dd668b892b519541b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Jardin/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/gli.lvl": {
+      "original_path": "GameData/World/Levels/Jardin/GLI.lvl",
+      "sha256": "133bab70576e5f31d55525648d95c0f451bc15cf7aaeeab5808927c08d048c83",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.aud": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.aud",
+      "sha256": "b03739199025da5512a769e3d078da8ddd0b69cd73e76e44c77b9d5ef18da915",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.dat": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.dat",
+      "sha256": "0cb6a229c46725e96620c4369a600454f55f28a8f3d794471afaad9456876fd4",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.dlg",
+      "sha256": "2f24a123cd8dae07c7abd83b8e5a48852ea73f70c4de172900d531861b02371d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.dsc": {
+      "original_path": "GameData/World/Levels/Jardin/JARDIN.DSC",
+      "sha256": "f3a39536e2a3426d8090553f7fa8025266c4d3a9aa00342254f828d4b037802a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.gfx": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.gfx",
+      "sha256": "6834a5b77dbd0c5638a7b4b24ea0c74b482c28e6bd28c1042cf6fa0dd1903dd3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.gpt": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.gpt",
+      "sha256": "01b29229c52211fde02e7a5965b6e435e1d17f9b0e00f1ca01e2267dd83a682f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.lan": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.lan",
+      "sha256": "32137efadd6bb72263bc1b999228d00810a42260421af2c976a8555a7cdd05bf",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.lng",
+      "sha256": "565a96d7e01ee5e5d336c1e0ec25457a6a05df787697b002653a241aa41582ff",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.pgb": {
+      "original_path": "GameData/World/Levels/Jardin/JARDIN.PGB",
+      "sha256": "74bdf3d2501e2445f3f488cec22edcdbc48bfd7520df45d2812cbec2e78b766b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.ptx": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.ptx",
+      "sha256": "c96d867d59d631b31be7a6d833115700344c6aebf002f6d44b66b3cfed32d788",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.raw": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.raw",
+      "sha256": "2d91673de52706f2a85c456d07b695f84c3da63fb73f76eedc4f0559a87c85c9",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rtb": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.rtb",
+      "sha256": "11cb399ccff567dad4eb9e8a473f3d4d5e81b11d4a9f938b4ad54537edfe9b9a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.rtd",
+      "sha256": "d9edddcaef20a12baf26dcb86d8f9ff1c3188d58400391f7378e04c8cec17f62",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.rtg",
+      "sha256": "61100d77a99119b0d9433162dc2d7a3ff2c9be3c2c93493cca98bdc702e860f3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rtp": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.rtp",
+      "sha256": "238d7fe956afa8d5fcedb2a590111299dfd24a990f228a4ab0215d2a5831bd26",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.rts",
+      "sha256": "54a0618a47918ddd74c42cdbb7dad9104b449abbfe84ce1abecbd818d0ec533a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.rtt": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.rtt",
+      "sha256": "f4a5f95e8e0a2566f6f63b70d24f5061ad53d9426ec4f52b209e03f97615f5eb",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.sda": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.sda",
+      "sha256": "aa559e0cb488ba86ba3edc4ccd33d051143f33867b9dfbe847599b9bcbb4f126",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.sna": {
+      "original_path": "GameData/World/Levels/Jardin/jardin.sna",
+      "sha256": "ab908be2377d855cc9b58c5525bbbf0284ea9a2a20653f49dbfbd9f3367ab5f7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/jardin/jardin.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/jardin/jardin.snd",
+      "sha256": "5371fd960dfedafba32f3a2ef1a0d32c6185f6d13a37571fab4c9efd761dda7d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Marelle_4/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/gli.lvl": {
+      "original_path": "GameData/World/Levels/Marelle_4/GLI.lvl",
+      "sha256": "4ab81faf0f4225b47d0daa18cab363f36cb9276a4c8e69440add148a9a39cd65",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.aud": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.aud",
+      "sha256": "6dd61b6890f6ed85577eb99494666ec4a30363ea8fbac2f217856b6d41f79a0b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.dat": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.dat",
+      "sha256": "ee3cfe0f6b2cb5d8f01a3932de0d9fcb825ba45fbc8e72cf562a8db14912876b",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.dlg",
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.dsc": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.dsc",
+      "sha256": "11d43063dd82d2cdd0f05ba0be99c45db42b4f56c793a1f3ffe154950a8c602d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.gfx": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.gfx",
+      "sha256": "e24dc8d4724365afe97cbe003885e4da57ea20da31aa9eaf165c0e7f63b682b9",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.gpt": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.gpt",
+      "sha256": "c5954c6081467a1fb3acddd4805662b64d0517e260f11872abef034d94a79d6a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.lan": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.lan",
+      "sha256": "533913f6babf3015121902656ff4028ec6715dc7bc6749537da2fabb9829e1b6",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.lng",
+      "sha256": "fa2b000e682fc6a80fde392c5362e74a5023afc1b29588553f4911c10e117622",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.pgb": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.pgb",
+      "sha256": "cc4e4009d19dc89ad7d6fc7a4e88dab8e1f2b0fe280654ea76b5743cdc021056",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.ptx": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.ptx",
+      "sha256": "4dc22be9c29c85df0602846e4eb26097cc585fea3507d04c7a7faf51b1f47b6a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.raw": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.raw",
+      "sha256": "2d20193180ba81a640aa09fbb4c50361e0ec148a274479e34a654cef18fe0bbd",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rtb": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.rtb",
+      "sha256": "35ae6102a582409509d8727497f1959df9d52fde08f597811138ea454f3e6f1a",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rtd",
+      "sha256": "a051403f42dedd9f9568d8ad5badd885d7a0e0085278461f38e4685578013c24",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rtg",
+      "sha256": "527726ad8d8d5437522549be201d8bc3a708c148e9d5e8ebbcbc5eb480b4e156",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rtp": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.rtp",
+      "sha256": "19cc1554bcac5cafe560815b1c13b9d31d6b8189301991f0b130525d0f716ddf",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rts",
+      "sha256": "23b86a6dbfa21567968603b975e8c40bbd100d0dbec43ac1fd209702578540e3",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.rtt": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.rtt",
+      "sha256": "cb7a79a9a284110fbc914509436af98e528b9ccfe29ecc36c87d8422b2ea360f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.sda": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.sda",
+      "sha256": "887844016ab21c6b00fe239efc3f79ca1152e6e7d789357458375e5d600089ba",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.sna": {
+      "original_path": "GameData/World/Levels/Marelle_4/marelle_4.sna",
+      "sha256": "207b0a31819bd1caf701aa9b47fb5f877e9d7e9c9907ff19da5e6d30f7e20d55",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/marelle_4/marelle_4.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.snd",
+      "sha256": "bf6a5bf16852012de8de553c0638e06e1d19f231b8e6610745cd6d93ec740e40",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/fixlvl.rtb": {
+      "original_path": "GameData/World/Levels/Village/FixLvl.rtb",
+      "sha256": "91129723bc5df87d449318b58ebaaaa04e4a7fc4e4bca193a65208f138505a28",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/fixlvl.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/village/FixLvl.rtg",
+      "sha256": "5670e1f97fcd1b4d41c7f0b20bf4a095ced6216a7fd21d58165f70395871007f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/gli.lvl": {
+      "original_path": "GameData/World/Levels/Village/GLI.lvl",
+      "sha256": "09b61a7c274f4757ad2e0ff345012b4460e4eadf1aa3fac715e4ebaec9906a1f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.aud": {
+      "original_path": "GameData/World/Levels/Village/village.aud",
+      "sha256": "2acb4c3e89808cd135cc181fa58b2dbd7a65dc2d82837d436ce734280f31e0d7",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.dat": {
+      "original_path": "GameData/World/Levels/Village/village.dat",
+      "sha256": "7befafa9121304c0cc11740a96ed475751e0952266b8e04cb9950551c7661add",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.dlg": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.dlg",
+      "sha256": "5a19cc7cf31537f3202fbe36e2526c17b48216ac02957b0765c42d7e59a883e1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.dsc": {
+      "original_path": "GameData/World/Levels/Village/Village.dsc",
+      "sha256": "1d0fef17523d186c77481031616b6401cdef3848741d9a778b63ae58dc11267f",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.gfx": {
+      "original_path": "GameData/World/Levels/Village/village.gfx",
+      "sha256": "234f00b73db49113a88146170f4a1744bf25135ea875b23eb292154feeaf0405",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.gpt": {
+      "original_path": "GameData/World/Levels/Village/village.gpt",
+      "sha256": "452d7d65a107e21a21436ef407ac36e5b601f3242fd0b5dddcb9deb285586bb8",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.lan": {
+      "original_path": "GameData/World/Levels/Village/village.lan",
+      "sha256": "aeafd72f55b8cae01a38e40b6fd7b1d6ab45682294bd09b7bb84455c14fe6ad1",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.lng": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.lng",
+      "sha256": "665fb1e54be1df65c49fe87c78eb231f8391b2eceea450831bea09b2fd490a30",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.pgb": {
+      "original_path": "GameData/World/Levels/Village/Village.pgb",
+      "sha256": "ecc2cd4c8dab0865c432713d40ab39e6e762c1a75d1a8066205b876eaa4bc8e5",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.ptx": {
+      "original_path": "GameData/World/Levels/Village/village.ptx",
+      "sha256": "767e282411c8c491ae64a038d56a8cd35782f4bd7b17349470d31c3c83639f13",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.raw": {
+      "original_path": "GameData/World/Levels/Village/village.raw",
+      "sha256": "ae4e67ef7fd8db7524da1aa8d68b53857ca9c1ba84d7fbe522db388c2fcb782c",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rtb": {
+      "original_path": "GameData/World/Levels/Village/village.rtb",
+      "sha256": "acd6530a3d6dcd037ad69be74a481d13985872d53c354e28e00c00ae4811e6ef",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rtd": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.rtd",
+      "sha256": "ebd9c7044a577e7ee0e436f715ec8e677714ddff0ddd50eb03bddd9109fad6b9",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rtg": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.rtg",
+      "sha256": "f7d630637d27110e71e1c6f1d257d7a44dbab921b8457c4d10dc0badca1f06d4",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rtp": {
+      "original_path": "GameData/World/Levels/Village/village.rtp",
+      "sha256": "62022b9573727f8716151a6bdaa485b6f38577dc6e4aa8d96711b0fc7c0e4590",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rts": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.rts",
+      "sha256": "2febacb04f93b87246e083f08fd4ae576233cda91feced21025b633332f7957d",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.rtt": {
+      "original_path": "GameData/World/Levels/Village/village.rtt",
+      "sha256": "060738467c0ff460ce46897118d94f49a07e870ef643075d69882c007dce8554",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.sda": {
+      "original_path": "GameData/World/Levels/Village/village.sda",
+      "sha256": "2fdb6f82a508c31e59a5284b502b30359b1506c553264d4b292e7dba0b591900",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.sna": {
+      "original_path": "GameData/World/Levels/Village/village.sna",
+      "sha256": "7ca92aee5f38e825552386d70ef91e9af43f8491ec165c2285d75292741944fb",
+      "tree_id": "br"
+    },
+    "gamedata/world/levels/village/village.snd": {
+      "original_path": "LangData/Portuguese/World/Levels/village/village.snd",
+      "sha256": "72d33668559d5d1fd29b8dce2b7da80a56e4f096cc4acac7cce1fe593ac26954",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_0.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_0.bnm",
+      "sha256": "81b9afd05db3518760630862c7779e3379f071410aa7c152369f3655fefa4831",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_1.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_1.bnm",
+      "sha256": "d37d3dbade29e8c73d389579cbc3353afb3d9519bc767e5952bf5fffa2d090f3",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_10.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_10.bnm",
+      "sha256": "2269713f251062b8e4f4ef9bf4bc61fc787beb21a814ad76bee716ccdf459cd7",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_11.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_11.bnm",
+      "sha256": "a9a6bb0d3325e081bbd1e37d43fcc2531b67c310b0bd83eeed2e729a8195d0ac",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_12.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_12.bnm",
+      "sha256": "3b0950a9b4729f9c4d4ce8d41a221e5f9d9d9e5bb0b932da58aa6e6ffaec3984",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_13.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_13.bnm",
+      "sha256": "66fa214e126306bdc2bf60ca33629fffc723431406ee0e28210ff399bd1d35a3",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_14.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_14.bnm",
+      "sha256": "4b32f0f243f369178b72dc4fe9eb64278ece0ff4656833038a099b0141eb68c0",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_15.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_15.bnm",
+      "sha256": "579a2a1859b8f680e61dd7313f8f5c76ab7b6b09fc7400e51a5709e463082b52",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_16.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_16.bnm",
+      "sha256": "df858b3fce9856c06397c076a15f06d7bf0b8320c4e328ac4591bfba947c8458",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_17.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_17.bnm",
+      "sha256": "2cf67c679a3e9e8bd9cda012ea00e8ee1973ac39c4e624975410e5a37400f8eb",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_18.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_18.bnm",
+      "sha256": "270d94003d1cee27c74782ca363fce96947ec0f2e4306eaa8df0ac64aaca3b28",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_19.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_19.bnm",
+      "sha256": "b77d6b323556415539b7c13f17b41a87380fdfce5fced558bdf682ab8e3a1239",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_2.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_2.bnm",
+      "sha256": "fe9515b2b90f0d8c8a28be084b9596d2305e5f25a260a954e0440f2f237a6e3d",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_20.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_20.bnm",
+      "sha256": "c971c3adfc129b426acefe8d3f78b8cffca15445956df9e18107e0b21d8785fa",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_21.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_21.bnm",
+      "sha256": "7daa014b22035e6ab6e84d3412a7aaac737989d28380d63c4043b9b26a388ac5",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_22.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_22.bnm",
+      "sha256": "25fb727faa16f520ccd67e42b0fe3e67dd288cb05dd169b2d36f0e3e76861d11",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_23.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_23.bnm",
+      "sha256": "fb69106bfd5fac1b44b3c030686a52435d55df0615918250e409724444903511",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_24.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_24.bnm",
+      "sha256": "70b26e07d6991a1ca1cfc8cfb5fa69fba5bdf4eb31948a0eaa267e0be411d1bf",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_25.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_25.bnm",
+      "sha256": "cd6cb6a1d893eb3b8304d03a86e26f77c4f483e142d608bae5803efa91a1f162",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_26.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_26.bnm",
+      "sha256": "b26bba75fe930bc248632267b9290a3964fedee7f98def0d1c112cf03df07f96",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_27.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+      "sha256": "e2610d6b3a3914dbd29c93000a057e08cbdaa33a228952a4bc5fbd72066763bd",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_28.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_28.bnm",
+      "sha256": "dbee0cda04661c168ed1b48828de20323b16025256aad9c0940cee80891a741d",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_29.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_29.bnm",
+      "sha256": "8814383dad6c40ea5ecddab4a2862864631a315b2308749437272aec13959661",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_3.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_3.bnm",
+      "sha256": "e2d4b9b114d306791b48a2b715e99b6306bf2b3704f82fb346954f48f58c0db1",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_30.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_30.bnm",
+      "sha256": "217ed5f581be08c49b0268798334e22123b5c206a456df821fe8977e1ff38360",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_31.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_31.bnm",
+      "sha256": "abbdd9b28bfacb8c3172bc8260b55a620186174a5f9eba0e417093b6066fbac4",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_32.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_32.bnm",
+      "sha256": "c63ba319f37a326f2f7ee435d412a353340e57af446ab5d356f35bb17496f4f3",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_33.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_33.bnm",
+      "sha256": "f46a329e0bf9f0fa51dcc30e075f6c8b8bcc3f7f0c873b26282e75aa53d88855",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_34.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_34.bnm",
+      "sha256": "f263856de2aafd5a4c93b82888e959a0ed13e0a8293a9fa7abbb54e6a847ca44",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_35.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_35.bnm",
+      "sha256": "9f9e0878a6edf5cd88e3ba9b394a1e400a77c321cd69a631d6411e170e7b3935",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_4.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_4.bnm",
+      "sha256": "4512cd741e376d0851ccd09ed1f78b68d08a035efc573efc0ac43e2694d9580d",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_5.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_5.bnm",
+      "sha256": "5093a95487aba0bb70f8dcd8b014b58a5ea681dacce70d3064d165629d90208d",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_6.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_6.bnm",
+      "sha256": "b1ccfdb06b0c603efa94fd315e1042e4d8b9837351d45adf8ef4df3ec0161012",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_7.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_7.bnm",
+      "sha256": "f5ca8874ae287e10c29816768ce206e8abd6af74a88881e653bb21dc79d9e5e3",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_8.bnm": {
+      "original_path": "GameData/World/Sound/Bnk_8.bnm",
+      "sha256": "2dbe9ca2e3842f4b814ce927c1b557c50255763cbeb85f26fa345e78a4c7534c",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/bnk_9.bnm": {
+      "original_path": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_9.bnm",
+      "sha256": "678bf83d10f302a26bf741ba8035458433995f0d6812006cca2bb0f22fbf827c",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/playmo_r.lcb": {
+      "original_path": "GameData/World/Sound/Playmo_r.lcb",
+      "sha256": "b16007e11d83415a0c24d6f91bdbc0623f4ed9f1ccdd33616be8a94cde8df273",
+      "tree_id": "br"
+    },
+    "gamedata/world/sound/playmo_r.sif": {
+      "original_path": "GameData/World/Sound/playmo_r.sif",
+      "sha256": "0980b35c6682c44b8ec47a3a91969877dbc5f5063c5cc2bf9a2d210cf8a5f122",
+      "tree_id": "br"
+    },
+    "gli.ini": {
+      "original_path": "exe/GLI.ini",
+      "sha256": "e54f4928ef43bf3d553342cd88d4e8701a8d733ce6286c5f1ca9bf4f89e3cf0d",
+      "tree_id": "br"
+    },
+    "instdata/background.pcx": {
+      "original_path": "InstData/background.pcx",
+      "sha256": "f9b2929240768dc3d0468e2704d60a9c8bdd18a96bf8215909318b5e81134d15",
+      "tree_id": "br"
+    },
+    "instdata/brexitd.pcx": {
+      "original_path": "InstData/brexitd.pcx",
+      "sha256": "d8fae048fc084e3adbd7c5a6eeac51949d59e7d4ace33945912250debcd41bef",
+      "tree_id": "br"
+    },
+    "instdata/brexitf.pcx": {
+      "original_path": "InstData/brexitf.PCX",
+      "sha256": "830d22b43a9c72300642343a9745ceafccd4a9ee5a706a4b628ca04646e3a98b",
+      "tree_id": "br"
+    },
+    "instdata/brexitu.pcx": {
+      "original_path": "InstData/brexitu.pcx",
+      "sha256": "625e651d2b8fe52cd26dbfa48c4272c98339e0818beb8789138bb326268b1f16",
+      "tree_id": "br"
+    },
+    "instdata/brexitx.pcx": {
+      "original_path": "InstData/brexitx.pcx",
+      "sha256": "545e6cb46f806fda4023c5e000e8e42ba6ef66188ac6b696106a8347523b0567",
+      "tree_id": "br"
+    },
+    "instdata/brinstd.pcx": {
+      "original_path": "InstData/brinstd.pcx",
+      "sha256": "2891ee350623828ee8259546048b9baff7626fd26ce940f4d865a2ded113b395",
+      "tree_id": "br"
+    },
+    "instdata/brinstf.pcx": {
+      "original_path": "InstData/brinstf.pcx",
+      "sha256": "fdbb496079d44acb624b2bbad37592ad6d6ed36d58855522a815553137a9b696",
+      "tree_id": "br"
+    },
+    "instdata/brinstu.pcx": {
+      "original_path": "InstData/brinstu.pcx",
+      "sha256": "b4ca0420fdaa1c2c9df4e3594ec691c60902576d2f7511d90f70ba99c29d6ceb",
+      "tree_id": "br"
+    },
+    "instdata/brinstx.pcx": {
+      "original_path": "InstData/brinstx.pcx",
+      "sha256": "8d342253e52b4c291d89d7d5eaf12a9ff3a7721d362aea3d718e3bdf4cb8e069",
+      "tree_id": "br"
+    },
+    "instdata/brstartd.pcx": {
+      "original_path": "InstData/brstartd.pcx",
+      "sha256": "8e4250d1faa3516123ab40bc35fa09cfc86146d4da7550570d79fc73f2aea5df",
+      "tree_id": "br"
+    },
+    "instdata/brstartf.pcx": {
+      "original_path": "InstData/brstartf.pcx",
+      "sha256": "03e19967e71cd35fecf1e3289b2f26813e11e7079d8ae7b1a9ac634993d61800",
+      "tree_id": "br"
+    },
+    "instdata/brstartu.pcx": {
+      "original_path": "InstData/brstartu.pcx",
+      "sha256": "8892135fcc5e9ca644cad04b2a8237e5c2f1fbb60b271ed7f69564cf30d0cf68",
+      "tree_id": "br"
+    },
+    "instdata/brstartx.pcx": {
+      "original_path": "InstData/brstartx.pcx",
+      "sha256": "f806298f3e20f1ed0d961aa62d3fc45865824ab46276fa4c42389bfc7c5575dc",
+      "tree_id": "br"
+    },
+    "instdata/brunind.pcx": {
+      "original_path": "InstData/brunind.pcx",
+      "sha256": "33f54ad9c7dd817e632f0f4e268ea615a1e8dafbba97720267b7c372394ed281",
+      "tree_id": "br"
+    },
+    "instdata/bruninf.pcx": {
+      "original_path": "InstData/bruninf.pcx",
+      "sha256": "67fca3b2045c153994358081f37d1c140e3b2271880f935e6ef4c81303de39cd",
+      "tree_id": "br"
+    },
+    "instdata/bruninu.pcx": {
+      "original_path": "InstData/bruninu.pcx",
+      "sha256": "42331208d6b878b0be70df9c04f1b92b76be10c57fabffc1f1ba49ec6d4a464d",
+      "tree_id": "br"
+    },
+    "instdata/bruninx.pcx": {
+      "original_path": "InstData/bruninx.pcx",
+      "sha256": "bd9083cfd7a2ef2dc1fb85785c95b27a8a177e18fa514c8bc2059524fdc1ef1c",
+      "tree_id": "br"
+    },
+    "instdata/clown_e.pcx": {
+      "original_path": "InstData/clown_e.PCX",
+      "sha256": "661e0896c7af2175be4048bbe5b595470eae4c64c93abeedc2461cf80b80731f",
+      "tree_id": "br"
+    },
+    "instdata/clown_i.pcx": {
+      "original_path": "InstData/clown_i.PCX",
+      "sha256": "8f543130bfd3a03e879f53ee1e0f0a8af330072fea765c019740da0c46be3b64",
+      "tree_id": "br"
+    },
+    "instdata/clown_s.pcx": {
+      "original_path": "InstData/clown_s.PCX",
+      "sha256": "04f721bcbf13be8f6ad0b6ceaf32dfe2acb7d04d0775fe7ba53fd65c0c66f7dc",
+      "tree_id": "br"
+    },
+    "instdata/clown_u.pcx": {
+      "original_path": "InstData/clown_u.PCX",
+      "sha256": "e9180a867fc63dfc890cb524bd85e04ef3657bdc9559bdc2545420b703128b23",
+      "tree_id": "br"
+    },
+    "instdata/enexitd.pcx": {
+      "original_path": "InstData/Enexitd.pcx",
+      "sha256": "c63911f97b5ca996b717c18bd4b2f947a3cbdeb950a7b6f8020f497afabf9f0d",
+      "tree_id": "br"
+    },
+    "instdata/enexitf.pcx": {
+      "original_path": "InstData/Enexitf.PCX",
+      "sha256": "9b6f0a96b2a8c873040fd6ced5715bc0ab8440d8e86f2e0f46d0a7e65cef6e7a",
+      "tree_id": "br"
+    },
+    "instdata/enexitu.pcx": {
+      "original_path": "InstData/Enexitu.pcx",
+      "sha256": "99ba3c94cf2cd32a2d75144b230ce5bec073b4e3443b3bc3ba78deb12e781a01",
+      "tree_id": "br"
+    },
+    "instdata/enexitx.pcx": {
+      "original_path": "InstData/Enexitx.pcx",
+      "sha256": "f88a5b97d90e864583ff87ca98fea9c93caef5fa1468143f2972fc4fb5554fbf",
+      "tree_id": "br"
+    },
+    "instdata/eninstd.pcx": {
+      "original_path": "InstData/Eninstd.pcx",
+      "sha256": "67f5186013f74d37adaa4eff6797986a98ab089c4ca1f1e12d59cf65b6633c70",
+      "tree_id": "br"
+    },
+    "instdata/eninstf.pcx": {
+      "original_path": "InstData/Eninstf.PCX",
+      "sha256": "5009f5bf82587671170afd40be5d10a120d4aedbe1c33f5d8a732a9e3807679c",
+      "tree_id": "br"
+    },
+    "instdata/eninstu.pcx": {
+      "original_path": "InstData/Eninstu.pcx",
+      "sha256": "aa68245c74a211471a31119f9f976fdf1033657de695a1b3accc762b4728c2d3",
+      "tree_id": "br"
+    },
+    "instdata/eninstx.pcx": {
+      "original_path": "InstData/Eninstx.pcx",
+      "sha256": "4ef99b6a75764a31447688a1a609678951f91ef204823ccb122683d3050b939d",
+      "tree_id": "br"
+    },
+    "instdata/enstartd.pcx": {
+      "original_path": "InstData/Enstartd.pcx",
+      "sha256": "db0dcca2dde156bfb20d259389344db6c27dbae20be879144f650cc273eb6879",
+      "tree_id": "br"
+    },
+    "instdata/enstartf.pcx": {
+      "original_path": "InstData/Enstartf.PCX",
+      "sha256": "36e3079e5b2d7951aea2fe544385465d679aa13a48f3f474359f5ce595ecb630",
+      "tree_id": "br"
+    },
+    "instdata/enstartu.pcx": {
+      "original_path": "InstData/Enstartu.pcx",
+      "sha256": "1cc4e7cd79a4149b8b2d6a29fd452f41340695110a94ceabd3b54d0aa8c6be80",
+      "tree_id": "br"
+    },
+    "instdata/enstartx.pcx": {
+      "original_path": "InstData/Enstartx.pcx",
+      "sha256": "5c30e5359f6e2570a0082fac9d8c53c2443cc23934a23715537fc6b3bc044d82",
+      "tree_id": "br"
+    },
+    "instdata/enunind.pcx": {
+      "original_path": "InstData/Enunind.pcx",
+      "sha256": "f45d1c4d615a1d819744a55d25ac9f9cc046a51f7332504a17a609d4a3a5aa4e",
+      "tree_id": "br"
+    },
+    "instdata/enuninf.pcx": {
+      "original_path": "InstData/Enuninf.PCX",
+      "sha256": "cf336e3806243a2552a4af387683213249a95a76f88a213040f8a82f797fae64",
+      "tree_id": "br"
+    },
+    "instdata/enuninu.pcx": {
+      "original_path": "InstData/Enuninu.pcx",
+      "sha256": "3c1f89587ff328323360e8f376645c180f4eb55bc77cd7eb142277af10b0148c",
+      "tree_id": "br"
+    },
+    "instdata/enuninx.pcx": {
+      "original_path": "InstData/Enuninx.pcx",
+      "sha256": "ffbe7da200586f557c455510a749822a3ddaa47e52a37011c4a9bc6752595a16",
+      "tree_id": "br"
+    },
+    "instdata/strings.br": {
+      "original_path": "InstData/strings.br",
+      "sha256": "063b340949d4d88436ca2aabcab9fdb4d693755818a4c7422623901fdf5381c8",
+      "tree_id": "br"
+    },
+    "instdata/strings.eng": {
+      "original_path": "InstData/strings.eng",
+      "sha256": "ced7a9a69f64d8e76c129dc553c7b527d9cb97c6eadd5e0602aa0a6e7e5e3047",
+      "tree_id": "br"
+    },
+    "instdata/ubi.br": {
+      "original_path": "InstData/ubi.br",
+      "sha256": "3f4e6c54df6177bb6733778999c95f389fc2a28b62fa706bc1ffdaca1473af97",
+      "tree_id": "br"
+    },
+    "instdata/ubi.eng": {
+      "original_path": "InstData/ubi.eng",
+      "sha256": "c1672abb9b9452113c3dd8bf07eff9d24b1051cc0a46a3af68760923200994ea",
+      "tree_id": "br"
+    },
+    "instdata/ubiins.dat": {
+      "original_path": "InstData/Ubiins.dat",
+      "sha256": "21dd73896fff3b98bf7a285e3b577018d7c2346ef446278566367e80662f2d0a",
+      "tree_id": "br"
+    },
+    "laura.exe": {
+      "original_path": "exe/D3D/Laura.exe",
+      "sha256": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+      "tree_id": "br"
+    },
+    "laura.ico": {
+      "original_path": "Laura.ico",
+      "sha256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "tree_id": "br"
+    },
+    "polices.tga": {
+      "original_path": "exe/Polices.tga",
+      "sha256": "0462c54bec9d4d9469d274fad536fa2fb00dcfdf6821b8c0171c84fcca57dc10",
+      "tree_id": "br"
+    },
+    "ubiconfig.exe": {
+      "original_path": "exe/UbiConfig/UbiConfig.exe",
+      "sha256": "430e92df5e5dd81bc9938026320dc992ec2ce3fb3bdff7cf156ae05658455e31",
+      "tree_id": "br"
+    },
+    "ubiconfig.ini": {
+      "original_path": "exe/UbiConfig/UBIConfig.ini",
+      "sha256": "a58d639294b1d47fc768a264cdddb725f9d1b8c70ecb76d4391269f2a2a45d49",
+      "tree_id": "br"
+    },
+    "vidselect.exe": {
+      "original_path": "exe/VidSelect/VidSelect.exe",
+      "sha256": "0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d",
+      "tree_id": "br"
+    },
+    "vidselect.ini": {
+      "original_path": "exe/VidSelect/VidSelect.ini",
+      "sha256": "ff186ba3c84b31fafdb0243976f418001228e63e98bb5e4ed5bf697a0b21a656",
+      "tree_id": "br"
+    }
+  },
+  "language": "pt-BR",
+  "language_value": "Portuguese",
+  "overlays": [
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/1etage.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/1etage.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/1etage/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/1etage/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/2etage.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/2etage.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/2etage/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/2etage/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/3rdfloor.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/3rdfloor.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/3rdfloor/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/3rdfloor/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/cave/cave.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/cave/cave.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/caverne/caverne.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/caverne/caverne.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fin/fin.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/fin/fin.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/fix.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/fix.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/grenier/grenier.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/grenier/grenier.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/intro/intro.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/intro/intro.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/jardin/jardin.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/jardin/jardin.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/marelle_4/marelle_4.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/marelle_4/marelle_4.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/FixLvl.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/fixlvl.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.dlg",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.dlg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.lng",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.lng"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.rtd",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.rtd"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.rtg",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.rtg"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.rts",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.rts"
+    },
+    {
+      "from": "LangData/Portuguese/World/Levels/village/village.snd",
+      "replaces": null,
+      "to": "gamedata/world/levels/village/village.snd"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_13.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_13.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_2.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_2.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_22.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_22.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_25.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_25.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_26.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_26.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_27.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_29.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_29.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_31.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_31.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_33.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_33.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_34.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_34.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_7.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_7.bnm"
+    },
+    {
+      "from": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_9.bnm",
+      "replaces": null,
+      "to": "gamedata/world/sound/bnk_9.bnm"
+    }
+  ],
+  "volumeLabel": "LAURA"
+}

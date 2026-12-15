@@ -1,0 +1,26 @@
+[
+  {
+    "caller": "004cb4b0",
+    "decompiled_line": 187116,
+    "targets": [
+      "004cb2f0"
+    ],
+    "expression": "CreateThread(&_Stack_c,0,FUN_004cb2f0,&DAT_008417c8,0,(LPDWORD)&DAT_008417c4);"
+  },
+  {
+    "caller": "004cb660",
+    "decompiled_line": 187170,
+    "targets": [
+      "004cb2f0"
+    ],
+    "expression": "_DAT_008417c0 = CreateThread(&_Stack_c,0,FUN_004cb2f0,&DAT_008417c8,0,(LPDWORD)&DAT_008417c4);"
+  },
+  {
+    "caller": "004d24c0",
+    "decompiled_line": 193786,
+    "targets": [
+      "004d2470"
+    ],
+    "expression": "MVar1 = timeSetEvent(param_1,param_2,FUN_004d2470,0,param_4);"
+  }
+]

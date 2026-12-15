@@ -1,0 +1,572 @@
+{
+  "machine": 332,
+  "image_base": 4194304,
+  "entry_va": 4952064,
+  "sections": [
+    {
+      "name": "\u0000\u0000\u0000\u0000a",
+      "rva": 4096,
+      "virtual_size": 410290,
+      "file_offset": 1024,
+      "raw_size": 410624,
+      "characteristics": 3221225536,
+      "sha256": "a2337ad367fa139706113fe1e33c060b90a4a8501868286ee1ae63af8e0faa64",
+      "entropy": 7.99912
+    },
+    {
+      "name": "\u0000\u0000\u0000\u0000ta",
+      "rva": 417792,
+      "virtual_size": 77908,
+      "file_offset": 411648,
+      "raw_size": 78336,
+      "characteristics": 3221225536,
+      "sha256": "2835535706fed8989aceef0a34d7bb37fca73a0630173ae6752b441deef8517e",
+      "entropy": 7.98389
+    },
+    {
+      "name": "\u0000\u0000\u0000\u0000t",
+      "rva": 499712,
+      "virtual_size": 43912,
+      "file_offset": 489984,
+      "raw_size": 26624,
+      "characteristics": 3221225536,
+      "sha256": "4125fbebfc08e2c36e993467229e1960774ea7bb2c7a439426f534b58e2a35e1",
+      "entropy": 7.99591
+    },
+    {
+      "name": "\u0000\u0000\u0000\u0000c",
+      "rva": 544768,
+      "virtual_size": 197048,
+      "file_offset": 516608,
+      "raw_size": 197120,
+      "characteristics": 1073741888,
+      "sha256": "b06f15964ace76bf37d98c4927b40596622c3f2e69ed907cf36ded06beefb653",
+      "entropy": 2.80053
+    },
+    {
+      "name": "\u0000\u0000\u0000\u0000ta",
+      "rva": 745472,
+      "virtual_size": 12288,
+      "file_offset": 713728,
+      "raw_size": 11776,
+      "characteristics": 3221225536,
+      "sha256": "e22183d4664e59408415990d237b3fbdfe46a832cab1d53c2ecdf700eb93d2c7",
+      "entropy": 7.75476
+    },
+    {
+      "name": "\u0000\u0000\u0000\u0000ta",
+      "rva": 757760,
+      "virtual_size": 20480,
+      "file_offset": 725504,
+      "raw_size": 17408,
+      "characteristics": 3221225536,
+      "sha256": "01281bee8e6da3619c3dc30e7891f8397579f84bd3f895c674740e2d04ded96b",
+      "entropy": 7.98761
+    }
+  ],
+  "imports": [
+    {
+      "library": "KERNEL32.DLL",
+      "entries": [
+        {
+          "iat_va": 4969276,
+          "name": "RtlUnwind",
+          "ordinal": null
+        }
+      ]
+    }
+  ],
+  "exports": [],
+  "resources": [
+    {
+      "type": 1,
+      "name": 4,
+      "lang": 1036,
+      "rva": 726320,
+      "offset": 698160,
+      "size": 308,
+      "sha256": "946370032ee874d7b229ac7cb89703f59dee1de76607bcc6bd82d8e437cc8074"
+    },
+    {
+      "type": 1,
+      "name": 5,
+      "lang": 1036,
+      "rva": 732024,
+      "offset": 703864,
+      "size": 308,
+      "sha256": "fbeb3be87e80cb8e1d2af3d8140796c1bb80c6c7056f60897088ff9e355c3867"
+    },
+    {
+      "type": 1,
+      "name": 6,
+      "lang": 1036,
+      "rva": 732336,
+      "offset": 704176,
+      "size": 180,
+      "sha256": "f64ccc0582bc7c66af8b40049e485e8e241335261ec95ace909293ba50b2e4a3"
+    },
+    {
+      "type": 2,
+      "name": 139,
+      "lang": 1036,
+      "rva": 549400,
+      "offset": 521240,
+      "size": 157864,
+      "sha256": "9c1fe4a86284c3c9ec16afd11048f3241effb4a289b68e04483117d2a6164f40"
+    },
+    {
+      "type": 2,
+      "name": 149,
+      "lang": 1036,
+      "rva": 707264,
+      "offset": 679104,
+      "size": 232,
+      "sha256": "365a3010c9de7c4d180eb60520c70a6caa9082f2b292706d78afb7687d3058fe"
+    },
+    {
+      "type": 2,
+      "name": 150,
+      "lang": 1036,
+      "rva": 707496,
+      "offset": 679336,
+      "size": 232,
+      "sha256": "92ff1a1950bb0e33810f23c85b0b7e252523787bd47250e983c47630803462c1"
+    },
+    {
+      "type": 2,
+      "name": 151,
+      "lang": 1036,
+      "rva": 707728,
+      "offset": 679568,
+      "size": 232,
+      "sha256": "00fb8c7ee08b9efb989adb240fafd952f537965264cb14a3db7bef739f35c71a"
+    },
+    {
+      "type": 2,
+      "name": 152,
+      "lang": 1036,
+      "rva": 707960,
+      "offset": 679800,
+      "size": 232,
+      "sha256": "cc146c6cb9abfad35c34f542e0042d4bab56ccaef747fef75297f80e13eaa13b"
+    },
+    {
+      "type": 2,
+      "name": 153,
+      "lang": 1036,
+      "rva": 708192,
+      "offset": 680032,
+      "size": 232,
+      "sha256": "ddb43c3eefca6d6aabc122948bf2bd9117cd9608a6865ba0e1833233dfe7ba0d"
+    },
+    {
+      "type": 2,
+      "name": 154,
+      "lang": 1036,
+      "rva": 708424,
+      "offset": 680264,
+      "size": 16640,
+      "sha256": "8c5965dc22944b6bfa89cf708b5011e1ee459567575f860b96067b372d514466"
+    },
+    {
+      "type": 2,
+      "name": 165,
+      "lang": 1036,
+      "rva": 725064,
+      "offset": 696904,
+      "size": 1256,
+      "sha256": "7f2da2b9c5a87332b7c0f4e5c1b3bca8e485b277c6964b2da60e8f9f4cc597db"
+    },
+    {
+      "type": 2,
+      "name": 26567,
+      "lang": 1036,
+      "rva": 732560,
+      "offset": 704400,
+      "size": 1508,
+      "sha256": "a9bb58f43df34b3dc05b79015210b5a1ca84f8ff97555cf7344ef8bb662e1a6d"
+    },
+    {
+      "type": 2,
+      "name": 30994,
+      "lang": 1036,
+      "rva": 734320,
+      "offset": 706160,
+      "size": 184,
+      "sha256": "e7c0005285d1ab59732d5f99f77a9bdd6342b01cf44437ebd7a07611a227e272"
+    },
+    {
+      "type": 2,
+      "name": 30995,
+      "lang": 1036,
+      "rva": 734504,
+      "offset": 706344,
+      "size": 364,
+      "sha256": "4406c7739acdebe7be0510fb2cf7043ebec1f3dfd4fd876e1b6d0eb29fa79a14"
+    },
+    {
+      "type": 2,
+      "name": 30996,
+      "lang": 1036,
+      "rva": 734872,
+      "offset": 706712,
+      "size": 324,
+      "sha256": "abdf36bde89a26349f5741c17c235dacea88d441d8662ba16a598dc50c3c4864"
+    },
+    {
+      "type": 3,
+      "name": 1,
+      "lang": 1036,
+      "rva": 547552,
+      "offset": 519392,
+      "size": 744,
+      "sha256": "6dee251792839d12c59c3e5765ebdd094a84a00660647dc7512411b43de35ab0"
+    },
+    {
+      "type": 3,
+      "name": 2,
+      "lang": 1036,
+      "rva": 548296,
+      "offset": 520136,
+      "size": 296,
+      "sha256": "eea644b3dd7713eb1a93e868b1cb1c5929427a641977922546d1d6b4e7a41b82"
+    },
+    {
+      "type": 3,
+      "name": 3,
+      "lang": 1036,
+      "rva": 548632,
+      "offset": 520472,
+      "size": 744,
+      "sha256": "0c1fe70fb22805a0dfc10409d3c548a213d3963d1730fa4325b700248bee09a5"
+    },
+    {
+      "type": 5,
+      "name": 102,
+      "lang": 1036,
+      "rva": 730456,
+      "offset": 702296,
+      "size": 282,
+      "sha256": "f2f0b8c2fe361c8665f23a45e0191ccfa174db3eaff4549123829d5e12525c97"
+    },
+    {
+      "type": 5,
+      "name": 103,
+      "lang": 1036,
+      "rva": 730744,
+      "offset": 702584,
+      "size": 434,
+      "sha256": "ce4d4376dc31da6838cc7af760155aa5207fcf4f2990ebe245386d3fb6269e8c"
+    },
+    {
+      "type": 5,
+      "name": 130,
+      "lang": 1036,
+      "rva": 727112,
+      "offset": 698952,
+      "size": 498,
+      "sha256": "eb929d4cf80bd0bb7fc2be382baf4688370502dd1d963b7a7fac75005bf9224b"
+    },
+    {
+      "type": 5,
+      "name": 132,
+      "lang": 1036,
+      "rva": 727968,
+      "offset": 699808,
+      "size": 298,
+      "sha256": "1aea981a8bac032afa026bdcf7d43e8f8d49ff993592b763a714b68c32ec91d2"
+    },
+    {
+      "type": 5,
+      "name": 133,
+      "lang": 1036,
+      "rva": 728768,
+      "offset": 700608,
+      "size": 274,
+      "sha256": "c435f4322be5df4ef50ee047b61d362823285e1b75492c41e6d539ef83c05a47"
+    },
+    {
+      "type": 5,
+      "name": 137,
+      "lang": 1036,
+      "rva": 731184,
+      "offset": 703024,
+      "size": 40,
+      "sha256": "f95fa9a97a557b7e7ba8a193a832b8d0057751d64084d16647b49ce5eaf60868"
+    },
+    {
+      "type": 5,
+      "name": 138,
+      "lang": 1036,
+      "rva": 731224,
+      "offset": 703064,
+      "size": 86,
+      "sha256": "aadabc6a105d7ffaf531a36db93f4fedd3fb87afa97898e713fcf88044b41ed7"
+    },
+    {
+      "type": 5,
+      "name": 139,
+      "lang": 1036,
+      "rva": 728272,
+      "offset": 700112,
+      "size": 230,
+      "sha256": "4ffbf8a0de147a94c53de18ec3daf1a21b554cf2c124b43f490ddd25b86ea6df"
+    },
+    {
+      "type": 5,
+      "name": 142,
+      "lang": 1036,
+      "rva": 726656,
+      "offset": 698496,
+      "size": 450,
+      "sha256": "62ae39b24e4fb0296ee53268a073095feb79a7a773a1cf70504dc56e40531b23"
+    },
+    {
+      "type": 5,
+      "name": 144,
+      "lang": 1036,
+      "rva": 729048,
+      "offset": 700888,
+      "size": 362,
+      "sha256": "afbc841aa12837ec188fb4bc4928ccb19f767efd6cc5505fa77809c038b3e046"
+    },
+    {
+      "type": 5,
+      "name": 147,
+      "lang": 1036,
+      "rva": 730016,
+      "offset": 701856,
+      "size": 436,
+      "sha256": "cf95ccc9da8c7d95ce55a1693eb502ec9b8c39364eaf67777e115723831f00b2"
+    },
+    {
+      "type": 5,
+      "name": 148,
+      "lang": 1036,
+      "rva": 728504,
+      "offset": 700344,
+      "size": 260,
+      "sha256": "ba8575eeace605afa8f426bccfeeb2b452da190752e8f07fecbb1a4096cfa767"
+    },
+    {
+      "type": 5,
+      "name": 150,
+      "lang": 1036,
+      "rva": 729544,
+      "offset": 701384,
+      "size": 210,
+      "sha256": "b1aab7eb59858f2cae9ab55d18ab4d968eebcb3338631716a87321442aa52dba"
+    },
+    {
+      "type": 5,
+      "name": 151,
+      "lang": 1036,
+      "rva": 727616,
+      "offset": 699456,
+      "size": 114,
+      "sha256": "3a75323b3161f7ef38f9734dadab11a551a65a45da92ca8a04742876e82aa9fd"
+    },
+    {
+      "type": 5,
+      "name": 155,
+      "lang": 1036,
+      "rva": 729416,
+      "offset": 701256,
+      "size": 122,
+      "sha256": "659a49bbbeaacce98b8f7395bacaa8679f4c65faea9c5aba77e35d090c5ce1c6"
+    },
+    {
+      "type": 5,
+      "name": 159,
+      "lang": 1036,
+      "rva": 729760,
+      "offset": 701600,
+      "size": 254,
+      "sha256": "70a4733b378455be4115a9e297da46e420784a23e785cc8cc2ee23e3632fe90f"
+    },
+    {
+      "type": 5,
+      "name": 163,
+      "lang": 1036,
+      "rva": 731312,
+      "offset": 703152,
+      "size": 126,
+      "sha256": "0c03c2ed59dd6d951dee25eb91382c08e3080a41a1c3abd82123cbab768bf91a"
+    },
+    {
+      "type": 5,
+      "name": 174,
+      "lang": 1036,
+      "rva": 727736,
+      "offset": 699576,
+      "size": 230,
+      "sha256": "c58ed2c93176b3deefd576ec1883bf531140fb7759f529ac421ec13fdf50bd33"
+    },
+    {
+      "type": 5,
+      "name": 175,
+      "lang": 1036,
+      "rva": 731440,
+      "offset": 703280,
+      "size": 582,
+      "sha256": "c73534f417973e30d951e12fc092e12253043679b91ec5848bee187c79b9495d"
+    },
+    {
+      "type": 5,
+      "name": 30721,
+      "lang": 1036,
+      "rva": 734072,
+      "offset": 705912,
+      "size": 248,
+      "sha256": "88bbd80c1aaf93ae8e4d592edaf2f727f658c58db4a107e18204513a4c8e0213"
+    },
+    {
+      "type": 6,
+      "name": 1,
+      "lang": 1036,
+      "rva": 735200,
+      "offset": 707040,
+      "size": 42,
+      "sha256": "d2f48e93940aff54cf20cfd874d2d560f4db7be9af53b7d8b4b6ea4e8daff566"
+    },
+    {
+      "type": 6,
+      "name": 3841,
+      "lang": 1036,
+      "rva": 735248,
+      "offset": 707088,
+      "size": 178,
+      "sha256": "47e42065b00916250b7522fa16d56ae5bf4c2702bee8596ba67660569fa190f8"
+    },
+    {
+      "type": 6,
+      "name": 3842,
+      "lang": 1036,
+      "rva": 735432,
+      "offset": 707272,
+      "size": 48,
+      "sha256": "dd9666fd3bdc75198ffab5aea50ce80a4ffe73e309484b98fac28f9fbdc54b31"
+    },
+    {
+      "type": 6,
+      "name": 3843,
+      "lang": 1036,
+      "rva": 735480,
+      "offset": 707320,
+      "size": 404,
+      "sha256": "53b825e56ea2104900fbb44ccc0236e7f64d2d7a4913cd803b0f4e5e9125281c"
+    },
+    {
+      "type": 6,
+      "name": 3857,
+      "lang": 1036,
+      "rva": 735888,
+      "offset": 707728,
+      "size": 1582,
+      "sha256": "c814b83c5afa56e51ee30974aa3e4a60a878ca8968e2bb2d48b3249bca4e1bfa"
+    },
+    {
+      "type": 6,
+      "name": 3858,
+      "lang": 1036,
+      "rva": 738616,
+      "offset": 710456,
+      "size": 688,
+      "sha256": "e6a70729a8973d4f84f9c5b85c931f3c641995b66f136cdf90c175d7ee2482c4"
+    },
+    {
+      "type": 6,
+      "name": 3859,
+      "lang": 1036,
+      "rva": 737712,
+      "offset": 709552,
+      "size": 904,
+      "sha256": "6259ff3bd135d4070c72698ff3e3aed0e6a287d7ad588da7b362cde49f52821d"
+    },
+    {
+      "type": 6,
+      "name": 3865,
+      "lang": 1036,
+      "rva": 737472,
+      "offset": 709312,
+      "size": 236,
+      "sha256": "34f421bf551d324d7ee20b559417f0390a5cfe4fbd9d9063c961e10ce22166a4"
+    },
+    {
+      "type": 6,
+      "name": 3866,
+      "lang": 1036,
+      "rva": 741360,
+      "offset": 713200,
+      "size": 402,
+      "sha256": "2d1744dbf2b9e74035c6c7e0b0ab55183196f56fee8b0d3b5a33ac8e42ab798c"
+    },
+    {
+      "type": 6,
+      "name": 3867,
+      "lang": 1036,
+      "rva": 739304,
+      "offset": 711144,
+      "size": 1398,
+      "sha256": "c1a13d43e40aabac119d837cb5f4a16c36a71be278ef00369a37afc1ee159b4c"
+    },
+    {
+      "type": 6,
+      "name": 3868,
+      "lang": 1036,
+      "rva": 740704,
+      "offset": 712544,
+      "size": 652,
+      "sha256": "c2029e6b24a5e4f440ee8730cfa1ef3ea6e3346df245e462be54a0e8e0fe994e"
+    },
+    {
+      "type": 6,
+      "name": 3869,
+      "lang": 1036,
+      "rva": 741768,
+      "offset": 713608,
+      "size": 44,
+      "sha256": "0714c554acd308b38c3d6319f7e470f76a16d712f696545eacac2bdc725dfb95"
+    },
+    {
+      "type": 12,
+      "name": 164,
+      "lang": 1036,
+      "rva": 726632,
+      "offset": 698472,
+      "size": 20,
+      "sha256": "ff47a48c11c234903a7d625cb8b62101909f735ad84266c98dd4834549452c39"
+    },
+    {
+      "type": 12,
+      "name": 30977,
+      "lang": 1036,
+      "rva": 732520,
+      "offset": 704360,
+      "size": 34,
+      "sha256": "bb88f756ae5fa20409bbc7bc8e0bd3a7d04838dee9eb76559d5927350604d196"
+    },
+    {
+      "type": 14,
+      "name": 128,
+      "lang": 1036,
+      "rva": 548592,
+      "offset": 520432,
+      "size": 34,
+      "sha256": "b10e28a32eddb2ab20a46ceae59d9c0786911eb20f0c8dd2a28421f226ea2b8b"
+    },
+    {
+      "type": 14,
+      "name": 161,
+      "lang": 1036,
+      "rva": 549376,
+      "offset": 521216,
+      "size": 20,
+      "sha256": "483aa261cce96256ff045257f2834d1cc43b6194f5d30533c0f18776aa7367f2"
+    }
+  ],
+  "base_relocations": [],
+  "tls_callbacks": [],
+  "overlay_offset": null,
+  "parser_warnings": []
+}

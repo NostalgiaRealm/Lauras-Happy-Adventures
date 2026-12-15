@@ -1,0 +1,426 @@
+{
+  "machine": 332,
+  "image_base": 268435456,
+  "entry_va": 268440560,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "virtual_size": 5634,
+      "file_offset": 1024,
+      "raw_size": 6144,
+      "characteristics": 1610612768,
+      "sha256": "f386f9127b1193f5ec61472e10a87e657aadbc440827bbe0997dd30180b0f6e0",
+      "entropy": 2.03853
+    },
+    {
+      "name": ".rdata",
+      "rva": 12288,
+      "virtual_size": 712,
+      "file_offset": 7168,
+      "raw_size": 1024,
+      "characteristics": 1073741888,
+      "sha256": "c0e4b5f6121e9f405bc2a562949ec223f49511456ac24c553a45200df660ca7a",
+      "entropy": 0.65023
+    },
+    {
+      "name": ".data",
+      "rva": 16384,
+      "virtual_size": 1724,
+      "file_offset": 8192,
+      "raw_size": 2048,
+      "characteristics": 3221225536,
+      "sha256": "8ec4c184925b1472cc0550e1aa51cc181268ee5e3cad31d36cebcf3b1d828dba",
+      "entropy": 1.10495
+    },
+    {
+      "name": ".idata",
+      "rva": 20480,
+      "virtual_size": 752,
+      "file_offset": 10240,
+      "raw_size": 1024,
+      "characteristics": 3221225536,
+      "sha256": "028bb8b3a97f02ee28e91b7517e812e196854246ee63619422b32a15a42e8d44",
+      "entropy": 1.69687
+    },
+    {
+      "name": ".reloc",
+      "rva": 24576,
+      "virtual_size": 317,
+      "file_offset": 11264,
+      "raw_size": 512,
+      "characteristics": 1107296320,
+      "sha256": "41b8264104201fa332ef55fff4e4f47de25999cebbcb604f801e6cb9d7113913",
+      "entropy": 2.36517
+    }
+  ],
+  "imports": [
+    {
+      "library": "KERNEL32.dll",
+      "entries": [
+        {
+          "iat_va": 268456124,
+          "name": "DebugBreak",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456128,
+          "name": "GetProcAddress",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456132,
+          "name": "DisableThreadLibraryCalls",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "MSVCRTD.dll",
+      "entries": [
+        {
+          "iat_va": 268456180,
+          "name": "_initterm",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456184,
+          "name": "_adjust_fdiv",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456188,
+          "name": "__dllonexit",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456192,
+          "name": "_onexit",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456196,
+          "name": "_free_dbg",
+          "ordinal": null
+        },
+        {
+          "iat_va": 268456200,
+          "name": "_malloc_dbg",
+          "ordinal": null
+        }
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "rva": 4136,
+      "ordinal": 1,
+      "name": "SNDMNUInit",
+      "forwarder": null
+    }
+  ],
+  "resources": [],
+  "base_relocations": [
+    {
+      "type": 3,
+      "rva": 4245
+    },
+    {
+      "type": 3,
+      "rva": 4254
+    },
+    {
+      "type": 3,
+      "rva": 4268
+    },
+    {
+      "type": 3,
+      "rva": 4287
+    },
+    {
+      "type": 3,
+      "rva": 4296
+    },
+    {
+      "type": 3,
+      "rva": 4306
+    },
+    {
+      "type": 3,
+      "rva": 4338
+    },
+    {
+      "type": 3,
+      "rva": 4347
+    },
+    {
+      "type": 3,
+      "rva": 4362
+    },
+    {
+      "type": 3,
+      "rva": 4394
+    },
+    {
+      "type": 3,
+      "rva": 4403
+    },
+    {
+      "type": 3,
+      "rva": 4409
+    },
+    {
+      "type": 3,
+      "rva": 4438
+    },
+    {
+      "type": 3,
+      "rva": 4447
+    },
+    {
+      "type": 3,
+      "rva": 4457
+    },
+    {
+      "type": 3,
+      "rva": 4559
+    },
+    {
+      "type": 3,
+      "rva": 4569
+    },
+    {
+      "type": 3,
+      "rva": 4574
+    },
+    {
+      "type": 3,
+      "rva": 4579
+    },
+    {
+      "type": 3,
+      "rva": 4589
+    },
+    {
+      "type": 3,
+      "rva": 4594
+    },
+    {
+      "type": 3,
+      "rva": 4599
+    },
+    {
+      "type": 3,
+      "rva": 4609
+    },
+    {
+      "type": 3,
+      "rva": 4614
+    },
+    {
+      "type": 3,
+      "rva": 4619
+    },
+    {
+      "type": 3,
+      "rva": 4629
+    },
+    {
+      "type": 3,
+      "rva": 4634
+    },
+    {
+      "type": 3,
+      "rva": 4639
+    },
+    {
+      "type": 3,
+      "rva": 4649
+    },
+    {
+      "type": 3,
+      "rva": 4654
+    },
+    {
+      "type": 3,
+      "rva": 4659
+    },
+    {
+      "type": 3,
+      "rva": 4664
+    },
+    {
+      "type": 3,
+      "rva": 4677
+    },
+    {
+      "type": 3,
+      "rva": 4682
+    },
+    {
+      "type": 3,
+      "rva": 4812
+    },
+    {
+      "type": 3,
+      "rva": 4818
+    },
+    {
+      "type": 3,
+      "rva": 4844
+    },
+    {
+      "type": 3,
+      "rva": 4852
+    },
+    {
+      "type": 3,
+      "rva": 4860
+    },
+    {
+      "type": 3,
+      "rva": 4875
+    },
+    {
+      "type": 3,
+      "rva": 4883
+    },
+    {
+      "type": 3,
+      "rva": 4899
+    },
+    {
+      "type": 3,
+      "rva": 4912
+    },
+    {
+      "type": 3,
+      "rva": 4920
+    },
+    {
+      "type": 3,
+      "rva": 4926
+    },
+    {
+      "type": 3,
+      "rva": 4941
+    },
+    {
+      "type": 3,
+      "rva": 4953
+    },
+    {
+      "type": 3,
+      "rva": 4959
+    },
+    {
+      "type": 3,
+      "rva": 4964
+    },
+    {
+      "type": 3,
+      "rva": 4969
+    },
+    {
+      "type": 3,
+      "rva": 4983
+    },
+    {
+      "type": 3,
+      "rva": 4992
+    },
+    {
+      "type": 3,
+      "rva": 5006
+    },
+    {
+      "type": 3,
+      "rva": 5014
+    },
+    {
+      "type": 3,
+      "rva": 5035
+    },
+    {
+      "type": 3,
+      "rva": 5060
+    },
+    {
+      "type": 3,
+      "rva": 5067
+    },
+    {
+      "type": 3,
+      "rva": 5076
+    },
+    {
+      "type": 3,
+      "rva": 5123
+    },
+    {
+      "type": 3,
+      "rva": 5151
+    },
+    {
+      "type": 3,
+      "rva": 5172
+    },
+    {
+      "type": 3,
+      "rva": 5310
+    },
+    {
+      "type": 3,
+      "rva": 5331
+    },
+    {
+      "type": 3,
+      "rva": 5350
+    },
+    {
+      "type": 3,
+      "rva": 5356
+    },
+    {
+      "type": 3,
+      "rva": 5366
+    },
+    {
+      "type": 3,
+      "rva": 5379
+    },
+    {
+      "type": 3,
+      "rva": 5392
+    },
+    {
+      "type": 3,
+      "rva": 5397
+    },
+    {
+      "type": 3,
+      "rva": 5450
+    },
+    {
+      "type": 3,
+      "rva": 5467
+    },
+    {
+      "type": 3,
+      "rva": 5480
+    },
+    {
+      "type": 3,
+      "rva": 5496
+    },
+    {
+      "type": 3,
+      "rva": 5502
+    }
+  ],
+  "tls_callbacks": [],
+  "overlay_offset": 11776,
+  "parser_warnings": [
+    "Byte 0xcc makes up 36.1654% of the file's contents. This may indicate truncation / malformation."
+  ]
+}

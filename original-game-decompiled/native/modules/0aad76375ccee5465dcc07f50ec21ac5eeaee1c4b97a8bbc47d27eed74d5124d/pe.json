@@ -1,0 +1,1597 @@
+{
+  "machine": 332,
+  "image_base": 4194304,
+  "entry_va": 4206800,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "virtual_size": 95354,
+      "file_offset": 1024,
+      "raw_size": 95744,
+      "characteristics": 1610612768,
+      "sha256": "ab5111e769ae0e9d58e2b81d6e68b8bc884737544dac497a73788c2bbcafda84",
+      "entropy": 6.54998
+    },
+    {
+      "name": ".rdata",
+      "rva": 102400,
+      "virtual_size": 31958,
+      "file_offset": 96768,
+      "raw_size": 32256,
+      "characteristics": 1073741888,
+      "sha256": "8d711c2679bff4365182b4dd06586c2a5ccfb6f36cf6e75a6684be6aba9249ff",
+      "entropy": 5.43393
+    },
+    {
+      "name": ".data",
+      "rva": 135168,
+      "virtual_size": 29848,
+      "file_offset": 129024,
+      "raw_size": 15872,
+      "characteristics": 3221225536,
+      "sha256": "a6df7ad5519c63fa2caa563f2a8b1cc1bdd7a5ba7acb71ea44b2e717ad30c6ce",
+      "entropy": 2.0925
+    },
+    {
+      "name": ".rsrc",
+      "rva": 167936,
+      "virtual_size": 12296,
+      "file_offset": 144896,
+      "raw_size": 12800,
+      "characteristics": 1073741888,
+      "sha256": "0db0ed7c0c342d5fba8970a2f516afaeac112df20cc415a01f35124f9782a559",
+      "entropy": 3.78105
+    }
+  ],
+  "imports": [
+    {
+      "library": "DDRAW.dll",
+      "entries": [
+        {
+          "iat_va": 4296740,
+          "name": "DirectDrawCreate",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296744,
+          "name": "DirectDrawEnumerateA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "KERNEL32.dll",
+      "entries": [
+        {
+          "iat_va": 4296852,
+          "name": "HeapAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296856,
+          "name": "RaiseException",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296860,
+          "name": "HeapFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296864,
+          "name": "HeapReAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296868,
+          "name": "GetCPInfo",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296872,
+          "name": "GetACP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296876,
+          "name": "GetOEMCP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296880,
+          "name": "HeapSize",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296884,
+          "name": "FreeEnvironmentStringsA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296888,
+          "name": "FreeEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296892,
+          "name": "GetEnvironmentStrings",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296896,
+          "name": "GetEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296900,
+          "name": "SetHandleCount",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296904,
+          "name": "GetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296908,
+          "name": "GetFileType",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296912,
+          "name": "HeapDestroy",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296916,
+          "name": "HeapCreate",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296920,
+          "name": "UnhandledExceptionFilter",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296924,
+          "name": "VirtualAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296928,
+          "name": "GetStartupInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296932,
+          "name": "GetCommandLineA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296936,
+          "name": "lstrcpynA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296940,
+          "name": "GetModuleHandleA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296944,
+          "name": "GetStringTypeW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296948,
+          "name": "IsBadReadPtr",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296952,
+          "name": "IsBadWritePtr",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296956,
+          "name": "IsBadCodePtr",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296960,
+          "name": "GetLocaleInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296964,
+          "name": "SetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296968,
+          "name": "GetLocaleInfoW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296972,
+          "name": "CloseHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296976,
+          "name": "GlobalUnlock",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296980,
+          "name": "TerminateProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296984,
+          "name": "ExitProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296988,
+          "name": "RtlUnwind",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296992,
+          "name": "SetErrorMode",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296996,
+          "name": "GlobalAddAtomA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297000,
+          "name": "GetVersionExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297004,
+          "name": "GetModuleFileNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297008,
+          "name": "GetFullPathNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297012,
+          "name": "GetVolumeInformationA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297016,
+          "name": "FindFirstFileA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297020,
+          "name": "FindClose",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297024,
+          "name": "LoadLibraryA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297028,
+          "name": "GetProcAddress",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297032,
+          "name": "FreeLibrary",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297036,
+          "name": "FlushFileBuffers",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297040,
+          "name": "SetFilePointer",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297044,
+          "name": "WriteFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297048,
+          "name": "ReadFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297052,
+          "name": "GetCurrentProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297056,
+          "name": "GetProcessVersion",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297060,
+          "name": "GetLastError",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297064,
+          "name": "SetLastError",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297068,
+          "name": "lstrcpyA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297072,
+          "name": "GlobalFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297076,
+          "name": "LCMapStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297080,
+          "name": "LCMapStringW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297084,
+          "name": "LockResource",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297088,
+          "name": "LoadResource",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297092,
+          "name": "FindResourceA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297096,
+          "name": "GlobalFlags",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297100,
+          "name": "TlsSetValue",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297104,
+          "name": "TlsGetValue",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297108,
+          "name": "LocalReAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297112,
+          "name": "LeaveCriticalSection",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297116,
+          "name": "EnterCriticalSection",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297120,
+          "name": "GlobalReAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297124,
+          "name": "DeleteCriticalSection",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297128,
+          "name": "GlobalHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297132,
+          "name": "LocalFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297136,
+          "name": "TlsAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297140,
+          "name": "InitializeCriticalSection",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297144,
+          "name": "GetVersion",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297148,
+          "name": "LocalAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297152,
+          "name": "MulDiv",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297156,
+          "name": "MultiByteToWideChar",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297160,
+          "name": "lstrcatA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297164,
+          "name": "GlobalGetAtomNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297168,
+          "name": "InterlockedDecrement",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297172,
+          "name": "WideCharToMultiByte",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297176,
+          "name": "lstrlenA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297180,
+          "name": "SetUnhandledExceptionFilter",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297184,
+          "name": "InterlockedIncrement",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297188,
+          "name": "GetStringTypeA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297192,
+          "name": "VirtualFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297196,
+          "name": "GlobalLock",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297200,
+          "name": "GetCurrentThreadId",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297204,
+          "name": "GetPrivateProfileStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297208,
+          "name": "GetWindowsDirectoryA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297212,
+          "name": "WritePrivateProfileStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297216,
+          "name": "GlobalAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297220,
+          "name": "GetCurrentThread",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297224,
+          "name": "lstrcmpiA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297228,
+          "name": "lstrcmpA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297232,
+          "name": "GlobalDeleteAtom",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "USER32.dll",
+      "entries": [
+        {
+          "iat_va": 4297252,
+          "name": "IsDialogMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297256,
+          "name": "SetWindowTextA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297260,
+          "name": "ShowWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297264,
+          "name": "GetDC",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297268,
+          "name": "ReleaseDC",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297272,
+          "name": "BeginPaint",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297276,
+          "name": "EndPaint",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297280,
+          "name": "TabbedTextOutA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297284,
+          "name": "GrayStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297288,
+          "name": "LoadCursorA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297292,
+          "name": "ReleaseCapture",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297296,
+          "name": "GetDesktopWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297300,
+          "name": "WindowFromPoint",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297304,
+          "name": "ClientToScreen",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297308,
+          "name": "GetClassNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297312,
+          "name": "PtInRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297316,
+          "name": "DrawTextA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297320,
+          "name": "LoadStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297324,
+          "name": "GetSysColorBrush",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297328,
+          "name": "DestroyMenu",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297332,
+          "name": "FindWindowA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297336,
+          "name": "InvalidateRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297340,
+          "name": "SetRectEmpty",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297344,
+          "name": "LoadAcceleratorsA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297348,
+          "name": "TranslateAcceleratorA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297352,
+          "name": "LoadMenuA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297356,
+          "name": "SetMenu",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297360,
+          "name": "ReuseDDElParam",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297364,
+          "name": "UnpackDDElParam",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297368,
+          "name": "BringWindowToTop",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297372,
+          "name": "CopyRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297376,
+          "name": "EndDeferWindowPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297380,
+          "name": "ScreenToClient",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297384,
+          "name": "ScrollWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297388,
+          "name": "SetScrollInfo",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297392,
+          "name": "ShowScrollBar",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297396,
+          "name": "SetScrollRange",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297400,
+          "name": "GetScrollPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297404,
+          "name": "SetScrollPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297408,
+          "name": "GetTopWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297412,
+          "name": "IsChild",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297416,
+          "name": "GetCapture",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297420,
+          "name": "WinHelpA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297424,
+          "name": "CharUpperA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297428,
+          "name": "BeginDeferWindowPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297432,
+          "name": "RegisterClassA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297436,
+          "name": "GetMenuItemCount",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297440,
+          "name": "GetMenu",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297444,
+          "name": "GetWindowTextA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297448,
+          "name": "GetClassLongA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297452,
+          "name": "SetPropA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297456,
+          "name": "UnhookWindowsHookEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297460,
+          "name": "GetForegroundWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297464,
+          "name": "SetForegroundWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297468,
+          "name": "GetPropA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297472,
+          "name": "CallWindowProcA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297476,
+          "name": "RemovePropA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297480,
+          "name": "GetMessageTime",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297484,
+          "name": "GetMessagePos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297488,
+          "name": "GetWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297492,
+          "name": "GetWindowRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297496,
+          "name": "SetWindowLongA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297500,
+          "name": "SetWindowPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297504,
+          "name": "RegisterWindowMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297508,
+          "name": "GetMenuCheckMarkDimensions",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297512,
+          "name": "LoadBitmapA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297516,
+          "name": "GetMenuState",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297520,
+          "name": "ModifyMenuA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297524,
+          "name": "SetMenuItemBitmaps",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297528,
+          "name": "CheckMenuItem",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297532,
+          "name": "EnableMenuItem",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297536,
+          "name": "GetFocus",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297540,
+          "name": "GetMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297544,
+          "name": "TranslateMessage",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297548,
+          "name": "DispatchMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297552,
+          "name": "GetKeyState",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297556,
+          "name": "CallNextHookEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297560,
+          "name": "ValidateRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297564,
+          "name": "IsWindowVisible",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297568,
+          "name": "PeekMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297572,
+          "name": "GetCursorPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297576,
+          "name": "SetWindowsHookExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297580,
+          "name": "MessageBoxA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297584,
+          "name": "SetCursor",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297588,
+          "name": "ShowOwnedPopups",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297592,
+          "name": "GetNextDlgTabItem",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297596,
+          "name": "EndDialog",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297600,
+          "name": "GetActiveWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297604,
+          "name": "SetActiveWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297608,
+          "name": "IsWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297612,
+          "name": "CreateDialogIndirectParamA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297616,
+          "name": "DestroyWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297620,
+          "name": "GetParent",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297624,
+          "name": "GetWindowLongA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297628,
+          "name": "GetDlgItem",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297632,
+          "name": "IsWindowEnabled",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297636,
+          "name": "PostQuitMessage",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297640,
+          "name": "PostMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297644,
+          "name": "EnableWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297648,
+          "name": "IsIconic",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297652,
+          "name": "GetSystemMetrics",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297656,
+          "name": "GetClientRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297660,
+          "name": "UpdateWindow",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297664,
+          "name": "SendDlgItemMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297668,
+          "name": "SystemParametersInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297672,
+          "name": "MapWindowPoints",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297676,
+          "name": "GetSysColor",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297680,
+          "name": "SetFocus",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297684,
+          "name": "AdjustWindowRectEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297688,
+          "name": "EqualRect",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297692,
+          "name": "DeferWindowPos",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297696,
+          "name": "DrawIcon",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297700,
+          "name": "SendMessageA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297704,
+          "name": "LoadIconA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297708,
+          "name": "GetSubMenu",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297712,
+          "name": "GetMenuItemID",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297716,
+          "name": "wsprintfA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297720,
+          "name": "GetClassInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297724,
+          "name": "DefWindowProcA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297728,
+          "name": "GetDlgCtrlID",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297732,
+          "name": "GetLastActivePopup",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297736,
+          "name": "CreateWindowExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297740,
+          "name": "UnregisterClassA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "GDI32.dll",
+      "entries": [
+        {
+          "iat_va": 4296752,
+          "name": "CreateBitmap",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296756,
+          "name": "GetObjectA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296760,
+          "name": "DeleteDC",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296764,
+          "name": "SetBkColor",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296768,
+          "name": "SaveDC",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296772,
+          "name": "RestoreDC",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296776,
+          "name": "GetStockObject",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296780,
+          "name": "SelectObject",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296784,
+          "name": "SetMapMode",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296788,
+          "name": "SetViewportOrgEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296792,
+          "name": "SetViewportExtEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296796,
+          "name": "ScaleViewportExtEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296800,
+          "name": "OffsetViewportOrgEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296804,
+          "name": "SetWindowExtEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296808,
+          "name": "GetClipBox",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296812,
+          "name": "ScaleWindowExtEx",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296816,
+          "name": "DeleteObject",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296820,
+          "name": "GetDeviceCaps",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296824,
+          "name": "PtVisible",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296828,
+          "name": "RectVisible",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296832,
+          "name": "TextOutA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296836,
+          "name": "ExtTextOutA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296840,
+          "name": "Escape",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296844,
+          "name": "SetTextColor",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "WINSPOOL.DRV",
+      "entries": [
+        {
+          "iat_va": 4297748,
+          "name": "DocumentPropertiesA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297752,
+          "name": "ClosePrinter",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297756,
+          "name": "OpenPrinterA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "ADVAPI32.dll",
+      "entries": [
+        {
+          "iat_va": 4296704,
+          "name": "RegCloseKey",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296708,
+          "name": "RegSetValueExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296712,
+          "name": "RegQueryValueExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296716,
+          "name": "RegOpenKeyExA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296720,
+          "name": "RegCreateKeyExA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "SHELL32.dll",
+      "entries": [
+        {
+          "iat_va": 4297240,
+          "name": "DragFinish",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4297244,
+          "name": "DragQueryFileA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "COMCTL32.dll",
+      "entries": [
+        {
+          "iat_va": 4296728,
+          "name": "ImageList_Destroy",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4296732,
+          "name": null,
+          "ordinal": 17
+        }
+      ]
+    }
+  ],
+  "exports": [],
+  "resources": [
+    {
+      "type": 1,
+      "name": 3,
+      "lang": 1033,
+      "rva": 171592,
+      "offset": 148552,
+      "size": 308,
+      "sha256": "fbeb3be87e80cb8e1d2af3d8140796c1bb80c6c7056f60897088ff9e355c3867"
+    },
+    {
+      "type": 1,
+      "name": 4,
+      "lang": 1033,
+      "rva": 171904,
+      "offset": 148864,
+      "size": 180,
+      "sha256": "f64ccc0582bc7c66af8b40049e485e8e241335261ec95ace909293ba50b2e4a3"
+    },
+    {
+      "type": 2,
+      "name": 26567,
+      "lang": 1033,
+      "rva": 172128,
+      "offset": 149088,
+      "size": 1508,
+      "sha256": "a9bb58f43df34b3dc05b79015210b5a1ca84f8ff97555cf7344ef8bb662e1a6d"
+    },
+    {
+      "type": 2,
+      "name": 30994,
+      "lang": 1033,
+      "rva": 173872,
+      "offset": 150832,
+      "size": 184,
+      "sha256": "e7c0005285d1ab59732d5f99f77a9bdd6342b01cf44437ebd7a07611a227e272"
+    },
+    {
+      "type": 2,
+      "name": 30995,
+      "lang": 1033,
+      "rva": 174056,
+      "offset": 151016,
+      "size": 364,
+      "sha256": "4406c7739acdebe7be0510fb2cf7043ebec1f3dfd4fd876e1b6d0eb29fa79a14"
+    },
+    {
+      "type": 2,
+      "name": 30996,
+      "lang": 1033,
+      "rva": 174424,
+      "offset": 151384,
+      "size": 324,
+      "sha256": "abdf36bde89a26349f5741c17c235dacea88d441d8662ba16a598dc50c3c4864"
+    },
+    {
+      "type": 3,
+      "name": 1,
+      "lang": 1033,
+      "rva": 169296,
+      "offset": 146256,
+      "size": 744,
+      "sha256": "f47843f3cc2dca678f8186cf2b41ac31e1eeffca8906eded9df75f20f5a99ba5"
+    },
+    {
+      "type": 3,
+      "name": 2,
+      "lang": 1033,
+      "rva": 170040,
+      "offset": 147000,
+      "size": 296,
+      "sha256": "7c93e8c2d7b68eee44c3681e76a631583c8b45a7a5902d66350576912b353a18"
+    },
+    {
+      "type": 5,
+      "name": 102,
+      "lang": 1033,
+      "rva": 170376,
+      "offset": 147336,
+      "size": 440,
+      "sha256": "966aa424cf58dd7134c75877edadcb04783ebc9e9876e715be4a9ad95e51b5ce"
+    },
+    {
+      "type": 5,
+      "name": 30721,
+      "lang": 1033,
+      "rva": 173640,
+      "offset": 150600,
+      "size": 232,
+      "sha256": "1912d9ff8a9f795db3cf28c4d8c32dc4b767d8f460624322298e21c9ba8cd1e6"
+    },
+    {
+      "type": 6,
+      "name": 3841,
+      "lang": 1033,
+      "rva": 174752,
+      "offset": 151712,
+      "size": 130,
+      "sha256": "d91dc4e26fd86def5ee907c72f32457bea07d21fa618012245f641d08501548d"
+    },
+    {
+      "type": 6,
+      "name": 3842,
+      "lang": 1033,
+      "rva": 174888,
+      "offset": 151848,
+      "size": 42,
+      "sha256": "05e0d5787611ed4f643733e3e6e62d00f426422b5d3e443ceebac22e9d294bc4"
+    },
+    {
+      "type": 6,
+      "name": 3843,
+      "lang": 1033,
+      "rva": 174936,
+      "offset": 151896,
+      "size": 330,
+      "sha256": "45e62b458c61b6cbdda7b5e9d11f5a6df837cf398c16a6257cd3b970a4ba051f"
+    },
+    {
+      "type": 6,
+      "name": 3857,
+      "lang": 1033,
+      "rva": 175272,
+      "offset": 152232,
+      "size": 1250,
+      "sha256": "d036e1af5639fb867f5035330e81788bbc24eff762610e3f6bba5d78903a845a"
+    },
+    {
+      "type": 6,
+      "name": 3858,
+      "lang": 1033,
+      "rva": 177440,
+      "offset": 154400,
+      "size": 674,
+      "sha256": "1bf3b476c90b4d69ffacf814700ff58d3745713ee100baa8d6a5f6c64862d4d4"
+    },
+    {
+      "type": 6,
+      "name": 3859,
+      "lang": 1033,
+      "rva": 176704,
+      "offset": 153664,
+      "size": 732,
+      "sha256": "c1bc5318a82ea1a1809618040026851947f6aa5171d904a9e60966f4551ca1a3"
+    },
+    {
+      "type": 6,
+      "name": 3865,
+      "lang": 1033,
+      "rva": 176528,
+      "offset": 153488,
+      "size": 172,
+      "sha256": "1b8660b0c53b94f3e029de58e56d08c8097a080244e9dc65d4155a9b603820d8"
+    },
+    {
+      "type": 6,
+      "name": 3866,
+      "lang": 1033,
+      "rva": 179960,
+      "offset": 156920,
+      "size": 222,
+      "sha256": "31bff9afbf08a8869318cd946a1d73a4425afefc5693c6e06671bde1e86de1dc"
+    },
+    {
+      "type": 6,
+      "name": 3867,
+      "lang": 1033,
+      "rva": 178120,
+      "offset": 155080,
+      "size": 1220,
+      "sha256": "36db380991291cac5c99e42332efda20210f63985544d95e8fa6ef85bf2bdf8e"
+    },
+    {
+      "type": 6,
+      "name": 3868,
+      "lang": 1033,
+      "rva": 179344,
+      "offset": 156304,
+      "size": 612,
+      "sha256": "7f51554313c6765ba649783a942064cdfe6f5a70248a6f56840f71969f87ced0"
+    },
+    {
+      "type": 6,
+      "name": 3869,
+      "lang": 1033,
+      "rva": 180184,
+      "offset": 157144,
+      "size": 44,
+      "sha256": "0714c554acd308b38c3d6319f7e470f76a16d712f696545eacac2bdc725dfb95"
+    },
+    {
+      "type": 12,
+      "name": 30977,
+      "lang": 1033,
+      "rva": 172088,
+      "offset": 149048,
+      "size": 34,
+      "sha256": "58531242c8bcc3c5858701ac8b7e50aa34a2fcedaad81ce5dc0aa99effb79a7d"
+    },
+    {
+      "type": 14,
+      "name": 128,
+      "lang": 1033,
+      "rva": 170336,
+      "offset": 147296,
+      "size": 34,
+      "sha256": "b10e28a32eddb2ab20a46ceae59d9c0786911eb20f0c8dd2a28421f226ea2b8b"
+    },
+    {
+      "type": 16,
+      "name": 1,
+      "lang": 1033,
+      "rva": 170816,
+      "offset": 147776,
+      "size": 772,
+      "sha256": "01f0091979a7130a33aec75f6316e624bac407ae00560556ed6dbb96d505f348"
+    }
+  ],
+  "base_relocations": [],
+  "tls_callbacks": [],
+  "overlay_offset": null,
+  "parser_warnings": []
+}

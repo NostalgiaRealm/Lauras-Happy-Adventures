@@ -1,0 +1,26 @@
+[
+  {
+    "caller": "100085b0",
+    "decompiled_line": 8662,
+    "targets": [
+      "100085b0"
+    ],
+    "expression": "_DAT_10020594 = timeSetEvent(10,1,FUN_100085b0,0,0);"
+  },
+  {
+    "caller": "100088f0",
+    "decompiled_line": 8683,
+    "targets": [
+      "100085b0"
+    ],
+    "expression": "_DAT_10020594 = timeSetEvent(10,1,FUN_100085b0,0,0);"
+  },
+  {
+    "caller": "10009c20",
+    "decompiled_line": 9846,
+    "targets": [
+      "100088f0"
+    ],
+    "expression": "(DAT_1001ffd8 = CreateThread((LPSECURITY_ATTRIBUTES)0x0,0,FUN_100088f0,(LPVOID)0x0,0,"
+  }
+]

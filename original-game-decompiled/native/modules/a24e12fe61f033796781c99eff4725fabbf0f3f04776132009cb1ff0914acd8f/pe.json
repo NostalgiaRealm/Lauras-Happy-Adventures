@@ -1,0 +1,270 @@
+{
+  "machine": 332,
+  "image_base": 4194304,
+  "entry_va": 4199632,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "virtual_size": 17270,
+      "file_offset": 1024,
+      "raw_size": 17408,
+      "characteristics": 1610612768,
+      "sha256": "cca415381f823a0d66339669bacb0c1c844b8a41e75bfddca7cc5f29bfd13039",
+      "entropy": 6.47696
+    },
+    {
+      "name": ".rdata",
+      "rva": 24576,
+      "virtual_size": 2012,
+      "file_offset": 18432,
+      "raw_size": 2048,
+      "characteristics": 1073741888,
+      "sha256": "7f953e2b836ec6cd074051a2fd0371bda8f5029f780bfd685a7ed0029a608905",
+      "entropy": 5.10868
+    },
+    {
+      "name": ".data",
+      "rva": 28672,
+      "virtual_size": 15480,
+      "file_offset": 20480,
+      "raw_size": 10240,
+      "characteristics": 3221225536,
+      "sha256": "9d5939b46542c367637215ff83d644f597d163cd2427f396f6611796b6b617a1",
+      "entropy": 0.62193
+    }
+  ],
+  "imports": [
+    {
+      "library": "USER32.dll",
+      "entries": [
+        {
+          "iat_va": 4219052,
+          "name": "MessageBoxA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "KERNEL32.dll",
+      "entries": [
+        {
+          "iat_va": 4218880,
+          "name": "GetACP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218884,
+          "name": "GetOEMCP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218888,
+          "name": "GetCommandLineA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218892,
+          "name": "GetVersion",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218896,
+          "name": "ExitProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218900,
+          "name": "HeapFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218904,
+          "name": "GetLastError",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218908,
+          "name": "CloseHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218912,
+          "name": "WriteFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218916,
+          "name": "ReadFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218920,
+          "name": "TerminateProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218924,
+          "name": "GetCurrentProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218928,
+          "name": "SetFilePointer",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218932,
+          "name": "UnhandledExceptionFilter",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218936,
+          "name": "GetModuleFileNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218940,
+          "name": "FreeEnvironmentStringsA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218944,
+          "name": "MultiByteToWideChar",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218948,
+          "name": "FreeEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218952,
+          "name": "GetEnvironmentStrings",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218956,
+          "name": "GetEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218960,
+          "name": "WideCharToMultiByte",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218964,
+          "name": "GetCPInfo",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218968,
+          "name": "HeapAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218972,
+          "name": "SetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218976,
+          "name": "SetHandleCount",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218980,
+          "name": "GetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218984,
+          "name": "GetFileType",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218988,
+          "name": "GetStartupInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218992,
+          "name": "HeapDestroy",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4218996,
+          "name": "HeapCreate",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219000,
+          "name": "VirtualFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219004,
+          "name": "RtlUnwind",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219008,
+          "name": "VirtualAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219012,
+          "name": "GetStringTypeA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219016,
+          "name": "LCMapStringW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219020,
+          "name": "FlushFileBuffers",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219024,
+          "name": "CreateFileA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219028,
+          "name": "LCMapStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219032,
+          "name": "SetEndOfFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219036,
+          "name": "GetStringTypeW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219040,
+          "name": "GetProcAddress",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4219044,
+          "name": "LoadLibraryA",
+          "ordinal": null
+        }
+      ]
+    }
+  ],
+  "exports": [],
+  "resources": [],
+  "base_relocations": [],
+  "tls_callbacks": [],
+  "overlay_offset": null,
+  "parser_warnings": []
+}

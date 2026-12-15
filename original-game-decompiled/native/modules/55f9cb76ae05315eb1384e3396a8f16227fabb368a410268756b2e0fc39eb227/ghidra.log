@@ -1,0 +1,125 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
+INFO  Using log config file: jar:file:<GHIDRA_12.1.4>/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (915 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2493 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:<GHIDRA_12.1.4>/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/JVM/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PDB/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Base/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/PIC/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    <PROJECT>/tools/native/ghidra
+    <GHIDRA_12.1.4>/Ghidra/Processors/DATA/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/GnuDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/8051/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PyGhidra/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SystemEmulation/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BSim/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FunctionID/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Decompiler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FileFormats/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/VersionTracking/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/Atmel/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227 (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /proc/self/cwd/analysis-databases/native/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227 (HeadlessAnalyzer)  
+INFO  IMPORTING: file://<PROJECT>/working-media/discs/br/SetupUbi.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://<PROJECT>/working-media/discs/br/SetupUbi.exe?MD5=e7c575411bbb8a808f23fb206b79ff12...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Linking the External Programs of 'SetupUbi.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file://<PROJECT>/working-media/discs/br/SetupUbi.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: <GHIDRA_TEMP>/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 004b9000, pcode error at 004b9035: Unable to resolve constructor at 004b9035 (DecompileCallback)  
+WARN  Decompiling 004b9000, pcode error at 004b9056: Unable to resolve constructor at 004b9056 (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.367 secs
+    Apply Data Archives                        0.915 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.175 secs
+    Create Function                            0.002 secs
+    Data Reference                             0.019 secs
+    Decompiler Parameter ID                    0.267 secs
+    Decompiler Switch Analysis                 0.345 secs
+    Demangler Microsoft                        0.012 secs
+    Disassemble Entry Points                   0.136 secs
+    Embedded Media                             0.020 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.023 secs
+    Function Start Pre Search                  0.035 secs
+    Function Start Search                      0.314 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.153 secs
+    Non-Returning Functions - Discovered       0.001 secs
+    Non-Returning Functions - Known            0.003 secs
+    PDB Universal                              0.003 secs
+    Reference                                  0.001 secs
+    Scalar Operand References                  0.003 secs
+    Shared Return Calls                        0.006 secs
+    Stack                                      0.011 secs
+    Subroutine References                      0.008 secs
+    Windows x86 PE Exception Handling          0.012 secs
+    Windows x86 PE RTTI Analyzer               0.005 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.036 secs
+    WindowsResourceReference                   0.306 secs
+    X86 Function Callee Purge                  0.001 secs
+    x86 Constant Reference Analyzer            0.069 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file://<PROJECT>/working-media/discs/br/SetupUbi.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '<PROJECT>/original-game-decompiled/native/modules/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227' '0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=1 prologue=0 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '<PROJECT>/original-game-decompiled/native/modules/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227' '0' '4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 004b9000, pcode error at 004b9035: Unable to resolve constructor at 004b9035 (DecompileCallback)  
+WARN  Decompiling 004b9000, pcode error at 004b9056: Unable to resolve constructor at 004b9056 (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=2 decompiled=2 assembly_only=0 out=<PROJECT>/original-game-decompiled/native/modules/55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file://<PROJECT>/working-media/discs/br/SetupUbi.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file://<PROJECT>/working-media/discs/br/SetupUbi.exe (HeadlessAnalyzer)  
+INFO  /SetupUbi.exe: file created (<USER>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /SetupUbi.exe (55f9cb76ae05315eb1384e3396a8f16227fabb368a410268756b2e0fc39eb227:/SetupUbi.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

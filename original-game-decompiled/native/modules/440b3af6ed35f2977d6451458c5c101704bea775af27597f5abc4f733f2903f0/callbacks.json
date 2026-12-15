@@ -1,0 +1,50 @@
+[
+  {
+    "caller": "00401620",
+    "decompiled_line": 663,
+    "targets": [
+      "00401650"
+    ],
+    "expression": "DAT_005cefb0 = CreateThread((LPSECURITY_ATTRIBUTES)0x0,0,FUN_00401650,(LPVOID)0x0,0,&local_4);"
+  },
+  {
+    "caller": "00401c00",
+    "decompiled_line": 1019,
+    "targets": [
+      "00401e40"
+    ],
+    "expression": "local_28.lpfnWndProc = FUN_00401e40;"
+  },
+  {
+    "caller": "00469090",
+    "decompiled_line": 93169,
+    "targets": [
+      "00468dc0"
+    ],
+    "expression": "iVar3 = DirectDrawEnumerateA(FUN_00468dc0,&param_1);"
+  },
+  {
+    "caller": "004e7ce0",
+    "decompiled_line": 210796,
+    "targets": [
+      "004e7b20"
+    ],
+    "expression": "CreateThread(&_Stack_c,0,FUN_004e7b20,&DAT_00821d98,0,(LPDWORD)&DAT_00821d64);"
+  },
+  {
+    "caller": "004e7e90",
+    "decompiled_line": 210850,
+    "targets": [
+      "004e7b20"
+    ],
+    "expression": "_DAT_00821d60 = CreateThread(&_Stack_c,0,FUN_004e7b20,&DAT_00821d98,0,(LPDWORD)&DAT_00821d64);"
+  },
+  {
+    "caller": "004ef0b0",
+    "decompiled_line": 218010,
+    "targets": [
+      "004ef060"
+    ],
+    "expression": "MVar1 = timeSetEvent(param_1,param_2,FUN_004ef060,0,param_4);"
+  }
+]

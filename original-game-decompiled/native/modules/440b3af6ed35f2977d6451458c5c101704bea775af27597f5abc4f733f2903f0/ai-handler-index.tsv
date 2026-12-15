@@ -1,0 +1,399 @@
+entry	source_index	table_entries
+00504f90	functions.csv	metaActionTable[2].Action_Pursuit, metaActionTable[3].Action_DeltaPursuit, metaActionTable[5].Action_WaitEndOfAction, metaActionTable[6].Action_WaitEndOfAnim, metaActionTable[14].Action_RunAway, metaActionTable[20].Action_RunAwayWP, metaActionTable[21].Action_GoToWP, metaActionTable[22].Action_GoToWPXY, metaActionTable[28].Action_GoToPosition, metaActionTable[29].Action_GoToPositionXY, metaActionTable[38].Action_Camera_GoToPosition, metaActionTable[39].Action_Camera_GoToWP, metaActionTable[47].Action_Camera_WaitUntil, metaActionTable[50].Action_SwimToSurface, metaActionTable[51].Action_WaitEndOfFade, metaActionTable[54].Action_WaitEndOfDeco, metaActionTable[55].Action_PersoGoToPosition, metaActionTable[56].Action_WaitEndOfActionPerso, metaActionTable[59].Action_WaitNbFrames
+00505c90	functions.csv	dsgVarTypeTable[7].Float
+00505cb0	functions.csv	dsgVarTypeTable[10].Perso
+00505d20	functions.csv	dsgVarTypeTable[12].Vector
+00505d50	functions.csv	dsgVarTypeTable[17].Capability
+00505d70	functions.csv	dsgVarTypeTable[18].Graph
+00505d90	functions.csv	dsgVarTypeTable[8].WayPoint
+00505db0	functions.csv	dsgVarTypeTable[9].Way
+00505dd0	functions.csv	dsgVarTypeTable[14].Action
+00505df0	supplement/functions.tsv	dsgVarTypeTable[13].Comport
+00505e10	supplement/functions.tsv	dsgVarTypeTable[15].Text
+00505e40	supplement/functions.tsv	dsgVarTypeTable[11].List
+00505e60	functions.csv	dsgVarTypeTable[0].Boolean
+00505e80	functions.csv	dsgVarTypeTable[1]._128To127
+00505ea0	supplement/functions.tsv	dsgVarTypeTable[2].0To255
+00505ec0	supplement/functions.tsv	dsgVarTypeTable[3]._32768To32767
+00505ee0	supplement/functions.tsv	dsgVarTypeTable[4].0To65535
+00505f00	supplement/functions.tsv	dsgVarTypeTable[5].Integer
+00505f20	supplement/functions.tsv	dsgVarTypeTable[6].PositiveInteger
+00505f40	supplement/functions.tsv	dsgVarTypeTable[16].GameMaterial
+00505f70	supplement/functions.tsv	dsgVarTypeTable[19].PersoArray, dsgVarTypeTable[20].VectorArray, dsgVarTypeTable[21].FloatArray, dsgVarTypeTable[22].IntegerArray, dsgVarTypeTable[23].WayPointArray, dsgVarTypeTable[24].TextArray, dsgVarTypeTable[25].ActionArray
+00506010	functions.csv	dsgVarTypeTable[7].Float
+00506030	functions.csv	dsgVarTypeTable[10].Perso
+00506060	functions.csv	dsgVarTypeTable[14].Action
+00506080	functions.csv	dsgVarTypeTable[13].Comport
+005060a0	functions.csv	dsgVarTypeTable[12].Vector
+005060c0	functions.csv	dsgVarTypeTable[15].Text
+005060e0	functions.csv	dsgVarTypeTable[17].Capability
+005060f0	functions.csv	dsgVarTypeTable[18].Graph
+00506110	supplement/functions.tsv	dsgVarTypeTable[8].WayPoint
+00506130	supplement/functions.tsv	dsgVarTypeTable[9].Way
+00506140	supplement/functions.tsv	dsgVarTypeTable[11].List
+00506180	functions.csv	dsgVarTypeTable[0].Boolean
+005061a0	supplement/functions.tsv	dsgVarTypeTable[1]._128To127
+005061c0	supplement/functions.tsv	dsgVarTypeTable[2].0To255
+005061e0	supplement/functions.tsv	dsgVarTypeTable[3]._32768To32767
+00506200	supplement/functions.tsv	dsgVarTypeTable[4].0To65535
+00506220	supplement/functions.tsv	dsgVarTypeTable[5].Integer
+00506240	supplement/functions.tsv	dsgVarTypeTable[6].PositiveInteger
+00506260	supplement/functions.tsv	dsgVarTypeTable[16].GameMaterial
+00506280	supplement/functions.tsv	dsgVarTypeTable[19].PersoArray, dsgVarTypeTable[20].VectorArray, dsgVarTypeTable[21].FloatArray, dsgVarTypeTable[22].IntegerArray, dsgVarTypeTable[23].WayPointArray, dsgVarTypeTable[24].TextArray, dsgVarTypeTable[25].ActionArray
+00506f90	functions.csv	operatorTable[0].Operator_Plus, operatorTable[1].Operator_Minus, operatorTable[2].Operator_Mul, operatorTable[3].Operator_Div, operatorTable[4].Operator_UnaryMinus
+00507150	functions.csv	operatorTable[16].Operator_VectorPlusVector, operatorTable[17].Operator_VectorMinusVector, operatorTable[18].Operator_VectorMulScalar, operatorTable[19].Operator_VectorDivScalar, operatorTable[20].Operator_VectorUnaryMinus
+00507300	functions.csv	operatorTable[26].Operator_Array
+005073e0	functions.csv	operatorTable[12].Operator_Dot
+005074a0	functions.csv	operatorTable[13]..X, operatorTable[14]..Y, operatorTable[15]..Z
+005074f0	functions.csv	operatorTable[5].Operator_PlusAffect, operatorTable[6].Operator_MinusAffect, operatorTable[7].Operator_MulAffect, operatorTable[8].Operator_DivAffect, operatorTable[9].Operator_PlusPlusAffect, operatorTable[10].Operator_MinusMinusAffect, operatorTable[11].Operator_Affect, operatorTable[21]..X:=, operatorTable[22]..Y:=, operatorTable[23]..Z:=, operatorTable[27].Operator_AffectArray
+00507cf0	functions.csv	operatorTable[24].Operator_Ultra
+00507d30	functions.csv	operatorTable[25].Operator_ModelCast
+00514a10	functions.csv	conditionTable[121].Cond_CollisionSphereSphere
+00514bb0	functions.csv	conditionTable[122].Cond_SectorActive
+00514f10	functions.csv	conditionTable[3].Cond_Equal, conditionTable[4].Cond_Different, conditionTable[5].Cond_Lesser, conditionTable[6].Cond_Greater, conditionTable[7].Cond_LesserOrEqual, conditionTable[8].Cond_GreaterOrEqual
+00515190	functions.csv	conditionTable[0].Cond_And, conditionTable[1].Cond_Or, conditionTable[2].Cond_Not
+00515230	functions.csv	conditionTable[9].Cond_PressedBut, conditionTable[10].Cond_JustPressedBut, conditionTable[11].Cond_ReleasedBut, conditionTable[12].Cond_JustReleasedBut
+00515310	functions.csv	conditionTable[13].Cond_CollidePersoZDDWithPerso, conditionTable[14].Cond_CollideModuleZDDWithPerso, conditionTable[15].Cond_CollidePersoAllZDDWithPersoAllZDD, conditionTable[16].Cond_CollidePersoZDDWithAnyPErso, conditionTable[17].Cond_CollideModuleZDDWithAnyPerso
+00515460	functions.csv	conditionTable[18].Cond_CollidePersoZDEWithPersoZDE, conditionTable[19].Cond_CollideModuleZDEWithPersoZDE, conditionTable[20].Cond_CollidePersoZDEWithModuleZDE, conditionTable[21].Cond_CollideModuleZDEWithModuleZDE, conditionTable[22].Cond_CollidePersoZDEWithPersoTypeZDE, conditionTable[23].Cond_CollideModuleZDEWithPersoTypeZDE, conditionTable[24].Cond_CollidePersoTypeZDEWithPersoTypeZDE, conditionTable[25].Cond_CollidePersoAllZDEWithPersoAllZDE, conditionTable[26].Cond_CollidePersoTypeZDEWithPersoAllZDE, conditionTable[27].Cond_CollidePersoAllZDEWithPersoTypeZDE, conditionTable[28].Cond_CollidePersoZDENoWithTypeZDE, conditionTable[29].Cond_CollideModuleZDENoWithTypeZDE
+00515850	supplement/functions.tsv	conditionTable[30].Cond_CollideMovingZDM
+005158e0	dispatch/functions.tsv	conditionTable[31].Cond_CollideWithGround, conditionTable[32].Cond_CollideWithWall, conditionTable[33].Cond_CollideWithNothing, conditionTable[34].Cond_CollideWithSlope, conditionTable[35].Cond_CollideWithAttic, conditionTable[36].Cond_CollideWithCeiling, conditionTable[37].Cond_CollideWithPerso, conditionTable[38].Cond_CollideWithTrap
+00515a10	functions.csv	conditionTable[39].Cond_CollideWithPoint, conditionTable[40].Cond_CollideWithTriangle, conditionTable[41].Cond_CollideWithEdge, conditionTable[42].Cond_CollideWithSphere, conditionTable[43].Cond_CollideWithAlignedBox
+00515b50	functions.csv	conditionTable[44].Cond_ZDMCollideWithGround, conditionTable[45].Cond_ZDMCollideWithWall, conditionTable[46].Cond_ZDMCollideWithNothing, conditionTable[47].Cond_ZDMCollideWithSlope, conditionTable[48].Cond_ZDMCollideWithAttic, conditionTable[49].Cond_ZDMCollideWithCeiling
+00515d90	functions.csv	conditionTable[50].Cond_InEnvironmentAir, conditionTable[51].Cond_InEnvironmentWater, conditionTable[52].Cond_InEnvironmentFire
+00515e30	functions.csv	conditionTable[53].Cond_IsPersoInList, conditionTable[54].Cond_ListEmptyTest
+00515ee0	functions.csv	conditionTable[55].Cond_IsTimeElapsed
+00515f50	functions.csv	conditionTable[66].Cond_InTopOfJump, conditionTable[67].Cond_CanSwim, conditionTable[68].Cond_CanSwimOnSurface, conditionTable[69].Cond_CanSwimUnderWater, conditionTable[70].Cond_IsNotOutOfDepth, conditionTable[71].Cond_IsCompletelyOutOfWater
+00516060	functions.csv	conditionTable[61].Cond_IsValidObject, conditionTable[62].Cond_IsValidWayPoint, conditionTable[63].Cond_IsValidGMT, conditionTable[64].Cond_IsValidAction, conditionTable[65].Cond_IsValidWay
+00516160	functions.csv	conditionTable[56].Cond_IsInComport, conditionTable[57].Cond_ChangeActionEnable, conditionTable[58].Cond_IsInAction, conditionTable[59].Cond_IsTypeOfGMTCollide, conditionTable[60].Cond_IsThereMechEvent
+00516370	functions.csv	conditionTable[72].Cond_LSY_IsSpeechOver
+005164e0	functions.csv	conditionTable[73].Cond_SeePerso, conditionTable[74].Cond_SeePersoWithOffset, conditionTable[75].Cond_IsSectorInTranslation, conditionTable[76].Cond_IsSectorInRotation
+00516730	functions.csv	conditionTable[86].Cond_IsSurfaceHeightMoving
+00516790	functions.csv	conditionTable[87].Cond_TestPower
+005167d0	functions.csv	conditionTable[96].Cond_IsPersoLightOn, conditionTable[97].Cond_IsPersoLightPulseOn, conditionTable[98].Cond_IsPersoLightGyroPhareOn
+00516860	functions.csv	conditionTable[88].Cond_IsActivable
+005168d0	functions.csv	conditionTable[89].Cond_IsAtLeftOfPerso, conditionTable[90].Cond_IsAtRightOfPerso, conditionTable[91].Cond_IsBehindPerso, conditionTable[92].Cond_IsInFrontOfPerso, conditionTable[93].Cond_IsAbovePerso, conditionTable[94].Cond_IsBelowPerso
+00516a80	functions.csv	conditionTable[95].Cond_UserEvent_IsSet
+00516ae0	functions.csv	conditionTable[112].Cond_GetAction
+00516b60	supplement/functions.tsv	conditionTable[116].Cond_GetDialogStatus, conditionTable[117].Cond_DLG_IsDialogOver, conditionTable[118].Cond_DLG_IsScrollingOver
+00516cc0	dispatch/functions.tsv	conditionTable[113].Cond_Mnu_IntroForNewGame
+00516cd0	supplement/functions.tsv	conditionTable[114].Cond_Inv_InventoryIsFull, conditionTable[115].Cond_Inv_FindObject
+00516d50	supplement/functions.tsv	conditionTable[119].Cond_ActionFinished
+00516da0	supplement/functions.tsv	conditionTable[120].Cond_Deco_IsAvail
+00516e50	supplement/functions.tsv	conditionTable[99].Cond_ZDMCollideWithObstacle, conditionTable[100].Cond_IsZDMCollideWithWall, conditionTable[101].Cond_IsZDMCollideWithGround
+00516f10	supplement/functions.tsv	conditionTable[102].Cond_IsCustomBitSet
+00516fa0	dispatch/functions.tsv	conditionTable[103].Cond_CollisionWP
+00517050	dispatch/functions.tsv	conditionTable[104].Cond_GiBlock
+005170a0	supplement/functions.tsv	conditionTable[105].Cond_NullVector
+00517190	dispatch/functions.tsv	conditionTable[106].Cond_HasTheCapability, conditionTable[107].Cond_HasTheCapabilityNumber, conditionTable[108].Cond_PersoHasTheCapability, conditionTable[109].Cond_PersoHasTheCapabilityNumber, conditionTable[110].Cond_HasOneOfTheCapabilities, conditionTable[111].Cond_PersoHasOneOfTheCapabilities
+00517330	functions.csv	conditionTable[81].Condition_Camera_IsCameraTargetVisible, conditionTable[82].Condition_Camera_IsCameraTargetMoving
+00517480	functions.csv	conditionTable[77].Condition_Camera_IsInState, conditionTable[78].Condition_Camera_IsInInitialState
+00517560	functions.csv	conditionTable[79].Condition_Camera_IsActive, conditionTable[80].Condition_Camera_IsViewportOwner
+00517660	functions.csv	conditionTable[83].Cond_Camera_IsCamReachedItsOptPos
+00517730	functions.csv	conditionTable[84].Cond_Camera_IsCamInAlphaOrientation, conditionTable[85].Cond_Camera_IsCamInTetaOrientation
+00517960	functions.csv	fieldTable[0].Position, fieldTable[2].Speed, fieldTable[3].NormSpeed, fieldTable[4].AbsoluteAxisX, fieldTable[5].AbsoluteAxisY, fieldTable[6].AbsoluteAxisZ, fieldTable[7].PrevComportIntell, fieldTable[8].PrevComportReflex
+00517970	functions.csv	fieldTable[7].PrevComportIntell
+005179a0	functions.csv	fieldTable[8].PrevComportReflex
+005179d0	functions.csv	fieldTable[10].ShadowScaleX
+005179f0	functions.csv	fieldTable[10].ShadowScaleX
+00517a10	functions.csv	fieldTable[11].ShadowScaleY
+00517a30	functions.csv	fieldTable[11].ShadowScaleY
+00517a60	functions.csv	fieldTable[0].Position
+00517ab0	supplement/functions.tsv	fieldTable[1].Orientation
+00517ac0	functions.csv	fieldTable[1].Orientation
+00517ba0	functions.csv	fieldTable[2].Speed
+00517bf0	functions.csv	fieldTable[3].NormSpeed
+00517c60	functions.csv	fieldTable[4].AbsoluteAxisX
+00517cb0	functions.csv	fieldTable[5].AbsoluteAxisY
+00517d00	functions.csv	fieldTable[6].AbsoluteAxisZ
+00517d50	functions.csv	fieldTable[9].CollisionFlag
+00517d80	functions.csv	fieldTable[9].CollisionFlag
+00517dc0	functions.csv	functionTable[200].Func_DLG_PersoTalks
+00517f70	supplement/functions.tsv	functionTable[199].Func_SpeedChannel
+00517fd0	functions.csv	functionTable[0].Func_GetPersoAbsolutePosition, functionTable[1].Func_GetAngleAroundZToPerso, functionTable[2].Func_GetWPAbsolutePosition, functionTable[3].Func_DistanceToPerso, functionTable[4].Func_DistanceXToPerso, functionTable[5].Func_DistanceYToPerso, functionTable[6].Func_DistanceZToPerso, functionTable[7].Func_DistanceXYToPerso, functionTable[8].Func_DistanceXZToPerso, functionTable[9].Func_DistanceYZToPerso, functionTable[10].Func_DistanceToWP, functionTable[12].Func_DistanceToPersoCenter, functionTable[13].Func_DistanceXToPersoCenter, functionTable[14].Func_DistanceYToPersoCenter, functionTable[15].Func_DistanceZToPersoCenter, functionTable[16].Func_DistanceXYToPersoCenter, functionTable[17].Func_DistanceXZToPersoCenter, functionTable[18].Func_DistanceYZToPersoCenter
+005182d0	functions.csv	functionTable[11].Func_CloserWP
+00518450	functions.csv	functionTable[19].Func_Real, functionTable[20].Func_Int, functionTable[21].Func_Sinus, functionTable[22].Func_Cosinus, functionTable[23].Func_Square, functionTable[24].Func_SquareRoot, functionTable[25].Func_RandomInt, functionTable[26].Func_RandomReal, functionTable[27].Func_MinimumReal, functionTable[28].Func_MaximumReal, functionTable[29].Func_DegreeToRadian, functionTable[30].Func_RadianToDegree, functionTable[31].Func_AbsoluteValue, functionTable[32].Func_AbsoluteInteger
+00518820	functions.csv	functionTable[86].Func_GetVectorNorm, functionTable[87].Func_AbsoluteVector, functionTable[88].Func_RelativeVector
+00518950	functions.csv	functionTable[33].Func_GetHitPoints, functionTable[34].Func_AddAndGetHitPoints, functionTable[35].Func_SubAndGetHitPoints, functionTable[36].Func_GetHitPointsMax, functionTable[37].Func_AddAndGetHitPointsMax, functionTable[38].Func_SubAndGetHitPointsMax
+00518b00	functions.csv	functionTable[39].Func_GetTime, functionTable[40].Func_ElapsedTime
+00518b50	functions.csv	functionTable[41].Func_ListSize, functionTable[42].Func_GivePersoInList
+00518c20	functions.csv	functionTable[43].Func_GetInputAnalogicValue
+00518c60	functions.csv	functionTable[47].Func_GetFather
+00518d70	functions.csv	functionTable[44].Func_GenerateObject, functionTable[45].Func_DepthEnvironment, functionTable[46].Func_AltitudeEnvironment
+00518f60	functions.csv	functionTable[81].Func_GetNormSpeed, functionTable[82].Func_GetAlphaPas, functionTable[83].Func_GetThetaPas, functionTable[84].Func_GetAlpha, functionTable[85].Func_GetTheta
+00519090	supplement/functions.tsv	functionTable[89].Func_GetEnvironmentToxicity
+00519100	supplement/functions.tsv	functionTable[101].Func_GetCurrentCollidedGMT, functionTable[157].Func_GetLastTraversedMaterial
+005191c0	dispatch/functions.tsv	functionTable[109].Func_GetVisualGMTColor, functionTable[110].Func_GetVisualGMTSpecularCoef, functionTable[111].Func_GetVisualGMTSpecularExponant, functionTable[112].Func_GetVisualGMTDiffuseCoef, functionTable[113].Func_GetVisualGMTAmbientCoef, functionTable[114].Func_GetVisualGMTTextureScrollingCoefU, functionTable[115].Func_GetVisualGMTTextureScrollingCoefV, functionTable[116].Func_GetVisualGMTFrame, functionTable[117].Func_GetVisualGMTNumberOfFrames
+005193c0	dispatch/functions.tsv	functionTable[90].Func_AddColor, functionTable[91].Func_AddRed, functionTable[92].Func_AddGreen, functionTable[93].Func_AddBlue, functionTable[94].Func_AddAlpha, functionTable[95].Func_ColorRGBA, functionTable[96].Func_ColorRGB, functionTable[97].Func_ColorRed, functionTable[98].Func_ColorGreen, functionTable[99].Func_ColorBlue, functionTable[100].Func_ColorAlpha
+005198d0	functions.csv	functionTable[102].Func_GetMechanicalGMTAdhesionCoef, functionTable[103].Func_GetMechanicalGMTAbsorptionCoef, functionTable[104].Func_GetMechanicalGMTFrictionCoef, functionTable[105].Func_GetMechanicalGMTSlideCoef, functionTable[106].Func_GetMechanicalGMTProgressionCoef, functionTable[107].Func_GetMechanicalGMTPenetrationCoef, functionTable[108].Func_GetMechanicalGMTPenetrationMaxCoef
+00519a10	dispatch/functions.tsv	functionTable[181].Func_GetCurrectAnimFrame, functionTable[191].Func_DistanceCaracToWP, functionTable[192].Func_GetGameState
+00519bc0	dispatch/functions.tsv	functionTable[193].Func_Inv_AddObject, functionTable[194].Func_Inv_SelectedObject, functionTable[195].Func_Inv_RemoveSelectedObject, functionTable[196].Func_Inv_MusicBox_NumberOfBlue, functionTable[197].Func_Inv_MusicBox_NumberOfPurple, functionTable[198].Func_Inv_MusicBox_NumberOfGreen
+00519cb0	dispatch/functions.tsv	functionTable[182].Func_PersoUnderCursor, functionTable[183].Func_XCoordOfCursor, functionTable[184].Func_YCoordOfCursor
+00519d50	supplement/functions.tsv	functionTable[185].MTH_Power
+00519db0	supplement/functions.tsv	functionTable[186].MTH_Modulus
+00519e00	supplement/functions.tsv	functionTable[187].RelativeXPositionOfPerso, functionTable[188].RelativeYPositionOfPerso, functionTable[189].RelativeZPositionOfPerso
+00519ef0	supplement/functions.tsv	functionTable[190].RelativePositionOfPerso
+0051a090	supplement/functions.tsv	functionTable[145].Func_LitPositionZDM, functionTable[146].Func_LitPositionZDE, functionTable[147].Func_LitPositionZDD
+0051a160	supplement/functions.tsv	functionTable[143].Func_VitesseHorizontaleDuPerso, functionTable[144].Func_VitesseVerticaleDuPerso
+0051a2a0	dispatch/functions.tsv	functionTable[118].Func_LitPointsDeMagie, functionTable[119].Func_LitPointsDeMagieMax, functionTable[120].Func_AjouteEtLitPointsDeMagie, functionTable[121].Func_AjouteEtLitPointsDeMagieMax, functionTable[122].Func_EnleveEtLitPointsDeMagie, functionTable[123].Func_EnleveEtLitPointsDeMagieMax
+0051a630	functions.csv	functionTable[124].Func_PersoLePlusProche, functionTable[125].Func_PersoLePlusProcheAvecAngle
+0051ac00	functions.csv	functionTable[126].Func_ReseauLitIndexCourant, functionTable[127].Func_ReseauForceIndexCourant, functionTable[128].Func_ReseauLitPremierIndex, functionTable[129].Func_ReseauLitDernierIndex, functionTable[130].Func_ReseauIncrementIndex, functionTable[131].Func_ReseauDecrementIndex, functionTable[132].Func_ReseauLitWPAIndex, functionTable[133].Func_ReseauLitCapaciteLiaison, functionTable[134].Func_ReseauChangeCapaciteLiaison, functionTable[135].Func_ReseauCheminLePlusCourt, functionTable[136].Func_NetworkAllocateGraphToMSWay, functionTable[137].Func_NetworkGetIndexOfWPInMSWay, functionTable[138].Func_NetworkForceWPToCurrent
+0051b000	functions.csv	functionTable[139].Func_ReseauWPnLePlusProche, functionTable[140].Func_NetworkWPCloserOrientation
+0051b490	supplement/functions.tsv	functionTable[141].Proc_CapsGetCapabilities, functionTable[142].Proc_CapabilityAtBitNumber
+0051b530	supplement/functions.tsv	functionTable[148].Func_GetDT
+0051b580	supplement/functions.tsv	functionTable[149].Func_VectorLocalToGlobal
+0051b620	supplement/functions.tsv	functionTable[150].Func_VectorGlobalToLocal
+0051b6e0	supplement/functions.tsv	functionTable[151].Func_GetNormalCollideVector
+0051b790	supplement/functions.tsv	functionTable[172].Func_GetNormalGroundVector
+0051b820	dispatch/functions.tsv	functionTable[158].Func_GetModuleAbsolutePosition, functionTable[159].Func_GetModuleRelativePosition, functionTable[160].Func_GetModuleZoomFactor, functionTable[161].Func_GetPersoZoomFactor, functionTable[162].Func_GetPersoSighting, functionTable[163].Func_GetModuleSighting
+0051ba30	dispatch/functions.tsv	functionTable[164].Func_GetPlayerName, functionTable[165].Func_GetStringCharAt
+0051bae0	supplement/functions.tsv	functionTable[152].Func_GetCollidePoint
+0051bb90	supplement/functions.tsv	functionTable[166].Func_LitDernierPersoCollisione
+0051bc50	supplement/functions.tsv	functionTable[153].Func_CollisionPoint, functionTable[154].Func_CollisionNormalVector
+0051bde0	supplement/functions.tsv	functionTable[156].Func_MTH_NormalizeVector
+0051bea0	functions.csv	functionTable[155].Func_MTH_CrossProduct
+0051bf80	functions.csv	functionTable[167].Func_CalculVecteurRebond
+0051c0e0	functions.csv	functionTable[168].Func_CalculVecteurRebond2
+0051c220	functions.csv	functionTable[169].Func_VecteurAngle, functionTable[170].Func_VecteurCos, functionTable[171].Func_VecteurSin
+0051c550	functions.csv	functionTable[173].Func_PositionAbsolueCanal
+0051c610	functions.csv	functionTable[174].Func_DistancePersoToCanal
+0051c800	functions.csv	functionTable[175].Func_CollisionRopeSphere
+0051c9a0	functions.csv	functionTable[176].TBL_WayPointResearchInTable
+0051cb90	functions.csv	functionTable[177].TBL_PersoResearchInTable
+0051cd80	functions.csv	functionTable[178].MTH_DotProduct
+0051cde0	functions.csv	functionTable[179].GetRopeSpeedVector
+0051ce70	functions.csv	functionTable[180].MTH_RoundRealToInteger
+0051cec0	supplement/functions.tsv	functionTable[48].Function_Camera_GetCamera, functionTable[49].Function_Camera_GetMainCamera
+0051cfe0	dispatch/functions.tsv	functionTable[50].Function_Camera_GetDistanceCameraTarget
+0051d0d0	dispatch/functions.tsv	functionTable[51].Function_Camera_GetTargetCamera, functionTable[52].Function_Camera_GetDistMin, functionTable[53].Function_Camera_GetDistMax, functionTable[54].Function_Camera_GetBoundDistMin, functionTable[55].Function_Camera_GetBoundDistMax, functionTable[56].Function_Camera_GetAlpha, functionTable[57].Function_Camera_GetShiftAlpha, functionTable[58].Function_Camera_GetTeta, functionTable[59].Function_Camera_GetShiftTeta, functionTable[60].Function_Camera_GetOrientationX, functionTable[61].Function_Camera_GetOrientationY, functionTable[62].Function_Camera_GetOrientationZ, functionTable[63].Function_Camera_GetCamLinearSpeedMin, functionTable[64].Function_Camera_GetCamLinearSpeedMax, functionTable[65].Function_Camera_GetCamAngularSpeed, functionTable[66].Function_Camera_GetTgtLinearSpeed, functionTable[67].Function_Camera_GetFocal, functionTable[68].Function_Camera_GetState, functionTable[69].Function_Camera_GetFlag, functionTable[70].Function_Camera_GetActivation, functionTable[71].Function_Camera_GetShiftPerso, functionTable[72].Function_Camera_GetShiftVertex, functionTable[73].Function_Camera_GetLookVertex, functionTable[76].Function_Camera_GetOrientationSpeed, functionTable[77].Function_Camera_GetOrientationLimitX, functionTable[78].Function_Camera_GetOrientationLimitY, functionTable[79].Function_Camera_GetOrientationLimitZ
+0051d570	functions.csv	functionTable[74].Function_Camera_ComputeAlphaAngleCamTgt, functionTable[75].Function_Camera_ComputeTetaAngleCamTgt
+0051d6a0	functions.csv	functionTable[80].Function_Camera_ComputeTargetPosition
+0051d720	functions.csv	procedureTable[372].Inv_RemoveObject, procedureTable[373].Inv_UnselectSelectedObject, procedureTable[374].Inv_NewStoryComplete, procedureTable[375].Inv_ChangeBackground
+0051d7c0	functions.csv	procedureTable[370].Proc_SetEconomicPersoAbsolutePosition
+0051d880	functions.csv	procedureTable[371].ScaleReallyModule
+0051d9b0	functions.csv	procedureTable[342].Proc_RopeCareTaker
+0051db40	functions.csv	procedureTable[343].Proc_FixNormReelSpeed
+0051dcc0	functions.csv	procedureTable[344].Proc_SND_LoadSoundBank, procedureTable[345].Proc_SND_UnLoadSoundBank
+0051dd30	dispatch/functions.tsv	procedureTable[346].Proc_SND_KillMusic, procedureTable[347].Proc_SND_KillSoundEffect, procedureTable[348].Proc_SND_KillVoice, procedureTable[349].Proc_SND_KillAllSounds
+0051dda0	functions.csv	procedureTable[350].Proc_SND_ChangeMyVolumeEffects, procedureTable[352].Proc_SND_ChangeMyVolumeVoice, procedureTable[354].Proc_SND_ChangeMyVolumeMusic, procedureTable[357].Proc_SND_ResetMyVolumeEffects, procedureTable[358].Proc_SND_ResetMyVolumeVoice, procedureTable[359].Proc_SND_ResetMyVolumeMusique
+0051dee0	functions.csv	procedureTable[351].Proc_SND_ChangeVolumeEffects, procedureTable[353].Proc_SND_ChangeVolumeVoice, procedureTable[355].Proc_SND_ChangeVolumeMusic, procedureTable[356].Proc_SND_ChangeAllVolume, procedureTable[360].Proc_SND_ResetVolumeEffects, procedureTable[361].Proc_SND_ResetVolumeVoice, procedureTable[362].Proc_SND_ResetVolumeMusic, procedureTable[363].Proc_SND_ResetAllVolume
+0051e040	functions.csv	procedureTable[364].Proc_SND_SetEffectSound
+0051e080	functions.csv	procedureTable[365].Proc_SND_SwitchMicroPerso, procedureTable[366].Proc_SND_SwitchOldMicroPerso
+0051e160	functions.csv	procedureTable[367].SetVignetteIndex
+0051e1a0	supplement/functions.tsv	procedureTable[368].Proc_SND_SaveMusic, procedureTable[369].Proc_SND_LoadMusic
+0051e1f0	dispatch/functions.tsv	procedureTable[331].Proc_HilitePerso, procedureTable[332].Proc_ResetPersoToInitialState, procedureTable[333].Proc_SetFlashingSpeed, procedureTable[334].Proc_SetFlashingTransparent, procedureTable[335].Proc_SetFlashingNotTransparent, procedureTable[336].Proc_SetFlashingWithDefaultGMT, procedureTable[337].Proc_SetFlashingNotWithDefaultGMT
+0051e2f0	functions.csv	procedureTable[338].Proc_LGT_ChangeColor, procedureTable[339].Proc_LGT_ChangeIntensity, procedureTable[340].Proc_LGT_Switch, procedureTable[341].Proc_LGT_SwitchAll
+0051e7d0	functions.csv	procedureTable[9].Proc_BecomesSonOfPerso, procedureTable[10].Proc_BecomesFatherOfPerso, procedureTable[11].Proc_FillListWithSons
+0051e930	functions.csv	procedureTable[0].Proc_PlayerIsDead, procedureTable[1].Proc_ChangeInitPosition
+0051e960	functions.csv	procedureTable[2].Proc_SetMainActor, procedureTable[3].Proc_ActivateObject, procedureTable[4].Proc_DesactivateObject, procedureTable[5].Proc_ChangeMap, procedureTable[6].Proc_SetActionReturn, procedureTable[7].Proc_FactorAnimationFrameRate, procedureTable[8].Proc_PlayerIsDeadWithOption, procedureTable[226].Proc_KillPerso
+0051ec80	supplement/functions.tsv	procedureTable[12].Proc_ActivateObjectOnPosition, procedureTable[13].Proc_ChangeMapAtPosition, procedureTable[14].Proc_PlayerIsDeadWithPlacement
+0051ee20	dispatch/functions.tsv	procedureTable[15].Proc_AllowDynamLOD, procedureTable[16].Proc_ForbidDynamLOD, procedureTable[17].Proc_ResetSpeed, procedureTable[18].Proc_ResetOrientation
+0051ef70	functions.csv	procedureTable[33].Proc_TurnAround, procedureTable[34].Proc_GoRelative, procedureTable[35].Proc_GoInDirection, procedureTable[36].Proc_TurnLeft, procedureTable[37].Proc_TurnRight, procedureTable[38].Proc_TurnUp, procedureTable[39].Proc_LateralLeft, procedureTable[40].Proc_TurnLateralright, procedureTable[41].Proc_Brake, procedureTable[42].Proc_AccelTurbo, procedureTable[43].Proc_TurnDown, procedureTable[44].Proc_Pulse, procedureTable[45].Proc_StonePulse, procedureTable[46].Proc_Jump, procedureTable[47].Proc_JumpAbsolute, procedureTable[48].Proc_JumpWithoutAddingSpeed, procedureTable[49].Proc_Fire, procedureTable[50].Proc_GoTarget, procedureTable[51].Proc_ReachTarget, procedureTable[223].Proc_SwimPulse
+0051f220	dispatch/functions.tsv	procedureTable[19].Proc_SetRotationAxe, procedureTable[20].Proc_SetAlphaAngle, procedureTable[21].Proc_SetRotationAngleStep, procedureTable[22].Proc_SetThetaAngle, procedureTable[23].Proc_SetImpulse, procedureTable[24].Proc_SetNormSpeed, procedureTable[25].Proc_AddNormSpeed, procedureTable[26].Proc_MulNormSpeed, procedureTable[27].Proc_SetDirectionSpeed, procedureTable[28].Proc_AddDirectionSpeed, procedureTable[29].Proc_SetVectorSpeed, procedureTable[30].Proc_AddWind, procedureTable[31].Proc_SetDynamScalar, procedureTable[32].Proc_SetTarget
+0051f690	functions.csv	procedureTable[52].Proc_SetHitPoints, procedureTable[53].Proc_SetHitPointsToInit, procedureTable[54].Proc_SetHitPointsToMax, procedureTable[55].Proc_AddHitPoints, procedureTable[56].Proc_SubHitPoints
+0051f870	functions.csv	procedureTable[57].Proc_SetHitPointsMax, procedureTable[58].Proc_SetHitPointsMaxToInit, procedureTable[59].Proc_SetHitPointsMaxToMax, procedureTable[60].Proc_AddHitPointsMax, procedureTable[61].Proc_SubHitPointsMax
+0051fa50	functions.csv	procedureTable[62].Proc_ListAffectWithPersoZDD, procedureTable[63].Proc_ListAffectWithModuleZDD, procedureTable[64].Proc_ListAffectWithPersoZDE, procedureTable[65].Proc_ListAffectWithModuleZDE, procedureTable[66].Proc_ListAffectWithPersoTypeZDE, procedureTable[67].Proc_ListAffectWithModuleTypeZDE, procedureTable[68].Proc_ListAffectTypeZDEWithTypeZDE
+0051fb80	functions.csv	procedureTable[69].Proc_AddPersoInList, procedureTable[70].Proc_AddPersoInListAt, procedureTable[71].Proc_DeletePersoAtInList, procedureTable[72].Proc_FindPersoAndDeleteInList, procedureTable[73].Proc_Select, procedureTable[74].Proc_UnSelect, procedureTable[75].Proc_ListSort, procedureTable[76].Proc_ListSortByFamily, procedureTable[77].Proc_FillListWithAllPersoOfAFamily
+0051fdf0	functions.csv	procedureTable[78].Proc_ListUnion, procedureTable[79].Proc_ListInter, procedureTable[80].Proc_ListDiff, procedureTable[81].Proc_ListAdd
+0051fec0	functions.csv	procedureTable[82].Proc_SwapLinkTableObjects, procedureTable[83].Proc_ChangeCurrentObjectTable
+0051ff40	functions.csv	procedureTable[84].Proc_CopyObjectFromTableToTable
+00520030	functions.csv	procedureTable[85].Proc_LSY_StartSpeech, procedureTable[86].Proc_LSY_StopSpeech, procedureTable[87].Proc_LSY_StartSpeechPerso, procedureTable[88].Proc_LSY_StopSpeechPerso
+005200e0	functions.csv	procedureTable[89].Proc_TakeModuleControl, procedureTable[90].Proc_ReleaseModuleControl, procedureTable[91].Proc_InitModuleCtrlWithAnimTranslation, procedureTable[92].Proc_InitModuleCtrlWithAnimRotation, procedureTable[246].Proc_ReleaseAllModulesControl, procedureTable[247].Proc_ConfirmModuleControl
+00520370	supplement/functions.tsv	procedureTable[93].Proc_RotateSector, procedureTable[94].Proc_RotateSectorLocalX, procedureTable[95].Proc_RotateSectorLocalY, procedureTable[96].Proc_RotateSectorLocalZ, procedureTable[97].Proc_LevelSaveRotationSector, procedureTable[98].Proc_PlayerSaveRotationSector
+00520500	supplement/functions.tsv	procedureTable[99].Proc_TranslateSector, procedureTable[100].Proc_TranslateLocalSector
+005205b0	supplement/functions.tsv	procedureTable[101].Proc_SaveGame, procedureTable[102].Proc_IncHistoricAndSaveGame
+00520600	dispatch/functions.tsv	procedureTable[103].Proc_SaveAllGameValues
+00520630	supplement/functions.tsv	procedureTable[104].Proc_ActivateChannel, procedureTable[105].Proc_DeactivateChannel, procedureTable[322].Proc_DLG_ActivateChannel
+00520750	dispatch/functions.tsv	procedureTable[106].Proc_FogOn, procedureTable[107].Proc_FogOff, procedureTable[108].Proc_SetFogColor, procedureTable[109].Proc_SetFogNearFarInf
+005208e0	functions.csv	procedureTable[110].Proc_PersoLightOn, procedureTable[111].Proc_PersoLightOff, procedureTable[112].Proc_SetPersoLightColor, procedureTable[113].Proc_SetPersoLightNearFar, procedureTable[114].Proc_SetPersoLightLittleBigAlpha, procedureTable[115].Proc_SetPersoLightGyrophare, procedureTable[116].Proc_SetPersoLightPulse, procedureTable[117].Proc_SetPersoLightParalleleType, procedureTable[118].Proc_SetPersoLightSphericalType, procedureTable[119].Proc_SetPersoLightHotSpotType, procedureTable[120].Proc_SetPersoLightAmbientType, procedureTable[121].Proc_DYL_ChangeGraduallyIntensity, procedureTable[122].Proc_DYL_CopyStaticToDynamic
+00520d40	functions.csv	procedureTable[123].Proc_AddSurfaceHeight, procedureTable[124].Proc_MoveSurfaceHeight, procedureTable[125].Proc_LevelSaveMovingSurface, procedureTable[126].Proc_PlayerSaveMovingSurface
+00520e20	functions.csv	procedureTable[130].Proc_DisplaylValue, procedureTable[131].Proc_DisplayChrono, procedureTable[132].Proc_DisplayString
+00520fa0	functions.csv	procedureTable[133].Proc_ActivateString, procedureTable[134].Proc_EraseString
+00521000	functions.csv	procedureTable[127].Proc_SendSoundRequest, procedureTable[128].Proc_SendVoiceRequest, procedureTable[129].Proc_SendMusicRequest
+005210a0	functions.csv	procedureTable[182].Proc_SetPower, procedureTable[183].Proc_SubPower, procedureTable[184].Proc_AddPower
+00521110	functions.csv	procedureTable[192].Proc_SetParticleGeneratorOn, procedureTable[193].Proc_SetParticleGeneratorOff, procedureTable[194].Proc_SetParticleGenerator, procedureTable[195].Proc_SetGenerationModeNone, procedureTable[196].Proc_SetGenerationModeContinuous, procedureTable[197].Proc_SetGenerationModeCrenel, procedureTable[198].Proc_SetGenerationModeProbability, procedureTable[199].Proc_SetGenerationNumberConstant, procedureTable[200].Proc_SetGenerationNumberProbabilist, procedureTable[201].Proc_SetGenerationInfiniteLifeTime, procedureTable[202].Proc_SetGenerationConstantLifeTime, procedureTable[203].Proc_SetGenerationProbabilistLifeTime
+005213b0	functions.csv	procedureTable[204].Proc_DeactivateBut, procedureTable[205].Proc_ActivateBut
+00521410	functions.csv	procedureTable[206].Proc_None
+00521420	functions.csv	procedureTable[207].Proc_ChangeComport
+005214f0	functions.csv	procedureTable[208].Proc_ChangeComportReflex
+00521590	functions.csv	procedureTable[209].Proc_ChangeMyComport
+005215f0	functions.csv	procedureTable[210].Proc_ChangeMyComportReflex
+00521650	functions.csv	procedureTable[211].Proc_TurnAbsoluteDirection
+00521770	functions.csv	procedureTable[212].Proc_GoAbsoluteDirection
+00521850	functions.csv	procedureTable[213].Proc_Accelerate
+005219a0	functions.csv	procedureTable[214].Proc_Turn, procedureTable[215].Proc_Turn2, procedureTable[224].Proc_SkiTurnLeft, procedureTable[225].Proc_SkiTurnRight
+00521a70	functions.csv	procedureTable[216].Proc_DeltaTurnPerso, procedureTable[217].Proc_TurnPerso
+00521c60	functions.csv	procedureTable[218].Proc_ChangeAction
+00521cd0	functions.csv	procedureTable[219].Proc_ChangeActionRandom
+00521d20	functions.csv	procedureTable[220].Proc_ReInitWay, procedureTable[221].Proc_ReInitWayBack, procedureTable[222].Proc_InitWayWithWp
+00521e90	functions.csv	procedureTable[185].Proc_TransparentDisplay, procedureTable[186].Proc_DefautDisplay, procedureTable[187].Proc_SetTransparency, procedureTable[188].Proc_SetDisplayFixFlag
+00521fe0	functions.csv	procedureTable[234].Proc_SetVisualGMTColor, procedureTable[235].Proc_SetVisualGMTSpecularExponant, procedureTable[236].Proc_SetVisualGMTSpecularCoef, procedureTable[237].Proc_SetVisualGMTDiffuseCoef, procedureTable[238].Proc_SetVisualGMTAmbientCoef, procedureTable[239].Proc_SetVisualGMTAsChromed, procedureTable[240].Proc_SetVisualGMTTextureScrollingCoef, procedureTable[241].Proc_LockVisualGMT, procedureTable[242].Proc_UnlockVisualGMT, procedureTable[243].Proc_SetVisualGMTFrame
+005222f0	functions.csv	procedureTable[227].Proc_SetMechanicalGMTAdhesionCoef, procedureTable[228].Proc_SetMechanicalGMTAbsorptionCoef, procedureTable[229].Proc_SetMechanicalGMTFrictionCoef, procedureTable[230].Proc_SetMechanicalGMTSlideCoef, procedureTable[231].Proc_SetMechanicalGMTProgressionCoef, procedureTable[232].Proc_SetMechanicalGMTPenetrationCoef, procedureTable[233].Proc_SetMechanicalGMTPenetrationMaxCoef
+00522440	functions.csv	procedureTable[189].Proc_StartMenuWithPauseGame, procedureTable[190].Proc_StartMenuWithoutPauseGame, procedureTable[191].Proc_DisplayVignetteDuring
+005224f0	functions.csv	procedureTable[244].Proc_FootPath_AddFootPrint
+00522530	functions.csv	procedureTable[245].Proc_FootPath_Clear
+00522560	functions.csv	procedureTable[302].Proc_ActivateOptionnalSectors, procedureTable[303].Proc_DeactivateOptionnalSectors
+00522590	dispatch/functions.tsv	procedureTable[324].Proc_ActivateCreditsMotorMode, procedureTable[325].Proc_EnableSaveGameAndEscMenu, procedureTable[326].Proc_DisableSaveGameAndEscMenu, procedureTable[327].Proc_EnableSaveGameMenu, procedureTable[328].Proc_DisableSaveGameMenu, procedureTable[329].Proc_ActivateInventoryMotorMode
+00522620	supplement/functions.tsv	procedureTable[330].Proc_ChangeTexture
+00522640	supplement/functions.tsv	procedureTable[305].Proc_SetMouseCursorTexture
+005226b0	dispatch/functions.tsv	procedureTable[315].Proc_EndDialog, procedureTable[316].Proc_RunDialog, procedureTable[317].Proc_ScrollDialog, procedureTable[318].Proc_SelectDialog, procedureTable[319].Proc_PositionDialog, procedureTable[320].Proc_DLG_ChangeAction, procedureTable[321].Proc_DLG_ChangeComport
+00522a80	functions.csv	procedureTable[323].Proc_SND_SetSoundEventActivation
+00522ad0	functions.csv	procedureTable[306].Proc_RestoreComport, procedureTable[307].Proc_RestoreMyComport
+00522bd0	functions.csv	procedureTable[304].Proc_SetGameState
+00522cf0	supplement/functions.tsv	procedureTable[308].SCT_SetTransparence
+00522d50	dispatch/functions.tsv	procedureTable[309].setFadeValue, procedureTable[310].setFadeTexture, procedureTable[311].ActivateFade, procedureTable[312].DeactivateFade, procedureTable[313].ExecuteFade, procedureTable[314].ToggleWideScreen
+00522f00	functions.csv	procedureTable[267].Proc_ChangeOneCustomBit, procedureTable[268].Proc_ChangeManyCustomBits
+00523020	functions.csv	procedureTable[269].Proc_StringAddChar, procedureTable[270].Proc_StringReplaceChar, procedureTable[271].Proc_StringRemoveChar
+00523110	functions.csv	procedureTable[253].Proc_SetPersoAbsolutePosition, procedureTable[254].Proc_RelativeMovePerso, procedureTable[255].Proc_SetModuleAbsolutePosition, procedureTable[256].Proc_RelativeMoveModule, procedureTable[257].Proc_ChangePersoSighting, procedureTable[258].Proc_ChangeModuleSighting, procedureTable[259].Proc_RotatePersoAroundX, procedureTable[260].Proc_RotatePersoAroundY, procedureTable[261].Proc_RotatePersoAroundZ, procedureTable[262].Proc_RotateModuleAroundX, procedureTable[263].Proc_RotateModuleAroundY, procedureTable[264].Proc_RotateModuleAroundZ, procedureTable[265].Proc_ZoomPerso, procedureTable[266].Proc_ZoomModule
+00523c00	functions.csv	procedureTable[248].Proc_OptionChangeScreenSize, procedureTable[249].Proc_OptionChangeDetailsValue, procedureTable[250].Proc_OptionChangeMusicVolume, procedureTable[251].Proc_OptionChangeSfxVolume, procedureTable[252].Proc_OptionChangeVoiceVolume
+00523cb0	functions.csv	procedureTable[272].Proc_SetWeightlessness
+00523d10	functions.csv	procedureTable[273].Proc_OrientWallNormal
+00523e30	functions.csv	procedureTable[275].Proc_FixePositionZDM, procedureTable[276].Proc_FixePositionZDD, procedureTable[277].Proc_FixePositionZDE
+00524020	functions.csv	procedureTable[274].Proc_SetAnimationGravity
+00524080	functions.csv	procedureTable[278].Proc_ChangeLightIntensity
+00524150	functions.csv	procedureTable[281].Proc_FixePointsDeMagie, procedureTable[282].Proc_FixePointsDeMagieMax, procedureTable[283].Proc_InitPointsDeMagie, procedureTable[284].Proc_InitPointsDeMagieMax, procedureTable[285].Proc_AddMagicPoints, procedureTable[286].Proc_AddMagicPointsMax, procedureTable[287].Proc_SubMagicPoints, procedureTable[288].Proc_SubMagicPointsMax
+00524280	functions.csv	procedureTable[289].Proc_CapsSetCapabilities, procedureTable[290].Proc_CapsAddCapabilities, procedureTable[291].Proc_CapsSubCapabilities
+00524340	functions.csv	procedureTable[279].Proc_GiveImpulsionRope
+00524390	functions.csv	procedureTable[280].Proc_RopeHitAWall
+005243b0	functions.csv	procedureTable[292].SCT_ActivateSector, procedureTable[293].SCT_DesactivateSector, procedureTable[294].SCT_ActivateSectorVisibility, procedureTable[295].SCT_DesactivateSectorVisibility, procedureTable[296].SCT_ActivateSectorCollisions, procedureTable[297].SCT_DesactivateSectorCollisions
+005244b0	dispatch/functions.tsv	procedureTable[298].QuitGame
+005244c0	supplement/functions.tsv	procedureTable[299].ReturnToMainMenu
+005244d0	supplement/functions.tsv	procedureTable[300].DisplayVignetteAndReturnToMainMenu, procedureTable[301].DisplayVignetteAndQuitGame
+00524560	supplement/functions.tsv	procedureTable[135].Proc_Camera_UpdatePosition
+00524880	supplement/functions.tsv	procedureTable[137].Procedure_Camera_ActivateSctUpdPatch
+005248c0	supplement/functions.tsv	procedureTable[136].Procedure_Camera_Reset
+00524910	supplement/functions.tsv	procedureTable[138].Procedure_Camera_RestoreAfterTrame
+00524960	supplement/functions.tsv	procedureTable[139].Procedure_Camera_CancelRestoreTrame
+005249b0	supplement/functions.tsv	procedureTable[140].Procedure_Camera_ShowInfo
+00524a20	supplement/functions.tsv	procedureTable[141].Procedure_Camera_ChangeCamera
+00524cc0	supplement/functions.tsv	procedureTable[142].Procedure_Camera_ActiveCamera
+00524d80	dispatch/functions.tsv	procedureTable[143].Procedure_Camera_ChangeDistance
+00524fe0	functions.csv	procedureTable[144].Procedure_Camera_BoundChangeDist
+00525240	functions.csv	procedureTable[145].Procedure_Camera_ChangeCamLinearSpeed
+005254a0	functions.csv	procedureTable[146].Procedure_Camera_ChangeCamLinearInertia
+00525700	functions.csv	procedureTable[147].Procedure_Camera_ChangeCamAngularSpeed
+00525810	functions.csv	procedureTable[148].Procedure_Camera_ChangeCamAngularInertia
+00525a70	functions.csv	procedureTable[149].Procedure_Camera_ChangeTgtLinearSpeed
+00525b80	functions.csv	procedureTable[150].Procedure_Camera_MoveTarget
+00525cf0	functions.csv	procedureTable[151].Procedure_Camera_MoveLookTarget
+00525e60	functions.csv	procedureTable[152].Procedure_Camera_MoveShift
+00525fd0	functions.csv	procedureTable[153].Procedure_Camera_ChangeAngle
+00526360	functions.csv	procedureTable[154].Procedure_Camera_Move
+00526420	functions.csv	procedureTable[155].Procedure_Camera_Turn
+005265d0	functions.csv	procedureTable[156].Procedure_Camera_ManageSavedPos
+005265e0	functions.csv	procedureTable[157].Procedure_Camera_ChangeState
+00526860	functions.csv	procedureTable[158].Procedure_Camera_ChangeFocal
+005269f0	functions.csv	procedureTable[159].Procedure_Camera_ActivateFocalParsing
+00526b00	functions.csv	procedureTable[160].Procedure_Camera_ChangeTargetedPerso, procedureTable[161].Proc_Cam_ChangeTgtChannel, procedureTable[162].Proc_Cam_StopTargettingChannel
+00526db0	functions.csv	procedureTable[163].Procedure_Camera_ResetTargetedPerso
+00526e10	functions.csv	procedureTable[164].Procedure_Camera_Shake
+00526f00	functions.csv	procedureTable[165].Procedure_Camera_SetPosition
+00527210	functions.csv	procedureTable[166].Procedure_Camera_ChangeFlag
+00527530	functions.csv	procedureTable[180].Procedure_Camera_ChangeHard
+00527810	functions.csv	procedureTable[167].Procedure_Camera_SavePositionAsOptimal
+00527820	functions.csv	procedureTable[168].Procedure_Camera_SetAdditionnalTarget
+005278d0	functions.csv	procedureTable[169].Procedure_Camera_SetApexParameters
+005279b0	functions.csv	procedureTable[170].Procedure_Camera_SetCameraZMax, procedureTable[171].Procedure_Camera_ResetCameraZMax, procedureTable[172].Procedure_Camera_SetCameraZMin, procedureTable[173].Procedure_Camera_ResetCameraZMin
+00527aa0	functions.csv	procedureTable[174].Procedure_Camera_SetCameraOrientation
+00527da0	functions.csv	procedureTable[175].Procedure_Camera_SetCameraPosition
+00527de0	functions.csv	procedureTable[176].Procedure_Camera_SetTargetPosition
+00527eb0	functions.csv	procedureTable[177].Procedure_Cam_ChangeOrientAngleMax
+00528080	functions.csv	procedureTable[178].Procedure_Cam_ChangeOrientAngularSpeed
+005281d0	functions.csv	procedureTable[179].Procedure_Cam_ChangeChannel
+005282d0	functions.csv	procedureTable[181].Procedure_Camera_RepositionHard
+00528680	supplement/functions.tsv	keywordTable[4].Me
+005286d0	supplement/functions.tsv	keywordTable[5].MainActor
+00528730	supplement/functions.tsv	keywordTable[6].World
+00528780	supplement/functions.tsv	keywordTable[7].Nobody
+005287c0	supplement/functions.tsv	keywordTable[8].Nowhere
+005287e0	supplement/functions.tsv	keywordTable[9].Noway
+00528800	supplement/functions.tsv	keywordTable[10].CapaNull
+00528820	supplement/functions.tsv	keywordTable[11].NoGraph
+00528840	supplement/functions.tsv	keywordTable[1].Then
+00528860	supplement/functions.tsv	keywordTable[2].Else
+005288c0	functions.csv	keywordTable[0].If
+00528920	functions.csv	keywordTable[3]._EngineGoto
+00528b50	functions.csv	metaActionTable[1].Action_IncrementalTurn
+00528bc0	supplement/functions.tsv	metaActionTable[1].Action_IncrementalTurn
+00528c20	functions.csv	metaActionTable[0].Action_IncrementalTurn2
+00528cd0	functions.csv	metaActionTable[0].Action_IncrementalTurn2
+00528d40	functions.csv	metaActionTable[4].Action_ExecuteAction
+00528d90	supplement/functions.tsv	metaActionTable[4].Action_ExecuteAction, metaActionTable[8].Action_ExecuteActionAndTakeObject, metaActionTable[9].Action_ExecuteActionAndPutObject, metaActionTable[10].Action_ExecuteActionAndLaunchObject, metaActionTable[11].Action_ExecuteActionAndGenerateObject
+00528de0	supplement/functions.tsv	metaActionTable[7].Action_SpeakAndWaitEnd
+00528e20	supplement/functions.tsv	metaActionTable[7].Action_SpeakAndWaitEnd
+00528e40	supplement/functions.tsv	metaActionTable[5].Action_WaitEndOfAction
+00528e60	supplement/functions.tsv	metaActionTable[6].Action_WaitEndOfAnim
+00528e80	supplement/functions.tsv	metaActionTable[8].Action_ExecuteActionAndTakeObject, metaActionTable[9].Action_ExecuteActionAndPutObject
+00528f20	supplement/functions.tsv	metaActionTable[10].Action_ExecuteActionAndLaunchObject
+00528fd0	supplement/functions.tsv	metaActionTable[11].Action_ExecuteActionAndGenerateObject
+005291c0	supplement/functions.tsv	metaActionTable[12].Action_AdjustPersoOnObjectAxes
+005292e0	supplement/functions.tsv	metaActionTable[12].Action_AdjustPersoOnObjectAxes
+00529690	functions.csv	metaActionTable[13].Action_AdjustPersoOnObject
+00529760	functions.csv	metaActionTable[13].Action_AdjustPersoOnObject
+005299c0	functions.csv	metaActionTable[14].Action_RunAway
+00529a70	functions.csv	metaActionTable[20].Action_RunAwayWP
+00529ac0	functions.csv	metaActionTable[2].Action_Pursuit
+00529b20	functions.csv	metaActionTable[3].Action_DeltaPursuit
+00529bb0	functions.csv	metaActionTable[21].Action_GoToWP
+00529c00	functions.csv	metaActionTable[22].Action_GoToWPXY
+00529d00	functions.csv	metaActionTable[23].Action_GoOverWay, metaActionTable[24].Action_GoOverWay3D, metaActionTable[26].Action_GoToNextWPOfWay
+00529d20	supplement/functions.tsv	metaActionTable[25].Action_GoOverWayBack, metaActionTable[27].Action_GoToNextWPOfWayBack
+00529e20	supplement/functions.tsv	metaActionTable[23].Action_GoOverWay
+00529e40	supplement/functions.tsv	metaActionTable[25].Action_GoOverWayBack
+00529e60	supplement/functions.tsv	metaActionTable[26].Action_GoToNextWPOfWay
+00529e80	supplement/functions.tsv	metaActionTable[27].Action_GoToNextWPOfWayBack
+00529f70	supplement/functions.tsv	metaActionTable[24].Action_GoOverWay3D
+00529f90	functions.csv	metaActionTable[18].Action_IncrementalDeltaTurnPerso
+0052a140	functions.csv	metaActionTable[15].Action_IncrementalTurnPosition
+0052a2b0	functions.csv	metaActionTable[16].Action_IncrementalDeltaTurnPerso2
+0052a470	functions.csv	metaActionTable[19].Action_IncrementalTurnPerso
+0052a5e0	functions.csv	metaActionTable[15].Action_IncrementalTurnPosition, metaActionTable[18].Action_IncrementalDeltaTurnPerso, metaActionTable[19].Action_IncrementalTurnPerso, metaActionTable[57].Action_IncrementalTurnAbsDirection
+0052a6d0	functions.csv	metaActionTable[17].Action_IncrementalTurnPerso2
+0052a860	functions.csv	metaActionTable[16].Action_IncrementalDeltaTurnPerso2, metaActionTable[17].Action_IncrementalTurnPerso2
+0052a970	supplement/functions.tsv	metaActionTable[28].Action_GoToPosition
+0052a9a0	supplement/functions.tsv	metaActionTable[29].Action_GoToPositionXY
+0052a9d0	supplement/functions.tsv	metaActionTable[30].Action_MoveLift
+0052aa00	supplement/functions.tsv	metaActionTable[30].Action_MoveLift
+0052ab40	supplement/functions.tsv	metaActionTable[55].Action_PersoGoToPosition
+0052ab80	supplement/functions.tsv	metaActionTable[56].Action_WaitEndOfActionPerso
+0052ad20	functions.csv	metaActionTable[57].Action_IncrementalTurnAbsDirection
+0052ae50	functions.csv	metaActionTable[58].Action_IncTurnPersoAbsDirection
+0052afa0	functions.csv	metaActionTable[58].Action_IncTurnPersoAbsDirection
+0052b0a0	supplement/functions.tsv	metaActionTable[59].Action_WaitNbFrames
+0052b0d0	supplement/functions.tsv	metaActionTable[31].Action_Wait
+0052b100	supplement/functions.tsv	metaActionTable[31].Action_Wait
+0052b140	supplement/functions.tsv	metaActionTable[32].Action_WaitBoolean
+0052b1d0	supplement/functions.tsv	metaActionTable[32].Action_WaitBoolean
+0052b260	supplement/functions.tsv	metaActionTable[33].Action_WaitNextTime
+0052b2c0	supplement/functions.tsv	metaActionTable[33].Action_WaitNextTime
+0052b310	supplement/functions.tsv	metaActionTable[34].Action_WaitInteger
+0052b3c0	dispatch/functions.tsv	metaActionTable[34].Action_WaitInteger
+0052b4c0	functions.csv	metaActionTable[35].Action_WaitReal
+0052b570	functions.csv	metaActionTable[35].Action_WaitReal
+0052b6b0	functions.csv	metaActionTable[37].Action_IncrementalTurnPersoW
+0052b8b0	functions.csv	metaActionTable[36].Action_IncrementalTurnPositionW
+0052ba80	functions.csv	metaActionTable[36].Action_IncrementalTurnPositionW, metaActionTable[37].Action_IncrementalTurnPersoW
+0052bba0	supplement/functions.tsv	metaActionTable[51].Action_WaitEndOfFade
+0052bbb0	supplement/functions.tsv	metaActionTable[52].Action_SendSoundRequestAndWait
+0052bc00	supplement/functions.tsv	metaActionTable[52].Action_SendSoundRequestAndWait
+0052bc30	supplement/functions.tsv	metaActionTable[53].Action_SendVoiceRequestAndWait
+0052bc80	supplement/functions.tsv	metaActionTable[53].Action_SendVoiceRequestAndWait
+0052bcb0	supplement/functions.tsv	metaActionTable[54].Action_WaitEndOfDeco
+0052bcc0	supplement/functions.tsv	metaActionTable[50].Action_SwimToSurface
+0052c140	functions.csv	metaActionTable[48].Action_RotateModule
+0052c260	functions.csv	metaActionTable[48].Action_RotateModule, metaActionTable[49].Action_RotateModuleToPerso
+0052c340	functions.csv	metaActionTable[49].Action_RotateModuleToPerso
+0052c4d0	functions.csv	metaActionTable[38].Action_Camera_GoToPosition
+0052c5e0	functions.csv	metaActionTable[39].Action_Camera_GoToWP
+0052c9d0	functions.csv	metaActionTable[40].Action_Camera_GoOverWay, metaActionTable[42].Action_Camera_GoToNextWPOfWay
+0052c9f0	functions.csv	metaActionTable[41].Action_Camera_GoOverWayBack, metaActionTable[43].Action_Camera_GoToNextWPOfWayBack
+0052ca10	functions.csv	metaActionTable[40].Action_Camera_GoOverWay
+0052ca30	functions.csv	metaActionTable[41].Action_Camera_GoOverWayBack
+0052ca50	functions.csv	metaActionTable[42].Action_Camera_GoToNextWPOfWay
+0052ca70	functions.csv	metaActionTable[43].Action_Camera_GoToNextWPOfWayBack
+0052ca90	functions.csv	metaActionTable[44].Action_Camera_StayInWay
+0052cb30	functions.csv	metaActionTable[44].Action_Camera_StayInWay
+0052d130	functions.csv	metaActionTable[45].Action_Camera_GoToFromTarget
+0052d2c0	functions.csv	metaActionTable[45].Action_Camera_GoToFromTarget
+0052d3c0	functions.csv	metaActionTable[46].Action_Camera_Shake
+0052d4a0	supplement/functions.tsv	metaActionTable[46].Action_Camera_Shake
+0052d570	supplement/functions.tsv	metaActionTable[47].Action_Camera_WaitUntil

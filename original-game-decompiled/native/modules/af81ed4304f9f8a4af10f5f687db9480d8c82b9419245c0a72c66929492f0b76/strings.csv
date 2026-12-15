@@ -1,0 +1,111 @@
+address,length,type,value,referenced_from_functions
+004050cc,16,string,runtime error ,
+004050e0,16,string,"TLOSS error
+",
+004050f0,16,string,"SING error
+",
+00405100,16,string,"DOMAIN error
+",
+00405110,40,string,"R6028
+- unable to initialize heap
+",
+00405138,56,string,"R6027
+- not enough space for lowio initialization
+",
+00405170,56,string,"R6026
+- not enough space for stdio initialization
+",
+004051a8,40,string,"R6025
+- pure virtual function call
+",
+004051d0,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00405208,44,string,"R6019
+- unable to open console device
+",
+00405234,36,string,"R6018
+- unexpected heap error
+",
+00405258,48,string,"R6017
+- unexpected multithread lock error
+",
+00405288,44,string,"R6016
+- not enough space for thread data
+",
+004052b4,36,string,"
+abnormal program termination
+",
+004052d8,44,string,"R6009
+- not enough space for environment
+",00403160;004063a4
+00405304,44,string,"R6008
+- not enough space for arguments
+",
+00405330,40,string,"R6002
+- floating point not loaded
+",
+00405358,37,string,Microsoft Visual C++ Runtime Library,00403160
+00405384,28,string,"Runtime Error!
+
+Program: ",00403160
+004053a4,24,string,<program name unknown>,00403160
+004053c4,19,string,GetLastActivePopup,004041d0
+004053d8,16,string,GetActiveWindow,004041d0
+004053e8,12,string,MessageBoxA,004041d0
+004053f4,11,string,user32.dll,004041d0
+004054fe,13,TerminatedCString,GetLastError,
+0040550e,13,TerminatedCString,CreateMutexA,
+0040551e,12,TerminatedCString,CloseHandle,
+0040552c,19,TerminatedCString,GetModuleFileNameA,
+00405542,8,TerminatedCString,WinExec,
+0040554c,21,TerminatedCString,SetCurrentDirectoryA,
+00405562,13,TerminatedCString,KERNEL32.dll,
+00405572,12,TerminatedCString,MessageBoxA,
+0040557e,11,TerminatedCString,USER32.dll,
+0040558c,9,TerminatedCString,ReadFile,
+00405598,12,TerminatedCString,GetFileType,
+004055a6,12,TerminatedCString,CreateFileA,
+004055b4,17,TerminatedCString,GetModuleHandleA,
+004055c8,16,TerminatedCString,GetStartupInfoA,
+004055da,16,TerminatedCString,GetCommandLineA,
+004055ec,11,TerminatedCString,GetVersion,
+004055fa,12,TerminatedCString,ExitProcess,
+00405608,17,TerminatedCString,TerminateProcess,
+0040561c,18,TerminatedCString,GetCurrentProcess,
+00405630,13,TerminatedCString,SetStdHandle,
+00405640,15,TerminatedCString,SetHandleCount,
+00405652,13,TerminatedCString,GetStdHandle,
+00405662,15,TerminatedCString,SetFilePointer,
+00405674,13,TerminatedCString,SetEndOfFile,
+00405684,25,TerminatedCString,UnhandledExceptionFilter,
+004056a0,24,TerminatedCString,FreeEnvironmentStringsA,
+004056ba,20,TerminatedCString,MultiByteToWideChar,
+004056d0,24,TerminatedCString,FreeEnvironmentStringsW,
+004056ea,22,TerminatedCString,GetEnvironmentStrings,
+00405702,23,TerminatedCString,GetEnvironmentStringsW,
+0040571c,20,TerminatedCString,WideCharToMultiByte,
+00405732,10,TerminatedCString,GetCPInfo,
+0040573e,7,TerminatedCString,GetACP,
+00405748,9,TerminatedCString,GetOEMCP,
+00405754,12,TerminatedCString,HeapDestroy,
+00405762,11,TerminatedCString,HeapCreate,
+00405770,12,TerminatedCString,VirtualFree,
+0040577e,10,TerminatedCString,RtlUnwind,
+0040578a,10,TerminatedCString,WriteFile,
+00405796,10,TerminatedCString,HeapAlloc,
+004057a2,9,TerminatedCString,HeapFree,
+004057ae,13,TerminatedCString,LCMapStringA,
+004057be,13,TerminatedCString,LCMapStringW,
+004057ce,15,TerminatedCString,GetStringTypeA,
+004057e0,15,TerminatedCString,GetStringTypeW,
+004057f2,13,TerminatedCString,VirtualAlloc,
+00405802,15,TerminatedCString,GetProcAddress,
+00405814,13,TerminatedCString,LoadLibraryA,
+00406020,24,string,Can't open loader.ini !,00401080
+00406038,12,string,Setup error,00401080
+00406044,25,string,SetupUbi.exe -UBI_SAFETY,00401080
+00406060,11,string,loader.ini,00401080
+0040606c,13,string,SetupUbi.exe,00401080
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

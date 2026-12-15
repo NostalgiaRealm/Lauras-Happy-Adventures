@@ -1,0 +1,13 @@
+start,end_inclusive,length,classification,first_bytes_hex
+10001001,10001004,4,padding,cccccccc
+1000100f,1000101d,15,undefined_bytes_ambiguous,e92b010000e959010000e997000000
+10001032,10001036,5,undefined_bytes_ambiguous,e9a4000000
+1000103c,10001040,5,undefined_bytes_ambiguous,e9d2000000
+10001046,1000108f,74,padding,cccccccccccccccccccccccccccccccc
+10001258,100012df,136,undefined_bytes_ambiguous,cccccccccccccccccccccccccccccccc
+100013e7,100013ef,9,padding,cccccccccccccccccc
+100014e3,100014e9,7,undefined_bytes_ambiguous,ccff2504510010
+1000152f,1000152f,1,padding,cc
+10001548,1000154f,8,undefined_bytes_ambiguous,ff2508510010cccc
+10001575,10001575,1,padding,cc
+1000157c,100027ff,4740,undefined_bytes_ambiguous,ff25c4500010cccccccccccccccccccc

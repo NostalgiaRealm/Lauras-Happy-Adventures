@@ -1,0 +1,465 @@
+{
+ "assemblies": 88,
+ "profiles": {
+  "br": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "efg": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "esus": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "nlit": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "p3/English": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "p3/French": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "p3/German": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ],
+  "pt": [
+   "1etage",
+   "2etage",
+   "3rdfloor",
+   "cave",
+   "caverne",
+   "fin",
+   "grenier",
+   "intro",
+   "jardin",
+   "marelle_4",
+   "village"
+  ]
+ },
+ "totals_with_shared_fix": {
+  "objects": 16972,
+  "actors": 8032,
+  "models": 5997,
+  "behaviors": 33820,
+  "scripts": 42519,
+  "nodes": 1591425
+ },
+ "raw_end_patterns": {
+  "0000000000000008": 42519
+ },
+ "distinct_sna_files": 74,
+ "observed_end_offsets": 13461,
+ "recovered_end_offsets": 13461,
+ "unused_end_candidates": [],
+ "localized_images": 156,
+ "sound_tables": 156,
+ "sound_writes": 36191,
+ "script_sound_sites": 5237,
+ "bank_conflicts": [
+  {
+   "edition": "pt",
+   "language": "greek",
+   "bank": 7,
+   "common_events": 9,
+   "overlay_events": 2,
+   "expected": 9
+  },
+  {
+   "edition": "pt",
+   "language": "greek",
+   "bank": 12,
+   "common_events": 28,
+   "overlay_events": 2,
+   "expected": 28
+  }
+ ],
+ "dialogue_fields": {
+  "items": 11827,
+  "speeches": 5136,
+  "events": 5130
+ },
+ "intro_samples": {
+  "br": {
+   "assembly": "5ceda1e97ac3a250adb716148743ad217e9871aee5ba68f134b570845374eb2a",
+   "instruction": {
+    "site": "level:1101+001bf4@026eb244",
+    "script": "level:1101+001be4@026eb234",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+001e54@026eb4a4",
+     "script": "level:1101+001be4@026eb234",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+001f5c@026eb5ac",
+     "script": "level:1101+001be4@026eb234",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020124aa66020000030e010000000000010000000000000002007100000000000301"
+  },
+  "efg": {
+   "assembly": "7190a800c0238bcbb6848eda908f8c5c19ae679afe5ead70370fb8956baac0a1",
+   "instruction": {
+    "site": "level:1101+001bf4@01f722b4",
+    "script": "level:1101+001be4@01f722a4",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+001e54@01f72514",
+     "script": "level:1101+001be4@01f722a4",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+001f5c@01f7261c",
+     "script": "level:1101+001be4@01f722a4",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a00000000000201d403f3010000030e010000000000010000000000000002007100000000000301"
+  },
+  "esus": {
+   "assembly": "afa13dcc77d8929535eeedc89f61d7e26cca688d155c228fe36f5646e969ca63",
+   "instruction": {
+    "site": "level:1101+001bf4@01cf18bc",
+    "script": "level:1101+001be4@01cf18ac",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+001e54@01cf1b1c",
+     "script": "level:1101+001be4@01cf18ac",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+001f5c@01cf1c24",
+     "script": "level:1101+001be4@01cf18ac",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a00000000000201d403cb010000030e010000000000010000000000000002007100000000000301"
+  },
+  "nlit": {
+   "assembly": "f2f37446ed1eb324f3ad1508db625fcd1e38c3809a6fcc92fd20055cc40535d0",
+   "instruction": {
+    "site": "level:1101+001bf4@0277b244",
+    "script": "level:1101+001be4@0277b234",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+001e54@0277b4a4",
+     "script": "level:1101+001be4@0277b234",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+001f5c@0277b5ac",
+     "script": "level:1101+001be4@0277b234",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020124aa6f020000030e010000000000010000000000000002007100000000000301"
+  },
+  "p3/English": {
+   "assembly": "39f19a27c5b20c8a5bc5a631cce334d7b03782982b07ccc69267b5ee3998b704",
+   "instruction": {
+    "site": "level:1101+002094@04539084",
+    "script": "level:1101+002084@04539074",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+0022f4@045392e4",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+0023fc@045393ec",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020154533d040000030e010000000000010000000000000002007300000000000301"
+  },
+  "p3/French": {
+   "assembly": "c06e5caf262ce608e8ccd6e576d49cbe0d1ed6b07620231a89da3ead17a9ea19",
+   "instruction": {
+    "site": "level:1101+002094@04539084",
+    "script": "level:1101+002084@04539074",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+0022f4@045392e4",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+0023fc@045393ec",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020154533d040000030e010000000000010000000000000002007300000000000301"
+  },
+  "p3/German": {
+   "assembly": "1c26c18d5708c7782c8f466f3ed199d692b9fe2f193c3281ca77e4d5eeb1f1ac",
+   "instruction": {
+    "site": "level:1101+002094@04539084",
+    "script": "level:1101+002084@04539074",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+0022f4@045392e4",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+0023fc@045393ec",
+     "script": "level:1101+002084@04539074",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020154533d040000030e010000000000010000000000000002007300000000000301"
+  },
+  "pt": {
+   "assembly": "778262ae2620e2c4e6d993e40c1b28c097bc536ef29cc21fb007050e159d3878",
+   "instruction": {
+    "site": "level:1101+001bf4@029eb723",
+    "script": "level:1101+001be4@029eb713",
+    "behaviors": [
+     "mDummyIntroCam.Rule[1]"
+    ],
+    "button": "Button_Skip",
+    "binding": 916
+   },
+   "skip_branch": [
+    {
+     "site": "level:1101+001e54@029eb983",
+     "script": "level:1101+001be4@029eb713",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMapAtPosition",
+     "args": [
+      "String('3rdfloor')",
+      "String('igameintrokim')",
+      "String('igameintrocam')"
+     ]
+    },
+    {
+     "site": "level:1101+001f5c@029eba8b",
+     "script": "level:1101+001be4@029eb713",
+     "behaviors": [
+      "mDummyIntroCam.Rule[1]"
+     ],
+     "call": "Proc_ChangeMap",
+     "args": [
+      "String('marelle_4')"
+     ]
+    }
+   ],
+   "source_node_bytes": "00000000000001000a0000000000020124aa96020000030e010000000000010000000000000002007100000000000301"
+  }
+ }
+}

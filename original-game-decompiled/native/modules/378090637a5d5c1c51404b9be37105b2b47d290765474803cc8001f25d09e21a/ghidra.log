@@ -1,0 +1,220 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
+INFO  Using log config file: jar:file:<GHIDRA_12.1.4>/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (984 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2218 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:<GHIDRA_12.1.4>/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/JVM/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PDB/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Base/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/PIC/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    <PROJECT>/tools/native/ghidra
+    <GHIDRA_12.1.4>/Ghidra/Processors/DATA/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/GnuDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/8051/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PyGhidra/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SystemEmulation/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BSim/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FunctionID/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Decompiler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FileFormats/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/VersionTracking/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/Atmel/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /proc/self/cwd/analysis-databases/native/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a (HeadlessAnalyzer)  
+INFO  IMPORTING: file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe?MD5=4b992aad4ad1c27c770b605d94cefb88...
+------------------------------------------------
+
+Searching 7 paths for library AVIFIL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DDRAW.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DINPUT.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MFC42.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MSACM32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MSVCRT.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MSVFW32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINMM.DLL...
+Library not found.
+------------------------------------------------
+
+Applying <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/msvcrt.exports
+Applying <GHIDRA_12.1.4>/Ghidra/Features/Base/data/symbols/win32/mfc42.exports
+Applying <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/dinput.exports
+Applying <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/ddraw.exports
+Linking the External Programs of 'Laura.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [MSVCRT.DLL] -> not found in project
+  [MFC42.DLL] -> not found in project
+  [DINPUT.DLL] -> not found in project
+  [DDRAW.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+  [AVIFIL32.DLL] -> not found in project
+  [MSVFW32.DLL] -> not found in project
+  [MSACM32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+WARN  Decompiling 00488e40: Unable to read bytes at ram:76760100 (DecompileCallback)  
+WARN  Decompiling 00523090: Unable to read bytes at ram:03020100 (DecompileCallback)  
+WARN  Decompiling 00523090: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  Packed database cache: <GHIDRA_TEMP>/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.698 secs
+    Apply Data Archives                        0.531 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.155 secs
+    Create Address Tables                      0.353 secs
+    Create Address Tables - One Time           0.647 secs
+    Create Function                            0.688 secs
+    Data Reference                             0.610 secs
+    Decompiler Switch Analysis                26.885 secs
+    Demangler Microsoft                        0.314 secs
+    Disassemble                                0.732 secs
+    Disassemble Entry Points                   4.680 secs
+    Disassemble Entry Points - One Time        0.016 secs
+    Embedded Media                             0.101 secs
+    External Entry References                  0.021 secs
+    Function ID                                1.634 secs
+    Function Start Pre Search                  0.034 secs
+    Function Start Search                      0.174 secs
+    Function Start Search After Code           0.091 secs
+    Function Start Search After Data           0.046 secs
+    Function Start Search delayed - One Time   0.015 secs
+    Non-Returning Functions - Discovered       0.724 secs
+    Non-Returning Functions - Known            0.013 secs
+    PDB Universal                              0.013 secs
+    Reference                                  0.891 secs
+    Scalar Operand References                  1.430 secs
+    Shared Return Calls                        0.428 secs
+    Stack                                      9.090 secs
+    Subroutine References                      1.420 secs
+    Subroutine References - One Time           0.003 secs
+    Windows x86 PE Exception Handling          0.008 secs
+    Windows x86 PE RTTI Analyzer               0.102 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.017 secs
+    WindowsResourceReference                   0.392 secs
+    X86 Function Callee Purge                  0.819 secs
+    x86 Constant Reference Analyzer            9.097 secs
+-----------------------------------------------------
+     Total Time   62 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '<PROJECT>/original-game-decompiled/native/modules/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a' '0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=59 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=1197 prologue=670 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '<PROJECT>/original-game-decompiled/native/modules/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a' '0' '4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 00488e40: Unable to read bytes at ram:76760100 (DecompileCallback)  
+INFO  ExportModule.java> exported 1000/7531 (GhidraScript)  
+INFO  ExportModule.java> exported 2000/7531 (GhidraScript)  
+INFO  ExportModule.java> exported 3000/7531 (GhidraScript)  
+INFO  ExportModule.java> exported 4000/7531 (GhidraScript)  
+INFO  ExportModule.java> exported 5000/7531 (GhidraScript)  
+WARN  Decompiling 00523090: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  ExportModule.java> exported 6000/7531 (GhidraScript)  
+WARN  Decompiling 00523090: Unable to read bytes at ram:03020100 (DecompileCallback)  
+INFO  ExportModule.java> exported 7000/7531 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=7531 decompiled=7531 assembly_only=0 out=<PROJECT>/original-game-decompiled/native/modules/378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call-Fixup Installer                       0.022 secs
+    Create Function                            0.003 secs
+    Data Reference                             0.001 secs
+    Decompiler Switch Analysis                26.858 secs
+    Function Start Search                      0.006 secs
+    Function Start Search After Code           0.014 secs
+    Function Start Search After Data           0.001 secs
+    Non-Returning Functions - Discovered       0.299 secs
+    Reference                                  0.059 secs
+    Scalar Operand References                  0.224 secs
+    Shared Return Calls                        0.139 secs
+    Stack                                      3.451 secs
+    Subroutine References                      0.114 secs
+    Subroutine References - One Time           0.000 secs
+    WindowsResourceReference                   0.275 secs
+    X86 Function Callee Purge                  0.239 secs
+    x86 Constant Reference Analyzer            0.981 secs
+-----------------------------------------------------
+     Total Time   32 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/Exe/D3D/Laura.exe (HeadlessAnalyzer)  
+INFO  /Laura.exe: file created (<USER>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /Laura.exe (378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a:/Laura.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

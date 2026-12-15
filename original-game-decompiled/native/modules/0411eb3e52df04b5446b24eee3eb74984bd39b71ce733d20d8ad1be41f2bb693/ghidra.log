@@ -1,0 +1,164 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
+INFO  Using log config file: jar:file:<GHIDRA_12.1.4>/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1301 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4108 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:<GHIDRA_12.1.4>/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/JVM/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PDB/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Base/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/PIC/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    <PROJECT>/tools/native/ghidra
+    <GHIDRA_12.1.4>/Ghidra/Processors/DATA/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/GnuDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/8051/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PyGhidra/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SystemEmulation/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BSim/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FunctionID/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Decompiler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FileFormats/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/VersionTracking/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/Atmel/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693 (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /proc/self/cwd/analysis-databases/native/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693 (HeadlessAnalyzer)  
+INFO  IMPORTING: file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL?MD5=d327eca68d6de8bb8edd822406c1b126...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINMM.DLL...
+Library not found.
+------------------------------------------------
+
+Linking the External Programs of 'WAVMWBVR.DLL' to imported libraries...
+  [WINMM.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+INFO  Packed database cache: <GHIDRA_TEMP>/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.573 secs
+    Apply Data Archives                        1.388 secs
+    Call Convention ID                         0.006 secs
+    Call-Fixup Installer                       0.054 secs
+    Create Address Tables                      0.060 secs
+    Create Address Tables - One Time           0.160 secs
+    Create Function                            0.275 secs
+    Data Reference                             0.136 secs
+    Decompiler Parameter ID                    6.967 secs
+    Decompiler Switch Analysis                 4.818 secs
+    Demangler Microsoft                        0.021 secs
+    Disassemble                                0.223 secs
+    Disassemble Entry Points                   1.449 secs
+    Disassemble Entry Points - One Time        0.005 secs
+    Embedded Media                             0.015 secs
+    External Entry References                  0.002 secs
+    Function ID                                1.231 secs
+    Function Start Pre Search                  0.022 secs
+    Function Start Search                      0.063 secs
+    Function Start Search After Code           0.023 secs
+    Function Start Search After Data           0.092 secs
+    Function Start Search delayed - One Time   0.002 secs
+    Non-Returning Functions - Discovered       0.119 secs
+    Non-Returning Functions - Known            0.065 secs
+    PDB Universal                              0.056 secs
+    Reference                                  0.293 secs
+    Scalar Operand References                  0.446 secs
+    Shared Return Calls                        0.206 secs
+    Stack                                      1.494 secs
+    Subroutine References                      0.419 secs
+    Subroutine References - One Time           0.013 secs
+    Windows x86 PE Exception Handling          0.026 secs
+    Windows x86 PE RTTI Analyzer               0.110 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.055 secs
+    WindowsResourceReference                   0.444 secs
+    X86 Function Callee Purge                  0.124 secs
+    x86 Constant Reference Analyzer            2.088 secs
+-----------------------------------------------------
+     Total Time   23 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '<PROJECT>/original-game-decompiled/native/modules/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693' '0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=5 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=155 prologue=19 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '<PROJECT>/original-game-decompiled/native/modules/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693' '0' '4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=746 decompiled=746 assembly_only=0 out=<PROJECT>/original-game-decompiled/native/modules/0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.001 secs
+    Data Reference                             0.000 secs
+    Decompiler Parameter ID                    1.347 secs
+    Decompiler Switch Analysis                 0.252 secs
+    Function Start Search                      0.001 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.000 secs
+    Non-Returning Functions - Discovered       0.002 secs
+    Reference                                  0.003 secs
+    Scalar Operand References                  0.009 secs
+    Shared Return Calls                        0.008 secs
+    Stack                                      0.085 secs
+    Subroutine References                      0.002 secs
+    WindowsResourceReference                   0.246 secs
+    X86 Function Callee Purge                  0.008 secs
+    x86 Constant Reference Analyzer            0.033 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file://<PROJECT>/working-media/discs/esus/DLL/WAVMWBVR.DLL (HeadlessAnalyzer)  
+INFO  /WAVMWBVR.DLL: file created (<USER>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /WAVMWBVR.DLL (0411eb3e52df04b5446b24eee3eb74984bd39b71ce733d20d8ad1be41f2bb693:/WAVMWBVR.DLL) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

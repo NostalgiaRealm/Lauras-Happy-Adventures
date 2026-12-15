@@ -1,0 +1,650 @@
+address,length,type,value,referenced_from_functions
+1002906c,15,string,format != NULL,1000bbe0;1000bef0;1000e820;10014700;10014800
+1002907c,10,string,sprintf.c,1000bbe0;10014700
+10029088,15,string,string != NULL,1000bbe0;1000bef0;10014700;10014800
+10029098,9,string,sscanf.c,1000bef0
+100290a4,64,string,"(""inconsistent IOB fields"", stream->_ptr - stream->_base >= 0)",1000c730
+100290e4,10,string,_flsbuf.c,1000c730
+100290f0,12,string,str != NULL,1000c730;10013fc0;10016ad0;10016d30;1001bef0
+10029160,10,unicode,ull),1000c9b0
+10029174,9,string,output.c,1000c9b0
+10029180,15,string,ch != _T('\0'),1000c9b0
+10029190,17,string,Assertion Failed,1002e2a0
+100291a4,6,string,Error,1002e29c
+100291ac,8,string,Warning,1002e298
+100291b4,12,string,%s(%d) : %s,1000d960
+100291c8,18,string,Assertion failed!,1000d960
+100291dc,19,string,Assertion failed: ,1000d960
+100291f0,43,string,_CrtDbgReport: String too long or IO Error,1000d960;1000dcf0
+1002921c,50,string,"Second Chance Assertion Failed: File %s, Line %d
+",1000d960
+10029250,10,string,wsprintfA,1000d960
+1002925c,11,string,user32.dll,1000d960;10014ed0
+10029268,35,string,Microsoft Visual C++ Debug Library,1000dcf0
+1002928c,83,string,"Debug %s!
+
+Program: %s%s%s%s%s%s%s%s%s%s%s
+
+(Press Retry to debug the application)",1000dcf0
+100292e0,10,string,"
+Module: ",1000dcf0
+100292ec,8,string,"
+File: ",1000dcf0
+100292f4,8,string,"
+Line: ",1000dcf0
+10029300,13,string,Expression: ,1000dcf0
+10029314,115,string,"
+
+For information on how your program can cause an assertion
+failure, see the Visual C++ documentation on asserts.",1000dcf0
+1002938c,23,string,<program name unknown>,1000dcf0;10013910
+100293a4,9,string,dbgrpt.c,1000dcf0
+100293b0,22,string,szUserMessage != NULL,1000dcf0
+100293cf,29,string,?IsProcessorFeaturePresent,
+100293ec,9,string,KERNEL32,1000e080
+10029400,6,string,e+000,1000e360
+10029408,15,string,stream != NULL,1000e820;10016cc0;1001be60;1001ebd0
+10029418,8,string,input.c,1000e820
+10029420,11,string,tidtable.c,1000ff30;10010010
+1002942c,9,string,ioinit.c,100101e0
+10029438,7,string,Client,1002e320
+10029440,7,string,Ignore,1002e31c
+1002944c,7,string,Normal,1002e314
+1002945c,50,string,"Error: memory allocation: bad memory block type.
+",100106a0;10010aa0
+10029490,36,string,"Invalid allocation size: %u bytes.
+",100106a0
+100294b8,33,string,"Client hook allocation failure.
+",100106a0
+100294dc,53,string,"Client hook allocation failure at file %hs line %d.
+",100106a0
+10029514,10,string,dbgheap.c,100106a0;10010aa0;10011090;100114a0;10011620
+10029520,18,string,_CrtCheckMemory(),100106a0;10010aa0;10011090;100114a0
+10029534,26,string,_pFirstBlock == pOldBlock,10010aa0
+10029550,25,string,_pLastBlock == pOldBlock,10010aa0
+1002956c,50,string,fRealloc || (!fRealloc && pNewBlock == pOldBlock),10010aa0
+100295a0,58,string,_BLOCK_TYPE(pOldBlock->nBlockUse)==_BLOCK_TYPE(nBlockUse),10010aa0
+100295dc,69,string,pOldBlock->nLine == IGNORE_LINE && pOldBlock->lRequest == IGNORE_REQ,10010aa0
+10029624,34,string,_CrtIsValidHeapPointer(pUserData),10010aa0;10011090;100114a0
+10029648,45,string,"Allocation too large or negative: %u bytes.
+",10010aa0
+10029678,36,string,"Client hook re-allocation failure.
+",10010aa0
+1002969c,56,string,"Client hook re-allocation failure at file %hs line %d.
+",10010aa0
+100296d4,22,string,_pFirstBlock == pHead,10011090
+100296ec,21,string,_pLastBlock == pHead,10011090
+10029704,30,string,pHead->nBlockUse == nBlockUse,10011090;100114a0
+10029724,61,string,pHead->nLine == IGNORE_LINE && pHead->lRequest == IGNORE_REQ,10011090
+10029764,42,string,"DAMAGE: after %hs block (#%d) at 0x%08X.
+",10011090;10011770
+10029790,43,string,"DAMAGE: before %hs block (#%d) at 0x%08X.
+",10011090;10011770
+100297bc,39,string,_BLOCK_TYPE_IS_VALID(pHead->nBlockUse),10011090;100114a0;10011620
+100297e4,27,string,"Client hook free failure.
+",10011090
+10029800,58,string,"memory check error at 0x%08X = 0x%02X, should be 0x%02X.
+",100116e0
+1002983c,41,string,"%hs located at 0x%08X is %u bytes long.
+",10011770
+10029868,32,string,"%hs allocated at file %hs(%d).
+",10011770
+10029888,41,string,"DAMAGE: on top of Free block at 0x%08X.
+",10011770
+100298b4,8,string,DAMAGED,10011770
+100298bc,43,string,"_heapchk fails with unknown return value!
+",10011770
+100298e8,34,string,"_heapchk fails with _HEAPBADPTR.
+",10011770
+1002990c,34,string,"_heapchk fails with _HEAPBADEND.
+",10011770
+10029930,35,string,"_heapchk fails with _HEAPBADNODE.
+",10011770
+10029954,36,string,"_heapchk fails with _HEAPBADBEGIN.
+",10011770
+10029978,35,string,"Bad memory block found at 0x%08X.
+",10011d70
+1002999c,40,string,"_CrtMemCheckPoint: NULL state pointer.
+",10011d70
+100299c4,40,string,"_CrtMemDifference: NULL state pointer.
+",10011ee0
+100299ec,23,string,"Object dump complete.
+",10012010
+10029a04,49,string,"crt block at 0x%08X, subtype %x, %u bytes long.
+",10012010
+10029a38,40,string,"normal block at 0x%08X, %u bytes long.
+",10012010
+10029a60,52,string,"client block at 0x%08X, subtype %x, %u bytes long.
+",10012010
+10029a94,7,string,{%ld} ,10012010
+10029a9c,11,string,%hs(%d) : ,10012010
+10029aa8,20,string,#File Error#(%d) : ,10012010
+10029abc,20,string,"Dumping objects ->
+",10012010
+10029ad0,16,string," Data: <%s> %s
+",100122d0
+10029ae0,6,string,%.2X ,100122d0
+10029ae8,24,string,"Detected memory leaks!
+",100123f0
+10029b00,31,string,"Total allocations: %ld bytes.
+",10012470
+10029b20,33,string,"Largest number used: %ld bytes.
+",10012470
+10029b44,30,string,"%ld bytes in %ld %hs Blocks.
+",10012470
+10029b64,10,string,stdenvp.c,10012540
+10029b70,10,string,stdargv.c,10012680
+10029b7c,9,string,aw_env.c,10013370;100135f0
+10029b88,16,string,runtime error ,
+10029b9c,16,string,"TLOSS error
+",
+10029bac,16,string,"SING error
+",
+10029bbc,16,string,"DOMAIN error
+",
+10029bcc,40,string,"R6028
+- unable to initialize heap
+",
+10029bf4,56,string,"R6027
+- not enough space for lowio initialization
+",
+10029c2c,56,string,"R6026
+- not enough space for stdio initialization
+",
+10029c64,40,string,"R6025
+- pure virtual function call
+",
+10029c8c,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+10029cc4,44,string,"R6019
+- unable to open console device
+",
+10029cf0,36,string,"R6018
+- unexpected heap error
+",
+10029d14,48,string,"R6017
+- unexpected multithread lock error
+",
+10029d44,44,string,"R6016
+- not enough space for thread data
+",
+10029d70,36,string,"
+abnormal program termination
+",
+10029d94,44,string,"R6009
+- not enough space for environment
+",
+10029dc0,44,string,"R6008
+- not enough space for arguments
+",
+10029dec,37,string,"R6002
+- floating point not loaded
+",1002e42c
+10029e14,37,string,Microsoft Visual C++ Runtime Library,10013910
+10029e3c,26,string,"Runtime Error!
+
+Program: ",10013910
+10029e58,10,string,_getbuf.c,10013fc0
+10029e64,8,string,_file.c,100140d0
+10029e6c,11,string,vsprintf.c,10014800
+10029e78,9,string,winsig.c,10014930
+10029e84,19,string,GetLastActivePopup,10014ed0
+10029e98,16,string,GetActiveWindow,10014ed0
+10029ea8,12,string,MessageBoxA,10014ed0
+10029eb4,9,string,mbtowc.c,10016560
+10029ec0,35,string,MB_CUR_MAX == 1 || MB_CUR_MAX == 2,10016560
+10029ee4,10,string,_filbuf.c,10016ad0
+10029ef0,9,string,ungetc.c,10016cc0;10016d30
+10029efc,8,string,mlock.c,10016f50
+10029f04,9,string,aw_map.c,100187b0;10018ac0
+10029f18,9,string,aw_str.c,10018de0;10018ff0
+10029f24,10,string,osfinfo.c,10019190
+10029f30,8,string,LC_TIME,10030cb4
+10029f38,11,string,LC_NUMERIC,10030ca8
+10029f44,12,string,LC_MONETARY,10030c9c
+10029f50,9,string,LC_CTYPE,10019b90;1001a110;10030c90
+10029f5c,11,string,LC_COLLATE,10019b90;1001a110;10030c84
+10029f68,8,string,LC_ALL,
+10029f78,11,string,setlocal.c,10019f80;1001a110
+10029f94,7,string,1#QNAN,1001b460
+10029f9c,6,string,1#INF,1001b460
+10029fa4,6,string,1#IND,1001b460
+10029fac,7,string,1#SNAN,1001b460
+10029fb4,9,string,fclose.c,1001be60;1001bef0
+10029fc0,11,string,inittime.c,1001c090;1001ca10
+10029fcc,10,string,initnum.c,1001cbd0
+10029fd8,10,string,initmon.c,1001cf00
+10029fe4,11,string,initctyp.c,1001d360
+10029ff0,12,string,Paraguay,
+1002a004,8,string,Chile,
+1002a00c,8,string,Ecuador,
+1002a014,12,string,Argentina,
+1002a028,12,string,Colombia,
+1002a034,12,string,Venezuela,
+1002a040,20,string,Dominican Republic,
+1002a054,16,string,South Africa,
+1002a064,8,string,Panama,
+1002a06c,12,string,Luxembourg,
+1002a078,12,string,Costa Rica,
+1002a084,12,string,Switzerland,
+1002a090,12,string,Guatemala,
+1002a09c,8,string,Canada,
+1002a0a4,24,string,Spanish - Modern Sort,
+1002a0bc,12,string,Australia,
+1002a0c8,8,string,English,
+1002a0d0,8,string,Austria,
+1002a0d8,8,string,German,
+1002a0e0,8,string,Belgium,
+1002a0e8,8,string,Mexico,
+1002a0f0,8,string,Spanish,
+1002a0f8,8,string,Basque,
+1002a100,8,string,Sweden,
+1002a108,8,string,Swedish,
+1002a110,8,string,Iceland,
+1002a118,12,string,Icelandic,
+1002a124,8,string,France,
+1002a12c,8,string,French,
+1002a134,8,string,Finland,
+1002a13c,8,string,Finnish,
+1002a144,6,string,Spain,100310bc
+1002a14c,27,string,Spanish - Traditional Sort,100310b4
+1002a168,16,string,united-states,
+1002a178,16,string,united-kingdom,
+1002a188,20,string,trinidad & tobago,
+1002a19c,12,string,south-korea,
+1002a1a8,16,string,south-africa,
+1002a1b8,12,string,south korea,
+1002a1c4,16,string,south africa,
+1002a1dc,12,string,puerto-rico,
+1002a1e8,12,string,pr-china,
+1002a1f4,12,string,pr china,
+1002a204,12,string,new-zealand,
+1002a210,12,string,hong-kong,
+1002a21c,8,string,holland,
+1002a224,16,string,great britain,
+1002a234,8,string,england,
+1002a244,8,string,china,
+1002a24c,8,string,britain,
+1002a254,8,string,america,10030fd8
+1002a268,8,string,swiss,
+1002a270,16,string,swedish-finland,
+1002a280,20,string,spanish-venezuela,
+1002a294,16,string,spanish-uruguay,
+1002a2a4,20,string,spanish-puerto rico,
+1002a2b8,16,string,spanish-peru,
+1002a2c8,20,string,spanish-paraguay,
+1002a2dc,16,string,spanish-panama,
+1002a2ec,20,string,spanish-nicaragua,
+1002a300,16,string,spanish-modern,
+1002a310,16,string,spanish-mexican,
+1002a320,20,string,spanish-honduras,
+1002a334,20,string,spanish-guatemala,
+1002a348,20,string,spanish-el salvador,
+1002a35c,16,string,spanish-ecuador,
+1002a36c,28,string,spanish-dominican republic,
+1002a388,20,string,spanish-costa rica,
+1002a39c,20,string,spanish-colombia,
+1002a3b0,16,string,spanish-chile,
+1002a3c0,16,string,spanish-bolivia,
+1002a3d0,20,string,spanish-argentina,
+1002a3e4,24,string,portuguese-brazilian,
+1002a3fc,20,string,norwegian-nynorsk,
+1002a410,20,string,norwegian-bokmal,
+1002a424,12,string,norwegian,
+1002a430,16,string,italian-swiss,
+1002a440,16,string,irish-english,
+1002a450,16,string,german-swiss,
+1002a460,20,string,german-luxembourg,
+1002a474,20,string,german-lichtenstein,
+1002a488,16,string,german-austrian,
+1002a498,16,string,french-swiss,
+1002a4a8,20,string,french-luxembourg,
+1002a4bc,16,string,french-canadian,
+1002a4cc,16,string,french-belgian,
+1002a4dc,12,string,english-usa,
+1002a4e8,12,string,english-us,
+1002a4f4,12,string,english-uk,
+1002a500,28,string,english-trinidad y tobago,
+1002a51c,24,string,english-south africa,
+1002a534,12,string,english-nz,
+1002a540,16,string,english-jamaica,
+1002a550,12,string,english-ire,
+1002a55c,20,string,english-caribbean,
+1002a570,12,string,english-can,
+1002a57c,16,string,english-belize,
+1002a58c,12,string,english-aus,
+1002a598,20,string,english-american,
+1002a5ac,16,string,dutch-belgian,
+1002a5bc,20,string,chinese-traditional,
+1002a5d0,20,string,chinese-singapore,
+1002a5e4,20,string,chinese-simplified,
+1002a5f8,20,string,chinese-hongkong,
+1002a60c,8,string,chinese,
+1002a61c,12,string,canadian,
+1002a628,8,string,belgian,
+1002a630,12,string,australian,
+1002a63c,20,string,american-english,
+1002a650,20,string,american english,
+1002a664,9,string,american,10030dd0
+1002a678,11,string,_freebuf.c,1001ebd0
+1002a684,8,string,H:mm:ss,1001eed0;100315f8
+1002a68c,20,string,"dddd, MMMM dd, yyyy",1001eed0;100315f4
+1002a6a0,7,string,M/d/yy,1001eed0;100315f0
+1002a6b0,12,string,December,
+1002a6bc,9,string,November,100315e0
+1002a6c8,8,string,October,100315dc
+1002a6d0,10,string,September,100315d8
+1002a6dc,7,string,August,100315d4
+1002a6f4,6,string,April,100315c4
+1002a6fc,6,string,March,100315c0
+1002a704,9,string,February,100315bc
+1002a710,8,string,January,100315b8
+1002a748,9,string,Saturday,10031584
+1002a754,7,string,Friday,10031580
+1002a75c,9,string,Thursday,1003157c
+1002a768,10,string,Wednesday,10031578
+1002a774,8,string,Tuesday,10031574
+1002a77c,7,string,Monday,10031570
+1002a784,7,string,Sunday,1003156c
+1002a7ac,6,string,am/pm,1001fbd0
+1002a7b4,11,string,inithelp.c,10020010
+1002a7c0,24,string,SunMonTueWedThuFriSat,
+1002a7d8,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+1002a800,8,string,tzset.c,10020740
+1002a80c,9,string,aw_loc.c,10020fd0;10021150
+1002a818,11,string,wcstombs.c,100213a0
+1002a824,13,string,pwcs != NULL,100213a0
+1002a834,11,string,wtombenv.c,10021840
+1002a840,9,string,aw_cmp.c,100218f0;10021bf0
+1002a84c,61,string,cchCount1==0 && cchCount2==1 || cchCount1==1 && cchCount2==0,10021bf0
+1002a88c,9,string,setenv.c,10022000;10022360
+1002afc0,12,TerminatedCString,SNDdbgV.DLL,1002ae8c
+1002afcc,32,TerminatedCString,_SND_fn_bIsSupervisaterActive@0,1002af18
+1002afec,28,TerminatedCString,_SND_fn_vKillSupervisater@0,1002af1c
+1002b008,30,TerminatedCString,_SND_fn_vLaunchSupervisater@4,1002af20
+1002b026,33,TerminatedCString,_SND_fn_vSetSupervisaterActive@0,1002af24
+1002b047,45,TerminatedCString,_dbgSND_fn_bDoesSupervisaterSelectResource@0,1002af28
+1002b074,36,TerminatedCString,_dbgSND_fn_pstGetSelectedResource@0,1002af2c
+1002b098,32,TerminatedCString,_dbgSND_fn_vAddEventToObject@16,1002af30
+1002b0b8,27,TerminatedCString,_dbgSND_fn_vAddHistoric@20,1002af34
+1002b0d3,23,TerminatedCString,_dbgSND_fn_vAddMicro@4,1002af38
+1002b0ea,30,TerminatedCString,_dbgSND_fn_vAddVoiceSample@12,1002af3c
+1002b108,28,TerminatedCString,_dbgSND_fn_vAddVolumeLine@4,1002af40
+1002b124,29,TerminatedCString,_dbgSND_fn_vDelVoiceSample@4,1002af44
+1002b141,35,TerminatedCString,_dbgSND_fn_vInitListesSxdVirtual@8,1002af48
+1002b164,32,TerminatedCString,_dbgSND_fn_vKillEventToObject@8,1002af4c
+1002b184,24,TerminatedCString,_dbgSND_fn_vKillMicro@4,1002af50
+1002b19c,29,TerminatedCString,_dbgSND_fn_vKillVolumeLine@4,1002af54
+1002b1b9,23,TerminatedCString,_dbgSND_fn_vLoadBank@4,1002af58
+1002b1d0,31,TerminatedCString,_dbgSND_fn_vPauseVoiceSample@4,1002af5c
+1002b1ef,35,TerminatedCString,_dbgSND_fn_vRajListesSxdVirtual2@4,1002af60
+1002b212,35,TerminatedCString,_dbgSND_fn_vRajListesSxdVirtual@12,1002af64
+1002b235,34,TerminatedCString,_dbgSND_fn_vRefreshSupervisater@0,1002af68
+1002b257,32,TerminatedCString,_dbgSND_fn_vResumeVoiceSample@4,1002af6c
+1002b277,32,TerminatedCString,_dbgSND_fn_vSetParVoiceSample@8,1002af70
+1002b297,26,TerminatedCString,_dbgSND_fn_vSetPosMicro@8,1002af74
+1002b2b1,27,TerminatedCString,_dbgSND_fn_vSetPosObject@8,1002af78
+1002b2cc,35,TerminatedCString,_dbgSND_fn_vSetProcessTimeSample@4,1002af7c
+1002b2ef,28,TerminatedCString,_dbgSND_fn_vSetVolumeLine@8,1002af80
+1002b30b,25,TerminatedCString,_dbgSND_fn_vUnLoadBank@4,1002af84
+1002ca30,9,string,Micro ID,10002208
+1002cb48,10,string,Object ID,10002208
+1002cbf0,20,string,Evts:ptr(Id)-asso,
+1002cc48,20,string,Evt[type(EdID)ptr]:,
+1002cc64,20,string,Rsv[name(EdId)ptr]:,
+1002cd68,8,string,Space:,
+1002cdd8,8,string,Id Voie,10004eed
+1002cdf4,8,string,Paused,
+1002ce10,20,string,Res (Grp:Id (Ptr)),
+1002ce48,8,string,Norme:,
+1002ce64,12,string,Instance:,
+1002ce80,16,string,Voie audible:,
+1002ce9c,12,string,Voie hard:,
+1002cebc,6,string,%6.3f,10001a02
+1002cec4,6,string,%6.3f,10001a02
+1002cecc,6,string,%6.3f,10001a02
+1002ced4,6,string,%6.3f,10001a02
+1002cedc,6,string,%6.3f,10001a02
+1002cee4,6,string,%6.3f,10001a02
+1002ceec,6,string,%6.3f,10001a02
+1002cef4,6,string,%6.3f,10001a02
+1002cefc,6,string,%6.3f,10001a02
+1002cf04,6,string,%6.3f,10001a02
+1002cf0c,6,string,%6.3f,10001a02
+1002cf14,6,string,%6.3f,10001a02
+1002cf1c,6,string,%6.3f,10001a02
+1002cf24,7,string,%6.3f-,10001a02
+1002cf2c,13,string,[%x(%x)-%x]-,10001a02
+1002cf4c,18,string,Go to back-ground,10002208
+1002cf60,18,string,Go to Fore-Ground,10002208
+1002cf74,24,string,%02d:%02d:%02d:%03d(%d),10003090
+1002cf8c,10,string,0x%x (%d),10003090
+1002cfa8,9,string,STOP_ALL,10003090
+1002cfb4,10,string,STOP_N_GO,10003090
+1002cfc0,20,string,STOP_N_GO_CROSSFADE,10003090
+1002cfd4,10,string,XTRAPITCH,10003090
+1002cfe0,11,string,XTRAVOLUME,10003090
+1002cfec,8,string,XTRAPAN,10003090
+1002cff4,6,string,EFFET,10003090
+1002cffc,8,string,CHNGVOL,10003090
+1002d00c,14,string,%s:(0x%x)Ox%x,10003090
+1002d01c,14,string,%s (0x%x)0x%x,10003090
+1002d030,12,string,no resource,10003090
+1002d05c,20,string,%02d:%02d:%02d:%03d,1000374a
+1002d078,27,string,%40s (EdId=0x%d; ptr=0x%d),1000374a
+1002d094,18,string,Go to back-ground,1000374a
+1002d0a8,18,string,Go to Fore-Ground,1000374a
+1002d0fc,6,string,%3.2f,100041ed
+1002d10c,18,string,Go to back-ground,100044f5
+1002d120,18,string,Go to Fore-Ground,100044f5
+1002d134,6,string,%d/%d,100048e1
+1002d154,13,string,%d:%d (0x%x),100048e1
+1002d194,18,string,Go to back-ground,10004eed
+1002d1a8,18,string,Go to Fore-Ground,10004eed
+1002d1c0,10,string,0x%x (%x),10005c38
+1002d1d0,15,string, %d loops left,10005c38
+1002d1e0,10,string,0x%x (%x),10005c38
+1002d1ec,11,string,transiting,10005c38
+1002d1f8,26,string,waiting before transition,10005c38
+1002d238,18,string,Go to back-ground,10005ddf
+1002d24c,18,string,Go to Fore-Ground,10005ddf
+1002d260,8,string,%d/1000,10006230
+1002d270,10,string,0x%x (%s),10006a81
+1002d440,26,string,_SND_fn_vGetHModuleMpeg@0,1000af02
+1002d460,25,string,_SND_fn_vGetHModuleWav@0,1000af02
+1002d480,24,string,_SND_fn_vGetHModuleCd@0,1000af02
+1002d498,25,string,_SND_fn_vGetHModuleDbg@0,1000af02
+1002d4b8,27,string,_SND_fn_vGetHModuleAdpcm@0,1000af02
+1002d4d8,28,string,_SND_fn_vGetHModuleRecord@0,1000af02
+1002d4f8,24,string,_SND_fn_vDisplayError@8,1000af02
+1002d510,27,string,_SND_fn_vDisplayErrorEx@12,1000af02
+1002d530,22,string,_SND_fn_iErreurInit@4,1000af02
+1002d548,16,string,__snd_assert@12,1000af02
+1002d558,19,string,_snd_erreur_init@4,1000af02
+1002d570,28,string,_SND_fn_vInitMallocSnd@0,
+1002d590,28,string,_SND_fn_vDesInitMallocSnd@0,
+1002d5b0,24,string,_SND_fn_pvMallocSnd@4,
+1002d5c8,24,string,_SND_fn_pvReAllocSnd@8,
+1002d5e0,20,string,_SND_fn_vFreeSnd@4,
+1002d5f8,24,string,_SND_fn_pvMallocSndEx@8,
+1002d610,28,string,_SND_fn_pvReAllocSndEx@12,
+1002d630,24,string,_SND_fn_vFreeSndEx@8,
+1002d648,32,string,_SND_fn_vResizeMemoryBlockSnd@8,
+1002d668,28,string,_SND_fn_bLoadDataInMem@16,
+1002d688,36,string,_SND_fn_bLoadDataInMemAndSwap@20,
+1002d6b0,32,string,_SND_fn_bSetCurrentDirectory@4,
+1002d6d0,28,string,_SND_fn_dwFileSndLength@4,
+1002d6f0,28,string,_SND_fn_dwWriteFileSnd@12,
+1002d710,28,string,_SND_fn_vAddDataDirectory@4,
+1002d730,32,string,_SND_fn_vRemoveDataDirectory@4,
+1002d750,32,string,_SND_fn_vPurgeDataDirectory@0,
+1002d770,32,string,_SND_fn_bGetOneDataDirectory@12,
+1002d790,36,string,_SND_fn_iGetNumberOfDataDirectory@0,
+1002d7b8,32,string,_SND_fn_iGetIdDataDirectory@4,
+1002d7d8,28,string,_SND_fn_bIsDataDirectory@4,
+1002d7f8,28,string,_SND_fn_vResolveFileName@8,
+1002d818,28,string,_SND_fn_vSetSoftDirectory@4,
+1002d838,32,string,_SND_fn_szGetSoftDirectory@0,
+1002d858,28,string,_SND_fn_dwReadFileSnd@12,
+1002d878,28,string,_SND_fn_dwSeekFileSnd@12,
+1002d898,28,string,_SND_fn_hOpenFileReadSnd@4,
+1002d8b8,24,string,_SND_fn_vCloseFileSnd@4,
+1002d8d0,28,string,_SND_fn_bCanSetOptions@0,
+1002d8f0,24,string,_SND_fn_bGetOptions@16,
+1002d908,24,string,_SND_fn_vSetOptions@12,
+1002d920,28,string,_SND_fn_iGetNumberOfBanks@0,
+1002d940,36,string,_SND_fn_iGetNumberOfEventInBank@4,
+1002d968,28,string,_SND_fn_bStartLoadBanks@0,
+1002d988,28,string,_SND_fn_bStartLoadBanks2@4,
+1002d9a8,20,string,_SND_fn_bInitBank@4,
+1002d9c0,24,string,_SND_fn_bInitBank2@8,
+1002d9d8,24,string,_SND_fn_bEndLoadBanks@0,
+1002d9f0,24,string,_SND_fn_pGetBinEvent@4,
+1002da08,24,string,_SND_fn_pGetBinRes@4,
+1002da20,28,string,_SND_fn_bLoadBinaryBank@4,
+1002da40,28,string,_SND_fn_bUnLoadBinaryBank@4,
+1002da60,24,string,_SND_fn_vInitBankSnd@4,
+1002da78,28,string,_SND_fn_vDesInitBankSnd@0,
+1002da98,32,string,_SND_fn_ucDistanceToVolume@4,
+1002dab8,32,string,_SND_fn_ucDistanceToVolumeEx@8,
+1002dad8,28,string,_SND_fn_rDopplerPitch@16,
+1002daf8,28,string,_SND_fn_vSetDopplerFactor@4,
+1002db18,28,string,_SND_fn_rGetDopplerFactor@0,
+1002db38,28,string,_SND_fn_ucPositionToPan@16,
+1002db58,32,string,_SND_fn_ucPositionToDolby@12,
+1002db78,32,string,_SND_fn_vSetDefaultRollOff@4,
+1002db98,32,string,_SND_fn_vGetDefaultRollOff@4,
+1002dbb8,28,string,_SND_fn_rMulRealRealSnd@8,
+1002dbd8,32,string,_SND_fn_rMulRealRealQuickSnd@8,
+1002dbf8,28,string,_SND_fn_rDivRealRealSnd@8,
+1002dc18,24,string,_SND_fn_rAbsRealSnd@4,
+1002dc30,28,string,_SND_fn_rNormeVectorSnd@4,
+1002dc50,32,string,_SND_fn_rPseudoNormeVectorSnd@4,
+1002dc70,32,string,_SND_fn_rScalaireVectorSnd@8,
+1002dc90,40,string,_SND_fn_rPseudoScalaireNormeVectorSnd@8,
+1002dcb8,32,string,_SND_fn_vProduitVectorSnd@12,
+1002dcd8,28,string,_SND_fn_vInitThreadSnd@0,
+1002dcf8,28,string,_SND_fn_vDesInitThreadSnd@0,
+1002dd18,44,string,_SND_fn_vEnterCriticalSectionThreadSnd_@0,
+1002dd48,40,string,_SND_fn_vQuitCriticalSectionThreadSnd@0,
+1002dd70,32,string,_SND_fn_vMouchardThreadsnd@8,
+1002dd90,36,string,_SND_fn_vWaitForValueThreadSnd@8,
+1002ddb8,28,string,_SND_fn_bTestSnd_Pentium@0,
+1002ddd8,24,string,_SND_fn_bTestSnd_MMX@0,
+1002ddf0,28,string,_SND_fn_bTestSnd_WinMM@4,
+1002de10,28,string,_SND_fn_bTestSnd_Win32@0,
+1002de30,28,string,_SND_fn_bTestSnd_WinNT@0,
+1002de50,28,string,_dbgSND_fn_bGetAskedTheme@8,1000af02
+1002de70,32,string,_dbgSND_fn_bGetThemePosition@12,1000af02
+1002de90,37,string,_dbgSND_fn_vGetInfoForObjectSound@16,1000af02
+1002deb8,34,string,_dbgSND_fn_lGetSizeOfSoundParam@4,1000af02
+1002dee0,30,string,_SND_fn_vSetResNameCallback@4,1000af02
+1002df00,31,string,_SND_fn_czGetResNameFromEdId@4,1000af02
+1002df20,38,string,_dbgSND_fn_bSetResourceStaticVolume@8,1000af02
+1002df48,31,string,_dbgSND_fn_rGetDopplerFactor@0,1000af02
+1002df80,40,string,Moteur sonore ACP - Version M5.7.5 b,
+1002dfa8,63,string,"Function cannot be loaded dynamically:
+%.20s
+from module %.80s",1000ae95
+1002e2c0,6,string," 	-]",1000e820
+1003e4ea,13,TerminatedCString,ReleaseMutex,
+1003e4fa,20,TerminatedCString,WaitForSingleObject,
+1003e510,12,TerminatedCString,GlobalAlloc,
+1003e51e,11,TerminatedCString,GlobalFree,
+1003e52c,16,TerminatedCString,CompareFileTime,
+1003e53e,21,TerminatedCString,SystemTimeToFileTime,
+1003e556,13,TerminatedCString,GetLocalTime,
+1003e566,14,TerminatedCString,GlobalReAlloc,
+1003e576,11,TerminatedCString,DebugBreak,
+1003e584,13,TerminatedCString,CreateThread,
+1003e594,13,TerminatedCString,CreateMutexA,
+1003e5a4,12,TerminatedCString,CloseHandle,
+1003e5b2,19,TerminatedCString,GetModuleFileNameA,
+1003e5c8,15,TerminatedCString,GetProcAddress,
+1003e5d8,13,TerminatedCString,KERNEL32.dll,
+1003e5e8,13,TerminatedCString,SendMessageA,
+1003e5f8,11,TerminatedCString,GetDlgItem,
+1003e606,10,TerminatedCString,EndDialog,
+1003e612,9,TerminatedCString,SetTimer,
+1003e61e,10,TerminatedCString,KillTimer,
+1003e62a,13,TerminatedCString,SetWindowPos,
+1003e63a,15,TerminatedCString,SetWindowTextA,
+1003e64c,20,TerminatedCString,SendDlgItemMessageA,
+1003e662,16,TerminatedCString,GetDlgItemTextA,
+1003e674,16,TerminatedCString,SetDlgItemTextA,
+1003e686,16,TerminatedCString,DialogBoxParamA,
+1003e698,19,TerminatedCString,PostThreadMessageA,
+1003e6ac,11,TerminatedCString,USER32.dll,
+1003e6b8,13,TerminatedCString,COMCTL32.dll,
+1003e6c8,16,TerminatedCString,GetCommandLineA,
+1003e6da,11,TerminatedCString,GetVersion,
+1003e6e8,13,TerminatedCString,GetStdHandle,
+1003e6f8,10,TerminatedCString,WriteFile,
+1003e704,21,TerminatedCString,InterlockedDecrement,
+1003e71c,19,TerminatedCString,OutputDebugStringA,
+1003e732,13,TerminatedCString,LoadLibraryA,
+1003e742,21,TerminatedCString,InterlockedIncrement,
+1003e75a,17,TerminatedCString,GetModuleHandleA,
+1003e76e,12,TerminatedCString,ExitProcess,
+1003e77c,17,TerminatedCString,TerminateProcess,
+1003e790,18,TerminatedCString,GetCurrentProcess,
+1003e7a4,19,TerminatedCString,GetCurrentThreadId,
+1003e7ba,12,TerminatedCString,TlsSetValue,
+1003e7c8,9,TerminatedCString,TlsAlloc,
+1003e7d4,8,TerminatedCString,TlsFree,
+1003e7de,13,TerminatedCString,SetLastError,
+1003e7ee,12,TerminatedCString,TlsGetValue,
+1003e7fc,13,TerminatedCString,GetLastError,
+1003e80c,17,TerminatedCString,GetCurrentThread,
+1003e820,15,TerminatedCString,SetHandleCount,
+1003e832,12,TerminatedCString,GetFileType,
+1003e840,16,TerminatedCString,GetStartupInfoA,
+1003e852,22,TerminatedCString,DeleteCriticalSection,
+1003e86a,14,TerminatedCString,IsBadWritePtr,
+1003e87a,13,TerminatedCString,IsBadReadPtr,
+1003e88a,13,TerminatedCString,HeapValidate,
+1003e89a,10,TerminatedCString,GetCPInfo,
+1003e8a6,7,TerminatedCString,GetACP,
+1003e8b0,9,TerminatedCString,GetOEMCP,
+1003e8bc,24,TerminatedCString,FreeEnvironmentStringsA,
+1003e8d6,20,TerminatedCString,MultiByteToWideChar,
+1003e8ec,24,TerminatedCString,FreeEnvironmentStringsW,
+1003e906,22,TerminatedCString,GetEnvironmentStrings,
+1003e91e,23,TerminatedCString,GetEnvironmentStringsW,
+1003e938,20,TerminatedCString,WideCharToMultiByte,
+1003e94e,12,TerminatedCString,HeapDestroy,
+1003e95c,11,TerminatedCString,HeapCreate,
+1003e96a,12,TerminatedCString,VirtualFree,
+1003e978,15,TerminatedCString,SetFilePointer,
+1003e98a,22,TerminatedCString,SetConsoleCtrlHandler,
+1003e9a2,26,TerminatedCString,InitializeCriticalSection,
+1003e9be,21,TerminatedCString,EnterCriticalSection,
+1003e9d6,21,TerminatedCString,LeaveCriticalSection,
+1003e9ee,14,TerminatedCString,FatalAppExitA,
+1003e9fe,25,TerminatedCString,UnhandledExceptionFilter,
+1003ea1a,10,TerminatedCString,HeapAlloc,
+1003ea26,12,TerminatedCString,HeapReAlloc,
+1003ea34,9,TerminatedCString,HeapFree,
+1003ea40,13,TerminatedCString,VirtualAlloc,
+1003ea50,13,TerminatedCString,LCMapStringA,
+1003ea60,13,TerminatedCString,LCMapStringW,
+1003ea70,15,TerminatedCString,GetStringTypeA,
+1003ea82,15,TerminatedCString,GetStringTypeW,
+1003ea94,13,TerminatedCString,SetStdHandle,
+1003eaa4,6,TerminatedCString,Sleep,
+1003eaac,9,TerminatedCString,ReadFile,
+1003eab8,17,TerminatedCString,FlushFileBuffers,
+1003eacc,14,TerminatedCString,IsValidLocale,
+1003eadc,16,TerminatedCString,IsValidCodePage,
+1003eaee,15,TerminatedCString,GetLocaleInfoA,
+1003eb00,19,TerminatedCString,EnumSystemLocalesA,
+1003eb16,19,TerminatedCString,GetUserDefaultLCID,
+1003eb2c,14,TerminatedCString,GetVersionExA,
+1003eb3c,23,TerminatedCString,GetTimeZoneInformation,
+1003eb56,15,TerminatedCString,GetLocaleInfoW,
+1003eb68,15,TerminatedCString,CompareStringA,
+1003eb7a,15,TerminatedCString,CompareStringW,
+1003eb8c,24,TerminatedCString,SetEnvironmentVariableA,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

@@ -1,0 +1,189 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
+INFO  Using log config file: jar:file:<GHIDRA_12.1.4>/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1431 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (3084 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:<GHIDRA_12.1.4>/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/JVM/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PDB/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Base/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/PIC/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    <PROJECT>/tools/native/ghidra
+    <GHIDRA_12.1.4>/Ghidra/Processors/DATA/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/GnuDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/8051/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PyGhidra/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SystemEmulation/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BSim/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FunctionID/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Decompiler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FileFormats/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/VersionTracking/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/Atmel/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /proc/self/cwd/analysis-databases/native/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d (HeadlessAnalyzer)  
+INFO  IMPORTING: file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe?MD5=70f4af5ee2e2b09764c768708be560d6...
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMCTL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DDRAW.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINSPOOL.DRV...
+Library not found.
+------------------------------------------------
+
+Applying <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/ddraw.exports
+Applying <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/comctl32.exports
+Linking the External Programs of 'VidSelect.exe' to imported libraries...
+  [DDRAW.DLL] -> not found in project
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [WINSPOOL.DRV] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: <GHIDRA_TEMP>/packed-db-cache (PackedDatabaseCache)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Unprocessed TypeDescriptor: void * (TypeDescriptorModel)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.419 secs
+    Apply Data Archives                        0.278 secs
+    Call Convention ID                         0.009 secs
+    Call-Fixup Installer                       0.052 secs
+    Create Address Tables                      0.057 secs
+    Create Address Tables - One Time           0.192 secs
+    Create Function                            0.307 secs
+    Data Reference                             0.127 secs
+    Decompiler Parameter ID                    4.071 secs
+    Decompiler Switch Analysis                 3.148 secs
+    Demangler Microsoft                        0.042 secs
+    Disassemble                                1.205 secs
+    Disassemble Entry Points                   0.184 secs
+    Embedded Media                             0.009 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.553 secs
+    Function Start Pre Search                  0.018 secs
+    Function Start Search                      0.110 secs
+    Function Start Search After Code           0.022 secs
+    Function Start Search After Data           0.021 secs
+    Function Start Search delayed - One Time   0.002 secs
+    Non-Returning Functions - Discovered       0.105 secs
+    Non-Returning Functions - Known            0.006 secs
+    PDB Universal                              0.003 secs
+    Reference                                  0.246 secs
+    Scalar Operand References                  0.269 secs
+    Shared Return Calls                        0.129 secs
+    Stack                                      2.064 secs
+    Subroutine References                      0.215 secs
+    Subroutine References - One Time           0.019 secs
+    Windows x86 PE Exception Handling          3.134 secs
+    Windows x86 PE RTTI Analyzer               0.203 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.025 secs
+    WindowsResourceReference                   0.768 secs
+    X86 Function Callee Purge                  0.102 secs
+    x86 Constant Reference Analyzer            1.743 secs
+-----------------------------------------------------
+     Total Time   19 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '<PROJECT>/original-game-decompiled/native/modules/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d' '0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=7 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=234 prologue=7 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '<PROJECT>/original-game-decompiled/native/modules/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d' '0' '4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> exported 1000/1106 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=1106 decompiled=1106 assembly_only=0 out=<PROJECT>/original-game-decompiled/native/modules/0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.003 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Function                            0.002 secs
+    Decompiler Parameter ID                    1.524 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Function Start Search                      0.000 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.001 secs
+    Reference                                  0.001 secs
+    Scalar Operand References                  0.002 secs
+    Shared Return Calls                        0.012 secs
+    Stack                                      0.185 secs
+    Subroutine References                      0.002 secs
+    WindowsResourceReference                   0.256 secs
+    X86 Function Callee Purge                  0.009 secs
+    x86 Constant Reference Analyzer            0.017 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/Exe/VidSelect/VidSelect.exe (HeadlessAnalyzer)  
+INFO  /VidSelect.exe: file created (<USER>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /VidSelect.exe (0aad76375ccee5465dcc07f50ec21ac5eeaee1c4b97a8bbc47d27eed74d5124d:/VidSelect.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

@@ -1,0 +1,109 @@
+address,length,type,value,referenced_from_functions
+004060c4,16,string,runtime error ,
+004060d8,16,string,"TLOSS error
+",
+004060e8,16,string,"SING error
+",
+004060f8,16,string,"DOMAIN error
+",
+00406108,40,string,"R6028
+- unable to initialize heap
+",
+00406130,56,string,"R6027
+- not enough space for lowio initialization
+",
+00406168,56,string,"R6026
+- not enough space for stdio initialization
+",
+004061a0,40,string,"R6025
+- pure virtual function call
+",
+004061c8,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00406200,44,string,"R6019
+- unable to open console device
+",
+0040622c,36,string,"R6018
+- unexpected heap error
+",
+00406250,48,string,"R6017
+- unexpected multithread lock error
+",
+00406280,44,string,"R6016
+- not enough space for thread data
+",
+004062ac,36,string,"
+abnormal program termination
+",
+004062d0,44,string,"R6009
+- not enough space for environment
+",00403590;004072c4
+004062fc,44,string,"R6008
+- not enough space for arguments
+",
+00406328,40,string,"R6002
+- floating point not loaded
+",
+00406350,37,string,Microsoft Visual C++ Runtime Library,00403590
+0040637c,28,string,"Runtime Error!
+
+Program: ",00403590
+0040639c,24,string,<program name unknown>,00403590
+004063bc,19,string,GetLastActivePopup,00404b40
+004063d0,16,string,GetActiveWindow,00404b40
+004063e0,12,string,MessageBoxA,00404b40
+004063ec,11,string,user32.dll,00404b40
+004064ea,12,TerminatedCString,MessageBoxA,
+004064f6,11,TerminatedCString,USER32.dll,
+00406504,16,TerminatedCString,GetCommandLineA,
+00406516,11,TerminatedCString,GetVersion,
+00406524,12,TerminatedCString,ExitProcess,
+00406532,9,TerminatedCString,HeapFree,
+0040653e,13,TerminatedCString,GetLastError,
+0040654e,12,TerminatedCString,CloseHandle,
+0040655c,10,TerminatedCString,WriteFile,
+00406568,9,TerminatedCString,ReadFile,
+00406574,17,TerminatedCString,TerminateProcess,
+00406588,18,TerminatedCString,GetCurrentProcess,
+0040659c,15,TerminatedCString,SetFilePointer,
+004065ae,25,TerminatedCString,UnhandledExceptionFilter,
+004065ca,19,TerminatedCString,GetModuleFileNameA,
+004065e0,24,TerminatedCString,FreeEnvironmentStringsA,
+004065fa,20,TerminatedCString,MultiByteToWideChar,
+00406610,24,TerminatedCString,FreeEnvironmentStringsW,
+0040662a,22,TerminatedCString,GetEnvironmentStrings,
+00406642,23,TerminatedCString,GetEnvironmentStringsW,
+0040665c,20,TerminatedCString,WideCharToMultiByte,
+00406672,10,TerminatedCString,GetCPInfo,
+0040667e,7,TerminatedCString,GetACP,
+00406688,9,TerminatedCString,GetOEMCP,
+00406694,15,TerminatedCString,SetHandleCount,
+004066a6,13,TerminatedCString,GetStdHandle,
+004066b6,12,TerminatedCString,GetFileType,
+004066c4,16,TerminatedCString,GetStartupInfoA,
+004066d6,12,TerminatedCString,HeapDestroy,
+004066e4,11,TerminatedCString,HeapCreate,
+004066f2,12,TerminatedCString,VirtualFree,
+00406700,10,TerminatedCString,RtlUnwind,
+0040670c,13,TerminatedCString,VirtualAlloc,
+0040671c,10,TerminatedCString,HeapAlloc,
+00406728,13,TerminatedCString,SetStdHandle,
+00406738,17,TerminatedCString,FlushFileBuffers,
+0040674c,12,TerminatedCString,CreateFileA,
+0040675a,13,TerminatedCString,LCMapStringA,
+0040676a,13,TerminatedCString,LCMapStringW,
+0040677a,15,TerminatedCString,GetStringTypeA,
+0040678c,15,TerminatedCString,GetStringTypeW,
+0040679e,15,TerminatedCString,GetProcAddress,
+004067b0,13,TerminatedCString,LoadLibraryA,
+004067c0,13,TerminatedCString,SetEndOfFile,
+004067ce,13,TerminatedCString,KERNEL32.dll,
+00407030,79,string,Executable not found. Place this program in the same directory than Laura.exe.,00401000
+00407080,6,string,Error,00401000
+00407088,53,string,This version of Laura.exe does not need to be fixed.,00401000
+004070c0,42,string,Laura.exe has been modified successfully.,00401000
+004070ec,8,string,Success,00401000
+004070f4,10,string,Laura.exe,00401000
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

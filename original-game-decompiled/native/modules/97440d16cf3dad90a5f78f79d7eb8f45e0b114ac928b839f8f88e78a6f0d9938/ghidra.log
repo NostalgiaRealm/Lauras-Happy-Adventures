@@ -1,0 +1,153 @@
+openjdk version "25.0.5.1" 2026-11-17
+OpenJDK Runtime Environment (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.5.1.2-1) (build 25.0.5.1+2, mixed mode)
+INFO  Using log config file: jar:file:<GHIDRA_12.1.4>/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: <HOME>/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1286 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (2949 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:<GHIDRA_12.1.4>/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/JVM/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PDB/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Base/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/PIC/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    <PROJECT>/tools/native/ghidra
+    <GHIDRA_12.1.4>/Ghidra/Processors/DATA/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/GnuDemangler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/8051/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/PyGhidra/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/SystemEmulation/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BSim/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FunctionID/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/Decompiler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/FileFormats/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/VersionTracking/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Processors/Atmel/ghidra_scripts
+    <GHIDRA_12.1.4>/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938 (HeadlessAnalyzer)  
+INFO  Creating project: /proc/self/cwd/analysis-databases/native/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /proc/self/cwd/analysis-databases/native/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938 (HeadlessAnalyzer)  
+INFO  IMPORTING: file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll?MD5=09445633353aaf29673003b42f05e94b...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Linking the External Programs of 'MPGMXBVR.dll' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: <GHIDRA_12.1.4>/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: failed to locate PDB file in configured locations (PdbUniversalAnalyzer)  
+INFO  Use a script to set the PDB file location. I.e.,
+    PdbAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb")); or
+    PdbUniversalAnalyzer.setPdbFileOption(currentProgram, new File("/path/to/pdb/file.pdb"));
+Or set the symbol server search configuration using:    PdbPlugin.saveSymbolServerServiceConfig(...);
+ This must be done using a pre-script (prior to analysis). (PdbUniversalAnalyzer)  
+INFO  Packed database cache: <GHIDRA_TEMP>/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.472 secs
+    Apply Data Archives                        1.262 secs
+    Call Convention ID                         0.020 secs
+    Call-Fixup Installer                       0.064 secs
+    Create Address Tables                      0.068 secs
+    Create Address Tables - One Time           0.104 secs
+    Create Function                            0.304 secs
+    Data Reference                             0.096 secs
+    Decompiler Parameter ID                    5.292 secs
+    Decompiler Switch Analysis                 4.443 secs
+    Demangler Microsoft                        0.024 secs
+    Disassemble                                0.331 secs
+    Disassemble Entry Points                   0.879 secs
+    Embedded Media                             0.014 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.466 secs
+    Function Start Pre Search                  0.022 secs
+    Function Start Search                      0.064 secs
+    Function Start Search After Code           0.027 secs
+    Function Start Search After Data           0.088 secs
+    Function Start Search delayed - One Time   0.001 secs
+    Non-Returning Functions - Discovered       0.093 secs
+    Non-Returning Functions - Known            0.014 secs
+    PDB Universal                              0.020 secs
+    Reference                                  0.162 secs
+    Scalar Operand References                  0.497 secs
+    Shared Return Calls                        0.191 secs
+    Stack                                      1.045 secs
+    Subroutine References                      0.292 secs
+    Subroutine References - One Time           0.014 secs
+    Windows x86 PE Exception Handling          0.013 secs
+    Windows x86 PE RTTI Analyzer               0.025 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.026 secs
+    WindowsResourceReference                   0.335 secs
+    X86 Function Callee Purge                  0.094 secs
+    x86 Constant Reference Analyzer            1.951 secs
+-----------------------------------------------------
+     Total Time   18 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '<PROJECT>/original-game-decompiled/native/modules/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938' '0'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=4 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=25 prologue=25 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '<PROJECT>/original-game-decompiled/native/modules/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938' '0' '4'  (HeadlessAnalyzer)  
+INFO  SCRIPT: <PROJECT>/tools/native/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=667 decompiled=667 assembly_only=0 out=<PROJECT>/original-game-decompiled/native/modules/97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Data Reference                             0.000 secs
+    Decompiler Parameter ID                    1.344 secs
+    Decompiler Switch Analysis                 0.260 secs
+    Function Start Search                      0.001 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.000 secs
+    Non-Returning Functions - Discovered       0.003 secs
+    Reference                                  0.008 secs
+    Scalar Operand References                  0.013 secs
+    Shared Return Calls                        0.005 secs
+    Stack                                      0.076 secs
+    Subroutine References                      0.004 secs
+    WindowsResourceReference                   0.252 secs
+    X86 Function Callee Purge                  0.005 secs
+    x86 Constant Reference Analyzer            0.074 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file://<PROJECT>/working-media/discs/efg/DLL/MPGMXBVR.dll (HeadlessAnalyzer)  
+INFO  /MPGMXBVR.dll: file created (<USER>) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /MPGMXBVR.dll (97440d16cf3dad90a5f78f79d7eb8f45e0b114ac928b839f8f88e78a6f0d9938:/MPGMXBVR.dll) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

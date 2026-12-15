@@ -1,0 +1,323 @@
+{
+  "machine": 332,
+  "image_base": 4194304,
+  "entry_va": 4200672,
+  "sections": [
+    {
+      "name": ".text",
+      "rva": 4096,
+      "virtual_size": 14182,
+      "file_offset": 1024,
+      "raw_size": 14336,
+      "characteristics": 1610612768,
+      "sha256": "608d8827c401a918daecec70ee29374784672ef8b21b3e0d74ad7c054bce6904",
+      "entropy": 6.40941
+    },
+    {
+      "name": ".rdata",
+      "rva": 20480,
+      "virtual_size": 2082,
+      "file_offset": 15360,
+      "raw_size": 2560,
+      "characteristics": 1073741888,
+      "sha256": "5877b8ad2722504889d65f34b02fd3193e3a41d25896b7023abefd9808d7925c",
+      "entropy": 4.58814
+    },
+    {
+      "name": ".data",
+      "rva": 24576,
+      "virtual_size": 11124,
+      "file_offset": 17920,
+      "raw_size": 10240,
+      "characteristics": 3221225536,
+      "sha256": "f3a38fe25b4471be7b70950c29e872029415925ef9e5ea96b077de9c164545ea",
+      "entropy": 0.61674
+    },
+    {
+      "name": ".rsrc",
+      "rva": 36864,
+      "virtual_size": 1288,
+      "file_offset": 28160,
+      "raw_size": 1536,
+      "characteristics": 1073741888,
+      "sha256": "f947514fa1d43a046899aa82f0e9ee6db2396fa5ceb7256db8bf96583f440a4b",
+      "entropy": 2.73998
+    }
+  ],
+  "imports": [
+    {
+      "library": "KERNEL32.dll",
+      "entries": [
+        {
+          "iat_va": 4214784,
+          "name": "UnhandledExceptionFilter",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214788,
+          "name": "CreateMutexA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214792,
+          "name": "CloseHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214796,
+          "name": "GetModuleFileNameA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214800,
+          "name": "WinExec",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214804,
+          "name": "SetCurrentDirectoryA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214808,
+          "name": "FreeEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214812,
+          "name": "GetEnvironmentStrings",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214816,
+          "name": "ReadFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214820,
+          "name": "GetFileType",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214824,
+          "name": "CreateFileA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214828,
+          "name": "GetModuleHandleA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214832,
+          "name": "GetStartupInfoA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214836,
+          "name": "GetCommandLineA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214840,
+          "name": "GetVersion",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214844,
+          "name": "ExitProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214848,
+          "name": "TerminateProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214852,
+          "name": "GetCurrentProcess",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214856,
+          "name": "SetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214860,
+          "name": "SetHandleCount",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214864,
+          "name": "GetStdHandle",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214868,
+          "name": "SetFilePointer",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214872,
+          "name": "SetEndOfFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214876,
+          "name": "GetLastError",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214880,
+          "name": "FreeEnvironmentStringsA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214884,
+          "name": "MultiByteToWideChar",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214888,
+          "name": "RtlUnwind",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214892,
+          "name": "WriteFile",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214896,
+          "name": "GetEnvironmentStringsW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214900,
+          "name": "WideCharToMultiByte",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214904,
+          "name": "GetCPInfo",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214908,
+          "name": "GetACP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214912,
+          "name": "GetOEMCP",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214916,
+          "name": "HeapDestroy",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214920,
+          "name": "HeapCreate",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214924,
+          "name": "VirtualFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214928,
+          "name": "LCMapStringW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214932,
+          "name": "GetStringTypeA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214936,
+          "name": "HeapAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214940,
+          "name": "HeapFree",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214944,
+          "name": "LCMapStringA",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214948,
+          "name": "GetProcAddress",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214952,
+          "name": "GetStringTypeW",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214956,
+          "name": "VirtualAlloc",
+          "ordinal": null
+        },
+        {
+          "iat_va": 4214960,
+          "name": "LoadLibraryA",
+          "ordinal": null
+        }
+      ]
+    },
+    {
+      "library": "USER32.dll",
+      "entries": [
+        {
+          "iat_va": 4214968,
+          "name": "MessageBoxA",
+          "ordinal": null
+        }
+      ]
+    }
+  ],
+  "exports": [],
+  "resources": [
+    {
+      "type": 3,
+      "name": 1,
+      "lang": 1036,
+      "rva": 37072,
+      "offset": 28368,
+      "size": 744,
+      "sha256": "af0cbcefa2288a2488254d76f488291d3650bead7e821ecace02b359134d6486"
+    },
+    {
+      "type": 3,
+      "name": 2,
+      "lang": 1036,
+      "rva": 37816,
+      "offset": 29112,
+      "size": 296,
+      "sha256": "a23cf970e56963a75791fa9f7be4cc704afda45660c94b8111128e8c475e227c"
+    },
+    {
+      "type": 14,
+      "name": 101,
+      "lang": 1036,
+      "rva": 38112,
+      "offset": 29408,
+      "size": 34,
+      "sha256": "b10e28a32eddb2ab20a46ceae59d9c0786911eb20f0c8dd2a28421f226ea2b8b"
+    }
+  ],
+  "base_relocations": [],
+  "tls_callbacks": [],
+  "overlay_offset": null,
+  "parser_warnings": []
+}
