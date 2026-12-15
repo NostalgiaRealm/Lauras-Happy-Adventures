@@ -1,0 +1,950 @@
+; SCR 507
+; Scripts Parser Version 5.0.7
+; (c) Ubi Simulations 1997
+
+;Version directive, the version number is stored in file result 0
+;$SetCurrentFileLong(0,1.00)
+
+;--------------------------------------------------------------------
+;--- Inventor Items 1etage
+;--------------------------------------------------------------------
+{DecoInit:init
+	DecoToolBar("20","320")
+	DecoButtonWidth("100")
+	DecoReload("0")
+}
+
+{DecoRoom:Salon
+	DecoRoomName("1etage\1etage.spo^SuperObject:SPO_sctsalon")
+	CamTrans("-8.4910","5.1381","4.3442")
+	CamOrient("19.0","30.0")
+	
+	AddObject("*^DecoObject:murs_salon")
+	AddObject("*^DecoObject:kit_salon")
+	AddObject("*^DecoObject:rideaux_salon")
+	AddObject("*^DecoObject:tapis_salon")
+}
+
+;;MURS SALON
+{DecoObject:murs_salon
+	DecoObjectName("1etage\1etage.mod^Geometric:murs_salon")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_salon1")
+	AddListOfButtons("*^DecoListOfButtons:but_mur_salon1")
+}
+
+{DecoListOfTextures:tex_mur_salon1
+;;Default 
+	DecoTexture("1etage\1etage.tex^Texture:TEX_za33ty")
+;;;;
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za94ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za95ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za152ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za153ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za154ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za155ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za156ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za157ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za158ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za159ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za160ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za161ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za162ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za163ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za164ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za165ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za166ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za167ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za168ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za171ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za172ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za173ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za174ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za175ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za176ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za177ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za178ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za179ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za180ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za181ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za182ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za183ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za184ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za185ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za186ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za187ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za188ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za189ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za190ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za191ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za192ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za193ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za194ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za195ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za196ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za197ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za198ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za199ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za200ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za201ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za202ty")
+}
+
+{DecoListOfButtons:but_mur_salon1
+	DecoButton("deco\1etage\boutons\tapisserie\b_za33ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za152ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za157ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za159ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za165ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za166ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za179ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za183ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za196ty.tga")
+
+;; --- a Changer --- DG
+
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;; --- Fin de A changer ----
+}
+
+;;TAPIS SALON
+
+
+{DecoObject:tapis_salon
+	DecoObjectName("1etage\1etage.mod^Geometric:tapis_salon")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_salon1")
+	AddListOfButtons("*^DecoListOfButtons:but_tapis_salon")
+}
+
+{DecoListOfTextures:tex_tapis_salon1
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_za48")
+;;;;;
+; 	DecoTexture("1etage\deco.tex^Texture:TEX_za92")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za89")
+
+;; --- A verifier -----
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za203")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za204")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za205")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za206")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za207")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za208")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za209")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za210")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za211")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za212")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za213")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za214")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za215")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za216")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za217")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za218")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za219")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za220")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za221")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za222")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za223")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za248")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za249")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za250")
+;; --- Fin de A verifier ----
+
+}
+
+{DecoListOfButtons:but_tapis_salon
+	DecoButton("deco\1etage\boutons\tapis\b_za48.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za208.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za210.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za211.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za212.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za215.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za216.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za220.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za250.tga")
+
+
+;; --- A changer -----
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+
+;; --- fin de A changer ----
+
+}
+
+;;RIDEAUX SALON
+{DecoObject:rideaux_salon
+	DecoObjectName("1etage\1etage.mod^Geometric:rideaux_salon")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_salon1")
+	AddListOfButtons("*^DecoListOfButtons:but_rideaux_salon")
+}
+
+{DecoListOfTextures:tex_rideaux_salon1
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_zc12")
+;;;;;
+
+;; --- A verifier ----
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc74")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc75")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc76")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc77")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc78")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc79")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc80")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc81")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc82")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc83")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc84")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc85")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc91")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc92")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc93")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc94")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc95")
+;; --- Fin de A verifier ----
+}
+
+{DecoListOfButtons:but_rideaux_salon
+	DecoButton("deco\1etage\boutons\rideaux\b_zc12.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc74.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc77.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc78.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc79.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc84.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc85.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc94.tga")
+
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;;; --- fin de A changer ----
+
+}
+
+
+;;KIT SALON
+{DecoObject:kit_salon
+	DecoObjectName("1etage\1etage.mod^Geometric:kit_salon")
+	AddListOfTextures("*^DecoListOfTextures:tex_divan1")
+	AddListOfTextures("*^DecoListOfTextures:tex_divan2")
+	AddListOfTextures("*^DecoListOfTextures:tex_divan3")
+	AddListOfTextures("*^DecoListOfTextures:tex_divan4")
+	AddListOfTextures("*^DecoListOfTextures:tex_chaise_salon1")
+	AddListOfTextures("*^DecoListOfTextures:tex_chaise_salon2")
+	AddListOfTextures("*^DecoListOfTextures:tex_chaise_salon3")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil1")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil2")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil3")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil4")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil5")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil6")
+	AddListOfTextures("*^DecoListOfTextures:tex_fauteuil7")
+	AddListOfTextures("*^DecoListOfTextures:tex_pouf1")
+	AddListOfTextures("*^DecoListOfTextures:tex_pouf2")
+	AddListOfButtons("*^DecoListOfButtons:but_kit_salon1")
+}
+
+{DecoListOfTextures:tex_divan1
+;;Default 
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1anz")
+;;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_2anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_3anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_4anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_5anz")
+}
+
+{DecoListOfTextures:tex_divan2
+;;Default 
+;	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1dtxy")
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1c")
+;;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_2c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_3c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_4c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_5c")
+}
+
+{DecoListOfTextures:tex_divan3
+;;Default 
+;	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1atxynz")
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1e")
+;;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_2e")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_3e")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_4e")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_5e")
+}
+
+{DecoListOfTextures:tex_divan4
+;;Default 
+;	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1etxy")
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od11_1f")
+;;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_2f")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_3f")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_4f")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od11_5f")
+}
+
+{DecoListOfButtons:but_kit_salon1
+	DecoButton("deco\1etage\boutons\KitSalon\rouge.tga")
+	DecoButton("deco\1etage\boutons\KitSalon\brun.tga")
+	DecoButton("deco\1etage\boutons\KitSalon\vert.tga")
+	DecoButton("deco\1etage\boutons\KitSalon\bleuGris.tga")	
+	DecoButton("deco\1etage\boutons\KitSalon\orange.tga")
+}
+
+;;Chaises Salon
+
+{DecoListOfTextures:tex_chaise_salon1
+;;default
+ 	DecoTexture("1etage\1etage.tex^Texture:TEX_od15_8anz")
+;;;;;
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_9anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od15_10anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od15_11anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od15_12anz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od15_14anz")
+}
+{DecoListOfTextures:tex_chaise_salon2
+;;default
+ 	DecoTexture("1etage\1etage.tex^Texture:TEX_od15_8bnz")
+;;;;;
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_9bnz")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_10bnz")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_11bnz")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_12bnz")
+; 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_14bnz")
+}
+{DecoListOfTextures:tex_chaise_salon3
+;;default
+ 	DecoTexture("1etage\1etage.tex^Texture:TEX_od15_8c")
+;;;;;
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_9c")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_10c")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_11c")
+ 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_12c")
+; 	DecoTexture("1etage\deco.tex^Texture:TEX_od15_14c")
+}
+
+;;FAUTEUIL SALON
+
+{DecoListOfTextures:tex_fauteuil1
+;;default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_01nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4anz")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6anz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7anz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8anz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9anz")
+}
+
+{DecoListOfTextures:tex_fauteuil2
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_02nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4bnz")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9bnz")
+}
+{DecoListOfTextures:tex_fauteuil3
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_03nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2cnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3cnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5cnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4cnz")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6cnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7cnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8cnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9cnz")
+}
+{DecoListOfTextures:tex_fauteuil4
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_04nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2dnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3dnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5dnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4dnz")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6dnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7dnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8dnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9dnz")
+}
+{DecoListOfTextures:tex_fauteuil5
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_05nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2enz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3enz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5enz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4enz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6enz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7enz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8enz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9enz")
+}
+{DecoListOfTextures:tex_fauteuil6
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_06nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2fnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3fnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5fnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4fnz")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6fnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7fnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8fnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9fnz")
+}
+{DecoListOfTextures:tex_fauteuil7
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od20_07")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_2g")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_3g")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_5g")	
+	DecoTexture("1etage\deco.tex^Texture:TEX_od20_4g")
+
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_6g")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_7g")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_8g")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od20_9g")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;; Poufs
+
+{DecoListOfTextures:tex_pouf1
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od05_3nz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_1bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_2bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_4bnz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_3bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_5bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_7bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_6bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_8bnz")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_9bnz")
+}
+
+{DecoListOfTextures:tex_pouf2
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od05_4")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_1a")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_2a")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_4a")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od05_3a")
+	
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_7a")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_6a")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_3a")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_8a")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_od05_9a")
+}
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;; CUISINE ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+{DecoRoom:Cuisine
+	DecoRoomName("1etage\1etage.spo^SuperObject:SPO_sctcuisine")
+	CamTrans("8.9130","-3.7618","3.2538")
+	CamOrient("18.0","-130.0")
+	AddObject("*^DecoObject:murs_cuisine")
+	AddObject("*^DecoObject:tapis_cuisine")
+	AddObject("*^DecoObject:rideaux_cuisine")
+	AddObject("*^DecoObject:kit_cuisine")
+}
+
+{DecoObject:murs_cuisine
+	DecoObjectName("1etage\1etage.mod^Geometric:murs_cuisine")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_cuisine1")
+	AddListOfButtons("*^DecoListOfButtons:but_mur_cuisine1")
+	IndexOfPropagation("0")
+}
+
+;;; Tapisserie
+
+{DecoListOfTextures:tex_mur_cuisine1
+;;Default
+ 	DecoTexture("1etage\1etage.tex^Texture:TEX_za31ty")
+;;;;;
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za94ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za95ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za152ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za153ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za154ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za155ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za156ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za157ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za158ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za159ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za160ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za161ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za162ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za163ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za164ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za165ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za166ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za167ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za168ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za171ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za172ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za173ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za174ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za175ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za176ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za177ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za178ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za179ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za180ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za181ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za182ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za183ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za184ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za185ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za186ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za187ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za188ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za189ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za190ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za191ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za192ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za193ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za194ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za195ty")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za196ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za197ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za198ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za199ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za200ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za201ty")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za202ty")
+}
+
+{DecoListOfButtons:but_mur_cuisine1
+	DecoButton("deco\1etage\boutons\tapisserie\b_za31ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za152ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za157ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za159ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za165ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za166ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za179ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za183ty.tga")
+	DecoButton("deco\1etage\boutons\tapisserie\b_za196ty.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;Propagation du mur du boudoir
+
+{DecoPropagation:propagation
+	AddObject("*^DecoObject:murs_boudoir")
+}
+
+{DecoObject:murs_boudoir
+	DecoObjectName("1etage\1etage.mod^Geometric:murs_boudoir")
+	AddListOfTextures("*^DecoListOfTextures:tex_mur_boudoir")
+	IndexOfPropagation("2")
+}
+
+;;;; Tapisserie
+
+{DecoListOfTextures:tex_mur_boudoir
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_za95ty")
+;;;;;
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za94ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za152ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za153ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za154ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za155ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za156ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za157ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za158ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za159ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za160ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za161ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za162ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za163ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za164ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za165ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za166ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za167ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za168ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za170ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za171ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za172ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za173ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za174ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za175ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za176ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za177ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za178ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za179ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za180ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za181ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za182ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za183ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za184ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za185ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za186ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za187ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za188ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za189ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za190ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za191ty")
+	DecoTexture("2etage\deco.tex^Texture:TEX_za192ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za193ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za194ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za195ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za196ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za197ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za198ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za199ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za200ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za201ty")
+;	DecoTexture("2etage\deco.tex^Texture:TEX_za202ty")
+}
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+
+;;; Tapis
+
+{DecoObject:tapis_cuisine
+	DecoObjectName("1etage\1etage.mod^Geometric:tapis_cuisine")
+	AddListOfTextures("*^DecoListOfTextures:tex_tapis_cuisine")
+	AddListOfButtons("*^DecoListOfButtons:but_tapis_cuisine")
+}
+
+{DecoListOfTextures:tex_tapis_cuisine
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_za50")
+;;;;;
+; 	DecoTexture("1etage\deco.tex^Texture:TEX_za92")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za89")
+
+;; --- A verifier -----
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za203")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za204")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za205")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za206")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za207")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za208")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za209")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za210")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za211")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za212")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za213")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za214")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za215")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za216")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za217")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za218")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za219")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za220")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za221")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za222")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za223")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za248")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_za249")
+	DecoTexture("1etage\deco.tex^Texture:TEX_za250")
+;; --- Fin de A verifier ----
+
+}
+
+{DecoListOfButtons:but_tapis_cuisine
+	DecoButton("deco\1etage\boutons\tapis\b_za50.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za208.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za210.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za211.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za212.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za215.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za216.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za220.tga")
+	DecoButton("deco\1etage\boutons\tapis\b_za250.tga")
+
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+}
+
+
+;;; Rideaux
+
+{DecoObject:rideaux_cuisine
+	DecoObjectName("1etage\1etage.mod^Geometric:rideaux_cuisine")
+	AddListOfTextures("*^DecoListOfTextures:tex_rideaux_cuisine")
+	AddListOfButtons("*^DecoListOfButtons:but_rideaux_cuisine")
+	IndexOfPropagation("1")
+}
+
+{DecoListOfTextures:tex_rideaux_cuisine
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_zc11")
+;;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc74")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc75")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc76")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc77")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc78")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc79")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc80")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc81")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc82")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc83")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc84")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc85")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc91")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc92")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc93")
+	DecoTexture("1etage\deco.tex^Texture:TEX_zc94")
+;	DecoTexture("1etage\deco.tex^Texture:TEX_zc95")
+}
+
+{DecoListOfButtons:but_rideaux_cuisine
+	DecoButton("deco\1etage\boutons\rideaux\b_zc11.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc74.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc77.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc78.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc79.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc84.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc85.tga")
+	DecoButton("deco\1etage\boutons\rideaux\b_zc94.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+;	DecoButton("deco\bouton_temp.tga")
+}
+
+;;; Kit Cuisine
+
+{DecoObject:kit_cuisine
+	DecoObjectName("1etage\1etage.mod^Geometric:kit_cuisine")
+	AddListOfTextures("*^DecoListOfTextures:tex_dessus_table")
+	AddListOfTextures("*^DecoListOfTextures:tex_dessus_Chaise")
+	AddListOfTextures("*^DecoListOfTextures:tex_comptoir_evier")
+	AddListOfTextures("*^DecoListOfTextures:tex_tulipe1")
+	AddListOfTextures("*^DecoListOfTextures:tex_tulipe2")
+	AddListOfButtons("*^DecoListOfButtons:but_kit_cuisine")
+}
+
+{DecoListOfTextures:tex_dessus_table
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od07_1")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od07_1a")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od07_1b")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od07_1c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od07_1d")
+}
+
+{DecoListOfTextures:tex_dessus_chaise
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_od08_1b")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_od08_2b")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od08_3b")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od08_4b")
+	DecoTexture("1etage\deco.tex^Texture:TEX_od08_5b")
+}
+
+{DecoListOfTextures:tex_comptoir_evier
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_nb09_10")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_nb09_10a")	
+	DecoTexture("1etage\deco.tex^Texture:TEX_nb09_10b")
+	DecoTexture("1etage\deco.tex^Texture:TEX_nb09_10c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_nb09_10d")
+;;	DecoTexture("1etage\deco.tex^Texture:TEX_nb09_10e")
+}
+
+{DecoListOfTextures:tex_tulipe1
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_oa14_1anz")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_2anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_3anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_4anz")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_5anz")
+}
+
+{DecoListOfTextures:tex_tulipe2
+;;Default
+	DecoTexture("1etage\1etage.tex^Texture:TEX_oa14_1c")
+;;;;
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_2c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_3c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_4c")
+	DecoTexture("1etage\deco.tex^Texture:TEX_oa14_5c")
+}
+
+{DecoListOfButtons:but_kit_cuisine
+	DecoButton("deco\1etage\boutons\KitCuisine\tableRouge.tga")
+	DecoButton("deco\1etage\boutons\KitCuisine\bleu.tga")
+	DecoButton("deco\1etage\boutons\KitCuisine\bleuPale.tga")
+	DecoButton("deco\1etage\boutons\KitCuisine\jaune.tga")
+	DecoButton("deco\1etage\boutons\KitCuisine\vert.tga")
+}
+

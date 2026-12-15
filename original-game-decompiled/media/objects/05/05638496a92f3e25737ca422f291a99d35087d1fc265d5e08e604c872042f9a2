@@ -1,0 +1,16 @@
+; SCR 552
+; Scripts Parser Version 5.5.2
+; (c) Ubi Simulations 1997
+
+{Vignette:
+	LoadVignette("UbiSoft.bmp")
+	SetBitmapBarMode(0)
+	SetBitmapBarPosition(0,60,50,461)
+	InitBarOutlineColor(255,255,255,128)
+	InitBarInsideColor(64,0,0,196)
+	InitBarColor(117,67,115,64,250,232,0,64,250,232,0,64,100,170,110,64)
+	CreateBar(20,370,620,390)
+	MaxValueBar(931)
+	AddBar
+	DisplayVignette
+}

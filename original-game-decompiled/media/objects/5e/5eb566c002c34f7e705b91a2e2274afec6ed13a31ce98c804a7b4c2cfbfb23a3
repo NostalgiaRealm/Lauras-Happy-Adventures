@@ -1,0 +1,26 @@
+; SCR 552
+; Scripts Parser Version 5.5.2
+; (c) Ubi Simulations 1997
+
+{Vignette:
+	LoadVignette("UbiSoft.bmp")
+
+	;Parameters: 0 if default loading bar, 1 if bitmap bar present and the bar bitmap name
+	SetBitmapBarMode(1,"bar.bmp")
+
+	;Parameters: Y coordinate of the background image, Y coord of foreground image, X coord of min bar, X coord of max bar, (All in the bitmap)
+	SetBitmapBarPosition(0,65,30,532)
+
+	InitBarOutlineColor(255,255,255,128)
+	InitBarInsideColor(64,0,0,196)
+	InitBarColor(117,67,115,64,250,232,0,64,250,232,0,64,100,170,110,64)
+
+	;Parameters:  x, y of the upper left corner where you want the bar
+	;Second pair: x2, y2 of the lower right corner where the bar ends
+	;Note: x2-x and y2-y must give the width and height of the actual bar
+	CreateBar(74,415,622,479)
+
+	MaxValueBar(1238)
+	AddBar
+	DisplayVignette
+}

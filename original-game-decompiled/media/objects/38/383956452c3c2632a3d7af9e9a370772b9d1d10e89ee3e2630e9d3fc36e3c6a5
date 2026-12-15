@@ -1,0 +1,179 @@
+
+
+
+Installation de Glide3
+------------------------------------------------------------------
+Documentation complémentaire fournie par Ubi Soft 
+25 septembre 1998
+
+
+L'objectif de ce document est de compléter la documentation 
+fournie par 3Dfx à propos de l'installation de  Glide3. Consultez 
+le "readme.txt" fourni par le manufacturier pour de plus amples 
+informations. 
+
+
+Note : 
+1- l'installation de Glide3 doit être faite uniquement si le 
+   programme d'installation de "Laura et le secret du diamant" vous le 
+   recommande. 
+2- L'installation de Glide3 doit être faite uniquement par les 
+   usagers de carte 3Dfx.
+3- La méthode présentée ici n'est valide que que pour une 
+   mise à jour de Glide et non pour une installation neuve.
+4- Glide 3 est valable pour les systèmes Windows95 et Windows98.
+
+
+------------------------------------------------------------------
+
+
+Suivez les étapes une à une.
+
+** Détermination de votre carte 3Dfx **
+
+Les usagers de cartes Voodoo Graphics sous Windows 95 ou 98 doivent utiliser 
+l'exécutable "rkvg.exe" qui se trouve sur ce CD-ROM dans le répertoire "\3dfx\voodoo_95_98"
+alors que les usagers de cartes Voodoo2  doivent utiliser "\3dfx\voodoo2_95_98\rkv2dx6.exe"
+Pour les usagers utilisant Windows NT, les drivers se trouvent dans le répertoire "\3dfx\voodoo_NT" 
+et "\3dfx\voodoo2_NT".
+
+
+
+
+Si vous ne savez pas si votre carte 3D est une Voodoo Graphics ou une
+Voodoo2, suivez les instructions ci-dessous. Si vous connaissez votre 
+carte, allez directement au point 1.
+
+
+A- Ouvrez le "Gestionnaire de Périphériques"
+   Vous trouverez le "Gestionnaire de Périphériques" par le 
+   chemin suivant :
+   
+   Démarrer / Paramètres / Panneau de configuration / Système 
+   puis l'onglet Gestionnaire de Périphériques
+
+
+B- Localisez la référence à votre carte 3D.
+   Elle se trouvera en double-cliquant sur
+   "Contrôleur son, vidéo et jeux"
+   Localisez la référence à votre carte.
+   Si la référence contient
+   le mot "Voodoo", vous avez une Voodoo Graphics
+   si le mot "Voodoo2" apparaît, vous avez une voodoo2.
+
+
+** PREPARATION DES FICHIERS D'INSTALLATION **
+
+1- Les usagers de Voodoo1 doivent utilser "rkvg.exe" 
+   alors que les usagers des Voodoo2 doivent utiliser "rkv2dx6.exe"
+   Trouvez l'exécutable de votre choix et double-cliquez-le. 
+   Le fichier se trouve dans le répertoire "3Dfx" directement sur 
+   le CD de "Laura et le secret du diamant". Suite à la sélection de cet 
+   exécutable, appuyer "OK" et le menu de décompression s'ouvrira.
+
+2- Choisissez un répertoire pour où installer temporairement les  
+   fichiers de l'installation.
+   Par défaut, le répertoire est C:\WINDOWS\TEMP. Cliquer "Unzip".
+
+3- Lisez le "readme.txt" qui s'ouvre par défaut, il est complémentaire au
+   présent fichier et par conséquent, il peut vous aider dans l`installation 
+   des drivers.
+
+
+** DETERMINATION DE VOTRE VERSION DE WINDOWS **
+
+4- L'installation varie selon votre version de Windows95. Les 
+   usagers de Windows98 n'ont pas à connaître la version de 
+   leur système d'exploitation. Pour connaître votre version 
+   de Windows95, ouvrez :
+   
+   Démarrer / Paramètres / Panneau de configuration / Système
+
+   - Si vous lisez 4.00.950B, vous avez la version OEM SR2
+   - Sinon, vous avez la version régulière.
+
+
+** INSTALLATION DE GLIDE **
+
+5- Ouvrez le "Gestionnaire de Périphériques"
+   Vous trouverez le "Gestionnaire de Périphériques" par le 
+   chemin suivant :
+   
+   Démarrer / Paramètres / Panneau de configuration / Système 
+   puis l'onglet Gestionnaire de Périphériques
+
+
+6- Localisez la référence à votre carte 3D.
+   Elle se trouvera en double-cliquant sur
+   "Contrôleur son, vidéo et jeux"
+   Double-cliquez sur la référence. Le nom de la référence contient
+   les mots "3Dfx" ou "Voodoo" ou "Voodoo2"
+
+
+7- Double-cliquez la référence et choisissez l'onglet "Pilotes".
+   Continuez l'installation selon votre version de Windows9X.
+
+
+** Version régulière de Windows95 **
+
+8-  Cliquez sur "Changer de Pilote..." 
+9-  Choisissez "Autre emplacement..." 
+10- À la fenêtre de recherche qui est maintenant ouverte, 
+    retrouvez le répertoire dans lequel vous avez décompressé 
+    les fichiers de GLIDE3.
+11- Dans la liste, choisissez "Voodoo 3D accelerator" ou 
+    "Voodoo2 3D accelerator" (selon votre carte). Cliquez OK 
+    deux fois afin de sauvegarder vos changements.
+12- Allez au point 17
+
+
+** Version Windows95 OEM SR2 **
+
+8-  Cliquez sur "Changer de pilote..."
+9-  Cliquez sur "Suivant" avec l'option "oui" sélectionnée
+10- Cliquer sur "Autre emplacement"
+11- Cliquer "parcourir"
+12- À la fenêtre de recherche qui est maintenant ouverte, 
+    retrouvez le répertoire dans lequel vous avez décompressé 
+    les fichiers de GLIDE3 et appuyez "OK" deux fois.
+13- Cliquez sur "Terminer"
+14- Allez au point 17
+
+
+** Version Windows98 **
+
+8-  Cliquez sur "Mettre pilote à jour" 
+9-  Passer la prochaine fenêtre en appuyant sur "suivant"
+10- Sélectionner l'option "Recheche du meilleur pilote..." puis 
+    "suivant"
+11- Assurez-vous que l'option "Définir un emplacement" soit la 
+    seule sélectionnée et cliquez sur "Parcourir"
+12- À la fenêtre de recherche qui est maintenant ouverte, 
+    retrouvez le répertoire dans lequel vous avez décompressé les 
+    fichiers de GLIDE3.
+13- Cliquez "Suivant"
+14- Assurez-vous que l'option "Le pilote mis à jour" soit la 
+    seule cochée, puis cliquez sur "suivant" 
+15- Cliquez "suivant"
+16- Aller au point 17
+
+ 
+** FIN DE L'INSTALLATION **
+
+
+17- Si l'on vous demande d'insérer les disquettes 
+    "Voodoo graphics Drivers for Windows 9X", choisissez 
+    "Parcourir" et spécifiez de nouveau le répertoire dans lequel 
+    vous avez descompressé les fichiers. Cliquez "OK".
+
+18- L'installation se termine automatiquement. 
+
+19- Vous devez redémarrer votre ordinateur pour que les 
+    changements soient effectifs. 
+
+** FIN **
+
+
+
+
+

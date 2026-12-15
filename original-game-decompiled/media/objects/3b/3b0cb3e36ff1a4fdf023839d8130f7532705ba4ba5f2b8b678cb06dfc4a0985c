@@ -1,0 +1,34 @@
+[Options]
+Sound_ON_OFF=ON
+MPEG_ON_OFF=ON
+WAV_ON_OFF=ON
+CD_ON_OFF=OFF
+ADPCM_ON_OFF=ON
+SUPERVISATER_ON_OFF=OFF
+SXD_DIST_SATUR=1
+SXD_DIST_FADE=8
+
+[DLL_Test]
+
+[DLL_Sxd]
+Unconditionnal=None
+File0=WAVMW
+Test0=_SND_fn_bTestSnd_WinNT@0
+Default=WAVX2
+
+[DLL_Cd]
+Unconditionnal=None
+Default=CD_WM
+
+[DLL_MPEG]
+Unconditionnal=None
+Default=MPGMX
+
+[DLL_Adpcm]
+Unconditionnal=None
+Default=APMMX
+
+[Directx2D Options]
+GUID for Win95=Primary Sound Driver
+Nb Voices=8
+
