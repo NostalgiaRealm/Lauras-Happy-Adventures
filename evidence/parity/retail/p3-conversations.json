@@ -1,0 +1,234 @@
+{
+  "scope": "The browser earned the first two facets. The Pentium III original restored that slot before Father. Both opened the attic wardrobe and visited the village. The original took the northern road without first sending the pigeon. Actor rules are compared at corresponding shots. Voice numbers are matched to the UK P3 catalog for the first conversation at each named character.",
+  "original": "p3-artist.json",
+  "browser": "../purpleplay/progress.jsonl",
+  "catalog": "../content/speech-catalog.json",
+  "wardrobe": [
+    {
+      "label": "atticwardrobe",
+      "browserStep": "1585",
+      "retailMs": 310732,
+      "positionDistance": 0.0301,
+      "matchingRules": {
+        "iArmoireAttic": 1,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "wardopen",
+      "browserStep": "1588",
+      "retailMs": 312489,
+      "positionDistance": 0.0301,
+      "matchingRules": {
+        "iArmoireAttic": 1,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "wardclose",
+      "browserStep": "1593",
+      "retailMs": 315316,
+      "positionDistance": 0.0301,
+      "matchingRules": {
+        "iArmoireAttic": 1,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "atticwardend",
+      "browserStep": "1595",
+      "retailMs": 316855,
+      "positionDistance": 0.0301,
+      "matchingRules": {
+        "iArmoireAttic": 1,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "wardtry",
+      "browserStep": "1600",
+      "retailMs": 321441,
+      "positionDistance": 0.0019,
+      "matchingRules": {
+        "iArmoireAttic": 4,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "wardcloser",
+      "browserStep": "1602",
+      "retailMs": 326490,
+      "positionDistance": 0.0019,
+      "matchingRules": {
+        "iArmoireAttic": 3,
+        "iArmoireAtticRight": 3
+      }
+    },
+    {
+      "label": "wardtry2",
+      "browserStep": "1607",
+      "retailMs": 330991,
+      "positionDistance": 0.1078,
+      "matchingRules": {
+        "iArmoireAttic": 3,
+        "iArmoireAtticRight": 0
+      }
+    },
+    {
+      "label": "wardright",
+      "browserStep": "1609",
+      "retailMs": 332500,
+      "positionDistance": 0.1078,
+      "matchingRules": {
+        "iArmoireAttic": 3,
+        "iArmoireAtticRight": 0
+      }
+    },
+    {
+      "label": "closewardrobe1",
+      "browserStep": "1614",
+      "retailMs": 334671,
+      "positionDistance": 0.0254,
+      "matchingRules": {
+        "iArmoireAttic": 3,
+        "iArmoireAtticRight": 0
+      }
+    },
+    {
+      "label": "closewardrobe2",
+      "browserStep": "1619",
+      "retailMs": 339383,
+      "positionDistance": 0.0109,
+      "matchingRules": {
+        "iArmoireAttic": 3,
+        "iArmoireAtticRight": 0
+      }
+    }
+  ],
+  "conversations": {
+    "iArtiste2": {
+      "start": "artist",
+      "finish": "artist-end",
+      "browserSteps": [
+        1942,
+        1946
+      ],
+      "retailMs": [
+        562615,
+        581564
+      ],
+      "retailPosition": [
+        290.7586,
+        -19.0587,
+        0.0211,
+        -162.58
+      ],
+      "retailActor": [
+        290.3527,
+        -17.6482,
+        0.1616,
+        -128.95
+      ],
+      "browserPosition": [
+        290.736,
+        -18.824,
+        0.021,
+        -158.41
+      ],
+      "matchingLines": {
+        "martiste_intro#1": "00400059",
+        "martiste_pere": "00400046"
+      },
+      "browserVoicesByStep": [
+        [
+          "1945",
+          "00400059"
+        ],
+        [
+          "1945",
+          "00400046"
+        ]
+      ],
+      "retailVoicesElapsedMs": [
+        [
+          2386,
+          "00400059"
+        ],
+        [
+          4367,
+          "00400046"
+        ],
+        [
+          11444,
+          "002e0001"
+        ],
+        [
+          12656,
+          "00400096"
+        ],
+        [
+          12818,
+          "00400094"
+        ]
+      ]
+    },
+    "iLBVillage": {
+      "start": "meetchild",
+      "finish": "childreply",
+      "browserSteps": [
+        1956,
+        1960
+      ],
+      "retailMs": [
+        758712,
+        783873
+      ],
+      "retailPosition": [
+        262.7064,
+        -4.5406,
+        1.3359,
+        -122.38
+      ],
+      "retailActor": [
+        261.7977,
+        -4.2397,
+        1.3305,
+        25.84
+      ],
+      "browserPosition": [
+        270.107,
+        -18.904,
+        0.021,
+        47.88
+      ],
+      "matchingLines": {
+        "lbvillage_bonjour#1": "0040005b",
+        "lbvillage_histpere": "00400023"
+      },
+      "browserVoicesByStep": [
+        [
+          "1957",
+          "0040005b"
+        ],
+        [
+          "1959",
+          "00400023"
+        ]
+      ],
+      "retailVoicesElapsedMs": [
+        [
+          1298,
+          "0040005b"
+        ],
+        [
+          3236,
+          "00400023"
+        ],
+        [
+          22409,
+          "002e0001"
+        ]
+      ]
+    }
+  }
+}

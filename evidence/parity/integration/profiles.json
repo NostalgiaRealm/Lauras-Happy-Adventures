@@ -1,0 +1,2309 @@
+{
+  "additionalUKEndings": {
+    "Mother": {
+      "finalHelper": "Mother",
+      "source": "en-GB browser files",
+      "stock": "uk-mother.json",
+      "browser": "../motherlast/mother/frames.json",
+      "comparison": "parent-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.5673,
+      "medianHeadingDifference": 50.34,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 34074,
+          "partyAtMs": 84913,
+          "creditsAtMs": 303387,
+          "titleAtMs": 421041,
+          "partyMs": 218474,
+          "creditsMs": 117654,
+          "samples": 85
+        },
+        "browser": {
+          "firstCompleteMs": 33607,
+          "partyAtMs": 84020,
+          "creditsAtMs": 314017,
+          "titleAtMs": 436454,
+          "partyMs": 229997,
+          "creditsMs": 122437,
+          "samples": 180
+        }
+      }
+    },
+    "Father": {
+      "finalHelper": "Father",
+      "source": "en-GB browser files",
+      "stock": "uk-father.json",
+      "browser": "../fatherlast/father/frames.json",
+      "comparison": "parent-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.2552,
+      "medianHeadingDifference": 31.55,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 99253,
+          "partyAtMs": 153060,
+          "creditsAtMs": 371803,
+          "titleAtMs": 484774,
+          "partyMs": 218743,
+          "creditsMs": 112971,
+          "samples": 115
+        },
+        "browser": {
+          "firstCompleteMs": 98924,
+          "partyAtMs": 154140,
+          "creditsAtMs": 381981,
+          "titleAtMs": 501615,
+          "partyMs": 227841,
+          "creditsMs": 119634,
+          "samples": 217
+        }
+      }
+    }
+  },
+  "pairedFinalHelpers": [
+    "Father",
+    "Grandpa",
+    "Maid",
+    "Mother",
+    "Tommy"
+  ],
+  "scope": "Runtime comparison. Locations can come from independent tours and late game checkpoints. A paired ending requires the original phase, actor and award comparison. Diagnostic map visits are excluded.",
+  "profiles": {
+    "en-GB": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-en-GB",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 632,
+        "unique": 341,
+        "total": 283755742,
+        "partial": 1022,
+        "cacheBytes": 104809731
+      },
+      "controls": {
+        "log": "controls-stream/en-GB.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4002240,
+        "bagImage": "controls-stream/en-GB-bag.jpg",
+        "language": {
+          "family": "efg",
+          "locale": "en-GB",
+          "requested": "English",
+          "address": "7356a0",
+          "actual": "English"
+        },
+        "notebook": "controls-stream/en-GB-book.jpg"
+      },
+      "cavern": {
+        "reference": "xlang/stock-compare.json",
+        "direction": "Windows to browser",
+        "stage": "0aa9dee60e6179252cdc508b4fb3f9844ddc52a3e3712e0965ce8d7879a2e249",
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              115.03
+            ],
+            "image": "load-caverne-en-gb/resumed.jpg"
+          },
+          "turned": {
+            "step": "0015",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              141.62
+            ],
+            "image": "load-caverne-en-gb/turned.jpg"
+          },
+          "inventory": {
+            "step": "0018",
+            "mode": 31,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              141.62
+            ],
+            "image": "load-caverne-en-gb/inventory.jpg"
+          },
+          "paused": {
+            "step": "0023",
+            "mode": 15,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              141.62
+            ],
+            "image": "load-caverne-en-gb/paused.jpg"
+          },
+          "continued": {
+            "step": "0026",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              141.62
+            ],
+            "image": "load-caverne-en-gb/continued.jpg"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "earned",
+        "base": "http://127.0.0.1:18931/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 792,
+        "minimumGap": 135441920
+      },
+      "browserEnding": {
+        "reference": "earned/grandpa/frames.json",
+        "sequences": [
+          "grandpa"
+        ],
+        "frames": 185,
+        "firstAllFive": "grandpa-011",
+        "firstParty": "grandpa-034",
+        "firstCredits": "grandpa-131",
+        "menu": "grandpa-184",
+        "peakLive": 71272672,
+        "minimumGap": 141492912
+      },
+      "pairedEnding": {
+        "finalHelper": "Grandpa",
+        "source": "original UK playthrough",
+        "stock": "probe.json",
+        "browser": "../earned/grandpa/frames.json",
+        "comparison": "endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 1.485,
+        "medianHeadingDifference": 13.83,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 25447,
+            "partyAtMs": 77274,
+            "creditsAtMs": 296004,
+            "titleAtMs": 415131,
+            "partyMs": 218730,
+            "creditsMs": 119127,
+            "samples": 81
+          },
+          "browser": {
+            "firstCompleteMs": 25306,
+            "partyAtMs": 78220,
+            "creditsAtMs": 303232,
+            "titleAtMs": 425181,
+            "partyMs": 225012,
+            "creditsMs": 121949,
+            "samples": 185
+          }
+        }
+      }
+    },
+    "en-US": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-en-US-retry",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 598,
+        "unique": 326,
+        "total": 322307961,
+        "partial": 977,
+        "cacheBytes": 104633951
+      },
+      "controls": {
+        "log": "controls-stream/en-US.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4008400,
+        "bagImage": "controls-stream/en-US-bag.jpg",
+        "language": {
+          "family": "esus",
+          "locale": "en-US",
+          "requested": "US",
+          "address": "7356a0",
+          "actual": "US"
+        },
+        "notebook": "controls-stream/en-US-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.204,
+              0.349,
+              -0.358,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-en-us/resumed.jpg",
+            "sha256": "bafb119111656937e3ce23ab49f418f908f9592c8e7cb382cf8a833946d3320a"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.204,
+              0.349,
+              -0.358,
+              142.72
+            ],
+            "mode": 9,
+            "image": "gallery-en-us/turned.jpg",
+            "sha256": "fb4febec9d4c97412b800583f4c8548b476f9825feb8e0564494398b1a227040"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.633,
+              0.913,
+              -0.388,
+              142.72
+            ],
+            "mode": 9,
+            "image": "gallery-en-us/walked.jpg",
+            "sha256": "04f198a3cfc81e7094c849aa008a5e32fe88d3e255f042ae4589776075297dda"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.633,
+              0.913,
+              -0.388,
+              142.72
+            ],
+            "mode": 31,
+            "image": "gallery-en-us/inventory.jpg",
+            "sha256": "b387a0606dd884c4b93ff7c1564b4273fd9bbbdf5b544ec73a029392f42cc5c0"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.633,
+              0.913,
+              -0.388,
+              142.72
+            ],
+            "mode": 15,
+            "image": "gallery-en-us/paused.jpg",
+            "sha256": "4142b7d2ee8cfe0e4618031d0dc28ec0da0b786d803d8960cf6076e5f7af15ad"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.633,
+              0.913,
+              -0.388,
+              142.72
+            ],
+            "mode": 9,
+            "image": "gallery-en-us/continued.jpg",
+            "sha256": "1a3fa723a8c3c2bb20ed50de08438297b1241e4844c56de8c4b61406b9f92a4e"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "usstory",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 3862,
+        "minimumGap": 132388688
+      },
+      "browserEnding": {
+        "reference": "usstory/us-ending/frames.json",
+        "sequences": [
+          "us-ending"
+        ],
+        "frames": 223,
+        "firstAllFive": "us-ending-013",
+        "firstParty": "us-ending-040",
+        "firstCredits": "us-ending-156",
+        "menu": "us-ending-222",
+        "peakLive": 73565408,
+        "minimumGap": 132388688
+      },
+      "pairedEnding": {
+        "finalHelper": "Maid",
+        "source": "en-US browser files",
+        "stock": "maid-us.json",
+        "browser": "../usstory/us-ending/frames.json",
+        "comparison": "maid-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 4.7402,
+        "medianHeadingDifference": 31.555,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 25141,
+            "partyAtMs": 75499,
+            "creditsAtMs": 294092,
+            "titleAtMs": 414102,
+            "partyMs": 218593,
+            "creditsMs": 120010,
+            "samples": 81
+          },
+          "browser": {
+            "firstCompleteMs": 24713,
+            "partyAtMs": 76029,
+            "creditsAtMs": 302556,
+            "titleAtMs": 427984,
+            "partyMs": 226527,
+            "creditsMs": 125428,
+            "samples": 223
+          }
+        }
+      }
+    },
+    "nl": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-nl",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 10,
+        "firstTickDrawer": [
+          "0079"
+        ],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 604,
+        "unique": 328,
+        "total": 310778497,
+        "partial": 983,
+        "cacheBytes": 103592519
+      },
+      "controls": {
+        "log": "controls-stream/nl.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4014560,
+        "bagImage": "controls-stream/nl-bag.jpg",
+        "language": {
+          "family": "nlit",
+          "locale": "nl",
+          "requested": "Dutch",
+          "address": "7356a0",
+          "actual": "Dutch"
+        },
+        "notebook": "controls-stream/nl-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.221,
+              0.359,
+              -0.356,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-nl/resumed.jpg",
+            "sha256": "0f5cc2a2c7b930fe3812bcd071d66a4b9756205737c53a3a08844b8bcb43d5d9"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.221,
+              0.359,
+              -0.356,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-nl/turned.jpg",
+            "sha256": "e6fde4acc84888a8e665d9ecbd6893b0e265202e7946cfbe2f309dc0929eb3c4"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.661,
+              0.914,
+              -0.385,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-nl/walked.jpg",
+            "sha256": "c951f993e0fa08b656627e5bda56afc94f2d1d99509b1652ab522f7f8b30bd24"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.661,
+              0.914,
+              -0.385,
+              141.54
+            ],
+            "mode": 31,
+            "image": "gallery-nl/inventory.jpg",
+            "sha256": "868190e53763379fe923eb948109292fbf0f820a8baaa95b6ff756562a8c748e"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.661,
+              0.914,
+              -0.385,
+              141.54
+            ],
+            "mode": 15,
+            "image": "gallery-nl/paused.jpg",
+            "sha256": "186977f3f6602eeb8f596a827a5b9eba572b6f674268ca7f5546228adafe4fd9"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.661,
+              0.914,
+              -0.385,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-nl/continued.jpg",
+            "sha256": "267e453da1fb12e2731409ef5ccb7a42d6d7a76f071bf931aa4a6aa7c8d46f76"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "nlstory",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 2762,
+        "minimumGap": 109544272
+      },
+      "browserEnding": {
+        "reference": "nlstory/tommynl/frames.json",
+        "sequences": [
+          "tommynl"
+        ],
+        "frames": 189,
+        "firstAllFive": "tommynl-015",
+        "firstParty": "tommynl-037",
+        "firstCredits": "tommynl-134",
+        "menu": "tommynl-188",
+        "peakLive": 103242496,
+        "minimumGap": 109544272
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "nl browser files",
+        "stock": "tommy-nl-return.json",
+        "browser": "../nlstory/tommynl/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.5251,
+        "medianHeadingDifference": 28.53,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 33994,
+            "partyAtMs": 84210,
+            "creditsAtMs": 302941,
+            "titleAtMs": 428400,
+            "partyMs": 218731,
+            "creditsMs": 125459,
+            "samples": 86
+          },
+          "browser": {
+            "firstCompleteMs": 34511,
+            "partyAtMs": 85121,
+            "creditsAtMs": 311664,
+            "titleAtMs": 435886,
+            "partyMs": 226543,
+            "creditsMs": 124222,
+            "samples": 189
+          }
+        }
+      }
+    },
+    "it": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-it",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 10,
+        "firstTickDrawer": [
+          "0077"
+        ],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 604,
+        "unique": 328,
+        "total": 309511811,
+        "partial": 983,
+        "cacheBytes": 104464831
+      },
+      "controls": {
+        "log": "controls-stream/it.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4011920,
+        "bagImage": "controls-stream/it-bag.jpg",
+        "language": {
+          "family": "nlit",
+          "locale": "it",
+          "requested": "Italian",
+          "address": "7356a0",
+          "actual": "Italian"
+        },
+        "notebook": "controls-stream/it-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.215,
+              0.368,
+              -0.357,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-it/resumed.jpg",
+            "sha256": "ea8b787202595da65872e471dcb21d4e04c96d825183b137d9b7786c4e9b77d4"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.215,
+              0.367,
+              -0.357,
+              143
+            ],
+            "mode": 9,
+            "image": "gallery-it/turned.jpg",
+            "sha256": "213a161a520370bf023835fddbe86379a42b7cef549659a5b8cef42ff7571bd0"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.641,
+              0.931,
+              -0.392,
+              143
+            ],
+            "mode": 9,
+            "image": "gallery-it/walked.jpg",
+            "sha256": "2557abf67685f20f5e8c3f799cecc6fe10d18bef414e72e6a2f7c4274e2034ac"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.641,
+              0.931,
+              -0.392,
+              143
+            ],
+            "mode": 31,
+            "image": "gallery-it/inventory.jpg",
+            "sha256": "a380c08d4a456a02884f904b0b8d545a4bcc86d9af751433e59aaca36989baf7"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.641,
+              0.931,
+              -0.392,
+              143
+            ],
+            "mode": 15,
+            "image": "gallery-it/paused.jpg",
+            "sha256": "13e557d3ae3dd2eca27ef96a38feac09be5ea6df548f99070c8aae4248180d9b"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.641,
+              0.931,
+              -0.392,
+              143
+            ],
+            "mode": 9,
+            "image": "gallery-it/continued.jpg",
+            "sha256": "a963c9d2038da89a48a2507beb3c5167e6a681dd5dcf98d361dc162c7f273ce3"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "finalit",
+        "base": "http://127.0.0.1:18955/playmobil_laura/",
+        "lateSave": "work/parity/xlang/nlbinoculars-it.json",
+        "recordedCommands": 37,
+        "minimumGap": 106896896
+      },
+      "browserEnding": {
+        "reference": "finalit/italian/frames.json",
+        "sequences": [
+          "italian"
+        ],
+        "frames": 150,
+        "firstAllFive": "italian-012",
+        "firstParty": "italian-029",
+        "firstCredits": "italian-106",
+        "menu": "italian-149",
+        "peakLive": 105920480,
+        "minimumGap": 106896896
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "nl browser files copied to it",
+        "stock": "tommy-it.json",
+        "browser": "../finalit/italian/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.5758,
+        "medianHeadingDifference": 21.14,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 34030,
+            "partyAtMs": 84943,
+            "creditsAtMs": 303649,
+            "titleAtMs": 422015,
+            "partyMs": 218706,
+            "creditsMs": 118366,
+            "samples": 85
+          },
+          "browser": {
+            "firstCompleteMs": 34806,
+            "partyAtMs": 84115,
+            "creditsAtMs": 311055,
+            "titleAtMs": 435790,
+            "partyMs": 226940,
+            "creditsMs": 124735,
+            "samples": 150
+          }
+        }
+      }
+    },
+    "fr": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-fr",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 10,
+        "firstTickDrawer": [
+          "0079"
+        ],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 632,
+        "unique": 341,
+        "total": 280789903,
+        "partial": 1022,
+        "cacheBytes": 103521457
+      },
+      "controls": {
+        "log": "controls-stream/fr.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4004880,
+        "bagImage": "controls-stream/fr-bag.jpg",
+        "language": {
+          "family": "efg",
+          "locale": "fr",
+          "requested": "French",
+          "address": "7356a0",
+          "actual": "French"
+        },
+        "notebook": "controls-stream/fr-book.jpg"
+      },
+      "cavern": {
+        "reference": "xlang/stock-compare.json",
+        "direction": "Windows to browser",
+        "stage": "0aa9dee60e6179252cdc508b4fb3f9844ddc52a3e3712e0965ce8d7879a2e249",
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              115.03
+            ],
+            "image": "load-caverne-fr/resumed.jpg"
+          },
+          "turned": {
+            "step": "0015",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              145.72
+            ],
+            "image": "load-caverne-fr/turned.jpg"
+          },
+          "inventory": {
+            "step": "0018",
+            "mode": 31,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              145.72
+            ],
+            "image": "load-caverne-fr/inventory.jpg"
+          },
+          "paused": {
+            "step": "0023",
+            "mode": 15,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              145.72
+            ],
+            "image": "load-caverne-fr/paused.jpg"
+          },
+          "continued": {
+            "step": "0026",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              145.72
+            ],
+            "image": "load-caverne-fr/continued.jpg"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "finalfr",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": "work/parity/xlang/grandmenu-fr.json",
+        "recordedCommands": 33,
+        "minimumGap": 141315280
+      },
+      "browserEnding": {
+        "reference": "finalfr/french/frames.json",
+        "sequences": [
+          "french"
+        ],
+        "frames": 141,
+        "firstAllFive": "french-011",
+        "firstParty": "french-028",
+        "firstCredits": "french-100",
+        "menu": "french-140",
+        "peakLive": 71511616,
+        "minimumGap": 141315280
+      },
+      "pairedEnding": {
+        "finalHelper": "Grandpa",
+        "source": "UK original files copied to fr",
+        "stock": "resume-before-credits-fr.json",
+        "browser": "../finalfr/french/frames.json",
+        "comparison": "endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.6181,
+        "medianHeadingDifference": 25.48,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 34471,
+            "partyAtMs": 85293,
+            "creditsAtMs": 304012,
+            "titleAtMs": 423174,
+            "partyMs": 218719,
+            "creditsMs": 119162,
+            "samples": 85
+          },
+          "browser": {
+            "firstCompleteMs": 34110,
+            "partyAtMs": 86826,
+            "creditsAtMs": 312768,
+            "titleAtMs": 436815,
+            "partyMs": 225942,
+            "creditsMs": 124047,
+            "samples": 141
+          }
+        }
+      }
+    },
+    "de": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-de",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 632,
+        "unique": 341,
+        "total": 283681337,
+        "partial": 1022,
+        "cacheBytes": 104735294
+      },
+      "controls": {
+        "log": "controls-stream/de.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4011920,
+        "bagImage": "controls-stream/de-bag.jpg",
+        "language": {
+          "family": "efg",
+          "locale": "de",
+          "requested": "German",
+          "address": "7356a0",
+          "actual": "German"
+        },
+        "notebook": "controls-stream/de-book.jpg"
+      },
+      "cavern": {
+        "reference": "xlang/stock-compare.json",
+        "direction": "Windows to browser",
+        "stage": "0aa9dee60e6179252cdc508b4fb3f9844ddc52a3e3712e0965ce8d7879a2e249",
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.864,
+              -27.081,
+              115.03
+            ],
+            "image": "load-caverne-de/resumed.jpg"
+          },
+          "turned": {
+            "step": "0015",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.864,
+              -27.081,
+              142.11
+            ],
+            "image": "load-caverne-de/turned.jpg"
+          },
+          "inventory": {
+            "step": "0018",
+            "mode": 31,
+            "position": [
+              95.388,
+              -62.864,
+              -27.081,
+              142.11
+            ],
+            "image": "load-caverne-de/inventory.jpg"
+          },
+          "paused": {
+            "step": "0023",
+            "mode": 15,
+            "position": [
+              95.388,
+              -62.864,
+              -27.081,
+              142.11
+            ],
+            "image": "load-caverne-de/paused.jpg"
+          },
+          "continued": {
+            "step": "0026",
+            "mode": 9,
+            "position": [
+              95.388,
+              -62.864,
+              -27.081,
+              142.11
+            ],
+            "image": "load-caverne-de/continued.jpg"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "finalde",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": "work/parity/xlang/grandmenu-de.json",
+        "recordedCommands": 33,
+        "minimumGap": 141453888
+      },
+      "browserEnding": {
+        "reference": "finalde/german/frames.json",
+        "sequences": [
+          "german"
+        ],
+        "frames": 140,
+        "firstAllFive": "german-011",
+        "firstParty": "german-028",
+        "firstCredits": "german-100",
+        "menu": "german-139",
+        "peakLive": 71303984,
+        "minimumGap": 141453888
+      },
+      "pairedEnding": {
+        "finalHelper": "Grandpa",
+        "source": "UK original files copied to de",
+        "stock": "resume-before-credits-de.json",
+        "browser": "../finalde/german/frames.json",
+        "comparison": "endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.7208,
+        "medianHeadingDifference": 29.73,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 34519,
+            "partyAtMs": 85726,
+            "creditsAtMs": 304454,
+            "titleAtMs": 423870,
+            "partyMs": 218728,
+            "creditsMs": 119416,
+            "samples": 85
+          },
+          "browser": {
+            "firstCompleteMs": 34103,
+            "partyAtMs": 86819,
+            "creditsAtMs": 314078,
+            "titleAtMs": 435005,
+            "partyMs": 227259,
+            "creditsMs": 120927,
+            "samples": 140
+          }
+        }
+      }
+    },
+    "es": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-es",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 10,
+        "firstTickDrawer": [
+          "0077"
+        ],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 598,
+        "unique": 326,
+        "total": 314118140,
+        "partial": 977,
+        "cacheBytes": 103596587
+      },
+      "controls": {
+        "log": "controls-stream/es.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4006640,
+        "bagImage": "controls-stream/es-bag.jpg",
+        "language": {
+          "family": "esus",
+          "locale": "es",
+          "requested": "Spanish",
+          "address": "7356a0",
+          "actual": "Spanish"
+        },
+        "notebook": "controls-stream/es-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.421,
+              0.568,
+              -0.329,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-es/resumed.jpg",
+            "sha256": "66dd4448372d9e2711552ec51ca392efcce64fa8b05d4e61c6a15c108362a918"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.422,
+              0.568,
+              -0.329,
+              145.88
+            ],
+            "mode": 9,
+            "image": "gallery-es/turned.jpg",
+            "sha256": "c227db780e440795704c044d94ce76b43feabfea57cd27f4d7bb647785cb475d"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.829,
+              1.138,
+              -0.434,
+              145.88
+            ],
+            "mode": 9,
+            "image": "gallery-es/walked.jpg",
+            "sha256": "5606be640d1196aa545ae205ec1cdd2d06b3ad0848732cb127854141c44aa983"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.829,
+              1.138,
+              -0.434,
+              145.88
+            ],
+            "mode": 31,
+            "image": "gallery-es/inventory.jpg",
+            "sha256": "90a7ad122dd78cf0937c33e8d1957b601a0b3256227cce4b1bb90fd48684a2c6"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.829,
+              1.138,
+              -0.434,
+              145.88
+            ],
+            "mode": 15,
+            "image": "gallery-es/paused.jpg",
+            "sha256": "7ea8ea20527f405e05f204fd53474658a52529fc6f8f8eaeb3e2c35f7f0c4e1d"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.829,
+              1.138,
+              -0.434,
+              145.88
+            ],
+            "mode": 9,
+            "image": "gallery-es/continued.jpg",
+            "sha256": "79d262389b0dd6b7481ecd4d38960a7637e2fa4897c53e343ae231e6d4c3121d"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "esending",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": "work/parity/xlang/afterusfinal-es.json",
+        "recordedCommands": 62,
+        "minimumGap": 140627728
+      },
+      "browserEnding": {
+        "reference": "esending/es-ending/frames.json",
+        "sequences": [
+          "es-ending"
+        ],
+        "frames": 221,
+        "firstAllFive": "es-ending-011",
+        "firstParty": "es-ending-038",
+        "firstCredits": "es-ending-154",
+        "menu": "es-ending-220",
+        "peakLive": 72162704,
+        "minimumGap": 140627728
+      },
+      "pairedEnding": {
+        "finalHelper": "Maid",
+        "source": "en-US browser files copied to es",
+        "stock": "maid-es.json",
+        "browser": "../esending/es-ending/frames.json",
+        "comparison": "maid-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 4.4708,
+        "medianHeadingDifference": 27.48,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 21442,
+            "partyAtMs": 73342,
+            "creditsAtMs": 292057,
+            "titleAtMs": 414121,
+            "partyMs": 218715,
+            "creditsMs": 122064,
+            "samples": 78
+          },
+          "browser": {
+            "firstCompleteMs": 20908,
+            "partyAtMs": 72233,
+            "creditsAtMs": 298251,
+            "titleAtMs": 423686,
+            "partyMs": 226018,
+            "creditsMs": 125435,
+            "samples": 221
+          }
+        }
+      }
+    },
+    "pt-PT": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-pt-PT",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 606,
+        "unique": 329,
+        "total": 307649813,
+        "partial": 986,
+        "cacheBytes": 103976584
+      },
+      "controls": {
+        "log": "controls-stream/pt-PT.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4017200,
+        "bagImage": "controls-stream/pt-PT-bag.jpg",
+        "language": {
+          "family": "nlit",
+          "locale": "pt-PT",
+          "requested": "Greek",
+          "address": "7356a0",
+          "actual": "Greek"
+        },
+        "notebook": "controls-stream/pt-PT-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.23,
+              0.397,
+              -0.355,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-pt-pt/resumed.jpg",
+            "sha256": "c18c52558e7c72ee7f2686a29d94e3612fa54ee2b57a77f6da3c948eb7cc561b"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.23,
+              0.397,
+              -0.355,
+              142.84
+            ],
+            "mode": 9,
+            "image": "gallery-pt-pt/turned.jpg",
+            "sha256": "e2cc88b4ea094e87818e931732af3acd14ef1027cab048de6e79f7a859865924"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.66,
+              0.959,
+              -0.399,
+              142.84
+            ],
+            "mode": 9,
+            "image": "gallery-pt-pt/walked.jpg",
+            "sha256": "33bee8de9cbea7594c2e057b87d758cfe2df43e8c4c85fc236b9148558f697cc"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.66,
+              0.959,
+              -0.399,
+              142.84
+            ],
+            "mode": 31,
+            "image": "gallery-pt-pt/inventory.jpg",
+            "sha256": "175464015e379aad91b6615f65608d161059aae8da1cfc84826ebaf3c42f5303"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.66,
+              0.959,
+              -0.399,
+              142.84
+            ],
+            "mode": 15,
+            "image": "gallery-pt-pt/paused.jpg",
+            "sha256": "2c85efc73f8f06486d6f5acb1bdf27e7d9ae684e4f979a6a1b188cc98a520f4c"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.66,
+              0.959,
+              -0.399,
+              142.84
+            ],
+            "mode": 9,
+            "image": "gallery-pt-pt/continued.jpg",
+            "sha256": "f5f7f9a733f5f70ffbff78fe24f72cb2436a86e5e90f72597080fc89abafe451"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "lusitania",
+        "base": "http://127.0.0.1:18958/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 2709,
+        "minimumGap": 102029488
+      },
+      "browserEnding": {
+        "reference": "lusitania/european/frames.json",
+        "sequences": [
+          "european"
+        ],
+        "frames": 152,
+        "firstAllFive": "european-014",
+        "firstParty": "european-031",
+        "firstCredits": "european-108",
+        "menu": "european-151",
+        "peakLive": 105471216,
+        "minimumGap": 102029488
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "pt-PT browser files",
+        "stock": "pt-handoff.json",
+        "browser": "../lusitania/european/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.4106,
+        "medianHeadingDifference": 22.405,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 39893,
+            "partyAtMs": 89003,
+            "creditsAtMs": 307533,
+            "titleAtMs": 420363,
+            "partyMs": 218530,
+            "creditsMs": 112830,
+            "samples": 88
+          },
+          "browser": {
+            "firstCompleteMs": 40604,
+            "partyAtMs": 89916,
+            "creditsAtMs": 315543,
+            "titleAtMs": 440261,
+            "partyMs": 225627,
+            "creditsMs": 124718,
+            "samples": 152
+          }
+        }
+      }
+    },
+    "pt-BR": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-pt-BR",
+        "stage": "8fe811f6e9084210afbc87bbe0e5bf083166f4f19e823e357a18e8e46c7fcfeb",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 594,
+        "unique": 320,
+        "total": 311120421,
+        "partial": 959,
+        "cacheBytes": 104728913
+      },
+      "controls": {
+        "log": "controls-stream/pt-BR.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          31,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4012800,
+        "bagImage": "controls-stream/pt-BR-bag.jpg",
+        "language": {
+          "family": "nlit",
+          "locale": "pt-BR",
+          "requested": "Portuguese",
+          "address": "7356a0",
+          "actual": "Portuguese"
+        },
+        "notebook": "controls-stream/pt-BR-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 93,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              0.246,
+              0.392,
+              -0.353,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-pt-br/resumed.jpg",
+            "sha256": "88ab637386078cbf021f2f87588c781b03333bf78d8606d09e0bf677ce194935"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              0.246,
+              0.392,
+              -0.353,
+              141.9
+            ],
+            "mode": 9,
+            "image": "gallery-pt-br/turned.jpg",
+            "sha256": "b183dd858ec0a633c6762d4264fcb924753fa7254edcb573c74141dcbd0eeb30"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              0.684,
+              0.948,
+              -0.392,
+              141.9
+            ],
+            "mode": 9,
+            "image": "gallery-pt-br/walked.jpg",
+            "sha256": "beb9cd3aaf9486a25f1c1380b5d11db836a85c24613044dba54d21a35937e809"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              0.684,
+              0.948,
+              -0.392,
+              141.9
+            ],
+            "mode": 31,
+            "image": "gallery-pt-br/inventory.jpg",
+            "sha256": "01c17f501b41657f8b555dae9d9f4fa920ac0ec53c69b473cac2c46d14be4d15"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              0.684,
+              0.948,
+              -0.392,
+              141.9
+            ],
+            "mode": 15,
+            "image": "gallery-pt-br/paused.jpg",
+            "sha256": "b26d143eec15519cb09da23cc446395bb0293f9074ee157c2971cbb8f3fe1d83"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              0.684,
+              0.948,
+              -0.392,
+              141.9
+            ],
+            "mode": 9,
+            "image": "gallery-pt-br/continued.jpg",
+            "sha256": "ceec759eec34fe81ba2955e1124920d2222862b9dbe951b0e5a9d7f0b10074b4"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "brstory",
+        "base": "http://127.0.0.1:18958/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 2767,
+        "minimumGap": 90198400
+      },
+      "browserEnding": {
+        "reference": "brstory/brtommy/frames.json",
+        "sequences": [
+          "brtommy"
+        ],
+        "frames": 214,
+        "firstAllFive": "brtommy-019",
+        "firstParty": "brtommy-044",
+        "firstCredits": "brtommy-152",
+        "menu": "brtommy-213",
+        "peakLive": 107506288,
+        "minimumGap": 90198400
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "pt-BR browser files",
+        "stock": "br-handoff.json",
+        "browser": "../brstory/brtommy/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 2.6673,
+        "medianHeadingDifference": 27.4,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 39906,
+            "partyAtMs": 89230,
+            "creditsAtMs": 307696,
+            "titleAtMs": 420722,
+            "partyMs": 218466,
+            "creditsMs": 113026,
+            "samples": 88
+          },
+          "browser": {
+            "firstCompleteMs": 38957,
+            "partyAtMs": 90210,
+            "creditsAtMs": 315250,
+            "titleAtMs": 440323,
+            "partyMs": 225040,
+            "creditsMs": 125073,
+            "samples": 214
+          }
+        }
+      }
+    },
+    "en-GB-p3": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-en-GB-p3-locale",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "captures": 11,
+        "equalActorSets": 10,
+        "firstTickDrawer": [
+          "0062"
+        ],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 683,
+        "unique": 387,
+        "total": 410503733,
+        "partial": 1160,
+        "cacheBytes": 103231320
+      },
+      "controls": {
+        "log": "controls-stream/en-GB-p3.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          37,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4009280,
+        "bagImage": "controls-stream/en-GB-p3-bag.jpg",
+        "language": {
+          "family": "p3",
+          "locale": "en-GB-p3",
+          "requested": "English",
+          "address": "815540",
+          "actual": "English"
+        },
+        "notebook": "controls-stream/en-GB-p3-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 107,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              95.388,
+              -62.869,
+              -27.081,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-en-gb-p3/resumed.jpg",
+            "sha256": "b6502369e31232d5a606c0769fa1af7d64089a3f0433c57e938457b20bbc66cb"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              95.388,
+              -62.869,
+              -27.081,
+              141.62
+            ],
+            "mode": 9,
+            "image": "gallery-en-gb-p3/turned.jpg",
+            "sha256": "d3a420b6c838197854524ac3ab56864c2975b44940fd5f9976ad25ed3a2222c5"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              95.837,
+              -62.316,
+              -26.989,
+              141.62
+            ],
+            "mode": 9,
+            "image": "gallery-en-gb-p3/walked.jpg",
+            "sha256": "552d75e11d9a3ba6e320a1789871c355e108ad57c75d3cb50acd5846ccd59ee5"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              95.837,
+              -62.316,
+              -26.989,
+              141.62
+            ],
+            "mode": 37,
+            "image": "gallery-en-gb-p3/inventory.jpg",
+            "sha256": "69cf0d85a378baf316ab8167435c4b7dea6000710c527bdcce67edc30ffd04c7"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              95.837,
+              -62.316,
+              -26.989,
+              141.62
+            ],
+            "mode": 15,
+            "image": "gallery-en-gb-p3/paused.jpg",
+            "sha256": "24900f078b7f3b8e21083e9ba1fb1510d9467aacfdd0c959d99ad81e45066c5a"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              95.837,
+              -62.316,
+              -26.989,
+              141.62
+            ],
+            "mode": 9,
+            "image": "gallery-en-gb-p3/continued.jpg",
+            "sha256": "2da36a6ce61170ab2ba8a17bb4a2e47e64eb61a15d60451f0d0a699a5198cd1d"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "purpleplay",
+        "base": "http://127.0.0.1:18954/playmobil_laura/",
+        "lateSave": null,
+        "recordedCommands": 3426,
+        "minimumGap": 62358704
+      },
+      "browserEnding": {
+        "reference": "purpleplay/caseen/frames.json",
+        "sequences": [
+          "caseen"
+        ],
+        "frames": 190,
+        "firstAllFive": "caseen-015",
+        "firstParty": "caseen-034",
+        "firstCredits": "caseen-110",
+        "menu": "caseen-189",
+        "peakLive": 383713552,
+        "minimumGap": 63378800
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "en-GB-p3 browser files",
+        "stock": "p3-ending.json",
+        "browser": "../purpleplay/caseen/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 0.8487,
+        "medianHeadingDifference": 3.62,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 42834,
+            "partyAtMs": 99803,
+            "creditsAtMs": 318501,
+            "titleAtMs": 555835,
+            "partyMs": 218698,
+            "creditsMs": 237334,
+            "samples": 101
+          },
+          "browser": {
+            "firstCompleteMs": 44265,
+            "partyAtMs": 100328,
+            "creditsAtMs": 324567,
+            "titleAtMs": 557690,
+            "partyMs": 224239,
+            "creditsMs": 233123,
+            "samples": 190
+          }
+        }
+      }
+    },
+    "fr-p3": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-fr-p3-locale",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 683,
+        "unique": 325,
+        "total": 410279539,
+        "partial": 974,
+        "cacheBytes": 104775277
+      },
+      "controls": {
+        "log": "controls-stream/fr-p3.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          37,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 3998720,
+        "bagImage": "controls-stream/fr-p3-bag.jpg",
+        "language": {
+          "family": "p3",
+          "locale": "fr-p3",
+          "requested": "French",
+          "address": "815540",
+          "actual": "French"
+        },
+        "notebook": "controls-stream/fr-p3-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 107,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-fr-p3/resumed.jpg",
+            "sha256": "c747babb21c376ca2fb5247d41efa548b593db9ebc8388391bf50f08d16cec1d"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              144.28
+            ],
+            "mode": 9,
+            "image": "gallery-fr-p3/turned.jpg",
+            "sha256": "77cdfbb404fae91e891c1b469f57ceef8e1acccf7729519170444265e469aa54"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              95.761,
+              -62.356,
+              -26.996,
+              144.28
+            ],
+            "mode": 9,
+            "image": "gallery-fr-p3/walked.jpg",
+            "sha256": "9fb770910f815e3a483e203c9d866cf06a05f942907fd2bf418ef48965706f96"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              95.761,
+              -62.356,
+              -26.996,
+              144.28
+            ],
+            "mode": 37,
+            "image": "gallery-fr-p3/inventory.jpg",
+            "sha256": "7c68bd0e32455454cd1e4b6778651324ae3abe2b114e414f867cec880302af2c"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              95.761,
+              -62.356,
+              -26.996,
+              144.28
+            ],
+            "mode": 15,
+            "image": "gallery-fr-p3/paused.jpg",
+            "sha256": "4143809e95739c2a30d5a0bdb0bdf0f91a9a031ac6b3ef4582f8f03de6900d4a"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              95.761,
+              -62.356,
+              -26.996,
+              144.28
+            ],
+            "mode": 9,
+            "image": "gallery-fr-p3/continued.jpg",
+            "sha256": "9d9099f4ad76d1b2434de27710b128ad8f01e0a188d27cf08d70fcad97f17233"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "actualfr",
+        "base": "http://127.0.0.1:18955/playmobil_laura/",
+        "lateSave": "work/parity/xlang/finalp3-fr-p3.json",
+        "recordedCommands": 53,
+        "minimumGap": 107534672
+      },
+      "browserEnding": {
+        "reference": "actualfr/casefr/frames.json",
+        "sequences": [
+          "casefr"
+        ],
+        "frames": 188,
+        "firstAllFive": "casefr-014",
+        "firstParty": "casefr-033",
+        "firstCredits": "casefr-108",
+        "menu": "casefr-187",
+        "peakLive": 374156432,
+        "minimumGap": 107541008
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "en-GB-p3 browser files copied to fr-p3",
+        "stock": "p3-late-fr.json",
+        "browser": "../actualfr/casefr/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 0.133,
+        "medianHeadingDifference": 0.455,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 38004,
+            "partyAtMs": 95035,
+            "creditsAtMs": 313601,
+            "titleAtMs": 550250,
+            "partyMs": 218566,
+            "creditsMs": 236649,
+            "samples": 100
+          },
+          "browser": {
+            "firstCompleteMs": 41309,
+            "partyAtMs": 97372,
+            "creditsAtMs": 318663,
+            "titleAtMs": 551761,
+            "partyMs": 221291,
+            "creditsMs": 233098,
+            "samples": 188
+          }
+        }
+      }
+    },
+    "de-p3": {
+      "scenes": [
+        "1etage",
+        "2etage",
+        "3rdfloor",
+        "cave",
+        "caverne",
+        "fin",
+        "grenier",
+        "intro",
+        "jardin",
+        "marelle_4",
+        "village"
+      ],
+      "firstNine": {
+        "stock": "tour-de-p3-locale",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "captures": 11,
+        "equalActorSets": 11,
+        "firstTickDrawer": [],
+        "unavailableActorSets": 0
+      },
+      "data": {
+        "paths": 683,
+        "unique": 388,
+        "total": 410504228,
+        "partial": 1163,
+        "cacheBytes": 103231815
+      },
+      "controls": {
+        "log": "controls-stream/de-p3.json",
+        "api": "JSPI",
+        "modes": [
+          9,
+          19,
+          19,
+          19,
+          9,
+          9,
+          37,
+          15,
+          9,
+          9
+        ],
+        "audioBytesOnResume": 4008400,
+        "bagImage": "controls-stream/de-p3-bag.jpg",
+        "language": {
+          "family": "p3",
+          "locale": "de-p3",
+          "requested": "German",
+          "address": "815540",
+          "actual": "German"
+        },
+        "notebook": "controls-stream/de-p3-book.jpg"
+      },
+      "cavern": {
+        "reference": "integration/cavern.json",
+        "direction": "browser to Windows",
+        "stage": "521167c80dfa23529857070842a2f8767db17f6f5d1d0c681c1c9c46caf04548",
+        "matchedActors": 107,
+        "images": {
+          "resumed": {
+            "step": "0013",
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              115.03
+            ],
+            "mode": 9,
+            "image": "gallery-de-p3/resumed.jpg",
+            "sha256": "947c3424d9b217e9327b51a8b3c4507e5856941d2e101d0eadb7fe3db0e65c79"
+          },
+          "turned": {
+            "step": "0015",
+            "position": [
+              95.388,
+              -62.862,
+              -27.08,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-de-p3/turned.jpg",
+            "sha256": "12dc5f6e2273f4fe5a3e0a83c74b52f76a2c40963c2652894a5cdbee390f5f72"
+          },
+          "walked": {
+            "step": "0017",
+            "position": [
+              95.819,
+              -62.333,
+              -26.992,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-de-p3/walked.jpg",
+            "sha256": "f176ccf42b2563fdfe2a44a5e2a99cf044339df784b4fdd49221210672f82c25"
+          },
+          "inventory": {
+            "step": "0020",
+            "position": [
+              95.819,
+              -62.333,
+              -26.992,
+              141.54
+            ],
+            "mode": 37,
+            "image": "gallery-de-p3/inventory.jpg",
+            "sha256": "3e10eedaa3bcf2ec41d5e0196083e8c22cab20b9ba08bb42dd1830272f5b374d"
+          },
+          "paused": {
+            "step": "0025",
+            "position": [
+              95.819,
+              -62.333,
+              -26.992,
+              141.54
+            ],
+            "mode": 15,
+            "image": "gallery-de-p3/paused.jpg",
+            "sha256": "009af06b23dd90b4a9979e9f395d3f2208baa03460469aa36ca3f84217c612b7"
+          },
+          "continued": {
+            "step": "0028",
+            "position": [
+              95.819,
+              -62.333,
+              -26.992,
+              141.54
+            ],
+            "mode": 9,
+            "image": "gallery-de-p3/continued.jpg",
+            "sha256": "35549d4c9b217d1a5128c69618894b611502ab1fa975f44c8246dc949c453778"
+          }
+        }
+      },
+      "progression": {
+        "ledger": "actualde",
+        "base": "http://127.0.0.1:18955/playmobil_laura/",
+        "lateSave": "work/parity/xlang/finalp3-de-p3.json",
+        "recordedCommands": 53,
+        "minimumGap": 107860304
+      },
+      "browserEnding": {
+        "reference": "actualde/casede/frames.json",
+        "sequences": [
+          "casede"
+        ],
+        "frames": 188,
+        "firstAllFive": "casede-014",
+        "firstParty": "casede-033",
+        "firstCredits": "casede-108",
+        "menu": "casede-187",
+        "peakLive": 373827056,
+        "minimumGap": 107866640
+      },
+      "pairedEnding": {
+        "finalHelper": "Tommy",
+        "source": "en-GB-p3 browser files copied to de-p3",
+        "stock": "p3-late-de.json",
+        "browser": "../actualde/casede/frames.json",
+        "comparison": "tommy-endings.json",
+        "sameSceneModeAndRewards": true,
+        "namedActors": 21,
+        "matchedVoiceRequests": 7,
+        "medianCameraDistance": 0.0892,
+        "medianHeadingDifference": 0.255,
+        "samples": {
+          "retail": {
+            "firstCompleteMs": 38131,
+            "partyAtMs": 93659,
+            "creditsAtMs": 312244,
+            "titleAtMs": 548908,
+            "partyMs": 218585,
+            "creditsMs": 236664,
+            "samples": 99
+          },
+          "browser": {
+            "firstCompleteMs": 41310,
+            "partyAtMs": 97379,
+            "creditsAtMs": 318680,
+            "titleAtMs": 551761,
+            "partyMs": 221301,
+            "creditsMs": 233081,
+            "samples": 188
+          }
+        }
+      }
+    }
+  },
+  "additionalInstallation": {
+    "tag": "tour-en-BR",
+    "sharedVoice": "en-GB",
+    "scenes": [
+      "1etage",
+      "2etage",
+      "3rdfloor",
+      "cave",
+      "caverne",
+      "fin",
+      "grenier",
+      "intro",
+      "jardin",
+      "marelle_4",
+      "village"
+    ],
+    "source": "retail/supplement-en-BR.json",
+    "coverage": "Original English installation, UK speech comparison and same-disc Portuguese test saves. No separate browser profile."
+  }
+}

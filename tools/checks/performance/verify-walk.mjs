@@ -12,6 +12,10 @@ assert.deepEqual(report.ratios,cal.ratios);
 assert.deepEqual(report.display.viewport,[800,360]);
 assert.equal(report.display.dpr,2);
 assert.equal(report.display.heightSetting,'0');
+// Pre-slider reports record both dimensions but have no slider value.
+if('scaleSetting' in report.display)assert.equal(+report.display.scaleSetting,1);
+assert.deepEqual([report.renderer.dimensions.width,report.renderer.dimensions.height],[1600,720]);
+assert.equal(report.renderer.dimensions.samples,0);
 assert.equal(report.display.samplesSetting,'0');
 assert.deepEqual(report.renderer.backing,[1600,720]);
 assert.equal(report.rate,8);

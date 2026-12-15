@@ -1,0 +1,4660 @@
+{
+ "session": "p3-nursery",
+ "media": {
+  "locale": "en-GB-p3",
+  "disc": "p3",
+  "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+  "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "verifiedFiles": 435
+ },
+ "preflight": false,
+ "runs": 2,
+ "exitCodes": [
+  255,
+  0
+ ],
+ "privateCpuCompatibility": {
+  "address": "0x9540f8",
+  "offset": "0x2028f8",
+  "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+  "source": "GenuineIntel",
+  "host": "AuthenticAMD",
+  "PECodeUnchanged": true
+ },
+ "p3Language": {
+  "configuredSection": "LAURA P3",
+  "configured": "English",
+  "defaulted": false,
+  "effective": "English"
+ },
+ "checkpoint": {
+  "source": "UK Pentium III browser slot aftertwo.json",
+  "sourceLocale": "en-GB-p3",
+  "sourceSha256": "683c5ce2a5e83e2d1b10442f0c849c93c3ca8a4ec00b38983ae7e02731b8a54c",
+  "sha256": {
+   "1etage.sav": "c0b647d09496fae66b826d5245660ee9e93f2fff4ae6dfcc63840fbaa5ef1d04",
+   "2etage.sav": "49ca50c5b66251fb28ddc91c366fae324d22ce5746143468e4dbcd2fe9047a17",
+   "3rdfloor.sav": "f861024130c11e19fcb61eed51daffd67054770f1c8abd101f599852ef82453b",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+   "Level000.sav": "0a89938078066ef48655d4d81563cb8b3bfd583ef329dc5dbb379d6d065fc866",
+   "Liv#1.UBI": "787715be622c836b3b64802c8cda3b1e0c59eac5031d3458d7a9c89c546f83bb",
+   "cave.sav": "ab8aa4b3ac0853dda5bdb335a30b77559c080b5456df118fff0c341dac632501",
+   "caverne.sav": "2080af744e29e7d9de2553b5e225494679f33d1cbdc27b9254cef28ac67eb335",
+   "intro.sav": "e1e7aa3e83fe98e9ac853bf5ad92e03cbe9d8b86239ffd53453c367a5223a1c7",
+   "jardin.sav": "6d4ae74526986c2fb777fa88b850bbef4c1c4754010a6daf5b47ccae184d20c2",
+   "village.sav": "25be7aa3ecfee3ced5f79025b0382f2f6836b6d1610fb76253fb59d571442866"
+  }
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 6373,
+   "input": "wait:5900",
+   "s": "",
+   "k": 0,
+   "tick": 0
+  },
+  {
+   "ms": 6411,
+   "input": "shot:cpu-rejection",
+   "s": "",
+   "k": 0,
+   "tick": 0,
+   "view": "p3-nursery/cpu-rejection.webp",
+   "sounds": []
+  },
+  {
+   "ms": 7517,
+   "input": "Enter:155:950"
+  },
+  {
+   "ms": 11946,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 14197,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 131,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 14344,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 141,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5,
+    "d73": 1
+   },
+   "view": "p3-nursery/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005002b"
+    ]
+   ]
+  },
+  {
+   "ms": 16106,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 16107,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 16708,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 17694,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 17798,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "p3-nursery/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "002f0009"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 21080,
+   "input": "Enter:180:3100",
+   "s": "2etage",
+   "k": 9,
+   "tick": 124,
+   "language": "English",
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 25881,
+   "input": "wait:4800",
+   "s": "2etage",
+   "k": 9,
+   "tick": 410,
+   "language": "English",
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 25882,
+   "input": "ready",
+   "s": "2etage",
+   "k": 9,
+   "tick": 410,
+   "language": "English",
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 26059,
+   "input": "shot:stockrestore",
+   "s": "2etage",
+   "k": 9,
+   "tick": 423,
+   "language": "English",
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMere": {
+     "r": 15
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iGrandPere": {
+     "r": 10
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBirdy": {
+     "r": 1,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicSheetTiroir": {
+     "r": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iMagicBoxGP": {
+     "r": 1
+    },
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   },
+   "view": "p3-nursery/stockrestore.webp",
+   "sounds": [
+    [
+     1,
+     "00210022"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "001f0001"
+    ],
+    [
+     1,
+     "001f0005"
+    ],
+    [
+     2,
+     "00250031"
+    ]
+   ]
+  },
+  {
+   "ms": 30425,
+   "input": "go:-5.5:2.79",
+   "s": "2etage",
+   "k": 9,
+   "tick": 720,
+   "language": "English",
+   "p": [
+    -5.5447,
+    2.6311,
+    -2.6657,
+    153.47
+   ],
+   "r": 1
+  },
+  {
+   "ms": 32513,
+   "input": "go:-4:2.79",
+   "s": "2etage",
+   "k": 9,
+   "tick": 859,
+   "language": "English",
+   "p": [
+    -4.029,
+    2.8209,
+    -2.6658,
+    97.13
+   ],
+   "r": 1
+  },
+  {
+   "ms": 33438,
+   "input": "go:-2.34:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 933,
+   "language": "English",
+   "p": [
+    -2.4611,
+    2.9375,
+    -2.6658,
+    94.25
+   ],
+   "r": 1
+  },
+  {
+   "ms": 33808,
+   "input": "face:-1.47:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 959,
+   "language": "English",
+   "p": [
+    -2.4615,
+    2.9377,
+    -2.6658,
+    86.64
+   ],
+   "r": 1
+  },
+  {
+   "ms": 36270,
+   "input": "Space:155:2300",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1077,
+   "language": "English",
+   "p": [
+    -2.1707,
+    2.6498,
+    -2.6657,
+    90.0
+   ],
+   "r": 7
+  },
+  {
+   "ms": 37233,
+   "input": "ready",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1127,
+   "language": "English",
+   "p": [
+    -0.2813,
+    2.9989,
+    -2.6657,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 39971,
+   "input": "go:4:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1251,
+   "language": "English",
+   "p": [
+    3.8048,
+    2.9261,
+    -2.6657,
+    86.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 47951,
+   "input": "blocked",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1688,
+   "language": "English",
+   "p": [
+    3.9611,
+    3.8821,
+    -2.6657,
+    179.41
+   ],
+   "r": 1,
+   "goal": [
+    "go",
+    4.0,
+    4.3
+   ]
+  },
+  {
+   "ms": 47965,
+   "input": "go:4:4.3",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1689,
+   "language": "English",
+   "p": [
+    3.9611,
+    3.8821,
+    -2.6657,
+    179.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 51340,
+   "input": "go:6.95:4.45",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1884,
+   "language": "English",
+   "p": [
+    6.8371,
+    4.3566,
+    -2.6657,
+    103.39
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55926,
+   "input": "go:6.98:1.75",
+   "s": "3rdfloor",
+   "k": 5,
+   "tick": 2168,
+   "language": "English"
+  },
+  {
+   "ms": 56699,
+   "input": "scene:3rdfloor",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1,
+   "language": "English",
+   "p": [
+    9.7529,
+    -3.4707,
+    -0.0472,
+    0.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 60900,
+   "input": "wait:4200",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 220,
+   "language": "English",
+   "p": [
+    8.7337,
+    -3.7743,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 62269,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 298,
+   "language": "English",
+   "p": [
+    8.7337,
+    -3.7743,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTommy": {
+     "r": 1,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0
+    },
+    "iCrib": {
+     "r": 1,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iGameIntroKim": {
+     "r": 0
+    },
+    "iBinoculars": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBinocularsWithCase": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "playerObjects": {},
+    "tommyWalk": {
+     "14": false,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 62414,
+   "input": "shot:backbedroom",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 306,
+   "language": "English",
+   "p": [
+    8.7337,
+    -3.7743,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/backbedroom.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 71513,
+   "input": "blocked",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 744,
+   "language": "English",
+   "p": [
+    8.6611,
+    -3.7131,
+    -0.1056,
+    -92.86
+   ],
+   "r": 1,
+   "goal": [
+    "go",
+    6.25,
+    -3.6
+   ]
+  },
+  {
+   "ms": 71522,
+   "input": "go:6.25:-3.6",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 744,
+   "language": "English",
+   "p": [
+    8.6611,
+    -3.7131,
+    -0.1056,
+    -92.86
+   ],
+   "r": 1
+  },
+  {
+   "ms": 74596,
+   "input": "go:4.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 882,
+   "language": "English",
+   "p": [
+    4.8015,
+    -2.4897,
+    -0.1056,
+    -105.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 76385,
+   "input": "go:3.37:-3.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 960,
+   "language": "English",
+   "p": [
+    3.4965,
+    -3.295,
+    -0.09,
+    -44.1
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 76394,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 960,
+   "language": "English",
+   "p": [
+    3.4965,
+    -3.295,
+    -0.09,
+    -44.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 77771,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1004,
+   "language": "English",
+   "p": [
+    3.4965,
+    -3.295,
+    -0.09,
+    -44.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 78078,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1014,
+   "language": "English",
+   "p": [
+    3.4761,
+    -3.3042,
+    -0.09,
+    -66.76
+   ],
+   "r": 24,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iCrib"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 88383,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1399,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 88567,
+   "input": "shot:again",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1405,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/again.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 89531,
+   "input": "wait:950",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1437,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 89828,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1448,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -44.15
+   ],
+   "r": 36,
+   "Global": {
+    "set": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 99802,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1909,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 99960,
+   "input": "shot:twice",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1916,
+   "language": "English",
+   "p": [
+    3.3349,
+    -3.3672,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/twice.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 103487,
+   "input": "go:4.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2098,
+   "language": "English",
+   "p": [
+    4.6355,
+    -2.5428,
+    -0.1056,
+    132.26
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 107718,
+   "input": "go:5.72:0.29",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2400,
+   "language": "English",
+   "p": [
+    5.6832,
+    0.0888,
+    -0.1056,
+    159.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 108480,
+   "input": "go:6.25:0.4",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2454,
+   "language": "English",
+   "p": [
+    6.1352,
+    0.4076,
+    -0.1056,
+    125.19
+   ],
+   "r": 1
+  },
+  {
+   "ms": 109486,
+   "input": "look:iBabyBottle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2526,
+   "language": "English",
+   "p": [
+    6.1337,
+    0.4079,
+    -0.1056,
+    86.24
+   ],
+   "r": 1
+  },
+  {
+   "ms": 110857,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2626,
+   "language": "English",
+   "p": [
+    6.1337,
+    0.4079,
+    -0.1056,
+    86.24
+   ],
+   "r": 1
+  },
+  {
+   "ms": 111159,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2646,
+   "language": "English",
+   "p": [
+    6.0893,
+    0.4122,
+    -0.1056,
+    84.5
+   ],
+   "r": 58,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iBabyBottle"
+    }
+   }
+  },
+  {
+   "ms": 114462,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2874,
+   "language": "English",
+   "p": [
+    6.4597,
+    0.3765,
+    -0.1056,
+    84.5
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 1
+    }
+   }
+  },
+  {
+   "ms": 114580,
+   "input": "shot:collectedbottle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2881,
+   "language": "English",
+   "p": [
+    6.4597,
+    0.3765,
+    -0.1056,
+    84.5
+   ],
+   "r": 1,
+   "view": "p3-nursery/collectedbottle.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 118112,
+   "input": "go:5.82:3.93",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3106,
+   "language": "English",
+   "p": [
+    5.8665,
+    3.8314,
+    -0.1056,
+    -169.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 119483,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3203,
+   "language": "English",
+   "p": [
+    5.8665,
+    3.8314,
+    -0.1056,
+    -169.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 119737,
+   "input": "go:5.82:4.08",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3219,
+   "language": "English",
+   "p": [
+    5.8276,
+    4.0335,
+    -0.1056,
+    -169.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 120134,
+   "input": "turn:180",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3245,
+   "language": "English",
+   "p": [
+    5.8274,
+    4.0331,
+    -0.1056,
+    -178.33
+   ],
+   "r": 1
+  },
+  {
+   "ms": 120438,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3265,
+   "language": "English",
+   "p": [
+    5.8539,
+    3.9948,
+    -0.1056,
+    132.65
+   ],
+   "r": 65,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iParmoireGauche3",
+     "15": "iParmoireGauche3"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": true,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 124222,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3561,
+   "language": "English",
+   "p": [
+    5.8247,
+    3.6042,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iParmoireGauche3"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 125122,
+   "input": "wait:895",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3641,
+   "language": "English",
+   "p": [
+    5.8247,
+    3.6042,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 125417,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3668,
+   "language": "English",
+   "p": [
+    5.8248,
+    3.5965,
+    -0.1056,
+    -179.18
+   ],
+   "r": 58,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iDiapers"
+    }
+   }
+  },
+  {
+   "ms": 128637,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3953,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iDiapers": {
+     "r": 2,
+     "d0": 1
+    }
+   }
+  },
+  {
+   "ms": 128780,
+   "input": "shot:m2nappy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3963,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "view": "p3-nursery/m2nappy.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 130693,
+   "input": "Tab:155:1750",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 130693,
+   "input": "mode:37",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 130799,
+   "input": "shot:ab-bag0",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bag0.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 131447,
+   "input": "Right:145:500",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 131557,
+   "input": "shot:ab-bag1",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bag1.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 132203,
+   "input": "Right:145:500",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 132310,
+   "input": "shot:ab-bag2",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bag2.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 132956,
+   "input": "Right:145:500",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 133066,
+   "input": "shot:ab-bag3",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3965,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bag3.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 135842,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4196,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 135842,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4196,
+   "language": "English",
+   "p": [
+    5.82,
+    3.9328,
+    -0.1056,
+    -179.18
+   ],
+   "r": 1
+  },
+  {
+   "ms": 145273,
+   "input": "go:4.7:1.75",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5075,
+   "language": "English",
+   "p": [
+    4.7914,
+    1.8499,
+    -0.1056,
+    -42.21
+   ],
+   "r": 1
+  },
+  {
+   "ms": 147708,
+   "input": "go:4.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5276,
+   "language": "English",
+   "p": [
+    4.6517,
+    -2.3778,
+    -0.1056,
+    -1.89
+   ],
+   "r": 1
+  },
+  {
+   "ms": 149144,
+   "input": "go:3.37:-3.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5380,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 149152,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5381,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 149305,
+   "input": "shot:at-crib",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5388,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1,
+   "view": "p3-nursery/at-crib.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 151362,
+   "input": "Tab:150:1900",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 5390,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 151962,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 5390,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 152558,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 5390,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 153866,
+   "input": "Space:155:1150",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 5390,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 155778,
+   "input": "Tab:160:1750",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5481,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 155778,
+   "input": "bag:2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5481,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 157145,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5543,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1,
+   "actorDepartures": [
+    "iBabyBottle"
+   ],
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iDiapers",
+     "18": "iBabyBottle"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 157153,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5544,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1
+  },
+  {
+   "ms": 157303,
+   "input": "shot:ab-bottle-use",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5551,
+   "language": "English",
+   "p": [
+    3.5043,
+    -3.3608,
+    -0.09,
+    -49.41
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bottle-use.webp",
+   "sounds": [
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 157607,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5566,
+   "language": "English",
+   "p": [
+    3.3984,
+    -3.3666,
+    -0.09,
+    -45.0
+   ],
+   "r": 10,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iDiapers",
+     "15": "IBaby",
+     "18": "iBabyBottle"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 160114,
+   "input": "wait:2500",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5688,
+   "language": "English",
+   "p": [
+    3.3984,
+    -3.3666,
+    -0.09,
+    -45.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 160258,
+   "input": "shot:ab-bottle-give",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5696,
+   "language": "English",
+   "p": [
+    3.3984,
+    -3.3666,
+    -0.09,
+    -45.0
+   ],
+   "r": 10,
+   "view": "p3-nursery/ab-bottle-give.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002000d"
+    ]
+   ]
+  },
+  {
+   "ms": 171101,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6272,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 1
+    },
+    "playerObjects": {
+     "14": "iDiapers",
+     "15": "IBaby"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 171241,
+   "input": "shot:ab-bottle-end",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6280,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bottle-end.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 173298,
+   "input": "Tab:150:1900",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 6281,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 173894,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 6281,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 174491,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 6281,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 175797,
+   "input": "Space:155:1150",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 6281,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 177708,
+   "input": "Tab:160:1750",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6377,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 177708,
+   "input": "bag:2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6377,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 179076,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6445,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorDepartures": [
+    "iDiapers"
+   ],
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iDiapers",
+     "15": "IBaby",
+     "18": "iDiapers"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 179090,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6445,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 179259,
+   "input": "shot:diaper2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6451,
+   "language": "English",
+   "p": [
+    3.5289,
+    -3.2361,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/diaper2.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 179563,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6467,
+   "language": "English",
+   "p": [
+    3.3981,
+    -3.3234,
+    -0.09,
+    -48.79
+   ],
+   "r": 10,
+   "Global": {
+    "set": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 182071,
+   "input": "wait:2500",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6651,
+   "language": "English",
+   "p": [
+    3.3981,
+    -3.3234,
+    -0.09,
+    -45.0
+   ],
+   "r": 35
+  },
+  {
+   "ms": 182182,
+   "input": "shot:diapergive",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6659,
+   "language": "English",
+   "p": [
+    3.3981,
+    -3.3234,
+    -0.09,
+    -45.0
+   ],
+   "r": 35,
+   "actorChanges": {
+    "iDiapers": {
+     "r": 2,
+     "d0": 1
+    },
+    "playerObjects": {
+     "13": "iDiapers",
+     "14": "iDiapers",
+     "15": "IBaby",
+     "18": "iDiapers"
+    }
+   },
+   "view": "p3-nursery/diapergive.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     1,
+     "00010043"
+    ]
+   ]
+  },
+  {
+   "ms": 186769,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6930,
+   "language": "English",
+   "p": [
+    3.3981,
+    -3.3234,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iDiapers",
+     "15": "IBaby"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 186920,
+   "input": "shot:diaperdone",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6937,
+   "language": "English",
+   "p": [
+    3.3981,
+    -3.3234,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/diaperdone.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 190154,
+   "input": "go:4.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7080,
+   "language": "English",
+   "p": [
+    4.5788,
+    -2.5432,
+    -0.1056,
+    123.46
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 192199,
+   "input": "go:4.12:-.271:.15",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7224,
+   "language": "English",
+   "p": [
+    4.1535,
+    -0.2945,
+    -0.1056,
+    -166.11
+   ],
+   "r": 1
+  },
+  {
+   "ms": 193073,
+   "input": "turn:-90",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7303,
+   "language": "English",
+   "p": [
+    4.1536,
+    -0.2943,
+    -0.1056,
+    -89.79
+   ],
+   "r": 1
+  },
+  {
+   "ms": 193374,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7329,
+   "language": "English",
+   "p": [
+    4.1825,
+    -0.2711,
+    -0.1056,
+    166.39
+   ],
+   "r": 69
+  },
+  {
+   "ms": 196997,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7575,
+   "language": "English",
+   "p": [
+    2.5992,
+    0.0266,
+    1.9588,
+    -143.36
+   ],
+   "r": 1
+  },
+  {
+   "ms": 198009,
+   "input": "look:iTeddyBear",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7636,
+   "language": "English",
+   "p": [
+    2.5993,
+    0.0252,
+    1.9588,
+    -165.26
+   ],
+   "r": 1
+  },
+  {
+   "ms": 198313,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7655,
+   "language": "English",
+   "p": [
+    2.6011,
+    0.0171,
+    1.9588,
+    -166.98
+   ],
+   "r": 58,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTeddyBear",
+     "15": "IBaby"
+    }
+   }
+  },
+  {
+   "ms": 201545,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7858,
+   "language": "English",
+   "p": [
+    2.5355,
+    0.3009,
+    1.9588,
+    -166.98
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 1
+    }
+   }
+  },
+  {
+   "ms": 201644,
+   "input": "shot:ab-bear",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7863,
+   "language": "English",
+   "p": [
+    2.5355,
+    0.3009,
+    1.9588,
+    -166.98
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bear.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 208460,
+   "input": "blocked",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8252,
+   "language": "English",
+   "p": [
+    2.7461,
+    -0.1619,
+    1.9588,
+    68.83
+   ],
+   "r": 1,
+   "goal": [
+    "go",
+    3.1,
+    -0.24
+   ]
+  },
+  {
+   "ms": 208486,
+   "input": "go:3.1:-.24:.15",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8253,
+   "language": "English",
+   "p": [
+    2.7461,
+    -0.1619,
+    1.9588,
+    68.83
+   ],
+   "r": 1
+  },
+  {
+   "ms": 208847,
+   "input": "turn:90",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8272,
+   "language": "English",
+   "p": [
+    2.746,
+    -0.1619,
+    1.9588,
+    87.76
+   ],
+   "r": 1
+  },
+  {
+   "ms": 209167,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8290,
+   "language": "English",
+   "p": [
+    2.9997,
+    -0.1957,
+    1.7735,
+    35.26
+   ],
+   "r": 38
+  },
+  {
+   "ms": 211991,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8432,
+   "language": "English",
+   "p": [
+    4.171,
+    -0.3126,
+    -0.1057,
+    -92.24
+   ],
+   "r": 1
+  },
+  {
+   "ms": 214752,
+   "input": "go:4.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8566,
+   "language": "English",
+   "p": [
+    4.6224,
+    -2.2854,
+    -0.1056,
+    12.9
+   ],
+   "r": 1
+  },
+  {
+   "ms": 216946,
+   "input": "go:3.37:-3.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8684,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 216956,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8684,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 219225,
+   "input": "Tab:160:2100",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8686,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 219871,
+   "input": "Right:145:500",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8686,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 220517,
+   "input": "Right:145:500",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8686,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 220645,
+   "input": "shot:ab-bag2c",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8686,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-bag2c.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 223423,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8788,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 223424,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8788,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 223582,
+   "input": "shot:ab-out2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8792,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-out2.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 225666,
+   "input": "Tab:150:1900",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8794,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 226264,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8794,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 226860,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8794,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 228168,
+   "input": "Space:155:1150",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 8794,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 230079,
+   "input": "Tab:160:1750",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8878,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 230080,
+   "input": "bag:2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8878,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 231446,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8936,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1,
+   "actorDepartures": [
+    "iTeddyBear"
+   ],
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTeddyBear",
+     "15": "IBaby",
+     "18": "iTeddyBear"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 231456,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8936,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 231629,
+   "input": "shot:ab-teddy-use",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8943,
+   "language": "English",
+   "p": [
+    3.5216,
+    -3.3965,
+    -0.09,
+    -51.37
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-teddy-use.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 231934,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8955,
+   "language": "English",
+   "p": [
+    3.4158,
+    -3.3823,
+    -0.09,
+    -55.49
+   ],
+   "r": 10
+  },
+  {
+   "ms": 234449,
+   "input": "wait:2500",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9066,
+   "language": "English",
+   "p": [
+    3.5109,
+    -3.2872,
+    -0.09,
+    -45.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 234619,
+   "input": "shot:ab-teddy-wait",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9074,
+   "language": "English",
+   "p": [
+    3.5109,
+    -3.2872,
+    -0.09,
+    -45.0
+   ],
+   "r": 10,
+   "actorChanges": {
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 1
+    },
+    "playerObjects": {
+     "14": "iTeddyBear",
+     "15": "IBaby"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": true,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   },
+   "view": "p3-nursery/ab-teddy-wait.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020028"
+    ]
+   ]
+  },
+  {
+   "ms": 240181,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9316,
+   "language": "English",
+   "p": [
+    3.5109,
+    -3.2872,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 240340,
+   "input": "shot:ab-teddy-done",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9323,
+   "language": "English",
+   "p": [
+    3.5109,
+    -3.2872,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-teddy-done.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 240348,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9324,
+   "language": "English",
+   "p": [
+    3.5109,
+    -3.2872,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 240652,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9337,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -68.54
+   ],
+   "r": 36,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iCrib",
+     "15": "IBaby"
+    }
+   },
+   "Global": {
+    "set": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 241961,
+   "input": "wait:1300",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9389,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 36
+  },
+  {
+   "ms": 242107,
+   "input": "shot:ab-cradle2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9395,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 36,
+   "actorDepartures": [
+    "IBaby"
+   ],
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   },
+   "view": "p3-nursery/ab-cradle2.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 252179,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9826,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 252385,
+   "input": "shot:ab-rocked2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9832,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "view": "p3-nursery/ab-rocked2.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 254450,
+   "input": "Tab:150:1900",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 9833,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 255050,
+   "input": "Right:145:450",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 9833,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 256356,
+   "input": "Space:155:1150",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 9833,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 258267,
+   "input": "Tab:160:1750",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9893,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 258268,
+   "input": "bag:1",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9893,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 259638,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9935,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -45.0
+   ],
+   "r": 1,
+   "actorDepartures": [
+    "iSpoon"
+   ],
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iCrib",
+     "15": "IBaby",
+     "18": "iSpoon"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": true,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 259757,
+   "input": "face:2.716:-4.084",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9940,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 259934,
+   "input": "shot:spoon2",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9945,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1,
+   "view": "p3-nursery/spoon2.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 260245,
+   "input": "Space",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9955,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 9,
+   "actorChanges": {
+    "IBaby": {
+     "r": 6,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   },
+   "Global": {
+    "set": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 262757,
+   "input": "wait:2500",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10054,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 262907,
+   "input": "shot:spoonwait",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10060,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1,
+   "actorChanges": {
+    "IBaby": {
+     "r": 11,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   },
+   "view": "p3-nursery/spoonwait.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 264285,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10116,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 264450,
+   "input": "shot:spoondone",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10124,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1,
+   "view": "p3-nursery/spoondone.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 265658,
+   "input": "wait:1200",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10175,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 265818,
+   "input": "shot:againasleep",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10181,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1,
+   "view": "p3-nursery/againasleep.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "0002002a"
+    ]
+   ]
+  },
+  {
+   "ms": 270829,
+   "input": "Escape",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 10417,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 270831,
+   "input": "mode:15",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 10417,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 271681,
+   "input": "wait:850",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 10456,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 272668,
+   "input": "Down:145:840",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 10504,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 273654,
+   "input": "Down:145:840",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 10549,
+   "language": "English",
+   "p": [
+    3.3869,
+    -3.3436,
+    -0.09,
+    -41.75
+   ],
+   "r": 1
+  },
+  {
+   "ms": 278300,
+   "input": "Enter:145:4500",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 282,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 278301,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 283,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 279501,
+   "input": "wait:1200",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 379,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 279638,
+   "input": "shot:restored-return",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 389,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5,
+    "d73": 1
+   },
+   "view": "p3-nursery/restored-return.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 281235,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 517,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 282832,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 621,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 284434,
+   "input": "Right:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 710,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 291091,
+   "input": "Enter:155:6500",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1115,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 291248,
+   "input": "shot:close-menu",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1124,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "p3-nursery/close-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 294208,
+   "input": "Left:165:920",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1296,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 294363,
+   "input": "shot:close-menu-yes",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1305,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "p3-nursery/close-menu-yes.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 294785,
+   "input": "Enter:165:240",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1306,
+   "language": "English",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  }
+ ],
+ "transitions": [
+  [
+   11610,
+   "marelle_4",
+   3
+  ],
+  [
+   11933,
+   "marelle_4",
+   9
+  ],
+  [
+   14405,
+   "marelle_4",
+   19
+  ],
+  [
+   17807,
+   "marelle_4",
+   9
+  ],
+  [
+   17847,
+   "2etage",
+   3
+  ],
+  [
+   18536,
+   "2etage",
+   9
+  ],
+  [
+   55759,
+   "2etage",
+   6
+  ],
+  [
+   55842,
+   "3rdfloor",
+   5
+  ],
+  [
+   56697,
+   "3rdfloor",
+   9
+  ],
+  [
+   128815,
+   "3rdfloor",
+   36
+  ],
+  [
+   128855,
+   "3rdfloor",
+   37
+  ],
+  [
+   133093,
+   "3rdfloor",
+   9
+  ],
+  [
+   149343,
+   "3rdfloor",
+   36
+  ],
+  [
+   149384,
+   "3rdfloor",
+   37
+  ],
+  [
+   153909,
+   "3rdfloor",
+   9
+  ],
+  [
+   171266,
+   "3rdfloor",
+   36
+  ],
+  [
+   171306,
+   "3rdfloor",
+   37
+  ],
+  [
+   175835,
+   "3rdfloor",
+   9
+  ],
+  [
+   217018,
+   "3rdfloor",
+   36
+  ],
+  [
+   217059,
+   "3rdfloor",
+   37
+  ],
+  [
+   220670,
+   "3rdfloor",
+   9
+  ],
+  [
+   223661,
+   "3rdfloor",
+   36
+  ],
+  [
+   223704,
+   "3rdfloor",
+   37
+  ],
+  [
+   228201,
+   "3rdfloor",
+   9
+  ],
+  [
+   252412,
+   "3rdfloor",
+   36
+  ],
+  [
+   252452,
+   "3rdfloor",
+   37
+  ],
+  [
+   256374,
+   "3rdfloor",
+   9
+  ],
+  [
+   270565,
+   "3rdfloor",
+   15
+  ],
+  [
+   274202,
+   "marelle_4",
+   3
+  ],
+  [
+   274525,
+   "marelle_4",
+   9
+  ],
+  [
+   284479,
+   "marelle_4",
+   15
+  ],
+  [
+   298120,
+   "marelle_4",
+   2
+  ]
+ ],
+ "voices": [
+  [
+   25953,
+   "00250031"
+  ],
+  [
+   28669,
+   "00250000"
+  ],
+  [
+   36986,
+   "00250031"
+  ],
+  [
+   39694,
+   "00250000"
+  ],
+  [
+   50804,
+   "00250000"
+  ],
+  [
+   66149,
+   "00400069"
+  ],
+  [
+   85056,
+   "0027010a"
+  ],
+  [
+   96555,
+   "0027010a"
+  ],
+  [
+   104714,
+   "00270026"
+  ],
+  [
+   121600,
+   "00270028"
+  ],
+  [
+   167638,
+   "0027010c"
+  ],
+  [
+   183351,
+   "0027010c"
+  ],
+  [
+   236729,
+   "0027010c"
+  ],
+  [
+   247378,
+   "0027010b"
+  ],
+  [
+   260067,
+   "00270109"
+  ],
+  [
+   269675,
+   "0027003c"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 7002,
+  "Liv#1/2etage.sav": 7172,
+  "Liv#1/3rdfloor.sav": 5966,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 34,
+  "Liv#1/Level000.sav": 11854,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2463,
+  "Liv#1/caverne.sav": 3910,
+  "Liv#1/intro.sav": 1809,
+  "Liv#1/jardin.sav": 8201,
+  "Liv#1/village.sav": 8690
+ }
+}

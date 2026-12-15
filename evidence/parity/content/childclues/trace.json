@@ -1,0 +1,6021 @@
+[
+ {
+  "id": "0001",
+  "command": "start",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G15": 0,
+   "G16": 0,
+   "G17": 0,
+   "G18": 0,
+   "G19": 0,
+   "G20": 0,
+   "G21": 0,
+   "G22": 0,
+   "G23": 0,
+   "G24": 0,
+   "G25": 0,
+   "G26": 0,
+   "G27": 0,
+   "G28": 0,
+   "G29": 0,
+   "G30": 0,
+   "G31": 0,
+   "G32": 0,
+   "G33": 0,
+   "G34": 0,
+   "G35": 0,
+   "G36": 0,
+   "G37": 0,
+   "G38": 0,
+   "G39": 0,
+   "G40": 0,
+   "G41": 0,
+   "G42": 0,
+   "G43": 0,
+   "G44": 0,
+   "G45": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G48": 0,
+   "G49": 0,
+   "G50": 0,
+   "G51": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "G56": 0,
+   "G57": 0,
+   "G58": 0,
+   "G59": 0
+  },
+  "token": "dialogue-3"
+ },
+ {
+  "id": "0002",
+  "command": "pressure",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-3"
+ },
+ {
+  "id": "0003",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-8"
+ },
+ {
+  "id": "0004",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-8"
+ },
+ {
+  "id": "0005",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0006",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0007",
+  "command": "Enter",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.64,
+   90
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G14": 1,
+   "G28": 1,
+   "G47": 1,
+   "G54": 4,
+   "G55": [
+    5,
+    2,
+    3,
+    4,
+    1
+   ]
+  }
+ },
+ {
+  "id": "0008",
+  "command": "wait:7100",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0009",
+  "command": "settle:11800",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0010",
+  "command": "shot:preboy",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "preboy.jpg"
+ },
+ {
+  "id": "0011",
+  "command": "go:-5.54:1.04",
+  "scene": "2etage",
+  "p": [
+   -5.654,
+   0.908,
+   -2.666,
+   129.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0012",
+  "command": "go:-5.53:2.73",
+  "scene": "2etage",
+  "p": [
+   -5.502,
+   2.54,
+   -2.666,
+   -177.19
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0013",
+  "command": "go:-4:2.79",
+  "scene": "2etage",
+  "p": [
+   -4.175,
+   2.8,
+   -2.666,
+   94.42
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0014",
+  "command": "go:-2.34:2.86",
+  "scene": "2etage",
+  "p": [
+   -2.551,
+   2.893,
+   -2.666,
+   88.4
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0015",
+  "command": "face:-1.47:2.86",
+  "scene": "2etage",
+  "p": [
+   -2.551,
+   2.893,
+   -2.666,
+   88.4
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0016",
+  "command": "Space",
+  "scene": "2etage",
+  "p": [
+   -2.135,
+   2.761,
+   -2.666,
+   81.43
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0017",
+  "command": "skip:2900",
+  "scene": "2etage",
+  "p": [
+   -0.534,
+   2.983,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 7
+ },
+ {
+  "id": "0018",
+  "command": "wait:1000",
+  "scene": "2etage",
+  "p": [
+   -0.349,
+   2.998,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0019",
+  "command": "go:4:2.86",
+  "scene": "2etage",
+  "p": [
+   3.888,
+   2.901,
+   -2.666,
+   79.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0020",
+  "command": "go:4:4.3",
+  "scene": "2etage",
+  "p": [
+   4.031,
+   3.882,
+   -2.666,
+   179.89
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0021",
+  "command": "go:6.95:4.45",
+  "scene": "2etage",
+  "p": [
+   6.778,
+   4.38,
+   -2.666,
+   104.66
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0022",
+  "command": "go:6.98:1.75",
+  "scene": "3rdfloor",
+  "p": [
+   9.963,
+   -3.748,
+   -0.106,
+   38.75
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0023",
+  "command": "skip:4100",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0024",
+  "command": "wait:4000",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0025",
+  "command": "settle:7300",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0026",
+  "command": "shot:tl-return3",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-return3.jpg"
+ },
+ {
+  "id": "0027",
+  "command": "wait:4100",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-94"
+ },
+ {
+  "id": "0028",
+  "command": "settle:11800",
+  "scene": "3rdfloor",
+  "p": [
+   8.785,
+   -3.767,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0029",
+  "command": "go:6.25:-3.6",
+  "scene": "3rdfloor",
+  "p": [
+   8.667,
+   -3.594,
+   -0.106,
+   -93.33
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0030",
+  "command": "go:5.7:-2.45",
+  "scene": "3rdfloor",
+  "p": [
+   5.851,
+   -2.562,
+   -0.106,
+   -118.31
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0031",
+  "command": "go:5.77:1.8",
+  "scene": "3rdfloor",
+  "p": [
+   5.801,
+   -1.987,
+   -0.106,
+   -175.58
+  ],
+  "mode": 9,
+  "rule": 49
+ },
+ {
+  "id": "0032",
+  "command": "settle:11500",
+  "scene": "3rdfloor",
+  "p": [
+   5.801,
+   -1.987,
+   -0.106,
+   -175.58
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0033",
+  "command": "go:5.77:1.8",
+  "scene": "3rdfloor",
+  "p": [
+   5.729,
+   1.66,
+   -0.106,
+   171.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0034",
+  "command": "go:3.35:3.05",
+  "scene": "3rdfloor",
+  "p": [
+   3.51,
+   3.011,
+   -0.106,
+   -113.9
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0035",
+  "command": "go:2.66:3.08",
+  "scene": "3rdfloor",
+  "p": [
+   2.834,
+   3.1,
+   -0.106,
+   -90.52
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0036",
+  "command": "face:1.55:3.04",
+  "scene": "3rdfloor",
+  "p": [
+   2.834,
+   3.1,
+   -0.106,
+   -90.52
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0037",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   2.381,
+   2.94,
+   -0.106,
+   -71.95
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0038",
+  "command": "wait:2500",
+  "scene": "3rdfloor",
+  "p": [
+   0.061,
+   2.919,
+   -0.091,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0039",
+  "command": "go:-0.31:3.03",
+  "scene": "3rdfloor",
+  "p": [
+   -0.224,
+   2.969,
+   -0.091,
+   -103.24
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0040",
+  "command": "go:-0.6:0",
+  "scene": "3rdfloor",
+  "p": [
+   -0.618,
+   0.194,
+   -0.091,
+   -2.41
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0041",
+  "command": "go:-0.55:-2.92",
+  "scene": "3rdfloor",
+  "p": [
+   -0.607,
+   -2.767,
+   -0.09,
+   10.89
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0042",
+  "command": "face:0.59:-3.8",
+  "scene": "3rdfloor",
+  "p": [
+   -0.607,
+   -2.767,
+   -0.09,
+   50.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0043",
+  "command": "shot:tl-back-boy",
+  "scene": "3rdfloor",
+  "p": [
+   -0.607,
+   -2.767,
+   -0.09,
+   50.72
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-back-boy.jpg"
+ },
+ {
+  "id": "0044",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   -0.648,
+   -2.472,
+   -0.09,
+   -167.46
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0045",
+  "command": "skip:8500",
+  "scene": "3rdfloor",
+  "p": [
+   -0.656,
+   -2.417,
+   -0.09,
+   42.12
+  ],
+  "mode": 9,
+  "rule": 9
+ },
+ {
+  "id": "0046",
+  "command": "shot:tl-offer",
+  "scene": "3rdfloor",
+  "p": [
+   -0.656,
+   -2.417,
+   -0.09,
+   42.12
+  ],
+  "mode": 9,
+  "rule": 9,
+  "image": "tl-offer.jpg"
+ },
+ {
+  "id": "0047",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   -0.656,
+   -2.417,
+   -0.09,
+   42.12
+  ],
+  "mode": 9,
+  "rule": 9,
+  "flags": {
+   "G46": 3
+  },
+  "token": "dialogue-176"
+ },
+ {
+  "id": "0048",
+  "command": "settle:15000",
+  "scene": "3rdfloor",
+  "p": [
+   -0.656,
+   -2.417,
+   -0.09,
+   42.12
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0049",
+  "command": "shot:tl-accept",
+  "scene": "3rdfloor",
+  "p": [
+   -0.656,
+   -2.417,
+   -0.09,
+   42.12
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-accept.jpg"
+ },
+ {
+  "id": "0050",
+  "command": "go:-0.68:0",
+  "scene": "3rdfloor",
+  "p": [
+   -0.635,
+   -0.171,
+   -0.091,
+   -173.39
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0051",
+  "command": "go:0.5:3.05",
+  "scene": "3rdfloor",
+  "p": [
+   0.387,
+   2.883,
+   -0.091,
+   152.74
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0052",
+  "command": "face:1.6:3.06",
+  "scene": "3rdfloor",
+  "p": [
+   0.386,
+   2.883,
+   -0.091,
+   100.07
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0053",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   0.814,
+   2.978,
+   -0.091,
+   102.01
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0054",
+  "command": "skip:2700",
+  "scene": "3rdfloor",
+  "p": [
+   1.912,
+   2.911,
+   -0.083,
+   90
+  ],
+  "mode": 9,
+  "rule": 7
+ },
+ {
+  "id": "0055",
+  "command": "wait:830",
+  "scene": "3rdfloor",
+  "p": [
+   2.978,
+   3.032,
+   -0.106,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0056",
+  "command": "go:4.7:2.99",
+  "scene": "3rdfloor",
+  "p": [
+   4.524,
+   3.025,
+   -0.106,
+   87.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0057",
+  "command": "go:6.25:1.75",
+  "scene": "3rdfloor",
+  "p": [
+   6.16,
+   1.818,
+   -0.106,
+   39.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0058",
+  "command": "go:5.76:1.75",
+  "scene": "3rdfloor",
+  "p": [
+   5.821,
+   1.718,
+   -0.106,
+   -77.52
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0059",
+  "command": "go:5.5:-2.77",
+  "scene": "3rdfloor",
+  "p": [
+   5.467,
+   -2.572,
+   -0.106,
+   2.12
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0060",
+  "command": "go:7.98:-3.5",
+  "scene": "3rdfloor",
+  "p": [
+   7.776,
+   -3.481,
+   -0.106,
+   76.64
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0061",
+  "command": "go:9.94:-3.63",
+  "scene": "3rdfloor",
+  "p": [
+   9.702,
+   -3.658,
+   -0.106,
+   92.69
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0062",
+  "command": "go:10.1:0.65",
+  "scene": "2etage",
+  "p": [
+   7.07,
+   2.938,
+   -2.491,
+   -172.41
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0063",
+  "command": "skip:4000",
+  "scene": "2etage",
+  "p": [
+   5.387,
+   3.998,
+   -2.666,
+   -45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0064",
+  "command": "wait:3300",
+  "scene": "2etage",
+  "p": [
+   5.387,
+   3.998,
+   -2.666,
+   -45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0065",
+  "command": "settle:5500",
+  "scene": "2etage",
+  "p": [
+   5.387,
+   3.998,
+   -2.666,
+   -45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0066",
+  "command": "shot:tommy-second-floor",
+  "scene": "2etage",
+  "p": [
+   5.387,
+   3.998,
+   -2.666,
+   -45
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tommy-second-floor.jpg"
+ },
+ {
+  "id": "0067",
+  "command": "go:4:2.86",
+  "scene": "2etage",
+  "p": [
+   4.172,
+   2.973,
+   -2.666,
+   -50.93
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0068",
+  "command": "go:4.29:-3.66",
+  "scene": "2etage",
+  "p": [
+   4.229,
+   -3.488,
+   -2.666,
+   13.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0069",
+  "command": "go:6.96:-3.71",
+  "scene": "2etage",
+  "p": [
+   6.849,
+   -3.74,
+   -2.664,
+   91.6
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0070",
+  "command": "go:6.92:-0.47",
+  "scene": "1etage",
+  "p": [
+   10.33,
+   3.029,
+   0.251,
+   -170.33
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0071",
+  "command": "skip:4000",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0072",
+  "command": "wait:4000",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0073",
+  "command": "settle:6400",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0074",
+  "command": "shot:tommy-kitchen",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tommy-kitchen.jpg"
+ },
+ {
+  "id": "0075",
+  "command": "Escape",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 15,
+  "rule": 1
+ },
+ {
+  "id": "0076",
+  "command": "wait:880",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-331"
+ },
+ {
+  "id": "0077",
+  "command": "ArrowDown:125:850",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-331"
+ },
+ {
+  "id": "0078",
+  "command": "ArrowDown:125:850",
+  "scene": "1etage",
+  "p": [
+   8.183,
+   4.544,
+   -0.128,
+   -28.56
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-334"
+ },
+ {
+  "id": "0079",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G28": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "0080",
+  "command": "wait:5300",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0081",
+  "command": "shot:menu-beforegarden",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "menu-beforegarden.jpg"
+ },
+ {
+  "id": "0082",
+  "command": "checkpoint:afterbeforegarden",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0083",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-369"
+ },
+ {
+  "id": "0084",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-369"
+ },
+ {
+  "id": "0085",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0086",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0087",
+  "command": "Enter",
+  "scene": "1etage",
+  "p": [
+   10.053,
+   2.938,
+   0.39,
+   180
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G14": 1,
+   "G28": 1,
+   "G46": 3,
+   "G47": 1,
+   "G54": 4,
+   "G55": [
+    5,
+    2,
+    3,
+    4,
+    1
+   ]
+  }
+ },
+ {
+  "id": "0088",
+  "command": "wait:7100",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.546,
+   -0.128,
+   -28.49
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0089",
+  "command": "settle:11800",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.546,
+   -0.128,
+   -28.49
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0090",
+  "command": "shot:restored-beforegarden",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.546,
+   -0.128,
+   -28.49
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "restored-beforegarden.jpg"
+ },
+ {
+  "id": "0091",
+  "command": "go:7.84:3.72",
+  "scene": "1etage",
+  "p": [
+   7.887,
+   3.906,
+   -0.128,
+   -19.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0092",
+  "command": "go:7.84:-1.43",
+  "scene": "1etage",
+  "p": [
+   7.787,
+   -1.263,
+   -0.127,
+   8.45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0093",
+  "command": "go:6.5:-4.21",
+  "scene": "1etage",
+  "p": [
+   6.478,
+   -4.054,
+   -0.128,
+   0.8
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0094",
+  "command": "turn:0",
+  "scene": "1etage",
+  "p": [
+   6.478,
+   -4.054,
+   -0.128,
+   0.8
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0095",
+  "command": "Space",
+  "scene": "1etage",
+  "p": [
+   6.311,
+   -4.369,
+   -0.128,
+   -46.99
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0096",
+  "command": "skip:4700",
+  "scene": "jardin",
+  "p": [
+   -9.909,
+   5.917,
+   1.156,
+   90
+  ],
+  "mode": 9,
+  "rule": 0
+ },
+ {
+  "id": "0097",
+  "command": "wait:4000",
+  "scene": "jardin",
+  "p": [
+   -6.064,
+   6.193,
+   0.032,
+   93.04
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0098",
+  "command": "settle:5500",
+  "scene": "jardin",
+  "p": [
+   -6.064,
+   6.193,
+   0.032,
+   93.04
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0099",
+  "command": "go:-2.36:4.89",
+  "scene": "jardin",
+  "p": [
+   -2.487,
+   4.984,
+   0.032,
+   62.15
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0100",
+  "command": "face:-1.16:4.95",
+  "scene": "jardin",
+  "p": [
+   -2.488,
+   4.984,
+   0.032,
+   87.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0101",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   -2.154,
+   4.768,
+   0.032,
+   57.33
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0102",
+  "command": "settle:5700",
+  "scene": "jardin",
+  "p": [
+   0.378,
+   4.482,
+   0.035,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0103",
+  "command": "run:15.9:4.96",
+  "scene": "jardin",
+  "p": [
+   15.542,
+   4.868,
+   0.052,
+   98.75
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0104",
+  "command": "shot:milk-adventure",
+  "scene": "jardin",
+  "p": [
+   15.542,
+   4.868,
+   0.052,
+   98.75
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "milk-adventure.jpg"
+ },
+ {
+  "id": "0105",
+  "command": "run:16:-8",
+  "scene": "jardin",
+  "p": [
+   16.035,
+   -7.59,
+   0.034,
+   -2.87
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0106",
+  "command": "run:26:-9",
+  "scene": "jardin",
+  "p": [
+   25.604,
+   -9.035,
+   0.033,
+   87.42
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0107",
+  "command": "run:39:-10",
+  "scene": "jardin",
+  "p": [
+   38.594,
+   -9.906,
+   0.034,
+   81.43
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0108",
+  "command": "run:37:-22",
+  "scene": "jardin",
+  "p": [
+   37.124,
+   -21.598,
+   0.033,
+   -12.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0109",
+  "command": "run:41:-28",
+  "scene": "jardin",
+  "p": [
+   40.725,
+   -27.662,
+   0.032,
+   35.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0110",
+  "command": "run:56:-27",
+  "scene": "jardin",
+  "p": [
+   55.56,
+   -26.998,
+   0.032,
+   94.42
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0111",
+  "command": "run:56:-21",
+  "scene": "jardin",
+  "p": [
+   56.033,
+   -21.432,
+   0.033,
+   178.28
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G17": 1
+  }
+ },
+ {
+  "id": "0112",
+  "command": "run:63:-18.5",
+  "scene": "jardin",
+  "p": [
+   62.581,
+   -18.594,
+   0.033,
+   107.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0113",
+  "command": "run:70:-19:.55",
+  "scene": "jardin",
+  "p": [
+   69.523,
+   -18.895,
+   0.033,
+   84.49
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0114",
+  "command": "run:75:-27.8:.6",
+  "scene": "jardin",
+  "p": [
+   74.777,
+   -27.335,
+   0.033,
+   27.38
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0115",
+  "command": "run:75:-39.25:.37",
+  "scene": "jardin",
+  "p": [
+   75.057,
+   -38.944,
+   0.033,
+   -3.44
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0116",
+  "command": "run:68:-38",
+  "scene": "jardin",
+  "p": [
+   68.409,
+   -38.116,
+   0.033,
+   -102.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0117",
+  "command": "go:64.46:-39.13",
+  "scene": "jardin",
+  "p": [
+   64.438,
+   -39.635,
+   0.141,
+   175.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0118",
+  "command": "face:64:-40.1",
+  "scene": "jardin",
+  "p": [
+   64.438,
+   -39.635,
+   0.141,
+   -41.39
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0119",
+  "command": "shot:tommy-near-clues",
+  "scene": "jardin",
+  "p": [
+   64.438,
+   -39.635,
+   0.141,
+   -41.39
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tommy-near-clues.jpg"
+ },
+ {
+  "id": "0120",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   64.665,
+   -39.805,
+   0.141,
+   51.62
+  ],
+  "mode": 9,
+  "rule": 65
+ },
+ {
+  "id": "0121",
+  "command": "settle:11800",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G17": 0,
+   "G40": 1
+  }
+ },
+ {
+  "id": "0122",
+  "command": "shot:tommy-discovered",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tommy-discovered.jpg"
+ },
+ {
+  "id": "0123",
+  "command": "Tab:150:800",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0124",
+  "command": "shot:clue-0",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "clue-0.jpg"
+ },
+ {
+  "id": "0125",
+  "command": "ArrowRight:135:500",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0126",
+  "command": "shot:clue-1",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "clue-1.jpg"
+ },
+ {
+  "id": "0127",
+  "command": "ArrowRight:135:500",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0128",
+  "command": "shot:clue-2",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "clue-2.jpg"
+ },
+ {
+  "id": "0129",
+  "command": "ArrowRight:135:500",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0130",
+  "command": "shot:clue-3",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "clue-3.jpg"
+ },
+ {
+  "id": "0131",
+  "command": "ArrowRight:135:500",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0132",
+  "command": "shot:clue-4",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "clue-4.jpg"
+ },
+ {
+  "id": "0133",
+  "command": "Tab:150:840",
+  "scene": "jardin",
+  "p": [
+   64.319,
+   -39.931,
+   0.141,
+   -114.26
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0134",
+  "command": "run:68:-38",
+  "scene": "jardin",
+  "p": [
+   67.653,
+   -38.276,
+   0.033,
+   124.61
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0135",
+  "command": "run:75:-37",
+  "scene": "jardin",
+  "p": [
+   74.563,
+   -37.012,
+   0.033,
+   95.51
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0136",
+  "command": "run:75:-27.8:0.6",
+  "scene": "jardin",
+  "p": [
+   75.024,
+   -28.335,
+   0.033,
+   -177.71
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0137",
+  "command": "run:70:-19:0.55",
+  "scene": "jardin",
+  "p": [
+   70.283,
+   -19.402,
+   0.033,
+   -146.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0138",
+  "command": "run:63:-18.5:0.55",
+  "scene": "jardin",
+  "p": [
+   67.614,
+   -19.015,
+   0.033,
+   -98.16
+  ],
+  "mode": 9,
+  "rule": 9
+ },
+ {
+  "id": "0139",
+  "command": "run:56:-21:0.6",
+  "scene": "jardin",
+  "p": [
+   56.466,
+   -20.806,
+   0.033,
+   -70.19
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0140",
+  "command": "run:56:-27.8:0.6",
+  "scene": "jardin",
+  "p": [
+   55.944,
+   -27.308,
+   0.032,
+   -0.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0141",
+  "command": "run:46.5:-27",
+  "scene": "jardin",
+  "p": [
+   46.904,
+   -27.106,
+   0.032,
+   -100.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0142",
+  "command": "near:iGarconGlace:1.55",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0143",
+  "command": "shot:ice",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "ice.jpg"
+ },
+ {
+  "id": "0144",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0145",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0146",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0147",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0148",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0149",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0150",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0151",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0152",
+  "command": "shot:ice-bottle-item",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "ice-bottle-item.jpg"
+ },
+ {
+  "id": "0153",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0154",
+  "command": "wait:350",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0155",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0156",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0157",
+  "command": "settle:5000",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0158",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0159",
+  "command": "look:iGarconGlace",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0160",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0161",
+  "command": "shot:ice-bottle-1",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "ice-bottle-1.jpg"
+ },
+ {
+  "id": "0162",
+  "command": "settle:11800",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0163",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0164",
+  "command": "look:iGarconGlace",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0165",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0166",
+  "command": "shot:ice-bottle-2",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "ice-bottle-2.jpg"
+ },
+ {
+  "id": "0167",
+  "command": "settle:11800",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0168",
+  "command": "shot:ice-bottle-done",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "ice-bottle-done.jpg"
+ },
+ {
+  "id": "0169",
+  "command": "bag:0",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0170",
+  "command": "settle:4300",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0171",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0172",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0173",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0174",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0175",
+  "command": "shot:ice-case-item",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "ice-case-item.jpg"
+ },
+ {
+  "id": "0176",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0177",
+  "command": "wait:350",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0178",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0179",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0180",
+  "command": "settle:5000",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0181",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0182",
+  "command": "look:iGarconGlace",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0183",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0184",
+  "command": "shot:ice-case-1",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "ice-case-1.jpg"
+ },
+ {
+  "id": "0185",
+  "command": "settle:11800",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0186",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0187",
+  "command": "look:iGarconGlace",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0188",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0189",
+  "command": "shot:ice-case-2",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "ice-case-2.jpg"
+ },
+ {
+  "id": "0190",
+  "command": "settle:11800",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0191",
+  "command": "shot:ice-case-done",
+  "scene": "jardin",
+  "p": [
+   46.784,
+   -28.707,
+   0.152,
+   0.06
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "ice-case-done.jpg"
+ },
+ {
+  "id": "0192",
+  "command": "run:46.5:-27",
+  "scene": "jardin",
+  "p": [
+   46.542,
+   -27.442,
+   0.032,
+   -169.45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0193",
+  "command": "run:56:-27.8:0.6",
+  "scene": "jardin",
+  "p": [
+   55.489,
+   -27.715,
+   0.032,
+   83.45
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0194",
+  "command": "run:56:-21:0.6",
+  "scene": "jardin",
+  "p": [
+   56.035,
+   -21.504,
+   0.033,
+   177.65
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0195",
+  "command": "run:56.44:-18.64",
+  "scene": "jardin",
+  "p": [
+   56.354,
+   -19.06,
+   0.033,
+   171.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0196",
+  "command": "run:56.59:-2",
+  "scene": "jardin",
+  "p": [
+   56.403,
+   -18.216,
+   0.033,
+   177.82
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0197",
+  "command": "run:56.24:6.67",
+  "scene": "jardin",
+  "p": [
+   56.403,
+   -18.216,
+   0.033,
+   177.82
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0198",
+  "command": "run:43:6.52",
+  "scene": "jardin",
+  "p": [
+   56.403,
+   -18.216,
+   0.033,
+   177.82
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0199",
+  "command": "settle:7600",
+  "scene": "jardin",
+  "p": [
+   56.403,
+   -18.216,
+   0.033,
+   177.82
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0200",
+  "command": "near:iVagabond:1.55",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0201",
+  "command": "shot:clues-bench",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "clues-bench.jpg"
+ },
+ {
+  "id": "0202",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0203",
+  "command": "look:iVagabond",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0204",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0205",
+  "command": "shot:bench-case-1",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bench-case-1.jpg"
+ },
+ {
+  "id": "0206",
+  "command": "settle:15100",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0207",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0208",
+  "command": "look:iVagabond",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0209",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0210",
+  "command": "shot:bench-case-2",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bench-case-2.jpg"
+ },
+ {
+  "id": "0211",
+  "command": "settle:15100",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0212",
+  "command": "shot:bench-case-done",
+  "scene": "jardin",
+  "p": [
+   55.6,
+   -14.917,
+   0.094,
+   -144.36
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bench-case-done.jpg"
+ },
+ {
+  "id": "0213",
+  "command": "go:56.64:-18.66:.12",
+  "scene": "jardin",
+  "p": [
+   56.606,
+   -18.625,
+   0.033,
+   27.97
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0214",
+  "command": "run:56.6:-2.1:0.35",
+  "scene": "jardin",
+  "p": [
+   56.642,
+   -2.383,
+   0.086,
+   -175.87
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0215",
+  "command": "run:56.2:6.5",
+  "scene": "jardin",
+  "p": [
+   56.167,
+   6.074,
+   0.074,
+   178.22
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0216",
+  "command": "run:43:6.52",
+  "scene": "jardin",
+  "p": [
+   43.435,
+   6.585,
+   0.172,
+   -86.22
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0217",
+  "command": "settle:7600",
+  "scene": "jardin",
+  "p": [
+   43.435,
+   6.585,
+   0.172,
+   -86.22
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0218",
+  "command": "near:iVagabond:1.55",
+  "scene": "jardin",
+  "p": [
+   40.043,
+   7.799,
+   0.172,
+   -119.79
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0219",
+  "command": "shot:bench-proper",
+  "scene": "jardin",
+  "p": [
+   40.043,
+   7.799,
+   0.172,
+   -119.79
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bench-proper.jpg"
+ },
+ {
+  "id": "0220",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   40.043,
+   7.799,
+   0.172,
+   -119.79
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0221",
+  "command": "look:iVagabond",
+  "scene": "jardin",
+  "p": [
+   40.043,
+   7.799,
+   0.172,
+   -119.79
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0222",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   15.13
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0223",
+  "command": "shot:offer-case-1",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 24,
+  "image": "offer-case-1.jpg"
+ },
+ {
+  "id": "0224",
+  "command": "settle:14800",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0225",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0226",
+  "command": "look:iVagabond",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0227",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-3062"
+ },
+ {
+  "id": "0228",
+  "command": "shot:offer-case-2",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-3062",
+  "image": "offer-case-2.jpg"
+ },
+ {
+  "id": "0229",
+  "command": "settle:14800",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0230",
+  "command": "wait:1050",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0231",
+  "command": "look:iVagabond",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0232",
+  "command": "Space:165:780",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-3119"
+ },
+ {
+  "id": "0233",
+  "command": "shot:offer-case-3",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-3119",
+  "image": "offer-case-3.jpg"
+ },
+ {
+  "id": "0234",
+  "command": "settle:14800",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0235",
+  "command": "shot:offer-case-done",
+  "scene": "jardin",
+  "p": [
+   40.796,
+   8.847,
+   0.172,
+   -73.27
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "offer-case-done.jpg"
+ },
+ {
+  "id": "0236",
+  "command": "go:41:13",
+  "scene": "jardin",
+  "p": [
+   41.236,
+   11.35,
+   0.172,
+   -175.53
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0237",
+  "command": "run:40:17.65",
+  "scene": "jardin",
+  "p": [
+   41.23,
+   11.349,
+   0.172,
+   -172.65
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0238",
+  "command": "run:29:17.65",
+  "scene": "jardin",
+  "p": [
+   41.17,
+   11.224,
+   0.172,
+   -117.51
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0239",
+  "command": "shot:mill",
+  "scene": "jardin",
+  "p": [
+   41.17,
+   11.224,
+   0.172,
+   -117.51
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "mill.jpg"
+ },
+ {
+  "id": "0240",
+  "command": "follow:iGarconBrouette:1.02",
+  "scene": "jardin",
+  "p": [
+   41.23,
+   11.35,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0241",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   41.23,
+   11.35,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0242",
+  "command": "shot:showbarrow-1",
+  "scene": "jardin",
+  "p": [
+   41.23,
+   11.35,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "showbarrow-1.jpg"
+ },
+ {
+  "id": "0243",
+  "command": "settle:12500",
+  "scene": "jardin",
+  "p": [
+   41.23,
+   11.35,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0244",
+  "command": "follow:iGarconBrouette:1.02",
+  "scene": "jardin",
+  "p": [
+   41.234,
+   11.349,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0245",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   41.234,
+   11.349,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0246",
+  "command": "shot:showbarrow-2",
+  "scene": "jardin",
+  "p": [
+   41.234,
+   11.349,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "showbarrow-2.jpg"
+ },
+ {
+  "id": "0247",
+  "command": "settle:12500",
+  "scene": "jardin",
+  "p": [
+   41.234,
+   11.349,
+   0.172,
+   -147.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0248",
+  "command": "follow:iGarconBrouette:1.02",
+  "scene": "jardin",
+  "p": [
+   41.229,
+   11.349,
+   0.172,
+   -133.74
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0249",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   41.229,
+   11.349,
+   0.172,
+   -133.74
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0250",
+  "command": "shot:showbarrow-3",
+  "scene": "jardin",
+  "p": [
+   41.229,
+   11.349,
+   0.172,
+   -133.74
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "showbarrow-3.jpg"
+ },
+ {
+  "id": "0251",
+  "command": "settle:12500",
+  "scene": "jardin",
+  "p": [
+   41.229,
+   11.349,
+   0.172,
+   -133.74
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0252",
+  "command": "shot:showbarrow-done",
+  "scene": "jardin",
+  "p": [
+   41.229,
+   11.349,
+   0.172,
+   -133.74
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "showbarrow-done.jpg"
+ },
+ {
+  "id": "0253",
+  "command": "go:43.8:10.1",
+  "scene": "jardin",
+  "p": [
+   43.695,
+   10.195,
+   0.033,
+   59.28
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0254",
+  "command": "go:44:6.5",
+  "scene": "jardin",
+  "p": [
+   44.035,
+   6.676,
+   0.17,
+   -2.98
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0255",
+  "command": "run:56.2:6.5",
+  "scene": "jardin",
+  "p": [
+   55.781,
+   6.56,
+   0.076,
+   85.41
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0256",
+  "command": "run:56.6:-2.1:0.4",
+  "scene": "jardin",
+  "p": [
+   56.625,
+   -1.821,
+   0.082,
+   0.69
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0257",
+  "command": "run:56.4:-18.5",
+  "scene": "jardin",
+  "p": [
+   56.5,
+   -18.077,
+   0.033,
+   -11.01
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0258",
+  "command": "run:56:-21",
+  "scene": "jardin",
+  "p": [
+   56.023,
+   -20.558,
+   0.033,
+   -8.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0259",
+  "command": "run:56:-27.8",
+  "scene": "jardin",
+  "p": [
+   55.951,
+   -27.378,
+   0.032,
+   3.78
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0260",
+  "command": "run:37:-27",
+  "scene": "jardin",
+  "p": [
+   37.415,
+   -27.095,
+   0.032,
+   -96.14
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0261",
+  "command": "run:37:-10",
+  "scene": "jardin",
+  "p": [
+   36.946,
+   -10.384,
+   0.034,
+   176.5
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0262",
+  "command": "run:26:-9",
+  "scene": "jardin",
+  "p": [
+   26.409,
+   -8.984,
+   0.033,
+   -94.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0263",
+  "command": "run:16:-8",
+  "scene": "jardin",
+  "p": [
+   16.415,
+   -8.098,
+   0.034,
+   -100.37
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0264",
+  "command": "shot:waitsouth",
+  "scene": "jardin",
+  "p": [
+   16.415,
+   -8.098,
+   0.034,
+   -100.37
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "waitsouth.jpg"
+ },
+ {
+  "id": "0265",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.837,
+   7.113,
+   0.063,
+   -168.41
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0266",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.837,
+   7.113,
+   0.063,
+   -165.28
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0267",
+  "command": "shot:south-case-1",
+  "scene": "jardin",
+  "p": [
+   16.837,
+   7.113,
+   0.063,
+   -165.28
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-4029",
+  "image": "south-case-1.jpg"
+ },
+ {
+  "id": "0268",
+  "command": "settle:13100",
+  "scene": "jardin",
+  "p": [
+   16.837,
+   7.113,
+   0.063,
+   -165.28
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0269",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.846,
+   7.084,
+   0.062,
+   -165.28
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0270",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.846,
+   7.084,
+   0.062,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0271",
+  "command": "shot:south-case-2",
+  "scene": "jardin",
+  "p": [
+   16.846,
+   7.084,
+   0.062,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "south-case-2.jpg"
+ },
+ {
+  "id": "0272",
+  "command": "settle:13100",
+  "scene": "jardin",
+  "p": [
+   16.846,
+   7.084,
+   0.062,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0273",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0274",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0275",
+  "command": "shot:south-case-3",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "south-case-3.jpg"
+ },
+ {
+  "id": "0276",
+  "command": "settle:13100",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0277",
+  "command": "shot:south-case-done",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "south-case-done.jpg"
+ },
+ {
+  "id": "0278",
+  "command": "bag:0",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0279",
+  "command": "settle:4300",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0280",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0281",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0282",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0283",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0284",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0285",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0286",
+  "command": "ArrowRight",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0287",
+  "command": "wait:360",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0288",
+  "command": "shot:south-bottle-item",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "south-bottle-item.jpg"
+ },
+ {
+  "id": "0289",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0290",
+  "command": "wait:350",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0291",
+  "command": "Tab",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0292",
+  "command": "wait:750",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0293",
+  "command": "settle:5000",
+  "scene": "jardin",
+  "p": [
+   16.841,
+   7.104,
+   0.063,
+   -165.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0294",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.049,
+   0.062,
+   -178.57
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0295",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.049,
+   0.062,
+   178.05
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0296",
+  "command": "shot:south-bottle-1",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.049,
+   0.062,
+   178.05
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "south-bottle-1.jpg"
+ },
+ {
+  "id": "0297",
+  "command": "settle:13400",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.049,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0298",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.04,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0299",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.04,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0300",
+  "command": "shot:south-bottle-2",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.04,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "south-bottle-2.jpg"
+ },
+ {
+  "id": "0301",
+  "command": "settle:13400",
+  "scene": "jardin",
+  "p": [
+   16.515,
+   7.04,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0302",
+  "command": "follow:iGarconBrouette:1.04",
+  "scene": "jardin",
+  "p": [
+   16.514,
+   7.041,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0303",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.514,
+   7.041,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0304",
+  "command": "shot:south-bottle-3",
+  "scene": "jardin",
+  "p": [
+   16.514,
+   7.041,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "south-bottle-3.jpg"
+ },
+ {
+  "id": "0305",
+  "command": "settle:13400",
+  "scene": "jardin",
+  "p": [
+   16.514,
+   7.041,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0306",
+  "command": "shot:south-bottle-done",
+  "scene": "jardin",
+  "p": [
+   16.514,
+   7.041,
+   0.062,
+   177.59
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "south-bottle-done.jpg"
+ },
+ {
+  "id": "0307",
+  "command": "run:18.1:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   16.855,
+   7.086,
+   0.062,
+   174.55
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0308",
+  "command": "run:29:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   16.852,
+   7.064,
+   0.062,
+   132.24
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0309",
+  "command": "run:37.5:17.65:0.65",
+  "scene": "jardin",
+  "p": [
+   16.843,
+   7.071,
+   0.062,
+   117.64
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0310",
+  "command": "run:40:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   16.863,
+   6.944,
+   0.057,
+   117.64
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0311",
+  "command": "run:41:13:0.6",
+  "scene": "jardin",
+  "p": [
+   16.863,
+   6.944,
+   0.052,
+   117.64
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0312",
+  "command": "run:48.6:14:0.6",
+  "scene": "jardin",
+  "p": [
+   16.858,
+   6.791,
+   0.061,
+   105.25
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0313",
+  "command": "shot:seeking",
+  "scene": "jardin",
+  "p": [
+   16.858,
+   6.791,
+   0.061,
+   105.25
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "seeking.jpg"
+ },
+ {
+  "id": "0314",
+  "command": "follow:iLBJardin:1.04",
+  "scene": "jardin",
+  "p": [
+   16.843,
+   6.788,
+   0.061,
+   114.21
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0315",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.843,
+   6.788,
+   0.061,
+   114.21
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0316",
+  "command": "shot:offer-bottle-1",
+  "scene": "jardin",
+  "p": [
+   16.843,
+   6.788,
+   0.061,
+   114.21
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "offer-bottle-1.jpg"
+ },
+ {
+  "id": "0317",
+  "command": "settle:12300",
+  "scene": "jardin",
+  "p": [
+   16.843,
+   6.788,
+   0.061,
+   114.21
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0318",
+  "command": "follow:iLBJardin:1.04",
+  "scene": "jardin",
+  "p": [
+   16.856,
+   6.796,
+   0.061,
+   111.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0319",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   16.856,
+   6.796,
+   0.061,
+   111.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0320",
+  "command": "shot:offer-bottle-2",
+  "scene": "jardin",
+  "p": [
+   16.856,
+   6.796,
+   0.061,
+   111.23
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "offer-bottle-2.jpg"
+ },
+ {
+  "id": "0321",
+  "command": "settle:12300",
+  "scene": "jardin",
+  "p": [
+   16.856,
+   6.796,
+   0.061,
+   111.23
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0322",
+  "command": "shot:offer-bottle-done",
+  "scene": "jardin",
+  "p": [
+   16.856,
+   6.796,
+   0.061,
+   111.23
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "offer-bottle-done.jpg"
+ },
+ {
+  "id": "0323",
+  "command": "go:16:5.1",
+  "scene": "jardin",
+  "p": [
+   16.125,
+   5.249,
+   0.054,
+   -33.58
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0324",
+  "command": "go:14.85:5",
+  "scene": "jardin",
+  "p": [
+   15.038,
+   5.001,
+   0.053,
+   -82.53
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0325",
+  "command": "go:14.75:8.43",
+  "scene": "jardin",
+  "p": [
+   14.717,
+   8.236,
+   0.062,
+   178.4
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0326",
+  "command": "run:18.1:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   18.003,
+   17.196,
+   0.263,
+   166.41
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0327",
+  "command": "run:29:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   28.507,
+   17.719,
+   0.262,
+   88.57
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0328",
+  "command": "run:37.5:17.65:0.65",
+  "scene": "jardin",
+  "p": [
+   36.921,
+   17.583,
+   0.262,
+   94.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0329",
+  "command": "run:40:17.65:0.6",
+  "scene": "jardin",
+  "p": [
+   39.502,
+   17.686,
+   0.263,
+   88.57
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0330",
+  "command": "run:41:13:0.6",
+  "scene": "jardin",
+  "p": [
+   41.365,
+   13.738,
+   0.172,
+   -22.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0331",
+  "command": "run:48.6:14:0.6",
+  "scene": "jardin",
+  "p": [
+   48.115,
+   13.905,
+   0.034,
+   94.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0332",
+  "command": "shot:seeking2",
+  "scene": "jardin",
+  "p": [
+   48.115,
+   13.905,
+   0.034,
+   94.3
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "seeking2.jpg"
+ },
+ {
+  "id": "0333",
+  "command": "follow:iLBJardin:1.04",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   109.5
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0334",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0335",
+  "command": "shot:offer-milk-1",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "offer-milk-1.jpg"
+ },
+ {
+  "id": "0336",
+  "command": "settle:12300",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0337",
+  "command": "follow:iLBJardin:1.04",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0338",
+  "command": "Space:170:850",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0339",
+  "command": "shot:offer-milk-2",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "offer-milk-2.jpg"
+ },
+ {
+  "id": "0340",
+  "command": "settle:12300",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0341",
+  "command": "shot:offer-milk-done",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "offer-milk-done.jpg"
+ },
+ {
+  "id": "0342",
+  "command": "wait:1900",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0343",
+  "command": "shot:after-milk",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "after-milk.jpg"
+ },
+ {
+  "id": "0344",
+  "command": "ArrowUp:370:470",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0345",
+  "command": "shot:motion-test",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "motion-test.jpg"
+ },
+ {
+  "id": "0346",
+  "command": "Tab:140:850",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0347",
+  "command": "shot:bag-test",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "bag-test.jpg"
+ },
+ {
+  "id": "0348",
+  "command": "checkpoint:stalled",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0349",
+  "command": "wait:5300",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0350",
+  "command": "shot:stalled",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "stalled.jpg"
+ },
+ {
+  "id": "0351",
+  "command": "Escape:160:1450",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0352",
+  "command": "shot:paused-stall",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "image": "paused-stall.jpg"
+ },
+ {
+  "id": "0353",
+  "command": "wait:3000",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0354",
+  "command": "ArrowLeft:380:280",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0355",
+  "command": "Space:175:450",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0356",
+  "command": "Enter:130:280",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8
+ },
+ {
+  "id": "0357",
+  "command": "Escape:160:750",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "token": "dialogue-5744"
+ },
+ {
+  "id": "0358",
+  "command": "shot:still-stuck",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "token": "dialogue-5744",
+  "image": "still-stuck.jpg"
+ },
+ {
+  "id": "0359",
+  "command": "checkpoint:stillstuck",
+  "scene": "jardin",
+  "p": [
+   57.13,
+   24.566,
+   0.035,
+   105.32
+  ],
+  "mode": 9,
+  "rule": 8,
+  "token": "dialogue-5744"
+ },
+ {
+  "id": "0360",
+  "command": "reload",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G28": 0,
+   "G40": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "token": "dialogue-3"
+ },
+ {
+  "id": "0361",
+  "command": "wait:1450",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0362",
+  "command": "pressure",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0363",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-12"
+ },
+ {
+  "id": "0364",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-12"
+ },
+ {
+  "id": "0365",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0366",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0367",
+  "command": "Enter",
+  "scene": "1etage",
+  "p": [
+   10.053,
+   2.938,
+   0.39,
+   180
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G14": 1,
+   "G28": 1,
+   "G46": 3,
+   "G47": 1,
+   "G54": 4,
+   "G55": [
+    5,
+    2,
+    3,
+    4,
+    1
+   ]
+  }
+ },
+ {
+  "id": "0368",
+  "command": "wait:7100",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.545,
+   -0.128,
+   -28.44
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0369",
+  "command": "settle:11800",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.545,
+   -0.128,
+   -28.44
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0370",
+  "command": "shot:restored-after-stall",
+  "scene": "1etage",
+  "p": [
+   8.171,
+   4.545,
+   -0.128,
+   -28.44
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "restored-after-stall.jpg"
+ },
+ {
+  "id": "0371",
+  "command": "go:7.84:3.72",
+  "scene": "1etage",
+  "p": [
+   7.888,
+   3.911,
+   -0.128,
+   -21.1
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0372",
+  "command": "go:7.84:-1.43",
+  "scene": "1etage",
+  "p": [
+   7.793,
+   -1.28,
+   -0.127,
+   7.35
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0373",
+  "command": "go:6.5:-4.21",
+  "scene": "1etage",
+  "p": [
+   6.625,
+   -4.055,
+   -0.128,
+   -30.88
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0374",
+  "command": "turn:0",
+  "scene": "1etage",
+  "p": [
+   6.625,
+   -4.055,
+   -0.128,
+   1.55
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0375",
+  "command": "Space",
+  "scene": "1etage",
+  "p": [
+   6.387,
+   -4.309,
+   -0.128,
+   -49.75
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0376",
+  "command": "skip:4700",
+  "scene": "jardin",
+  "p": [
+   -9.909,
+   5.917,
+   1.156,
+   90
+  ],
+  "mode": 9,
+  "rule": 0
+ },
+ {
+  "id": "0377",
+  "command": "wait:4000",
+  "scene": "jardin",
+  "p": [
+   -6.051,
+   6.194,
+   0.032,
+   92.92
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0378",
+  "command": "settle:5500",
+  "scene": "jardin",
+  "p": [
+   -6.051,
+   6.194,
+   0.032,
+   92.92
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0379",
+  "command": "go:-2.36:4.89",
+  "scene": "jardin",
+  "p": [
+   -2.5,
+   4.992,
+   0.032,
+   60.13
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0380",
+  "command": "face:-1.16:4.95",
+  "scene": "jardin",
+  "p": [
+   -2.5,
+   4.992,
+   0.032,
+   86.79
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0381",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   -2.169,
+   4.778,
+   0.032,
+   57.33
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0382",
+  "command": "settle:5700",
+  "scene": "jardin",
+  "p": [
+   0.522,
+   4.483,
+   0.036,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0383",
+  "command": "run:15.9:4.96",
+  "scene": "jardin",
+  "p": [
+   15.49,
+   4.893,
+   0.052,
+   95.91
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0384",
+  "command": "shot:milk-retry",
+  "scene": "jardin",
+  "p": [
+   15.49,
+   4.893,
+   0.052,
+   95.91
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "milk-retry.jpg"
+ },
+ {
+  "id": "0385",
+  "command": "run:16:-8",
+  "scene": "jardin",
+  "p": [
+   16.046,
+   -7.581,
+   0.034,
+   -0.52
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0386",
+  "command": "run:26:-9",
+  "scene": "jardin",
+  "p": [
+   25.561,
+   -8.955,
+   0.033,
+   81.84
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0387",
+  "command": "run:39:-10",
+  "scene": "jardin",
+  "p": [
+   38.579,
+   -10.037,
+   0.034,
+   89.03
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0388",
+  "command": "run:37:-22",
+  "scene": "jardin",
+  "p": [
+   37.122,
+   -21.599,
+   0.033,
+   -11.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0389",
+  "command": "run:41:-28",
+  "scene": "jardin",
+  "p": [
+   40.744,
+   -27.684,
+   0.032,
+   34.9
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0390",
+  "command": "run:56:-27",
+  "scene": "jardin",
+  "p": [
+   55.586,
+   -27.088,
+   0.032,
+   97.13
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0391",
+  "command": "run:56:-21",
+  "scene": "jardin",
+  "p": [
+   56.045,
+   -21.425,
+   0.033,
+   -178.91
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G17": 1
+  }
+ },
+ {
+  "id": "0392",
+  "command": "run:63:-18.5",
+  "scene": "jardin",
+  "p": [
+   62.587,
+   -18.588,
+   0.033,
+   107.46
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0393",
+  "command": "run:70:-19:.55",
+  "scene": "jardin",
+  "p": [
+   69.549,
+   -18.92,
+   0.033,
+   82.24
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0394",
+  "command": "run:75:-27.8:.6",
+  "scene": "jardin",
+  "p": [
+   74.813,
+   -27.325,
+   0.033,
+   27.46
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0395",
+  "command": "run:75:-39.25:.37",
+  "scene": "jardin",
+  "p": [
+   75.057,
+   -38.947,
+   0.033,
+   -4.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0396",
+  "command": "run:68:-38",
+  "scene": "jardin",
+  "p": [
+   68.412,
+   -38.118,
+   0.033,
+   -99.96
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0397",
+  "command": "go:65.7:-37.2",
+  "scene": "jardin",
+  "p": [
+   66.478,
+   -37.149,
+   0.134,
+   -92.01
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0398",
+  "command": "settle:6900",
+  "scene": "jardin",
+  "p": [
+   66.478,
+   -37.149,
+   0.134,
+   -92.01
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0399",
+  "command": "go:63:-37.2",
+  "scene": "jardin",
+  "p": [
+   66.494,
+   -37.12,
+   0.134,
+   -92.01
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0400",
+  "command": "go:62.68:-38.45:.08",
+  "scene": "jardin",
+  "p": [
+   64.286,
+   -39.609,
+   0.141,
+   -121.67
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0401",
+  "command": "look:iEmptyBottle",
+  "scene": "jardin",
+  "p": [
+   64.286,
+   -39.608,
+   0.141,
+   -93.09
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0402",
+  "command": "shot:bottle-outer",
+  "scene": "jardin",
+  "p": [
+   64.286,
+   -39.608,
+   0.141,
+   -93.09
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bottle-outer.jpg"
+ },
+ {
+  "id": "0403",
+  "command": "Space:175:900",
+  "scene": "jardin",
+  "p": [
+   64.647,
+   -39.803,
+   0.141,
+   30.33
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-1247"
+ },
+ {
+  "id": "0404",
+  "command": "shot:bottle-outer-after",
+  "scene": "jardin",
+  "p": [
+   64.647,
+   -39.803,
+   0.141,
+   30.33
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-1247",
+  "image": "bottle-outer-after.jpg"
+ },
+ {
+  "id": "0405",
+  "command": "settle:7500",
+  "scene": "jardin",
+  "p": [
+   64.318,
+   -39.959,
+   0.141,
+   -115.98
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G17": 0,
+   "G40": 1
+  }
+ },
+ {
+  "id": "0406",
+  "command": "shot:bottle-outer-ctrl",
+  "scene": "jardin",
+  "p": [
+   64.318,
+   -39.959,
+   0.141,
+   -115.98
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "bottle-outer-ctrl.jpg"
+ },
+ {
+  "id": "0407",
+  "command": "run:68:-38",
+  "scene": "jardin",
+  "p": [
+   67.64,
+   -38.267,
+   0.033,
+   124.9
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0408",
+  "command": "run:75:-37",
+  "scene": "jardin",
+  "p": [
+   74.566,
+   -37.014,
+   0.033,
+   95.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0409",
+  "command": "run:75:-27.8:0.6",
+  "scene": "jardin",
+  "p": [
+   75.07,
+   -28.278,
+   0.033,
+   -176.1
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0410",
+  "command": "run:70:-19:0.55",
+  "scene": "jardin",
+  "p": [
+   70.284,
+   -19.376,
+   0.033,
+   -146.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0411",
+  "command": "run:63:-18.5:0.55",
+  "scene": "jardin",
+  "p": [
+   67.609,
+   -18.989,
+   0.033,
+   -98.16
+  ],
+  "mode": 9,
+  "rule": 9
+ },
+ {
+  "id": "0412",
+  "command": "run:56:-21:0.6",
+  "scene": "jardin",
+  "p": [
+   56.53,
+   -20.827,
+   0.033,
+   -74.75
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0413",
+  "command": "run:56:-27.8:0.6",
+  "scene": "jardin",
+  "p": [
+   55.975,
+   -27.317,
+   0.032,
+   0
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0414",
+  "command": "run:37:-27:0.6",
+  "scene": "jardin",
+  "p": [
+   37.48,
+   -27.085,
+   0.032,
+   -95.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0415",
+  "command": "run:37:-10:0.65",
+  "scene": "jardin",
+  "p": [
+   36.934,
+   -10.547,
+   0.034,
+   176.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0416",
+  "command": "run:26:-9:0.55",
+  "scene": "jardin",
+  "p": [
+   26.485,
+   -8.994,
+   0.033,
+   -93.67
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0417",
+  "command": "run:16:-8:0.55",
+  "scene": "jardin",
+  "p": [
+   16.45,
+   -8.162,
+   0.034,
+   -105.19
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0418",
+  "command": "run:16:5:0.55",
+  "scene": "jardin",
+  "p": [
+   15.945,
+   4.509,
+   0.051,
+   176.73
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0419",
+  "command": "run:6.7:5.7",
+  "scene": "jardin",
+  "p": [
+   7.095,
+   5.709,
+   0.042,
+   -93.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0420",
+  "command": "wait:1200",
+  "scene": "jardin",
+  "p": [
+   7.095,
+   5.709,
+   0.042,
+   -93.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0421",
+  "command": "go:.23:4.89:.10",
+  "scene": "jardin",
+  "p": [
+   0.215,
+   4.895,
+   0.035,
+   -66.67
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0422",
+  "command": "turn:-90",
+  "scene": "jardin",
+  "p": [
+   0.216,
+   4.895,
+   0.035,
+   -86.91
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0423",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   -0.045,
+   4.609,
+   0.034,
+   -43.01
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0424",
+  "command": "skip:3200",
+  "scene": "jardin",
+  "p": [
+   -2.128,
+   4.33,
+   0.032,
+   -90
+  ],
+  "mode": 9,
+  "rule": 7
+ },
+ {
+  "id": "0425",
+  "command": "settle:5500",
+  "scene": "jardin",
+  "p": [
+   -2.298,
+   4.315,
+   0.032,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0426",
+  "command": "shot:heading-back",
+  "scene": "jardin",
+  "p": [
+   -2.298,
+   4.315,
+   0.032,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "heading-back.jpg"
+ },
+ {
+  "id": "0427",
+  "command": "run:-4:4.9",
+  "scene": "jardin",
+  "p": [
+   -3.602,
+   4.724,
+   0.032,
+   -107.58
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0428",
+  "command": "run:-7.9:4.9",
+  "scene": "jardin",
+  "p": [
+   -7.49,
+   4.938,
+   0.032,
+   -89.89
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0429",
+  "command": "go:-10.32:5.15",
+  "scene": "jardin",
+  "p": [
+   -10.11,
+   5.113,
+   1.099,
+   -99.96
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0430",
+  "command": "turn:-90",
+  "scene": "jardin",
+  "p": [
+   -10.11,
+   5.113,
+   1.099,
+   -91.09
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0431",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   -10.021,
+   5.565,
+   1.099,
+   167.46
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0432",
+  "command": "skip:4100",
+  "scene": "1etage",
+  "p": [
+   6.807,
+   -4.228,
+   0.093,
+   180
+  ],
+  "mode": 9,
+  "rule": 0
+ },
+ {
+  "id": "0433",
+  "command": "wait:3600",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0434",
+  "command": "settle:6600",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0435",
+  "command": "shot:returned",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "returned.jpg"
+ },
+ {
+  "id": "0436",
+  "command": "Escape",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 15,
+  "rule": 1
+ },
+ {
+  "id": "0437",
+  "command": "wait:880",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-2684"
+ },
+ {
+  "id": "0438",
+  "command": "ArrowDown:125:850",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-2684"
+ },
+ {
+  "id": "0439",
+  "command": "ArrowDown:125:850",
+  "scene": "1etage",
+  "p": [
+   6.571,
+   -2.35,
+   -0.128,
+   -160.86
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-2687"
+ },
+ {
+  "id": "0440",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G28": 0,
+   "G40": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "0441",
+  "command": "wait:5300",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0442",
+  "command": "shot:menu-threeclues",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "menu-threeclues.jpg"
+ },
+ {
+  "id": "0443",
+  "command": "checkpoint:afterthreeclues",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ }
+]

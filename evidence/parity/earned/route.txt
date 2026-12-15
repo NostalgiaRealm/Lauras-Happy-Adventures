@@ -1,0 +1,275 @@
+Tab wait:400 shot:empty Tab go:4.15:-3.18 face:4.09:-4.33 Space wait:850 shot:bottle
+obs
+skip:1100 Tab wait:660 go:4.15:-3.18 face:4.09:-4.33 Space wait:850 shot:bottle1
+skip:1100 obs
+go:2.1:-1.84 go:1.04:-2.62 face:0.59:-3.8 shot:tommy Space skip:3900 shot:talk
+obs
+go:1.04:-1.64 go:0.64:-2.53 face:0.6:-3.8 Space skip:4100 shot:tommy2
+obs
+go:3.85:0 go:3.35:3.05 go:0.36:3.05 shot:hall
+skip:1000 obs
+go:2.86:3.08 face:1.55:3.04 Space wait:1100 shot:door go:0.45:3.02
+go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 shot:nearTommy Space skip:5700 shot:story
+obs
+ArrowRight ArrowRight wait:500 shot:question Space skip:2900 shot:help
+obs
+ArrowRight shot:no Enter skip:4100 shot:declined Space skip:5000 shot:repeat Space skip:6000 shot:accepted
+Space skip:2800 go:-0.68:0 go:-1.35:3.2 face:-1.38:4.4 Space skip:2100 shot:toilet
+obs
+go:-1.64:3.47 face:-1.76:4.65 Space skip:1900 shot:cabinet Space skip:2800 shot:bandage
+skip:1000 Tab skip:1300 shot:inventory Space skip:1000 Tab skip:1400 shot:equipped
+obs
+Space skip:3000 shot:retrieve Tab skip:1300 shot:check Space skip:700 Tab skip:1700 shot:selected
+obs
+obs
+go:-1.8:3.88 face:-1.76:4.65 shot:closer Space skip:3900 shot:taken
+Space skip:2600 shot:again Tab skip:1000 shot:bag2
+obs
+Space skip:600 Tab skip:1350 shot:plaster go:-0.89:2.55 go:0.21:1.04 face:1.42:1.33 Space skip:1900 shot:chain go:0.5:3.05 face:1.6:3.06 Space skip:2700 shot:doorback go:3.56:2.89
+go:4.7:2.99 go:6.25:1.75 shot:stairs1 go:8.21:1.7 shot:stairs2
+obs
+go:8.55:-3.56 go:9.81:-3.7 shot:stairs3 go:10.15:0.66 skip:2700 shot:below
+go:5.76:1.75 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 shot:down1 go:10.1:0.65 skip:2800 shot:down2
+go:10.15:0.68 wait:3200 skip:2200 shot:arrival2
+obs
+obs
+go:9.94:-3.67 go:10.15:0.72 wait:4200 shot:arrival2a
+obs
+go:4.84:2.73 go:4.59:-2.93 shot:steps21 go:6.78:-3.24 go:6.9:-0.57 wait:3700 shot:arrival1
+obs
+go:7.13:3.37 go:7.05:-2.06 shot:hall1 go:6.5:-4.21 turn:0 shot:frontdoor Space skip:4900 wait:3200 shot:garden
+obs
+obs
+run:-2.92:4.89 face:-1.16:4.95 shot:gate Space skip:2400 run:10:4.96 shot:out
+run:23:-7 shot:fork run:40:-17 shot:mid run:63:-26 shot:path
+ArrowDown:650 go:16:-8 run:26:-9 shot:fork2 run:40:-10 shot:mid2
+obs
+run:37:-22 shot:mid3 run:41:-28 shot:street run:64:-28 shot:street2
+obs
+run:58.3:-38.5 shot:side run:63.2:-39.86 shot:crime
+obs
+obs
+run:56:-21 run:63:-18.5 shot:cp1 run:70:-19 shot:cp2
+run:75:-27 run:75:-39.25 shot:crimesite run:68:-38 go:64.46:-39.13 face:64:-40.1 shot:clues Space skip:4900 shot:found
+skip:2500 shot:collected Tab skip:900 shot:bag3
+obs
+ArrowRight shot:case ArrowRight shot:petal ArrowRight shot:bottleslot Tab wait:700 run:68:-38 run:75:-37 run:75:-27.8 run:87.97:-27.8 shot:villagegate
+run:88:-27.8 turn:90 Space skip:3200 wait:4000 shot:village
+run:272:-58 run:275.55:-54.1 face:275.83:-52.73 shot:milkman Space skip:3900 shot:milkfirst Tab wait:820 shot:milkbag
+ArrowRight ArrowRight ArrowRight shot:emptyselect Space Tab skip:2800 run:274.6:-46 face:274.4:-44.1 shot:milkclose Space skip:8000 shot:bottleclue
+run:277:-43 run:274.85:-42.69 face:274.4:-44.1 shot:milkother Space skip:6000 shot:milkresult
+skip:4200 shot:milkrespond
+run:282:-43 run:285:-36 run:294:-28 face:294.693:-26.806 shot:toJester Space skip:4300 shot:jesterfirst
+run:279:-52 run:279:-59 run:290:-58 shot:east run:293:-40 shot:market
+run:278:-65 run:277:-70 shot:south turn:90 shot:se run:293:-69 shot:greengrocer
+run:279:-53 run:284:-51 run:294:-49 turn:180 shot:crossway
+run:282:-46.22 run:300:-46 run:310:-46 shot:avenue turn:180 shot:avenue2
+run:297:-46 turn:180 shot:roadtop turn:0 shot:roadbottom run:297:-56 shot:fruitroad
+run:300.7:-60.6 near:iFruitiere:2 shot:bottleseller Space settle:9300 shot:carmenhint run:311:-59 turn:180 shot:marketturn
+run:305:-58 turn:180 shot:passage run:305:-39 shot:passage2 run:305:-26 shot:passage3
+run:307.5:-54 run:308:-43 turn:180 shot:passage4 run:308:-26 shot:roadend
+run:304:-54 turn:180 shot:passlane run:303:-37 shot:northend
+run:313:-56 run:317:-56 turn:180 shot:arches run:317:-39 shot:archend
+run:314:-60 run:319:-60 run:319:-36 shot:underarch run:316:-29 turn:-90 shot:street3
+run:324:-46 turn:180 shot:wayclown run:324:-29 turn:-90 shot:clownroad run:306:-27 near:iJester:1.55 shot:jesternear Space settle:10000 shot:jesteract
+near:iJester:1.55 Space settle:6000 shot:jesterrepeat run:278:-24 run:267:-24 turn:180 shot:roadwest
+run:290:-20 run:280:-20 run:268:-20 run:265:-8 run:260:-.55 turn:-90 shot:returngate run:251:-.55 wait:4900 settle:5500 shot:newgate
+run:68:30 run:55:30 shot:northpath run:49:29 run:41:20 shot:farpark
+run:62:19 shot:path2 run:51:19 run:41:18 run:36:17 shot:parkfence
+run:47:13 run:40:13 run:39:18 run:27.5:18.2 look:iTornTissue shot:earlyfabric Space settle:4000 shot:earlyact run:17:18.2 run:16:5 run:2:5 turn:-90 shot:housegate Space settle:4000
+run:.3:4.92 turn:-90 Space settle:4200 run:-6:4.96 shot:gardenreturn run:-5:-5 run:-5:-15 turn:-90 shot:dogside
+run:-2.5:3.8 run:-2.65:-6 run:-3.5:-16 turn:-90 shot:aroundhouse run:-10:-19 shot:yard
+run:-4:-4 run:-2.8:4.7 go:-8.75:4.85 turn:-90 shot:homeenter Space skip:3900 wait:4000 shot:inhouse
+run:-2.86:0 run:-2.75:4.96 run:-8.98:4.9 turn:-90 shot:housekey Space skip:3600 wait:4000 shot:inhouse2
+run:-5.5:-3 run:-2.2:-3 run:-2.37:4.97 run:-8.98:4.9 turn:-90 shot:housestairs Space skip:3300 wait:4000 shot:inhouse3
+go:-10.12:4.92 turn:-90 Space skip:4200 wait:3600 settle:5500 shot:inhouse4
+go:-11.1:5.15 turn:-90 shot:doornear Space skip:4100 wait:3200 shot:doorresult
+settle:6000 run:7.18:-1 run:7.05:3.26 go:6.11:3.91 look:iCabinet shot:bonecloset Space settle:3700 shot:dogcloset
+go:7.92:-1 go:7.91:3.34 go:6.11:3.87 look:iCabinet shot:dogcloset2 Space settle:4000 shot:dogcloset3
+look:iOs Space settle:5100 shot:dogtake Tab wait:750 shot:dogbag
+ArrowRight ArrowRight ArrowRight ArrowRight shot:dogslot
+shot:dogbone Tab wait:590 run:2.6:3.1 face:1.55:3.06 shot:saloon Space skip:2600 wait:1200 run:-3:3.05 run:-8.9:3.68 shot:rear
+turn:-90 Space skip:2600 wait:830 shot:opensalon run:-3:3.1 run:-8.5:3.1 go:-9.54:1.55 go:-10.46:-.32 turn:-90 shot:patio Space skip:4100 wait:4100 shot:dogentrance
+settle:7000 run:-12:-15 run:-12:-20 near:iBowl:1.04 shot:bowlfirst Space settle:3200 shot:bowlwarn bag:4 settle:3200 shot:dogfeed Space settle:12000 shot:dogfed
+settle:8500 shot:dogafter look:iFlower2 shot:flower Space settle:7200 shot:flowerpicked Tab wait:750 shot:flowerbag
+ArrowRight shot:fslot1 ArrowRight shot:fslot2 ArrowRight shot:fslot3 Tab wait:660 run:-12.85:-15 run:-15.58:-12.3 go:-15.72:-9.29 turn:180 shot:patioOutside Space skip:3200 wait:4000 shot:patioInside
+settle:5300 go:-9.59:1.55 run:-8.5:3.26 run:-3:3.09 go:.99:3.1 turn:90 Space skip:2600 wait:800 shot:salonreturn run:7.84:3.1 go:7.84:-1.6 go:6.5:-4.21 turn:0 Space skip:4700 wait:3900 settle:5500 shot:headingout
+run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 run:16:17.75 run:27.5:18 run:39.6:18 run:39.9:9 run:47:6.7 run:56.2:6.5 run:56.6:-2.1 turn:90 shot:fortunelane run:67.5:-2.1 turn:180 shot:fortunegate
+run:67.5:2.9 shot:doorfortune run:68:6.4 shot:bookfirst settle:18000 shot:tellerdialog
+bag:2 settle:3000 look:iClairevoyante shot:showpetal Space skip:1600 shot:showpetal2 settle:11500 shot:showpetal3
+look:iRemoteGiveTapis Space skip:2300 shot:matpresent settle:19000 shot:matanswer
+settle:9000 shot:matreturn Tab wait:750 shot:bagafterfortune
+bag:2 settle:3400 shot:againflower look:iRemoteGiveTapis Space skip:3500 shot:againmat settle:21000 shot:matrepeat
+Tab wait:640 shot:fortbag0 ArrowRight shot:fortbag1 ArrowRight shot:fortbag2 ArrowRight shot:fortbag3
+Space wait:470 ArrowRight shot:useflower2 Space Tab settle:3200 look:iRemoteGiveTapis Space skip:3000 shot:againpetal settle:18000 shot:flowerrepeat
+settle:7000 run:67.42:3.1 run:67.3:-2.4 run:56.8:-2.16 run:56.37:6.42 run:40.3:6.3 run:39.65:17.81 run:29:18.1 near:iTornTissue:1.04 shot:tissue Space settle:8600 shot:fabriccollect Tab wait:840 shot:fabricbag
+ArrowRight ArrowRight ArrowRight shot:slotfullflower ArrowRight shot:slottorn Tab wait:600 run:39.7:17.81 run:41:13 run:48.6:14 run:48.6:23.5 run:62:23.5 run:63:30.54 run:76:30.62 run:84:30.64 wait:4900 settle:7500 shot:jesterentry
+run:262:-.64 run:265:-8 run:268:-20 run:280:-20 run:296:-21 run:304.5:-22 near:iJester:1.55 shot:accuse Space skip:2400 shot:accusation settle:25000 shot:returnbinoculars Tab wait:830 shot:binobag
+ArrowRight shot:binoslot ArrowRight shot:binoslot2 ArrowRight shot:binoslot3 Tab wait:660 run:299:-21 run:290:-20 run:280:-20 run:268:-20 run:265:-8 run:260:-.55 turn:-90 run:251:-.55 wait:5000 settle:7300 shot:backnorth run:68:30 run:62:23.5 run:49:23.5 run:48.6:14 run:41:13 run:40:17.65 run:29:17.65 run:18.1:17.65 shot:journeyhome
+run:16:5 run:.3:4.92 turn:-90 Space settle:5300 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:homestory go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 shot:return2 go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7000 shot:return3 go:6.25:-3.6 go:5.7:-2.45 go:5.77:1.8 go:3.35:3.05 go:2.66:3.08 face:1.55:3.04 Space wait:2500 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 shot:tback Space skip:3000 shot:tcomplete settle:18500 shot:tommygiven
+Tab wait:1200 shot:earned1 Tab wait:750 look:iTommy Space settle:5100 shot:tommyafter go:-.68:0 go:.5:3.05 face:1.6:3.06 Space skip:2700 go:3.56:2.89 go:5.76:1.75 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:4000 settle:5500 shot:nextfloor go:4.84:2.73 go:4.59:-2.93 go:6.78:-3.24 go:6.9:-0.57 wait:3700 settle:5400 shot:maidlevel go:7.88:2.87 go:7.84:-1.64 go:6.16:-1.64 look:DS3_Maid shot:maidspeak Space skip:6600 shot:maidchoice
+ArrowRight ArrowRight shot:maidhelp Space skip:4500 shot:maidhelpend ArrowRight shot:maidno Enter settle:6500 shot:maiddecline look:DS3_Maid Space skip:5600 shot:maidagain Space settle:11000 shot:maidyes
+Space skip:3300 shot:maidaccepted settle:10000 shot:maidtask go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:maidadventure run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:marketreturn
+go:-2.64:4.9 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:outmaid run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:vmaid
+settle:6800 run:280:-46 run:295:-46 run:297:-56 run:300:-60 near:iFruitiere:1.55 shot:sellnuts Space skip:2500 shot:asknuts settle:18800 shot:firstnuts Tab wait:750 shot:nutbag
+Tab wait:770 run:279:-53 run:279:-46 run:295:-46 run:297:-56 run:300:-60 near:iFruitiere:1.55 shot:sellnuts2 Space skip:2500 shot:asknuts2 settle:18800 shot:firstnuts2 Tab wait:750 shot:nutbag2
+ArrowRight ArrowRight shot:sack Tab wait:750 run:299:-60:0.6 run:297.7:-56:0.5 run:296.8:-46.8:0.55 run:280:-46.8:0.5 run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90 Space skip:5200 wait:4200 shot:tease settle:18500 shot:stole
+settle:11000 shot:theft run:75:-27.4 run:74:-19 run:63:-18.55 run:56.44:-18.64 run:56.59:-2 run:56.24:6.67 run:43:6.52 shot:homeless near:iVagabond:1.55 shot:findnuts Space skip:3000 shot:vagrant settle:18000 shot:getnuts
+near:iVagabond:1.55 shot:findnuts2 Space skip:2100 shot:replynuts settle:14300 near:iBagOfNuts:1.09 Space settle:7600 shot:recovernuts Tab wait:750 shot:bagagain
+ArrowRight ArrowRight shot:recoveredbag Tab wait:750 run:41:13 run:39.6:18 run:27.5:18 run:17:18 run:16:5 run:.3:4.92 turn:-90 Space settle:5300 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:homewithnuts go:6.16:-1.64 look:DS3_Maid bag:2 settle:3400 shot:givebag Space skip:3400 shot:sackhanded settle:16500 shot:milktask
+go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 go:-2.65:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:trymilk run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:bottleseek run:273:-58 run:279:-53 run:279:-46 run:276.33:-43.45 face:274.4:-44.1 shot:truckagain Space skip:3100 shot:helprequest settle:19000 shot:milkad Tab wait:750 shot:adbag
+ArrowRight shot:ad1 ArrowRight shot:ad2 ArrowRight shot:ad3 Tab wait:750 look:iLaitier Space settle:13000 shot:askwork
+go:275.38:-43.02 look:iLaitier shot:adclose Space skip:2700 shot:helptalking settle:20000 shot:adreturn
+Tab wait:720 ArrowRight ArrowRight shot:helpad Tab wait:750 run:275.82:-45.01 go:274.65:-45.05 look:iBottleOfMilk shot:milkbottle Space settle:7100 shot:pickupmilk Tab wait:820 shot:milkinventory
+Tab wait:730 go:273.2:-44.08 go:273.5:-45.64 look:iBottleOfMilk shot:milkattempt2 Space settle:5700 shot:milkbefore
+run:278:-45 run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90 Space skip:5200 wait:4200 settle:7500 run:75:-27.4 run:74:-19 run:63:-18.55 run:56.44:-18.64 run:56.59:-2 run:56.24:6.67 run:43:6.52 settle:7600 near:iVagabond:1.55 shot:adbench
+bag:2 settle:4200 look:iVagabond shot:withad Space skip:3300 shot:employed settle:16800 shot:gavead
+run:44:6.5 run:56.25:6.5 run:56.6:-2.1 run:56.4:-18.5 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 run:273:-58 run:279:-53 run:279:-46 shot:truckreturned
+go:277.1:-44.1 go:274:-44.15 go:274:-45.59 look:iBottleOfMilk shot:recheckmilk Space settle:7600 shot:takeMilk Tab wait:750 ArrowRight ArrowRight shot:gotmilk
+Tab wait:720 turn:-10 KeyZ:125 ArrowUp:610 wait:600 shot:jumptruck look:iBottleOfMilk Space settle:7100 shot:hopmilk
+go:273.56:-46.74 look:iBottleOfMilk shot:reached Space settle:9700 shot:liftmilkbottle Tab wait:830 ArrowRight ArrowRight shot:glass
+Tab wait:690 go:274.24:-43.45 shot:retreatmilk run:279:-45 run:279:-52.21 near:iLaitier:1.55 Space settle:8900 shot:thankmilk
+run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90 Space skip:5200 wait:4200 settle:7500 run:75:-27.4 run:74:-19 run:63:-18.55 run:56.44:-18.64 run:56:-27 run:38:-27 run:37:-9 run:16:-8 run:16:5 run:.3:4.92 turn:-90 Space settle:5300 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:homewithmilk
+go:.15:5.72 go:-2.1:5.72 run:-7.9:5.64 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:milkhome2
+go:1.75:4.91 go:.26:4.91 turn:-90 Space skip:2300 wait:1450 shot:gatenudge run:-4:4.93 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:milkhome3
+go:.15:5.95 go:-2.1:5.95 shot:sidegate run:-7.9:5.64 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:milkhome4
+run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 shot:resetgate Space skip:3200 settle:5500 shot:opengateagain run:-4:4.9 shot:passedgate
+run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:inwithmilk go:6.16:-1.64 look:DS3_Maid bag:2 settle:3700 Space skip:3400 shot:milkhandoff settle:20000 shot:maidfinished
+look:DS3_Maid Space settle:10000 shot:maidthanks Escape wait:900 shot:beforepause ArrowDown:125:800 ArrowDown:125:800 Enter wait:4900 shot:returnmenu reload wait:1400 Enter wait:1550 skip:1800 ArrowDown:125:850 shot:loadfile Enter wait:6200 settle:9300 shot:continuing Tab wait:830 shot:savedbag
+ArrowRight shot:bottlepersist Tab wait:750 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.55:2.55 settle:5000 go:-5.5:3 face:-6.562:3.875 Space skip:4500 shot:m2offer shot:motherprompt
+ArrowRight ArrowRight shot:motherhelp Space skip:6000 shot:motherexplain ArrowRight shot:motherno Enter settle:9200 shot:motherdeclined look:iMere Space skip:5200 shot:motherretry Enter skip:6100 shot:motherdetail
+ArrowRight shot:detailno Enter skip:6500 shot:declineddetail settle:9300 shot:afterdetail
+Enter settle:12800 shot:m2yes go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:3.72:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:8.32:.432:.08 turn:90 settle:6900 shot:listen Space skip:4700 wait:4000 settle:6800 shot:cellarstair go:8.33:.35 go:6.84:2.59 look:itommycave Space settle:9600 shot:needhelp
+Space settle:8200 shot:helprepeat bag:1 settle:4300 Space settle:7300 shot:wrongbottle Tab wait:750 Space ArrowLeft Space Tab settle:5200 look:itommycave Space skip:3200 shot:givingplaster settle:19100 shot:brotherhealed
+go:8.33:.35 go:8.55:-1.55 look:I_PorteBois Space settle:7300 shot:lockedwood bag:0 settle:4300 Space settle:6500 shot:bottlewood Tab wait:660 Space Tab settle:5200 go:8.38:.23 go:8.38:-4.85 go:5.66:-5.16 go:5.41:-1.13 skip:3950 wait:4000 settle:6600 go:7.42:-2.95 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:5800 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 shot:gardenearly run:13:4.7 run:17:7 run:19.1:18 go:19.2:17.75 run:25.04:17.72 run:31:17.65 run:34.64:17.9 go:34.38:20.8 turn:-109 KeyZ:125 ArrowUp:430 wait:410 turn:-133 KeyZ:125 ArrowUp:610 wait:400 go:31.76:22.12 turn:-97 KeyZ:125 ArrowUp:710 wait:350 run:26:24:0.6 run:20.13:27.63:0.35 settle:5500 go:19.79:27.32 face:19.064:27.63 settle:2900 Space settle:9200 shot:m2cap1
+run:26:24:0.6 run:30.3:21.82:0.45 turn:84 KeyZ:125 ArrowUp:710 wait:350 go:33:21.5:0.5 turn:38 KeyZ:125 ArrowUp:710 wait:350 go:34:19.8 turn:0 KeyZ:125 ArrowUp:710 wait:350 go:34:17.65:0.65 run:29:17.6:0.7 run:18.1:17.6:0.6 run:16:6:0.65 run:16:-8:0.65 run:26:-9:0.5 run:37:-10:0.55 run:37:-21.55:0.65 near:iMushroom2:.93 settle:5500 Space settle:7500 shot:m2cap2 shot:secondspot Tab wait:830 ArrowRight shot:mushrooms Tab wait:750 run:38:-26.7:0.6 run:56:-27.8:0.6 run:56:-21:0.6 run:63:-18.5:0.6 run:70:-19:0.6 run:75:-27.8:0.55 run:88:-27.8:0.4 turn:90 Space skip:4200 wait:4000 settle:6900 run:279.7:-53:0.6 run:279.65:-46.8:0.5 run:295:-46.8:0.4 run:297.7:-56:0.6 run:300:-60:0.4 near:iFruitiere:1.55 Space settle:12000 shot:m2need
+bag:0 settle:4300 look:iFruitiere Space settle:13000 shot:fruitbottle Tab wait:750 Space ArrowRight shot:partialoffer Space Tab settle:5200 look:iFruitiere Space skip:3900 shot:notenough settle:15100 shot:wantmore
+Tab wait:750 Space Tab settle:4700 run:300:-60:0.6 run:312:-60:0.7 run:319:-61:0.55 run:323:-48:0.5 run:324:-34:0.6 run:322:-29:0.45 run:308:-27:0.7 run:293:-24:0.7 run:278:-24:0.65 run:267:-24:0.65 near:iMushroom3:1.04 settle:5600 Space settle:9300 shot:m2cap3 Tab wait:750 ArrowRight shot:allshrooms Tab wait:720 go:265.64:-26.3 face:267.737:-27.646 wait:4100 shot:head1
+go:267.3:-24.1 go:270.22:-25.32 look:iHypeHead shot:hypefront wait:2100 shot:hypeface settle:8600 shot:hypeafter
+wait:5600 shot:hypeagain settle:7600 shot:hypeheard
+run:278:-24 run:290:-24 Escape wait:820 ArrowDown:125:860 ArrowDown:125:810 Enter wait:4900 shot:fruitmenu checkpoint:fruit reload wait:1500 Enter wait:1450 skip:1800 ArrowDown:125:850 shot:fruitload Enter wait:6700 settle:10500 shot:fruitresumed Tab wait:750 shot:fruitbag ArrowRight shot:savedfruit
+Tab wait:750 run:279.7:-53:0.6 run:279.65:-46.8:0.5 run:295:-46.8:0.4 run:297.7:-56:0.6 run:300:-60:0.4 near:iFruitiere:1.55 bag:1 settle:5500 Space settle:15900 shot:exchangeafter look:iFruitiere Space settle:10400 shot:pickrepeat go:300:-62.88 go:298.41:-62.24 face:297.662:-63.69 shot:wantbanana Space settle:17600 shot:banana Tab wait:830 ArrowRight shot:bananafood
+Tab wait:750 go:297.73:-62.84 face:297.662:-63.69 shot:bananareach Space skip:3550 shot:choosingbanana settle:15800 shot:bananagiven Tab wait:750 ArrowRight shot:bananaitem
+Tab wait:750 look:iFruitiere Space settle:8800 shot:fruitthanks run:299:-60:0.6 run:297.7:-56:0.5 run:296.8:-46.8:0.55 run:280:-46.8:0.5 run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90 Space skip:5200 wait:4200 settle:5600 shot:southagain run:75:-27.8:0.6 run:70:-19:0.55 run:63:-18.5:0.55 run:56:-21:0.6 run:56:-27.8:0.6 run:37:-27:0.6 run:37:-10:0.65 run:26:-9:0.55 run:16:-8:0.55 run:16:5:0.55 run:0.3:4.92 turn:-90 Space settle:4200 run:-6:4.96 go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 shot:homebananas
+go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 shot:m2bedroom go:6.25:-3.6 go:4.7:-2.45 go:3.37:-3.45 face:2.716:-4.084 settle:6200 Space settle:8800 shot:babyearly bag:1 settle:4300 Space skip:3100 shot:nospoon settle:13800 shot:fooddenied
+Tab wait:750 shot:foodcheck Space Tab settle:5200 go:5.72:0.29 go:6.25:0.4 look:iBabyBottle settle:4800 Space settle:6500 go:5.82:3.93 settle:6100 go:5.82:4.08 turn:180 Space settle:6400 wait:895 Space settle:6800 shot:m2nappy Tab wait:750 shot:items1 ArrowRight shot:items2 ArrowRight shot:items3 ArrowRight shot:items4 Tab wait:750
+turn:180 Space settle:5100 shot:emptywardrobe go:6.82:3.98 turn:180 Space settle:5200 shot:rightwardrobe Space settle:6800 shot:repeatwardrobe go:6.54:2.67 go:4.7:1.75 go:4.7:-2.45 go:3.37:-3.45 face:2.716:-4.084 bag:2 settle:4300 Space settle:16400 Space settle:12000 shot:m2drank Tab wait:750 shot:afterdrink ArrowRight shot:afterdrink2 ArrowRight shot:afterdrink3 Tab wait:750
+bag:2 settle:4700 Space settle:13000 shot:earlychange Tab wait:750 Space ArrowLeft Space Tab settle:4550 Space settle:13900 shot:noeat Tab wait:720 Space Tab settle:4400 go:5.97:-1.45 go:6.42:-.94 look:iSpoon settle:4300 Space settle:7600 shot:m2spoon Tab wait:750 shot:spoon1 ArrowRight shot:spoon2 ArrowRight shot:spoon3 Tab wait:750
+go:5.48:1.75 go:6.62:3.85:.14 turn:180 shot:wardroberight2 Space settle:6500 shot:wardroberight3 Space settle:5900 shot:wardroberight4 go:6.32:1.88 go:4.15:2.91 go:4.12:-.271:.15 turn:-90 Space settle:10100 shot:ladderup look:iTeddyBear Space settle:7100 shot:m2bear go:3.1:-.24:.15 turn:90 Space settle:8200 shot:ladderdown
+go:4.7:-2.45 go:3.37:-3.45 face:2.716:-4.084 bag:1 settle:4300 Space skip:3800 shot:givefood settle:21400 Space settle:12300 shot:m2ate Tab wait:750 shot:ateone ArrowRight shot:atetwo ArrowRight shot:atethree ArrowRight shot:atefour Tab wait:750
+bag:2 settle:4300 Space settle:11600 shot:teddyearly Tab wait:750 Space ArrowLeft Space Tab settle:4300 Space skip:3200 shot:changing settle:16800 Space settle:12300 shot:m2clean Tab wait:760 ArrowRight shot:afterchange Tab wait:750
+bag:1 settle:4300 Space settle:17800 Space settle:15300 shot:m2sleep Space settle:7600 shot:sleepagain go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.55:2.55 settle:5000 go:-5.5:3 face:-6.562:3.875 Space settle:19800 shot:m2invitations Tab wait:750 shot:gift1 ArrowRight shot:gift2 ArrowRight shot:gift3 Tab wait:750
+look:iMere Space settle:13700 shot:beforeposting go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:3.72:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:7.82:-1.64 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:5800 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 run:16:5:0.55 run:16:17.75 run:27.5:18 run:37.5:17.65:0.55 go:37.47:19.1 turn:180 shot:northbox Space settle:4200 shot:emptyhandmail bag:2 settle:4600 Space settle:13800 shot:mailfirst Tab wait:750 ArrowRight ArrowRight shot:lettersleft Tab wait:750
+bag:2 settle:4300 Space settle:8800 shot:duplicatemail
+Tab wait:750 shot:stillfour Space Tab settle:3800 run:37.45:17.65 run:29:17.65 run:18.1:17.65 run:16:5:0.55 run:16:-8:0.5 run:26:-9:0.55 run:37:-10:0.6 go:39.08:-9.17 turn:90 bag:2 settle:4300 Space settle:12000 shot:m2mail1 Tab wait:750 ArrowRight ArrowRight shot:threeleft Tab wait:750
+run:37:-10:0.65 run:37:-27:0.6 run:56:-27.8:0.6 run:56:-21:0.6 run:63:-18.5:0.55 run:70:-19:0.55 run:75:-27.8:0.6 run:75:-36:0.6 run:68.2:-36:0.6 go:67.73:-34.5 turn:-90 bag:2 settle:4300 Space settle:12000 shot:m2mail2 Tab wait:750 ArrowRight ArrowRight shot:twoleft Tab wait:750 run:75:-35:0.65 run:75:-27.8:0.55 run:88:-27.8:0.4 turn:90 Space skip:4200 wait:4000 settle:5500 run:278:-58.3:0.55 run:275.61:-59:0.55 go:275.61:-62.95 turn:0 bag:2 settle:4400 Space settle:12000 shot:m2mail4 Tab wait:750 ArrowRight ArrowRight shot:oneleft Tab wait:750
+run:279:-58.3:0.6 run:279.7:-53:0.6 run:279.65:-46.8:0.5 run:295:-46.8:0.4 run:297.7:-56:0.6 run:300:-60:0.4 run:312:-60:0.7 run:319:-61:0.55 run:323:-48:0.5 run:324:-34:0.6 run:322:-29:0.45 run:308:-27:0.7 run:293:-24:0.7 run:282.65:-24:0.6 go:282.65:-30.18 turn:0 bag:2 settle:4400 Space settle:14000 shot:m2mail5 Tab wait:750 shot:postdone Tab wait:750
+run:282:-22:0.65 run:268:-20:0.6 run:265:-8:0.6 run:260:-.55:0.55 turn:-90 run:251:-.55:0.55 wait:4900 settle:5500 run:68:30 run:62:23.5 run:49:23.5 run:48.6:14 run:41:13 run:40:17.65 run:29:17.65 run:18.1:17.65 run:16:5 run:.3:4.92 turn:-90 Space settle:5300 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:homemother
+go:0.45:5.15 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 shot:gateagain
+run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:gateclear
+go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.55:2.55 settle:5000 go:-5.5:3 face:-6.562:3.875 Space settle:23100 shot:m2reward
+Space settle:7300 shot:motherafter Tab wait:750 shot:thirdpyramid Tab wait:880 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 shot:thirdmenu checkpoint:afterthree reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:thirdrestore
+go:-5.5:1.75 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 shot:bedroomreturn go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 shot:atticfirst
+go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:4.67:2.16:.13 turn:90 settle:7600 shot:atticdoor Space settle:11800 shot:atticright
+Space settle:6800 shot:atticrepeat go:2.4:2.15 wait:1600 shot:atticclosed go:4.7:3.14:.12 turn:90 settle:5600 Space settle:11200 shot:atticother
+go:2.55:2 wait:1700 go:4.71:1.75:.08 turn:90 Space settle:7600 shot:atticlow
+go:4.7:3.37:.07 turn:85 wait:320 Space settle:6800 shot:attichigh Space settle:7000 shot:attichighagain
+go:2.55:1.55 wait:1450 turn:107 shot:wardrobeshut go:-1.19:.76:.11 look:iCoffre settle:6700 shot:coffre Space settle:15000 shot:openedchest Space settle:7900 shot:secondchest
+go:1.55:1.29 wait:1200 go:-1.19:.76:.11 look:iCoffre Space settle:9300 shot:chestreopen go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space skip:5900 shot:f4offer
+ArrowRight:133:580 shot:fatherselectno Space settle:10000 shot:fatherno Space skip:5900 shot:fatheragain
+ArrowLeft:120:410 shot:dadleft
+Enter skip:5600 shot:fatherhelp ArrowLeft:105:410 Space skip:6000 shot:fatherhelp2 Space settle:15500 shot:f4yes
+settle:7000 bag:0 settle:4300 Space settle:8800 shot:fatherwrong Tab wait:830 Space Tab settle:5200 Space settle:7400 shot:fatherhint go:-2.84:-.26 go:-.64:1.13 go:2.62:1.25 go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:2.6:3.1 face:1.55:3.06 Space skip:2600 wait:1200 go:-3.3:3.03 go:-3.53:4.15 turn:180 settle:4300 Space settle:6400 look:iBirdCaller Space settle:8800 shot:f4caller Tab wait:730 ArrowRight ArrowRight shot:callpreview Tab wait:800
+go:-3.35:3.1 go:-.6:2.72 bag:2 settle:4600 Space settle:8800 shot:earlycall bag:0 settle:5500 go:-3.35:3.1 go:.57:3.04 face:1.55:3.06 Space skip:2600 wait:1200 go:4.15:3.12 go:7.84:3.72 go:7.84:-2.95 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 run:16:5:0.55 run:16:-8:0.55 run:21:-8:0.5 settle:8100 go:24.77:-7.68 settle:7300 shot:f4balloon
+Space settle:5500 shot:ballground bag:0 settle:4300 KeyZ:125 wait:1450 shot:bottlejump Tab wait:830 Space Tab settle:5200
+go:24.77:-7.68:.14 KeyZ:125 wait:760 KeyZ:125 wait:760 KeyZ:125 wait:760 KeyZ:125 wait:760 settle:12500 shot:f4letter
+intercept:iBalloon:.72:50000 shot:balljump settle:12800 shot:ballcatch
+Tab wait:850 ArrowLeft shot:letterproof Tab wait:750 Escape wait:950 shot:pausegarden
+obs
+Enter wait:950 run:16:-8:0.5 run:16:5:0.55 go:.27:4.84:.16 turn:-90 Space settle:4200 run:-6:4.96 go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 shot:secondtofather
+run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:secondtry go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 shot:secondreturn
+go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space settle:8400 bag:3 settle:4600 Space settle:21400 shot:f4showletter
+Space settle:8200 shot:fathersecondletter bag:0 settle:4300 go:-2.84:-.26 go:-.64:1.13 go:2.62:1.25 go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:7.84:-1.43 go:6.41:-1.25 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 go:-2.84:4.7 run:-2.74:-5.62 go:-.42:-7.1 go:-.42:-11.03 go:-3.24:-11.03 go:-6.27:-11.03 shot:birdapproach
+go:-11.02:-11.53 go:-11.45:-16.62:.14 look:iPigeonFontaine1 settle:6300 shot:fountainbird bag:2 settle:4600 Space settle:9700 shot:fountaincall
+go:-7.19:-15.95 go:-6.32:-17.44 look:iNicePigeon Space settle:17100 shot:f4called
+bag:0 settle:4300 near:iNicePigeon:.95 Space settle:8800 shot:birdempty bag:0 settle:4300 Space settle:10200 shot:birdwrong
+bag:0 settle:4300 near:iNicePigeon:.95 bag:3 settle:4600 Space settle:15900 shot:f4sent Tab wait:810 ArrowLeft shot:afterletter Tab wait:860 go:-6.36:-17.44 go:-6.27:-11.03 go:-3.24:-11.03 go:-.42:-11.03 go:-.42:-7.1 go:-2.74:-5.62 run:-2.84:4.7 run:-6:4.96 go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 shot:birdkitchen
+go:7.85:-1.7 go:7.9:3.3 go:2.6:3.1 face:1.55:3.06 Space skip:2600 wait:1200 go:-3:3.1 go:-8.5:3.1 go:-9.54:1.55 go:-10.46:-.32 turn:-90 Space skip:4100 wait:4100 settle:6800 shot:dogentrance2
+go:-15.04:-14.04:.1 look:iPigeonFontaine1 shot:otherpigeon bag:2 settle:4700 Space settle:12900 shot:othercall
+go:-14.94:-14.463:.045 turn:0 obs Space settle:11800 shot:secondbird
+obs
+Space wait:1500 shot:bird3 settle:15100 shot:bird3end
+bag:0 settle:4700 run:-15.58:-12.3 go:-15.72:-9.29 turn:180 Space skip:3200 wait:4000 settle:5300 go:-9.59:1.55 run:-8.5:3.26 run:-3:3.09 go:.99:3.1 turn:90 Space skip:2600 wait:800 go:4.15:3.12 go:7.84:3.72 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 shot:backtoparents go:4.29:-3.66 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space settle:37000 shot:f4mother24
+Tab wait:850 ArrowLeft shot:notepeek Tab wait:750 Space settle:9100 shot:noterepeat go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 shot:bedroomreturn go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space settle:7100 bag:3 settle:4600 Space settle:19100 shot:f4note
+Space settle:9200 shot:fatherflowers go:-2.84:-.26 go:-.64:1.13 go:2.62:1.25 go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400
+go:7.46:3.64 go:7.42:-2.95 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 run:16:5:0.6 run:18.1:17.65:0.6 run:29:17.65:0.6 run:37.5:17.65:0.65 run:40:17.65:0.6 run:41:13:0.6 run:48.6:14:0.6 run:49:23.5:0.6 run:62:23.5:0.6 run:67.82:29.98:0.6 go:67.83:35.54 look:iFleuriste settle:6200 Space settle:19700 shot:f4florist
+Tab wait:850 ArrowLeft shot:flowercan Space Tab settle:4800 Space settle:11800 shot:emptyflorist
+run:67.82:29.98:0.6 run:62:23.5:0.6 run:49:23.5:0.6 run:48.6:14:0.6 run:44:6.5:0.6 run:56.25:6.5:0.6 run:56.60:-2.1:0.6 run:56.4:-18.5:0.6 run:63:-18.5:0.6 run:70:-19:0.6 run:75:-27:0.6 run:75:-36:0.6 run:75:-43:0.6 go:67.42:-44.26 face:66.395:-44.309 settle:9400 shot:treenote Space settle:9200 shot:treewrong
+go:70.92:-43.9 run:75:-43:0.6 go:82.47:-43.86 turn:90 settle:3500 Space settle:19400 shot:f4fill Tab wait:830 ArrowLeft shot:fullcan Tab wait:790
+bag:3 settle:4600 run:75:-43:0.6 run:75:-36:0.6 run:75:-27:0.6 run:70:-19:0.6 run:63:-18.5:0.6 run:56.4:-18.5:0.6 run:56.60:-2.1:0.6 run:56.25:6.5:0.6 run:44:6.5:0.6 run:48.6:14:0.6 run:49:23.5:0.6 run:62:23.5:0.6 run:67.82:29.98:0.6 go:67.83:35.54 look:iFleuriste settle:5200 Space settle:24600 shot:f4grow go:65.16:35.94 look:iExoticFlower Space settle:8200 shot:f4flowers Tab wait:825 ArrowLeft shot:flowerpreview Tab wait:800
+go:67.63:35.52 look:iFleuriste Space settle:10800 shot:floristafter run:67.82:29.98:0.6 run:62:23.5:0.6 run:49:23.5:0.6 run:48.6:14:0.6 run:41:13:0.6 run:40:17.65:0.6 run:37.5:17.65:0.55 run:29:17.65:0.65 run:18.1:17.65:0.65 run:16:6:0.55 run:16:5:0.55 run:5.7:4.71:0.6 run:0.27:4.81:0.4 turn:-90 Space settle:6100 run:-5.7:4.48 shot:f4gate
+go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space settle:8600 bag:3 settle:4600 Space settle:22100 shot:f4card Tab wait:750 ArrowLeft shot:flowercard Tab wait:750
+go:-2.84:-.26 go:-.64:1.13 go:2.62:1.25 go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.55:2.55 settle:5000 go:-5.5:3 face:-6.562:3.875 bag:3 settle:4700 Space settle:29200 shot:f4mother38
+go:-5.54:1.04 go:-5.54:-2.91 go:-4.13:-3.41 go:-2.87:-3.37 turn:90 Space settle:6400 look:iSheetMusic Space settle:8500 shot:f4sheet Tab wait:830 ArrowLeft shot:sheetpreview Tab wait:760
+go:-5.51:-3.1 go:-5.53:2.73 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 shot:bedroom-music go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space settle:8200 bag:3 settle:4300 Space wait:5200 shot:dancebegin wait:8100 shot:dancemiddle wait:15000 shot:dancelate wait:20000 shot:danceend
+shot:danceone wait:5500 shot:dancetwo wait:8500 shot:dancethree wait:11500 shot:dancefour wait:10000 shot:dancefive
+shot:dancesix wait:7800 shot:danceseven wait:9200 shot:danceeight
+settle:15600 shot:f4dance Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 shot:fourmenu checkpoint:afterfour reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:fourreload
+go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:0.18:2.46 go:0.18:-1.72 look:iGrandPere settle:6000 Space skip:6100 shot:f1ask
+ArrowRight shot:gpno Space settle:9500 shot:gpnofirst look:iGrandPere Space skip:5200 shot:gprepeat ArrowRight ArrowRight shot:gphelp Space skip:7800 shot:gpafterhelp
+ArrowRight ArrowRight Space skip:6700 shot:gptwice Enter settle:25200 shot:f1yes Tab wait:830 ArrowLeft shot:braceletpreview Tab wait:700 bag:3 settle:4300 look:iGrandPere Space wait:1200 shot:immediatebracelet settle:9100 shot:earlybracelet
+bag:0 settle:4300 go:0.18:2.55 go:2.48:3.26:.12 turn:180 settle:6300 go:4.19:3.14 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 shot:f1kitchen go:7.84:3.72 go:2.6:3.1 face:1.55:3.06 Space skip:2600 wait:1200 go:0.06:2.94 go:0.07:-2.36:.16 turn:90 settle:6900 Space settle:7600 shot:f1glass look:iPeanut Space settle:8100 shot:f1peanut Tab wait:830 ArrowLeft shot:peanutpreview Tab wait:810
+go:-1.55:-2.83 go:-3.18:-2.85 go:-5.85:-2.80 go:-6.67:-3.15 look:iParrot settle:7900 Space settle:6600 shot:emptyparrot bag:2 settle:4600 look:iParrot Space settle:9500 shot:wrongparrot bag:0 settle:4300 bag:4 settle:4500 shot:gp-nut look:iParrot Space wait:1600 shot:gp-offer settle:16800 shot:gp-fed look:iFeather Space settle:8200 shot:f1feather Tab wait:830 ArrowLeft shot:featherpreview Tab wait:710
+go:-5.85:-2.80 go:-3.18:-2.85 go:-1.55:-2.83 go:0.11:-1.92 go:0.06:2.94 go:.57:3.04 face:1.55:3.06 Space skip:2600 wait:1200 go:4.15:3.12 go:7.46:3.64 go:7.42:-2.95 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 shot:f1front run:16:5:0.6 run:18.1:17.65:0.6 run:29:17.65:0.6 run:37.5:17.65:0.65 run:40:17.65:0.6 run:41:13:0.6 run:44:6.5:0.6 run:56.25:6.5:0.6 run:56.60:-2.1:0.6 run:67.5:-2.1 turn:180 run:67.5:2.9 run:68:6.4 settle:18000 shot:f1seer
+bag:4 settle:4500 look:iRemoteGiveTapis Space skip:3200 shot:earlyfeather settle:10900 shot:earlyfeatherend
+Tab wait:920 ArrowLeft shot:feathergone Tab wait:660 look:iClairevoyante Space settle:14100 shot:askingearly
+bag:3 settle:4750 look:iClairevoyante Space wait:1550 shot:gp-seer-bracelet settle:18100 shot:gp-seer-needs
+look:iRemoteGiveTapis Space settle:9100 shot:needfeather bag:0 settle:4300 run:67.42:3.1 run:67.3:-2.4 run:56.8:-2.16 run:56.37:6.42 run:40.3:6.3 run:39.65:17.81 run:29:18.1 run:18.1:17.65:0.6 run:16:5:0.55 run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 shot:f1gate
+go:65.77:-2.42:.12 run:56.8:-2.16 run:56.37:6.42 run:40.3:6.3 run:39.65:17.81 run:29:18.1 run:18.1:17.65:0.6 run:16:5:0.55 run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 shot:f1gate2
+run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:secondpeanutkitchen
+go:7.84:-1.7 go:7.84:3.72 go:2.6:3.1 face:1.55:3.06 Space skip:2600 wait:1200 go:0.06:2.94 go:0.07:-2.36:.16 turn:90 settle:6900 Space settle:7600 shot:glassagain look:iPeanut Space settle:8100 shot:anotherpeanut Tab wait:830 ArrowLeft shot:nextpeanut Tab wait:760
+go:-1.55:-2.83 go:-3.18:-2.85 go:-5.85:-2.80 go:-6.67:-3.15 look:iParrot settle:7900 bag:4 settle:4500 shot:again-gp-nut look:iParrot Space wait:1600 shot:again-gp-offer settle:16800 shot:again-gp-fed look:iFeather Space settle:8200 shot:again-f1feather Tab wait:830 ArrowLeft shot:nextfeather Tab wait:740
+go:-5.85:-2.80 go:-3.18:-2.85 go:-1.55:-2.83 go:0.11:-1.92 go:0.06:2.94 go:.57:3.04 face:1.55:3.06 Space skip:2600 wait:1200 go:4.15:3.12 go:7.46:3.64 go:7.42:-2.95 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 go:-2.42:4.7 turn:90 Space skip:3000 run:4:4.7 shot:again-f1front run:16:5:0.6 run:18.1:17.65:0.6 run:29:17.65:0.6 run:37.5:17.65:0.65 run:40:17.65:0.6 run:41:13:0.6 run:44:6.5:0.6 run:56.25:6.5:0.6 run:56.60:-2.1:0.6 run:67.5:-2.1 turn:180 run:67.5:2.9 run:68:6.4 settle:18000 shot:again-f1seer
+bag:4 settle:4500 shot:gp-show-feather look:iRemoteGiveTapis Space skip:2700 shot:gp-mat-feather settle:21800 shot:gp-placed-feather bag:3 settle:4600 look:iRemoteGiveTapis Space skip:2600 shot:gp-mat-bracelet settle:29000 shot:gp-seer-read Tab wait:830 ArrowLeft shot:fortunernote Tab wait:810
+run:67.42:3.1 run:67.3:-2.4 settle:5200 go:65.77:-2.42:.12 run:56.8:-2.16 run:56.37:6.42 run:40.3:6.3 run:39.65:17.81 run:29:18.1 run:18.1:17.65:0.6 run:16:5:0.55 run:7.45:5.98 wait:1850 go:.23:4.89 turn:-90 Space skip:3200 settle:5500 run:-4:4.9 shot:gatenote
+pressure obs
+go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:2.86 go:0.18:2.46 go:0.18:-1.72 look:iGrandPere settle:6000 bag:4 settle:4600 look:iGrandPere Space wait:2400 shot:gp-note-give settle:22200 shot:gp-note-taken go:0.18:2.55 go:2.48:3.26:.12 turn:180 settle:6300 Space settle:8100 shot:f1desk go:2.87:3.61:.14 look:iStatuette settle:7000 shot:gp-near-statue Space wait:1400 shot:gp-taken settle:8700 shot:gp-statue-collected Tab wait:830 ArrowLeft shot:statuepreview ArrowRight ArrowDown shot:bronzekey Tab wait:790
+go:4.19:3.14 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.89:3.72 go:7.93:.44 go:8.32:.432:.08 turn:90 Space skip:4700 wait:4000 settle:6800 shot:f1cellar go:8.94:-1.1:.11 turn:90 settle:5200 go:8.94:-1.1:.11 turn:90 Tab wait:850 ArrowDown wait:620 Space Tab settle:4700 shot:gp-key-ready Space wait:1750 shot:gp-key-open settle:14600 shot:gp-key-opened go:11.59:-1.04 go:12.67:-2.32 go:14.45:-2.95 look:iStick settle:5900 Space settle:8800 shot:f1stick Tab wait:830 ArrowDown shot:stickslot Tab wait:860
+go:16.5:-2.71 go:18.25:-1.83 go:19.37:-1.90:.12 turn:28 settle:5800 Space settle:13000 shot:f1mice go:20.13:-1.07 go:20.95:-1.06:.13 turn:90 settle:7800 Tab wait:850 ArrowDown wait:620 Space Tab settle:4700 look:I_DummyCellar shot:gp-stick-ready Space wait:2450 shot:gp-stick-gate settle:17600 shot:gp-gold shot:aftergold
+go:23.05:-1.07 go:23.28:0.91 go:25.89:0.94 go:26.8:1.04 settle:7400 go:27.43:1.09:.08 turn:0 ArrowUp:1020 wait:2450 settle:24500 shot:f1caverne
+go:4.7:1.55 go:5.86:3.64 go:5.85:5.64 go:4.6:6.42 settle:9300 go:4.394:7.61:.14 face:4.39:7.54 KeyZ:125 ArrowUp:610 wait:1540 face:4.39:7.54 KeyZ:125 ArrowUp:610 wait:1540 shot:cartstart wait:6450 shot:cartin wait:10200 shot:cartpass wait:9100 shot:cartdown wait:9200 shot:cartbelow wait:13200 shot:cartback wait:14500 shot:cartland settle:48000 shot:cartafter
+go:95.87:-42.6:.16 turn:0 Space wait:1200 ArrowUp:3700 wait:800 run:95.6:-51:.35 go:95.51:-57.2 turn:0 go:95.51:-57.95 settle:7200 shot:faerygate bag:0 settle:4700 go:95.51:-57.95 turn:0 Space settle:9500 shot:doorbottle bag:0 settle:4600
+bag:3 settle:4600 go:95.51:-57.95 turn:0 Space settle:52000 shot:luminaafter Tab wait:830 ArrowLeft shot:musicboxpreview Tab wait:760
+run:99.1:-66:.39 run:102.83:-64:.41 run:105.34:-64.08:.55 run:106.16:-68.21:.46 run:109.8:-72.44:.48 run:109.95:-74.23:.25 run:103.61:-76.82:.42 run:104.98:-81.94:.5 run:114.2:-88.54:.42 run:117.1:-90:.35 run:114.84:-92.2:.49 run:106.31:-93.34:.4 run:102.37:-94.77:.34 run:102.54:-101.89:.4 run:102.85:-108.6:.39 run:103.61:-114.84:.38 run:116.86:-114.48:.44 go:119.76:-114.38:.15 turn:90 Space wait:1200 ArrowUp:3700 wait:920 go:124.19:-114.4:.24 wait:1100 shot:lockedportal settle:9100 go:125.8:-114.41 shot:stilllocked
+Space settle:6200 shot:gateclosed go:121.28:-114.38 turn:-90 ArrowUp:3700 wait:1200 shot:ladderback
+turn:-90 Space wait:1200 ArrowUp:3700 wait:920 shot:laddertry
+run:116.86:-114.48:.44 run:103.61:-114.84:.38 run:102.85:-108.6:.39 run:102.54:-101.89:.4 run:102.37:-94.77:.34 run:106.31:-93.34:.4 run:114.84:-92.2:.49 run:117.1:-90:.35 run:116.35:-96:.42 run:114.69:-100.62:.45 run:114.91:-104.23:.44 near:iFeeBlue:1.55 Space wait:700 shot:bluezero settle:9000 shot:bluezerodone
+go:114.84:-92.2:.26 run:117.1:-90:.35 run:116.35:-96:.42 run:114.69:-100.62:.45 run:114.91:-104.23:.44 near:iFeeBlue:1.55 Space wait:700 shot:realbluezero settle:9000 shot:realbluezerodone
+run:113.76:-97.45:.25 go:113.13:-99.14:.27 run:114.37:-102.59:.27 shot:bluewalk near:iFeeBlue:1.55 Space wait:700 shot:bluefairy settle:11000 shot:bluefairyzero
+run:111.91:-108.87:.45 run:108.43:-108.99:.21 run:103.75:-110.03:.31 run:97.57:-111.51:.28 run:92.84:-110.74:.39 run:86.69:-110.35:.4 run:84.65:-106.54:.32 run:80.27:-102:.43 near:iFeeGreen:1.55 Space wait:700 shot:greenfairy settle:11000 shot:greenfairyzero
+near:iFeeGreen:1.55 Space settle:8100 shot:greenrepeat go:83.25:-106.46:.21 go:83.25:-110.03:.23 turn:-90 KeyZ:125 ArrowUp:610 wait:430 face:80.989:-109.78 KeyZ:125 ArrowUp:610 wait:430 ArrowUp:3840 wait:400 go:82.31:-111.48 face:81.57:-110.05 KeyZ:125 ArrowUp:610 wait:430 go:83.25:-110.03:.23 turn:-90 KeyZ:125 ArrowUp:610 wait:430 face:80.989:-109.78 KeyZ:125 ArrowUp:610 wait:430 shot:jumpgreen
+obs shot:greenhere
+ArrowDown:3540 wait:680 shot:greencrawlback
+go:82.08:-111.48:.11 face:81.57:-110.05 KeyZ:125 ArrowUp:610 wait:430 go:83.25:-110.03:.23 turn:-90 KeyZ:125 ArrowUp:610 wait:430 face:80.989:-109.78 KeyZ:125 ArrowUp:610 wait:430 shot:abovegreen
+run:79.4:-105.44:.32 near:iFeeGreen:1.55 Space wait:710 shot:firstgreen settle:8600 run:79.4:-105.44:.32 run:81.95:-99.73:.31 run:81.65:-92:.34 run:81.36:-87.51:.28 run:82.58:-83.87:.28 run:86.69:-81.84:.16 KeyZ:125 wait:1100 shot:highpurple
+run:82.58:-83.87:.28 run:81.36:-87.51:.28 run:81.65:-92:.34 run:82.16:-98.92:.28 run:85.7:-104.16:.39 run:86.88:-107.66:.27 run:90.08:-110.67:.34 run:92.58:-110.3:.36 run:94.02:-109.11:.36 run:93.97:-104.6:.31 run:91.18:-105.44:.21 run:90.74:-102.51:.25 run:91.53:-98.43:.18 face:91.535:-98.431 KeyZ:125 ArrowUp:610 wait:430 face:91.535:-98.431 KeyZ:125 ArrowUp:610 wait:430 settle:14500 shot:greentwo
+run:90.74:-102.51:.25 run:91.18:-105.44:.21 run:93.97:-104.6:.31 run:94.02:-109.11:.36 run:92.58:-110.3:.36 run:90.08:-110.67:.34 run:86.88:-107.66:.27 run:85.7:-104.16:.39 run:82.16:-98.92:.28 near:iFeeGreen:1.55 Space wait:700 shot:greenpair settle:10200 shot:greenpairafter
+follow:iFeeGreen:1.04 Space wait:660 shot:greenpair2 settle:9000 follow:iFeeGreen:1.08 Space wait:740 shot:greenpair3 settle:7800
+run:82.16:-98.92:.28 run:85.7:-104.16:.39 run:86.88:-107.66:.27 run:90.08:-110.67:.34 run:92.84:-110.74:.39 run:97.57:-111.51:.28 go:103.75:-110.03:.11 KeyZ:125 wait:1100 shot:bridgeblue run:108.43:-108.99:.21 run:111.91:-108.87:.45 follow:iFeeBlue:1.26 Space wait:740 shot:bluebridge1 settle:11200
+run:114.37:-101.02:.32 run:112.51:-99.74:.25 go:108.96:-99.62:.14 wait:630 shot:bluefirst run:109.38:-104.55:.4 run:112.32:-107.53:.51 follow:iFeeBlue:1.15 Space wait:660 shot:bluepair settle:11200 shot:bluepairafter
+run:114.37:-102.59:.27 go:113.13:-99.14:.27 run:113.76:-97.45:.25 run:116.35:-96:.42 run:117.1:-90:.35 run:114.2:-88.54:.42 run:104.98:-81.94:.5 run:103.61:-76.82:.42 run:109.95:-74.23:.25 run:109.8:-72.44:.48 run:106.16:-68.21:.46 run:105.34:-64.08:.55 run:102.83:-64:.41 run:99.1:-66:.39 run:92.47:-68:.26 run:92.47:-68:.26 run:92.37:-73:.43 run:94.71:-78.16:.32 go:94.95:-81.86 run:95.25:-85.52:.28 wait:540 settle:7600 shot:lastpurple
+run:94.71:-78.16:.32 run:92.37:-73:.43 run:92.47:-68:.26 run:99.1:-66:.39 run:102.83:-64:.41 run:105.34:-64.08:.55 run:106.16:-68.21:.46 run:109.8:-72.44:.48 run:109.95:-74.23:.25 run:103.61:-76.82:.42 run:104.98:-81.94:.5 run:114.2:-88.54:.42 run:117.1:-90:.35 run:116.35:-96:.42 run:113.76:-97.45:.25 go:113.13:-99.14:.27 run:114.37:-102.59:.27 follow:iFeeBlue:1.26 Space wait:700 shot:allblue settle:10300 shot:blueallafter
+run:111.91:-108.87:.45 run:108.43:-108.99:.21 run:103.75:-110.03:.31 run:97.57:-111.51:.28 run:92.84:-110.74:.39 run:86.69:-110.35:.4 run:84.65:-106.54:.32 run:80.27:-102:.43 follow:iFeeGreen:1.08 Space wait:700 shot:greenall settle:11000 shot:greenallafter
+run:82.16:-98.92:.28 run:85.7:-104.16:.39 run:86.88:-107.66:.27 run:90.08:-110.67:.34 run:92.58:-110.3:.36 run:94.02:-109.11:.36 run:93.97:-104.6:.31 run:91.18:-105.44:.21 run:90.74:-102.51:.25 run:91.53:-98.43:.18 run:89.32:-98.42:.32 run:89.61:-94.77:.42 run:97.74:-93.23:.44 run:102.37:-94.77:.34 run:102.54:-101.89:.4 run:102.85:-108.6:.39 run:103.61:-114.84:.38 run:116.86:-114.48:.44 go:119.76:-114.38:.15 turn:90 Space wait:1200 ArrowUp:3700 wait:920 go:124.19:-114.4:.24 wait:1100 shot:lockedall settle:9100 go:125.8:-114.41 shot:needwand
+go:121.28:-114.38 turn:-90 ArrowUp:3700 wait:920 turn:-90 Space wait:1200 ArrowUp:3700 wait:920 shot:descendall run:116.86:-114.48:.44 run:103.61:-114.84:.38 run:102.85:-108.6:.39 run:102.54:-101.89:.4 run:102.37:-94.77:.34 run:106.31:-93.34:.4 run:114.84:-92.2:.49 go:114.84:-92.2:.26 run:117.1:-90:.35 run:114.2:-88.54:.42 run:104.98:-81.94:.5 run:103.61:-76.82:.42 run:109.95:-74.23:.25 run:109.8:-72.44:.48 run:106.16:-68.21:.46 run:105.34:-64.08:.55 run:102.83:-64:.41 run:99.1:-66:.39 run:92.47:-68:.26 near:iLumina:1.55 Space settle:28000 shot:luminalast
+run:107.55:-92.9:.39 run:114.84:-92.2:.49 go:114.84:-92.2:.26 run:117.1:-90:.35 run:114.2:-88.54:.42 run:104.98:-81.94:.5 run:103.61:-76.82:.42 run:109.95:-74.23:.25 run:109.8:-72.44:.48 run:106.16:-68.21:.46 run:105.34:-64.08:.55 run:102.83:-64:.41 run:99.1:-66:.39 run:92.47:-68:.26 near:iLumina:1.55 Space settle:28000 shot:luminalast2
+Tab wait:830 ArrowLeft shot:wandfinal ArrowLeft shot:musicfull Tab wait:750 run:99.1:-66:.39 bag:4 settle:4700 Space wait:4400 deco:cavern shot:cavernwand settle:5200 bag:0 settle:4300
+run:99.1:-66:.39 run:102.83:-64:.41 run:105.34:-64.08:.55 run:106.16:-68.21:.46 run:109.8:-72.44:.48 run:109.95:-74.23:.25 run:103.61:-76.82:.42 run:104.98:-81.94:.5 run:114.2:-88.54:.42 run:117.1:-90:.35 run:114.84:-92.2:.49 run:106.31:-93.34:.4 run:102.37:-94.77:.34 run:102.54:-101.89:.4 run:102.85:-108.6:.39 run:103.61:-114.84:.38 run:116.86:-114.48:.44 go:119.76:-114.38:.15 turn:90 Space wait:1200 ArrowUp:3700 wait:920 run:126.76:-114.39:.24 skip:4100 wait:3200 settle:7300 shot:treeexit
+run:68:-38:.54 run:75:-37:.54 run:75:-27.8:0.6 run:70:-19:0.55 run:63:-18.5:0.55 run:56:-21:0.6 run:56:-27.8:0.6 run:37:-27:0.6 run:37:-10:0.65 run:26:-9:0.55 run:16:-8:0.55 run:16:5:0.55 run:0.3:4.92 turn:-90 Space settle:4200 run:-6:4.96 shot:aftergate go:-11.1:5.15 turn:-90 Space skip:4100 wait:3200 settle:6800 go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:2.86 go:0.18:2.46 go:0.18:-1.72 look:iGrandPere settle:6000 shot:grandready checkpoint:beforegrandpa
+Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 shot:grandmenu checkpoint:grandmenu reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 pressure shot:grandrestored
+go:-5.5:2.79 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:0.18:2.46 go:0.18:-1.72 look:iGrandPere settle:6000 shot:grandcenter
+look:iGrandPere Space settle:11800 bag:3 settle:4600 look:iGrandPere shot:musicready
+Space ending:grandpa:525000:2300 shot:grandpaend
+wait:1250 Enter wait:1550 skip:2200 ArrowDown:85:850 shot:finishedslot Enter wait:7100 settle:11800 shot:finishedhome
+go:-5.5:2.79 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:0.18:2.46 go:0.18:-1.72 look:iGrandPere settle:6000 shot:grandcenter look:iGrandPere Space wait:850 shot:granddone settle:13900 look:iGrandPere Space wait:890 shot:granddone2 settle:14000 Tab wait:830 ArrowLeft shot:afteritems Tab wait:750
+go:0.18:2.55 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 wait:950 Enter wait:1550 skip:2200 ArrowDown:85:850 Enter wait:7200 settle:11800 shot:repeat1 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 wait:950 Enter wait:1550 skip:2200 ArrowDown:85:850 Enter wait:7200 settle:11800 shot:repeat2 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 wait:950 Enter wait:1550 skip:2200 ArrowDown:85:850 Enter wait:7200 settle:11800 shot:repeat3 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 checkpoint:ukdone shot:repeattitle

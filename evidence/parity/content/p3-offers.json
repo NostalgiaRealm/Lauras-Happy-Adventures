@@ -1,0 +1,6358 @@
+{
+ "i3Mushrooms": [
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00a83c",
+   "guard": "If((MainActor.d[18] == i3Mushrooms))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00a914": {
+     "dialogue": "mfruitiere_exchangerep",
+     "matches": {
+      "village/mfruitiere_exchangerep": {
+       "resource": "002b000c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00a98c": {
+     "dialogue": "mfruitiere_introexchange",
+     "matches": {
+      "village/mfruitiere_introexchange#1": {
+       "resource": "002700bf",
+       "port": [
+        "single",
+        "port/fruit3",
+        "0197"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00a9c4": {
+     "dialogue": "mfruitiere_introbabyfood",
+     "matches": {
+      "village/mfruitiere_introbabyfood#1": {
+       "resource": "002700bc",
+       "port": [
+        "single",
+        "port/fruit3",
+        "0053"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00aa74": {
+     "dialogue": "mfruitiere_introexchange",
+     "matches": {
+      "village/mfruitiere_introexchange#1": {
+       "resource": "002700bf",
+       "port": [
+        "single",
+        "port/fruit3",
+        "0197"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00ab04": {
+     "dialogue": "mfruitiere_introexchange",
+     "matches": {
+      "village/mfruitiere_introexchange#1": {
+       "resource": "002700bf",
+       "port": [
+        "single",
+        "port/fruit3",
+        "0197"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00abac": {
+     "dialogue": "mfruitiere_intronuts",
+     "matches": {
+      "village/mfruitiere_intronuts#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00abcc": {
+     "dialogue": "mfruitiere_intro",
+     "matches": {
+      "village/mfruitiere_intro#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBabyAndSpoon": [
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[4]",
+   "site": "0077c8",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iBabyAndSpoon)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "007ae8": {
+     "dialogue": "mbaby_introate",
+     "matches": {
+      "3rdfloor/mbaby_introate#1": {
+       "resource": "002700c7",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "1296"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009434",
+   "guard": "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009844": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "00997c": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009b14": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009cfc": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009864",
+   "guard": "If((Global.d[3] == iBabyAndSpoon))",
+   "field": "Global.d[3]",
+   "calls": {
+    "00997c": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBabyBottle": [
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[3]",
+   "site": "006f44",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iBabyBottle)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "00732c": {
+     "dialogue": "mbaby_introdrank",
+     "matches": {
+      "3rdfloor/mbaby_introdrank#1": {
+       "resource": "002700c5",
+       "port": [
+        "single",
+        "port/purplecrib",
+        "0177"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009434",
+   "guard": "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009844": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "00997c": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009b14": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009cfc": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "00963c",
+   "guard": "If((Global.d[3] == iBabyBottle))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009844": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBabyFood": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009cc0",
+   "guard": "If((MainActor.d[18] == iBabyFood))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009cf8": {
+     "dialogue": "mgrandpere_tentededonnerpuree",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerpuree": {
+       "resource": "002a0028",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[4]",
+   "site": "007c28",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iBabyFood)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "007c88": {
+     "dialogue": "mbaby_intronospoon",
+     "matches": {
+      "3rdfloor/mbaby_intronospoon#1": {
+       "resource": "002700c6",
+       "port": [
+        "single",
+        "port/purplecrib",
+        "0196"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBagOfNuts": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[1]",
+   "site": "00d938",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBagOfNuts)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00db68": {
+     "dialogue": "bonne_introrecoitlesnoix",
+     "matches": {
+      "1etage/bonne_introrecoitlesnoix#1": {
+       "resource": "002700e2",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2435"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007ba0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBagOfNuts)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007c00": {
+     "dialogue": "mpere_tentededonnersacdenoix",
+     "matches": {
+      "grenier/mpere_tentededonnersacdenoix": {
+       "resource": "0024002a",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "012f34",
+   "guard": "If((MainActor.d[18] == iBagOfNuts))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012f6c": {
+     "dialogue": "mvagabond_introrefusenuts",
+     "matches": {
+      "jardin/mvagabond_introrefusenuts#1": {
+       "resource": "002700e0",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2389"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBandAid": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009c68",
+   "guard": "If((MainActor.d[18] == iBandAid))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009ca0": {
+     "dialogue": "mgrandpere_tentededonnerbandaid",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerbandaid": {
+       "resource": "002a0027",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "cave",
+   "behavior": "mtommycave.Rule[1]",
+   "site": "00a6f4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBandAid)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00a9fc": {
+     "dialogue": "mtommycave_pensement",
+     "matches": {
+      "cave/mtommycave_pensement": {
+       "resource": "0029000d",
+       "port": [
+        "single",
+        "port/cellar3",
+        "0048"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBinocularsWithCase": [
+  {
+   "scene": "3rdfloor",
+   "behavior": "mTommy.Rule[1]",
+   "site": "00b410",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBinocularsWithCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00b470": {
+     "dialogue": "mtommy_introrecoitbinoculars",
+     "matches": {
+      "3rdfloor/mtommy_introrecoitbinoculars#1": {
+       "resource": "002700af",
+       "port": [
+        "single",
+        "port/second3",
+        "0537"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-ending",
+        3132
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007b20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBinocularsWithCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007b80": {
+     "dialogue": "mpere_tentededonnerbinoculars",
+     "matches": {
+      "grenier/mpere_tentededonnerbinoculars": {
+       "resource": "00240020",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBottleOfMilk": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[1]",
+   "site": "00d5e8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBottleOfMilk)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00d818": {
+     "dialogue": "bonne_introrecoitlelait",
+     "matches": {
+      "1etage/bonne_introrecoitlelait#1": {
+       "resource": "002700e8",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2595"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00dfc8",
+   "guard": "If((MainActor.d[18] == iBottleOfMilk))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00e000": {
+     "dialogue": "mlaitier_milkbottleafter",
+     "matches": {
+      "village/mlaitier_milkbottleafter": {
+       "resource": "002c0011",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2552"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00f450",
+   "guard": "If((MainActor.d[18] == iBottleOfMilk))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00f488": {
+     "dialogue": "mlaitier_vamilkbottleafter",
+     "matches": {
+      "village/mlaitier_vamilkbottleafter": {
+       "resource": "002c0011",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2552"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[10]",
+   "site": "00fbb0",
+   "guard": "If((MainActor.d[18] == iBottleOfMilk))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00fbe8": {
+     "dialogue": "mlaitier_milkbottleafterlait",
+     "matches": {
+      "village/mlaitier_milkbottleafterlait": {
+       "resource": "002c0011",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2552"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBouquetWithCard": [
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01d1a8",
+   "guard": "If((MainActor.d[18] == iBouquetWithCard))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01d1e0": {
+     "dialogue": "mere_introbouquet",
+     "matches": {
+      "2etage/mere_introbouquet": {
+       "resource": "0025000f",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2145"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "2etage/mere_introbouquet#1": {
+       "resource": "0027005f",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2145"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBracelet": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[1]",
+   "site": "007348",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0073a8": {
+     "dialogue": "mgrandpere_tentededonnerbraceletavanttraduction",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerbraceletavanttraduction": {
+       "resource": "002a0013",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[1]",
+   "site": "0073e8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007448": {
+     "dialogue": "mgrandpere_apresbraceletbriser",
+     "matches": {
+      "2etage/mgrandpere_apresbraceletbriser": {
+       "resource": "002a0011",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[1]",
+   "site": "007518",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007578": {
+     "dialogue": "mgrandpere_tentededonnerbraceletaprestraduction",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerbraceletaprestraduction": {
+       "resource": "002a0015",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01d368",
+   "guard": "If((MainActor.d[18] == iBracelet))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01d3a0": {
+     "dialogue": "mere_bracelet",
+     "matches": {
+      "2etage/mere_bracelet": {
+       "resource": "0025002d",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "01832c",
+   "guard": "If((MainActor.d[18] == iBracelet))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0183f4": {
+     "dialogue": "clairevoyante_introbracelet",
+     "matches": {
+      "jardin/clairevoyante_introbracelet#1": {
+       "resource": "00270116",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0055"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3261
+       ]
+      }
+     }
+    },
+    "01846c": {
+     "dialogue": "clairevoyante_placedfeather",
+     "matches": {
+      "jardin/clairevoyante_placedfeather": {
+       "resource": "00350008",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "0263"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0184e4": {
+     "dialogue": "clairevoyante_braceletextro",
+     "matches": {
+      "jardin/clairevoyante_braceletextro": {
+       "resource": "0035000a",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01855c": {
+     "dialogue": "clairevoyante_braceletextro",
+     "matches": {
+      "jardin/clairevoyante_braceletextro": {
+       "resource": "0035000a",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0185d4": {
+     "dialogue": "clairevoyante_introbraceletrep",
+     "matches": {
+      "jardin/clairevoyante_introbraceletrep": {
+       "resource": "00350005",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/clairevoyante_introbraceletrep#1": {
+       "resource": "0027006c",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "0252"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iBronzeKey": [
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007ca0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBronzeKey)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007d00": {
+     "dialogue": "mpere_tentededonnerclefsoussol",
+     "matches": {
+      "grenier/mpere_tentededonnerclefsoussol": {
+       "resource": "00240027",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iDiapers": [
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[3]",
+   "site": "0073c4",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iDiapers)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "007424": {
+     "dialogue": "mbaby_introunhappydiapers",
+     "matches": {
+      "3rdfloor/mbaby_introunhappydiapers#1": {
+       "resource": "002700c1",
+       "port": [
+        "single",
+        "port/purplecrib",
+        "0168"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[4]",
+   "site": "007b80",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iDiapers)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "007be0": {
+     "dialogue": "mbaby_introunhappydiapers",
+     "matches": {
+      "3rdfloor/mbaby_introunhappydiapers#1": {
+       "resource": "002700c1",
+       "port": [
+        "single",
+        "port/purplecrib",
+        "0168"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[5]",
+   "site": "008040",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iDiapers)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "008398": {
+     "dialogue": "mbaby_introcleaned",
+     "matches": {
+      "3rdfloor/mbaby_introcleaned#1": {
+       "resource": "002700c8",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "1303"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009434",
+   "guard": "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009844": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "00997c": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009b14": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009cfc": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "00999c",
+   "guard": "If((Global.d[3] == iDiapers))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009b14": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iEmptyBottle": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "0111d8",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0112a8": {
+     "dialogue": "bonne_introlait",
+     "matches": {
+      "1etage/bonne_introlait#1": {
+       "resource": "0027008f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0112f0": {
+     "dialogue": "bonne_introlaitrepete",
+     "matches": {
+      "1etage/bonne_introlaitrepete#1": {
+       "resource": "0027008f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "01275c",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01282c": {
+     "dialogue": "bonne_introlait",
+     "matches": {
+      "1etage/bonne_introlait#1": {
+       "resource": "0027008f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "012874": {
+     "dialogue": "bonne_introlaitrepete",
+     "matches": {
+      "1etage/bonne_introlaitrepete#1": {
+       "resource": "0027008f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009b30",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009b98": {
+     "dialogue": "mgrandpere_introlait",
+     "matches": {
+      "2etage/mgrandpere_introlait#1": {
+       "resource": "0027008e",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01cda8",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01ce20": {
+     "dialogue": "mere_intromilkbottle",
+     "matches": {
+      "2etage/mere_intromilkbottle#1": {
+       "resource": "0027008c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01ce68": {
+     "dialogue": "mere_intromilkbottlerepete",
+     "matches": {
+      "2etage/mere_intromilkbottlerepete#1": {
+       "resource": "0027008c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "009eac",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009f3c": {
+     "dialogue": "lumina_introlait",
+     "matches": {
+      "caverne/lumina_introlait": {
+       "resource": "002f002d",
+       "port": [
+        "single",
+        "port/p3lumina",
+        "0156"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "caverne/lumina_introlait#1": {
+       "resource": "00400060",
+       "port": [
+        "ambiguous",
+        "port/p3lumina",
+        "0119"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c4dc",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c56c": {
+     "dialogue": "amelys_introlait",
+     "matches": {
+      "caverne/amelys_introlait": {
+       "resource": "00310006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0134"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00dc84",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00dd14": {
+     "dialogue": "eliade_introlait",
+     "matches": {
+      "caverne/eliade_introlait": {
+       "resource": "00300006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0152"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007930",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007a00": {
+     "dialogue": "mpere_introlait",
+     "matches": {
+      "grenier/mpere_introlait#1": {
+       "resource": "0027008d",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "007a20": {
+     "dialogue": "mpere_introlaitrepete",
+     "matches": {
+      "grenier/mpere_introlaitrepete#1": {
+       "resource": "0027008d",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e724",
+   "guard": "If(((Global.d[46] == 3) && (MainActor.d[18] == iEmptyBottle)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00e7cc": {
+     "dialogue": "mfleuriste_introemptymilkbottle",
+     "matches": {}
+    },
+    "00e7ec": {
+     "dialogue": "mfleuriste_introemptymilkbottlerep",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "010b3c",
+   "guard": "If(((Global.d[46] == 3) && (MainActor.d[18] == iEmptyBottle)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "010c6c": {
+     "dialogue": "mfleuriste_introemptymilkbottle",
+     "matches": {}
+    },
+    "010c8c": {
+     "dialogue": "mfleuriste_introemptymilkbottlerep",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "012d94",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012e3c": {
+     "dialogue": "mvagabond_introemptybottle",
+     "matches": {}
+    },
+    "012e5c": {
+     "dialogue": "mvagabond_introemptybottlerep",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014f0c",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "014fb4": {
+     "dialogue": "mvagabond_introemptybottle",
+     "matches": {}
+    },
+    "014fd4": {
+     "dialogue": "mvagabond_introemptybottlerep",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "01895c",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "018a04": {
+     "dialogue": "clairevoyante_introemptybottle",
+     "matches": {
+      "jardin/clairevoyante_introemptybottle": {
+       "resource": "0035000d",
+       "port": [
+        "single",
+        "port/offerchanges",
+        "0080"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-offers",
+        4961
+       ]
+      },
+      "jardin/clairevoyante_introemptybottle#1": {
+       "resource": "0040005f",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0064"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3978
+       ]
+      }
+     }
+    },
+    "018a24": {
+     "dialogue": "clairevoyante_introemptybottlerep",
+     "matches": {
+      "jardin/clairevoyante_introemptybottlerep": {
+       "resource": "0035000e",
+       "port": [
+        "single",
+        "port/offerchanges",
+        "0084"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-offers",
+        5404
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[3]",
+   "site": "03ce20",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03ceb8": {
+     "dialogue": "mgarconbrouette_frere",
+     "matches": {
+      "jardin/mgarconbrouette_frere": {
+       "resource": "00400035",
+       "port": [
+        "single",
+        "port/childclues",
+        "0268"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[6]",
+   "site": "03d5ec",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03d624": {
+     "dialogue": "mgarconbrouette_introlait",
+     "matches": {
+      "jardin/mgarconbrouette_introlait#1": {
+       "resource": "00400066",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0162"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049e08",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "049e60": {
+     "dialogue": "mgarconglace_introlait",
+     "matches": {
+      "jardin/mgarconglace_introlait#1": {
+       "resource": "00400066",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0162"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[3]",
+   "site": "04a438",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04a4d0": {
+     "dialogue": "mgarconglace_frere",
+     "matches": {
+      "jardin/mgarconglace_frere": {
+       "resource": "0040003b",
+       "port": [
+        "single",
+        "port/childclues",
+        "0162"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ed4c",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04ede4": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ef94",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04f02c": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[8]",
+   "site": "05768c",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0576c4": {
+     "dialogue": "mcarosse_introlait",
+     "matches": {
+      "jardin/mcarosse_introlait#1": {
+       "resource": "00400001",
+       "port": [
+        "ambiguous",
+        "port/purpleclues",
+        "0259"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "00688c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyBottle)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00692c": {
+     "dialogue": "mjester_introlait",
+     "matches": {}
+    },
+    "00694c": {
+     "dialogue": "mjester_introlaitrepete",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "009770",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009830": {
+     "dialogue": "mfruitiere_introemptybottle",
+     "matches": {
+      "village/mfruitiere_introemptybottle#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "009850": {
+     "dialogue": "mfruitiere_introemptybottlerep",
+     "matches": {
+      "village/mfruitiere_introemptybottlerep#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00ad5c",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00ae1c": {
+     "dialogue": "mfruitiere_introemptybottle",
+     "matches": {
+      "village/mfruitiere_introemptybottle#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00ae3c": {
+     "dialogue": "mfruitiere_introemptybottlerep",
+     "matches": {
+      "village/mfruitiere_introemptybottlerep#1": {
+       "resource": "00270114",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2290"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00ddb0",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00de78": {
+     "dialogue": "mlaitier_introemptybottle",
+     "matches": {
+      "village/mlaitier_introemptybottle#1": {
+       "resource": "00270093",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2812"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00de98": {
+     "dialogue": "mlaitier_introcarmensmessage",
+     "matches": {
+      "village/mlaitier_introcarmensmessage#1": {
+       "resource": "00270093",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2812"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00f290",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00f358": {
+     "dialogue": "mlaitier_vaintroemptybottle",
+     "matches": {
+      "village/mlaitier_vaintroemptybottle#1": {
+       "resource": "00270093",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2812"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00f378": {
+     "dialogue": "mlaitier_vaintrocarmensmessage",
+     "matches": {
+      "village/mlaitier_vaintrocarmensmessage#1": {
+       "resource": "00270093",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2812"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "0150cc",
+   "guard": "If(((MainActor.d[18] == iEmptyBottle) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "015174": {
+     "dialogue": "mvagabondemployed_introemptybottle",
+     "matches": {
+      "village/mvagabondemployed_introemptybottle#1": {
+       "resource": "00270115",
+       "port": [
+        "other scene",
+        "port/purpleplay",
+        "2394",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "015194": {
+     "dialogue": "mvagabondemployed_introemptybottlerep",
+     "matches": {
+      "village/mvagabondemployed_introemptybottlerep#1": {
+       "resource": "00270115",
+       "port": [
+        "other scene",
+        "port/purpleplay",
+        "2394",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "029198",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0291d0": {
+     "dialogue": "martiste_introlait",
+     "matches": {
+      "village/martiste_introlait#1": {
+       "resource": "00400001",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2830"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[4]",
+   "site": "02970c",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "029744": {
+     "dialogue": "martiste_frerelait",
+     "matches": {
+      "village/martiste_frerelait": {
+       "resource": "00400043",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2889"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/martiste_frerelait#1": {
+       "resource": "00400063",
+       "port": [
+        "ambiguous",
+        "port/p3grand",
+        "0096"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c480",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02c4b8": {
+     "dialogue": "mmonsieurterrasse_bouteilleintro",
+     "matches": {
+      "village/mmonsieurterrasse_bouteilleintro#1": {
+       "resource": "00400001",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2830"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[3]",
+   "site": "02c9f8",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02ca30": {
+     "dialogue": "mmonsieurterrasse_frere_lait",
+     "matches": {
+      "village/mmonsieurterrasse_frere_lait": {
+       "resource": "0040004f",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2830"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[2]",
+   "site": "032fcc",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "033004": {
+     "dialogue": "kidsball_introlait",
+     "matches": {
+      "village/kidsball_introlait#1": {
+       "resource": "00400066",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2879"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[5]",
+   "site": "0334c4",
+   "guard": "If((((Global.d[46] == 3) && IsValidObject(MainActor.d[18])) && (((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1))))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0335b4": {
+     "dialogue": "kidsball_histfrere",
+     "matches": {
+      "village/kidsball_histfrere": {
+       "resource": "0040003d",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/kidsball_histfrere#1": {
+       "resource": "00400060",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[2]",
+   "site": "0394c0",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0394f8": {
+     "dialogue": "lbvillage_indicelait",
+     "matches": {
+      "village/lbvillage_indicelait": {
+       "resource": "00400020",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[8]",
+   "site": "03a9a0",
+   "guard": "If((MainActor.d[18] == iEmptyBottle))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03a9d8": {
+     "dialogue": "lbvillage_introbouteille",
+     "matches": {}
+    }
+   }
+  }
+ ],
+ "iEmptyCase": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "011130",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "011190": {
+     "dialogue": "bonne_tentededonneremptycase",
+     "matches": {
+      "1etage/bonne_tentededonneremptycase": {
+       "resource": "00280006",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "0126b4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012714": {
+     "dialogue": "bonne_tentededonneremptycase",
+     "matches": {
+      "1etage/bonne_tentededonneremptycase": {
+       "resource": "00280006",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009a78",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009af0": {
+     "dialogue": "mgrandpere_introbinoculars",
+     "matches": {
+      "2etage/mgrandpere_introbinoculars#1": {
+       "resource": "00270085",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "009b10": {
+     "dialogue": "mgrandpere_introbinocularsrepete",
+     "matches": {
+      "2etage/mgrandpere_introbinocularsrepete#1": {
+       "resource": "00270085",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01cca0",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01cd18": {
+     "dialogue": "mere_introetui",
+     "matches": {
+      "2etage/mere_introetui#1": {
+       "resource": "00270083",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01cd60": {
+     "dialogue": "mere_introetuirepete",
+     "matches": {
+      "2etage/mere_introetuirepete#1": {
+       "resource": "00270083",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "009dd4",
+   "guard": "If(((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)) && (Global.d[46] == 3)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009e64": {
+     "dialogue": "lumina_introemptycase",
+     "matches": {
+      "caverne/lumina_introemptycase": {
+       "resource": "002f002c",
+       "port": [
+        "single",
+        "port/p3lumina",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "caverne/lumina_introemptycase#1": {
+       "resource": "00400060",
+       "port": [
+        "ambiguous",
+        "port/p3lumina",
+        "0119"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c434",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c494": {
+     "dialogue": "amelys_introemptycase",
+     "matches": {
+      "caverne/amelys_introemptycase": {
+       "resource": "00310006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0134"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00dbdc",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00dc3c": {
+     "dialogue": "eliade_introemptycase",
+     "matches": {
+      "caverne/eliade_introemptycase": {
+       "resource": "00300006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0152"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007850",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0078f0": {
+     "dialogue": "mpere_introbinoculars",
+     "matches": {
+      "grenier/mpere_introbinoculars#1": {
+       "resource": "00270084",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "007910": {
+     "dialogue": "mpere_introbinocularsrepete",
+     "matches": {
+      "grenier/mpere_introbinocularsrepete#1": {
+       "resource": "00270084",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e66c",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00e6e4": {
+     "dialogue": "mfleuriste_introbinocularcase",
+     "matches": {
+      "jardin/mfleuriste_introbinocularcase#1": {
+       "resource": "00270087",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0116"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        8144
+       ]
+      }
+     }
+    },
+    "00e704": {
+     "dialogue": "mfleuriste_introbinocularcaserep",
+     "matches": {
+      "jardin/mfleuriste_introbinocularcaserep#1": {
+       "resource": "00270087",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0116"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        8144
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "0109fc",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "010afc": {
+     "dialogue": "mfleuriste_introbinocularcase",
+     "matches": {
+      "jardin/mfleuriste_introbinocularcase#1": {
+       "resource": "00270087",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0116"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        8144
+       ]
+      }
+     }
+    },
+    "010b1c": {
+     "dialogue": "mfleuriste_introbinocularcaserep",
+     "matches": {
+      "jardin/mfleuriste_introbinocularcaserep#1": {
+       "resource": "00270087",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0116"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        8144
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "012cdc",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012d54": {
+     "dialogue": "mvagabond_introemptycase",
+     "matches": {
+      "jardin/mvagabond_introemptycase#1": {
+       "resource": "00270088",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0224"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "012d74": {
+     "dialogue": "mvagabond_introemptycaserep",
+     "matches": {
+      "jardin/mvagabond_introemptycaserep#1": {
+       "resource": "00270088",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0224"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014e54",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "014ecc": {
+     "dialogue": "mvagabond_introemptycase",
+     "matches": {
+      "jardin/mvagabond_introemptycase#1": {
+       "resource": "00270088",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0224"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "014eec": {
+     "dialogue": "mvagabond_introemptycaserep",
+     "matches": {
+      "jardin/mvagabond_introemptycaserep#1": {
+       "resource": "00270088",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0224"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "018a44",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "018abc": {
+     "dialogue": "clairevoyante_introemptycase",
+     "matches": {
+      "jardin/clairevoyante_introemptycase": {
+       "resource": "0035000b",
+       "port": [
+        "single",
+        "port/offerchanges",
+        "0063"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-offers",
+        3754
+       ]
+      },
+      "jardin/clairevoyante_introemptycase#1": {
+       "resource": "0040005f",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0064"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3978
+       ]
+      }
+     }
+    },
+    "018adc": {
+     "dialogue": "clairevoyante_introemptycaserep",
+     "matches": {
+      "jardin/clairevoyante_introemptycaserep": {
+       "resource": "0035000c",
+       "port": [
+        "single",
+        "port/offerchanges",
+        "0070"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-offers",
+        4051
+       ]
+      },
+      "jardin/clairevoyante_introemptycaserep#1": {
+       "resource": "0040005f",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0064"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3978
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[3]",
+   "site": "03ce20",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03ceb8": {
+     "dialogue": "mgarconbrouette_frere",
+     "matches": {
+      "jardin/mgarconbrouette_frere": {
+       "resource": "00400035",
+       "port": [
+        "single",
+        "port/childclues",
+        "0268"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[6]",
+   "site": "03d644",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03d67c": {
+     "dialogue": "mgarconbrouette_introjumelles",
+     "matches": {
+      "jardin/mgarconbrouette_introjumelles#1": {
+       "resource": "00400065",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0185"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049e80",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "049ed8": {
+     "dialogue": "mgarconglace_introjumelles",
+     "matches": {
+      "jardin/mgarconglace_introjumelles#1": {
+       "resource": "00400065",
+       "port": [
+        "ambiguous",
+        "port/childclues",
+        "0185"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[3]",
+   "site": "04a438",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04a4d0": {
+     "dialogue": "mgarconglace_frere",
+     "matches": {
+      "jardin/mgarconglace_frere": {
+       "resource": "0040003b",
+       "port": [
+        "single",
+        "port/childclues",
+        "0162"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ed4c",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04ede4": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ef94",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04f02c": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[8]",
+   "site": "0576e4",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "05771c": {
+     "dialogue": "mcarosse_introjumelles",
+     "matches": {
+      "jardin/mcarosse_introjumelles#1": {
+       "resource": "00400000",
+       "port": [
+        "ambiguous",
+        "port/purpleclues",
+        "0240"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "006784",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iEmptyCase)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "006824": {
+     "dialogue": "mjester_introbinoculars",
+     "matches": {}
+    },
+    "006844": {
+     "dialogue": "mjester_introbinocularsrepete",
+     "matches": {}
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "0096b8",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009730": {
+     "dialogue": "mfruitiere_introemptycase",
+     "matches": {
+      "village/mfruitiere_introemptycase#1": {
+       "resource": "00270087",
+       "port": [
+        "other scene",
+        "port/offerchanges",
+        "0116",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "other scene",
+        "retail/p3-offers",
+        8144,
+        [
+         "jardin"
+        ]
+       ]
+      }
+     }
+    },
+    "009750": {
+     "dialogue": "mfruitiere_introemptycaserep",
+     "matches": {
+      "village/mfruitiere_introemptycaserep#1": {
+       "resource": "00270087",
+       "port": [
+        "other scene",
+        "port/offerchanges",
+        "0116",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "other scene",
+        "retail/p3-offers",
+        8144,
+        [
+         "jardin"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00aca4",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00ad1c": {
+     "dialogue": "mfruitiere_introemptycase",
+     "matches": {
+      "village/mfruitiere_introemptycase#1": {
+       "resource": "00270087",
+       "port": [
+        "other scene",
+        "port/offerchanges",
+        "0116",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "other scene",
+        "retail/p3-offers",
+        8144,
+        [
+         "jardin"
+        ]
+       ]
+      }
+     }
+    },
+    "00ad3c": {
+     "dialogue": "mfruitiere_introemptycaserep",
+     "matches": {
+      "village/mfruitiere_introemptycaserep#1": {
+       "resource": "00270087",
+       "port": [
+        "other scene",
+        "port/offerchanges",
+        "0116",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "other scene",
+        "retail/p3-offers",
+        8144,
+        [
+         "jardin"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00deb8",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00df30": {
+     "dialogue": "mlaitier_introemptycase",
+     "matches": {
+      "village/mlaitier_introemptycase#1": {
+       "resource": "00270089",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00df50": {
+     "dialogue": "mlaitier_introemptycaserep",
+     "matches": {
+      "village/mlaitier_introemptycaserep#1": {
+       "resource": "00270089",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00f398",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00f410": {
+     "dialogue": "mlaitier_vaintroemptycasehobo",
+     "matches": {
+      "village/mlaitier_vaintroemptycasehobo#1": {
+       "resource": "00270089",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00f430": {
+     "dialogue": "mlaitier_vaintroemptycaserep",
+     "matches": {
+      "village/mlaitier_vaintroemptycaserep#1": {
+       "resource": "00270089",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "015014",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01508c": {
+     "dialogue": "mvagabondemployed_introemptycase",
+     "matches": {
+      "village/mvagabondemployed_introemptycase#1": {
+       "resource": "00270088",
+       "port": [
+        "other scene",
+        "port/childclues",
+        "0224",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0150ac": {
+     "dialogue": "mvagabondemployed_introemptycaserep",
+     "matches": {
+      "village/mvagabondemployed_introemptycaserep#1": {
+       "resource": "00270088",
+       "port": [
+        "other scene",
+        "port/childclues",
+        "0224",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "0291f0",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "029228": {
+     "dialogue": "martiste_introjumelles",
+     "matches": {
+      "village/martiste_introjumelles#1": {
+       "resource": "00400000",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2846"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[4]",
+   "site": "029764",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02979c": {
+     "dialogue": "martiste_frerejumelle",
+     "matches": {
+      "village/martiste_frerejumelle": {
+       "resource": "00400044",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2899"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/martiste_frerejumelle#1": {
+       "resource": "00400064",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0333"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c4d8",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02c510": {
+     "dialogue": "mmonsieurterrasse_jumellesintro",
+     "matches": {
+      "village/mmonsieurterrasse_jumellesintro#1": {
+       "resource": "00400000",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2846"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[3]",
+   "site": "02ca50",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02ca88": {
+     "dialogue": "mmonsieurterrasse_frere_boite",
+     "matches": {
+      "village/mmonsieurterrasse_frere_boite": {
+       "resource": "00400050",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2846"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[2]",
+   "site": "033024",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03305c": {
+     "dialogue": "kidsball_introjumelles",
+     "matches": {
+      "village/kidsball_introjumelles#1": {
+       "resource": "00400065",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2862"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[5]",
+   "site": "0334c4",
+   "guard": "If((((Global.d[46] == 3) && IsValidObject(MainActor.d[18])) && (((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1))))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0335b4": {
+     "dialogue": "kidsball_histfrere",
+     "matches": {
+      "village/kidsball_histfrere": {
+       "resource": "0040003d",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/kidsball_histfrere#1": {
+       "resource": "00400060",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[2]",
+   "site": "039518",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "039550": {
+     "dialogue": "lbvillage_indicejumelles",
+     "matches": {
+      "village/lbvillage_indicejumelles": {
+       "resource": "00400021",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[8]",
+   "site": "03a9f8",
+   "guard": "If((MainActor.d[18] == iEmptyCase))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03aa30": {
+     "dialogue": "lbvillage_introjumelles",
+     "matches": {
+      "village/lbvillage_introjumelles#1": {
+       "resource": "00400000",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2846"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iEnvelope1": [
+  {
+   "scene": "jardin",
+   "behavior": "mMailBox1.Rule[3]",
+   "site": "01da28",
+   "guard": "If((((((MainActor.d[18] == iEnvelope1) || (MainActor.d[18] == iEnvelope2)) || (MainActor.d[18] == iEnvelope3)) || (MainActor.d[18] == iEnvelope4)) || (MainActor.d[18] == iEnvelope5)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01db20": {
+     "dialogue": "mmailbox1_mailisin",
+     "matches": {
+      "jardin/mmailbox1_mailisin#1": {
+       "resource": "002700d0",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mMailBox2.Rule[3]",
+   "site": "01eb68",
+   "guard": "If((((((MainActor.d[18] == iEnvelope1) || (MainActor.d[18] == iEnvelope2)) || (MainActor.d[18] == iEnvelope3)) || (MainActor.d[18] == iEnvelope4)) || (MainActor.d[18] == iEnvelope5)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01ec60": {
+     "dialogue": "mmailbox2_mailisin",
+     "matches": {
+      "jardin/mmailbox2_mailisin#1": {
+       "resource": "002700d0",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mMailBox3.Rule[3]",
+   "site": "01fca8",
+   "guard": "If((((((MainActor.d[18] == iEnvelope1) || (MainActor.d[18] == iEnvelope2)) || (MainActor.d[18] == iEnvelope3)) || (MainActor.d[18] == iEnvelope4)) || (MainActor.d[18] == iEnvelope5)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01fda0": {
+     "dialogue": "mmailbox3_mailisin",
+     "matches": {
+      "jardin/mmailbox3_mailisin#1": {
+       "resource": "002700d0",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMailBox5.Rule[3]",
+   "site": "012af8",
+   "guard": "If((((((MainActor.d[18] == iEnvelope1) || (MainActor.d[18] == iEnvelope2)) || (MainActor.d[18] == iEnvelope3)) || (MainActor.d[18] == iEnvelope4)) || (MainActor.d[18] == iEnvelope5)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012bf0": {
+     "dialogue": "mmailbox5_mailisin",
+     "matches": {
+      "village/mmailbox5_mailisin#1": {
+       "resource": "002700d0",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMailBox4.Rule[3]",
+   "site": "013cc8",
+   "guard": "If((((((MainActor.d[18] == iEnvelope1) || (MainActor.d[18] == iEnvelope2)) || (MainActor.d[18] == iEnvelope3)) || (MainActor.d[18] == iEnvelope4)) || (MainActor.d[18] == iEnvelope5)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "013dc0": {
+     "dialogue": "mmailbox4_mailisin",
+     "matches": {
+      "village/mmailbox4_mailisin#1": {
+       "resource": "002700d0",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iExoticFlower": [
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01d0a0",
+   "guard": "If((MainActor.d[18] == iExoticFlower))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01d118": {
+     "dialogue": "mere_introbouquettroptot",
+     "matches": {
+      "2etage/mere_introbouquettroptot#1": {
+       "resource": "0027005d",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01d160": {
+     "dialogue": "mere_bouquettroptotrepete",
+     "matches": {
+      "2etage/mere_bouquettroptotrepete": {
+       "resource": "0025000e",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iFeather": [
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007e20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFeather)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007e80": {
+     "dialogue": "mpere_tentededonnerplume",
+     "matches": {
+      "grenier/mpere_tentededonnerplume": {
+       "resource": "0024002b",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "0185f4",
+   "guard": "If((MainActor.d[18] == iFeather))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01870c": {
+     "dialogue": "clairevoyante_introfeather",
+     "matches": {
+      "jardin/clairevoyante_introfeather": {
+       "resource": "00350006",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "0261"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "018774": {
+     "dialogue": "clairevoyante_placedfeather",
+     "matches": {
+      "jardin/clairevoyante_placedfeather": {
+       "resource": "00350008",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "0263"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0187bc": {
+     "dialogue": "clairevoyante_braceletextro",
+     "matches": {
+      "jardin/clairevoyante_braceletextro": {
+       "resource": "0035000a",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "018804": {
+     "dialogue": "clairevoyante_introfeather",
+     "matches": {
+      "jardin/clairevoyante_introfeather": {
+       "resource": "00350006",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "0261"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01883c": {
+     "dialogue": "clairevoyante_intro",
+     "matches": {
+      "jardin/clairevoyante_intro#1": {
+       "resource": "00270116",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0055"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3261
+       ]
+      }
+     }
+    },
+    "018884": {
+     "dialogue": "clairevoyante_introfeather",
+     "matches": {
+      "jardin/clairevoyante_introfeather": {
+       "resource": "00350006",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "0261"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0188bc": {
+     "dialogue": "clairevoyante_intro",
+     "matches": {
+      "jardin/clairevoyante_intro#1": {
+       "resource": "00270116",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0055"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3261
+       ]
+      }
+     }
+    },
+    "018904": {
+     "dialogue": "clairevoyante_introfeather",
+     "matches": {
+      "jardin/clairevoyante_introfeather": {
+       "resource": "00350006",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "0261"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01893c": {
+     "dialogue": "clairevoyante_intro",
+     "matches": {
+      "jardin/clairevoyante_intro#1": {
+       "resource": "00270116",
+       "port": [
+        "ambiguous",
+        "port/offerchanges",
+        "0055"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-offers",
+        3261
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iFlower": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "010e00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "012124",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009598",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01be30",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mTommy.Rule[1]",
+   "site": "00ae88",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "00a17c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00a1dc": {
+     "dialogue": "lumina_flower",
+     "matches": {
+      "caverne/lumina_flower#1": {
+       "resource": "002700a9",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0174"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c7ac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c80c": {
+     "dialogue": "amelys_flower",
+     "matches": {
+      "caverne/amelys_flower#1": {
+       "resource": "002700a9",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0174"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00df54",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00dfb4": {
+     "dialogue": "eliade_flower",
+     "matches": {
+      "caverne/eliade_flower": {
+       "resource": "00300006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0152"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "caverne/eliade_flower#1": {
+       "resource": "002700a9",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0174"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007460",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e28c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "0103c4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "01281c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014b5c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "017fb4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[2]",
+   "site": "03c98c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049918",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mAnnaLolypop.Rule[1]",
+   "site": "04abb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[6]",
+   "site": "04fc44",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mLBJardin.Rule[2]",
+   "site": "05a520",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "0061ac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "0092e0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00a404",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00d748",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00eeb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "014a84",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMadameParapluie.Rule[6]",
+   "site": "023b00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mBonne3.Rule[1]",
+   "site": "025b9c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "028c20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLadyCafe.Rule[4]",
+   "site": "02b704",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c018",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[1]",
+   "site": "032874",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[1]",
+   "site": "0391c0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  }
+ ],
+ "iFlower1": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "011338",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0113c0": {
+     "dialogue": "bonne_introflower",
+     "matches": {
+      "1etage/bonne_introflower#1": {
+       "resource": "002700b5",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0034"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-flower",
+        1067
+       ]
+      }
+     }
+    },
+    "011420": {
+     "dialogue": "bonne_introflowerrep",
+     "matches": {
+      "1etage/bonne_introflowerrep#1": {
+       "resource": "002700b5",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0034"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-flower",
+        1067
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "0128bc",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012944": {
+     "dialogue": "bonne_introflower",
+     "matches": {
+      "1etage/bonne_introflower#1": {
+       "resource": "002700b5",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0034"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-flower",
+        1067
+       ]
+      }
+     }
+    },
+    "0129a4": {
+     "dialogue": "bonne_introflowerrep",
+     "matches": {
+      "1etage/bonne_introflowerrep#1": {
+       "resource": "002700b5",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0034"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-flower",
+        1067
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009bb8",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009bf0": {
+     "dialogue": "mgrandpere_introflower",
+     "matches": {
+      "2etage/mgrandpere_introflower#1": {
+       "resource": "0027009d",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01ceb0",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01cf28": {
+     "dialogue": "mere_introfleur",
+     "matches": {
+      "2etage/mere_introfleur#1": {
+       "resource": "0027009b",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01cf70": {
+     "dialogue": "mere_introfleurrepete",
+     "matches": {
+      "2etage/mere_introfleurrepete#1": {
+       "resource": "0027009b",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "009f84",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009fe4": {
+     "dialogue": "lumina_introflower1",
+     "matches": {
+      "caverne/lumina_introflower1": {
+       "resource": "002f002e",
+       "port": [
+        "single",
+        "port/p3lumina",
+        "0135"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "caverne/lumina_introflower1#1": {
+       "resource": "00400060",
+       "port": [
+        "ambiguous",
+        "port/p3lumina",
+        "0119"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c5b4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c614": {
+     "dialogue": "amelys_introflower1",
+     "matches": {
+      "caverne/amelys_introflower1": {
+       "resource": "00310006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0134"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00dd5c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00ddbc": {
+     "dialogue": "eliade_introflower1",
+     "matches": {
+      "caverne/eliade_introflower1": {
+       "resource": "00300006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0152"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007a40",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007ae0": {
+     "dialogue": "mpere_introflower",
+     "matches": {
+      "grenier/mpere_introflower#1": {
+       "resource": "0027009c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "007b00": {
+     "dialogue": "mpere_introflowerrepete",
+     "matches": {
+      "grenier/mpere_introflowerrepete#1": {
+       "resource": "0027009c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e80c",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00e884": {
+     "dialogue": "mfleuriste_introplasticflower",
+     "matches": {
+      "jardin/mfleuriste_introplasticflower#1": {
+       "resource": "0027009f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00e8a4": {
+     "dialogue": "mfleuriste_introplasticflowerrep",
+     "matches": {
+      "jardin/mfleuriste_introplasticflowerrep#1": {
+       "resource": "0027009f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "010cac",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "010dac": {
+     "dialogue": "mfleuriste_introplasticflower",
+     "matches": {
+      "jardin/mfleuriste_introplasticflower#1": {
+       "resource": "0027009f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "010dcc": {
+     "dialogue": "mfleuriste_introplasticflowerrep",
+     "matches": {
+      "jardin/mfleuriste_introplasticflowerrep#1": {
+       "resource": "0027009f",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "012e7c",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012ef4": {
+     "dialogue": "mvagabond_introflower",
+     "matches": {
+      "jardin/mvagabond_introflower#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "012f14": {
+     "dialogue": "mvagabond_introflowerrep",
+     "matches": {
+      "jardin/mvagabond_introflowerrep#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014ff4",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01506c": {
+     "dialogue": "mvagabond_introflower",
+     "matches": {
+      "jardin/mvagabond_introflower#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01508c": {
+     "dialogue": "mvagabond_introflowerrep",
+     "matches": {
+      "jardin/mvagabond_introflowerrep#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "018afc",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "018b6c": {
+     "dialogue": "clairevoyante_plasticflowerrep",
+     "matches": {
+      "jardin/clairevoyante_plasticflowerrep#1": {
+       "resource": "002700a6",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "018ba4": {
+     "dialogue": "clairevoyante_introplasticflower",
+     "matches": {
+      "jardin/clairevoyante_introplasticflower#1": {
+       "resource": "002700b6",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "3089"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[3]",
+   "site": "03ce20",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03ceb8": {
+     "dialogue": "mgarconbrouette_frere",
+     "matches": {
+      "jardin/mgarconbrouette_frere": {
+       "resource": "00400035",
+       "port": [
+        "single",
+        "port/childclues",
+        "0268"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[6]",
+   "site": "03d69c",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03d6d4": {
+     "dialogue": "mgarconbrouette_introfleur",
+     "matches": {
+      "jardin/mgarconbrouette_introfleur#1": {
+       "resource": "00400067",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0096"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049ef8",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "049f50": {
+     "dialogue": "mgarconglace_introfleur",
+     "matches": {
+      "jardin/mgarconglace_introfleur#1": {
+       "resource": "00400067",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0096"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[3]",
+   "site": "04a438",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04a4d0": {
+     "dialogue": "mgarconglace_frere",
+     "matches": {
+      "jardin/mgarconglace_frere": {
+       "resource": "0040003b",
+       "port": [
+        "single",
+        "port/childclues",
+        "0162"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ed4c",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04ede4": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[2]",
+   "site": "04ef94",
+   "guard": "If((((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "04f02c": {
+     "dialogue": "mcarosse_frere",
+     "matches": {
+      "jardin/mcarosse_frere": {
+       "resource": "0040000c",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mcarosse_frere#1": {
+       "resource": "00400062",
+       "port": [
+        "single",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[8]",
+   "site": "05773c",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "057774": {
+     "dialogue": "mcarosse_introfleur",
+     "matches": {
+      "jardin/mcarosse_introfleur#1": {
+       "resource": "00400006",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0117"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "006994",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iFlower1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "006a34": {
+     "dialogue": "mjester_introflower",
+     "matches": {
+      "village/mjester_introflower#1": {
+       "resource": "0027009e",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "006a54": {
+     "dialogue": "mjester_introflowerrepete",
+     "matches": {
+      "village/mjester_introflowerrepete#1": {
+       "resource": "0027009e",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "009600",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009678": {
+     "dialogue": "mfruitiere_introflower",
+     "matches": {
+      "village/mfruitiere_introflower#1": {
+       "resource": "002700a3",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "009698": {
+     "dialogue": "mfruitiere_introflowerrep",
+     "matches": {
+      "village/mfruitiere_introflowerrep#1": {
+       "resource": "002700a3",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00abec",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00ac64": {
+     "dialogue": "mfruitiere_introflower",
+     "matches": {
+      "village/mfruitiere_introflower#1": {
+       "resource": "002700a3",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "00ac84": {
+     "dialogue": "mfruitiere_introflowerrep",
+     "matches": {
+      "village/mfruitiere_introflowerrep#1": {
+       "resource": "002700a3",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00dcf8",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00dd70": {
+     "dialogue": "mlaitier_introflower",
+     "matches": {
+      "village/mlaitier_introflower#1": {
+       "resource": "002700a1",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0090"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-milkflower",
+        5712
+       ]
+      }
+     }
+    },
+    "00dd90": {
+     "dialogue": "mlaitier_introflowerrep",
+     "matches": {
+      "village/mlaitier_introflowerrep#1": {
+       "resource": "002700a1",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0090"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-milkflower",
+        5712
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00f1d8",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00f250": {
+     "dialogue": "mlaitier_vaintroflower",
+     "matches": {
+      "village/mlaitier_vaintroflower#1": {
+       "resource": "002700a1",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0090"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-milkflower",
+        5712
+       ]
+      }
+     }
+    },
+    "00f270": {
+     "dialogue": "mlaitier_vaintroflowerrep",
+     "matches": {
+      "village/mlaitier_vaintroflowerrep#1": {
+       "resource": "002700a1",
+       "port": [
+        "ambiguous",
+        "port/realflower",
+        "0090"
+       ],
+       "retail": [
+        "ambiguous",
+        "retail/p3-milkflower",
+        5712
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "0151b4",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01522c": {
+     "dialogue": "mvagabondemployed_introflower",
+     "matches": {
+      "village/mvagabondemployed_introflower#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "01524c": {
+     "dialogue": "mvagabondemployed_introflowerrep",
+     "matches": {
+      "village/mvagabondemployed_introflowerrep#1": {
+       "resource": "002700a2",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "029248",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "029280": {
+     "dialogue": "martiste_introfleur",
+     "matches": {
+      "village/martiste_introfleur#1": {
+       "resource": "00400006",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0333"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[4]",
+   "site": "0297bc",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0297f4": {
+     "dialogue": "martiste_frerefleur",
+     "matches": {
+      "village/martiste_frerefleur": {
+       "resource": "00400045",
+       "port": [
+        "single",
+        "port/garden3",
+        "0333"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/martiste_frerefleur#1": {
+       "resource": "00400064",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0333"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c530",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02c568": {
+     "dialogue": "mmonsieurterrasse_fleurintro",
+     "matches": {
+      "village/mmonsieurterrasse_fleurintro#1": {
+       "resource": "00400006",
+       "port": [
+        "ambiguous",
+        "port/garden3",
+        "0333"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[3]",
+   "site": "02c9a0",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "02c9d8": {
+     "dialogue": "mmonsieurterrasse_frere_fleur",
+     "matches": {
+      "village/mmonsieurterrasse_frere_fleur": {
+       "resource": "00400051",
+       "port": [
+        "single",
+        "port/garden3",
+        "0370"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[2]",
+   "site": "03307c",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0330b4": {
+     "dialogue": "kidsball_introfleur",
+     "matches": {
+      "village/kidsball_introfleur#1": {
+       "resource": "00400067",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[5]",
+   "site": "0334c4",
+   "guard": "If((((Global.d[46] == 3) && IsValidObject(MainActor.d[18])) && (((MainActor.d[18] == iEmptyBottle) || (MainActor.d[18] == iEmptyCase)) || (MainActor.d[18] == iFlower1))))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0335b4": {
+     "dialogue": "kidsball_histfrere",
+     "matches": {
+      "village/kidsball_histfrere": {
+       "resource": "0040003d",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "village/kidsball_histfrere#1": {
+       "resource": "00400060",
+       "port": [
+        "single",
+        "port/garden3",
+        "0349"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[8]",
+   "site": "03aa50",
+   "guard": "If((MainActor.d[18] == iFlower1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "03aa88": {
+     "dialogue": "lbvillage_introfleur",
+     "matches": {
+      "village/lbvillage_introfleur#1": {
+       "resource": "00400001",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2830"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iHelpWantedAd": [
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01d3e8",
+   "guard": "If((MainActor.d[18] == iHelpWantedAd))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01d420": {
+     "dialogue": "mere_helpwantedad",
+     "matches": {
+      "2etage/mere_helpwantedad": {
+       "resource": "0025002c",
+       "port": [
+        "single",
+        "port/purpleclues",
+        "0045"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "012c44",
+   "guard": "If((MainActor.d[18] == iHelpWantedAd))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "012cbc": {
+     "dialogue": "mvagabond_introhelpwantad",
+     "matches": {
+      "jardin/mvagabond_introhelpwantad": {
+       "resource": "002d0011",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2394"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "jardin/mvagabond_introhelpwantad#1": {
+       "resource": "00270103",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00df70",
+   "guard": "If((MainActor.d[18] == iHelpWantedAd))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00dfa8": {
+     "dialogue": "mlaitier_introhelpwantadrep",
+     "matches": {
+      "village/mlaitier_introhelpwantadrep#1": {
+       "resource": "00270106",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2490"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[10]",
+   "site": "00fb58",
+   "guard": "If((MainActor.d[18] == iHelpWantedAd))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00fb90": {
+     "dialogue": "mlaitier_introhelpwantadreplait",
+     "matches": {
+      "village/mlaitier_introhelpwantadreplait#1": {
+       "resource": "00270106",
+       "port": [
+        "ambiguous",
+        "port/purpleplay",
+        "2490"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iLetter": [
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01d020",
+   "guard": "If((MainActor.d[18] == iLetter))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "01d058": {
+     "dialogue": "mere_lettre",
+     "matches": {
+      "2etage/mere_lettre": {
+       "resource": "00250007",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "2etage/mere_lettre#1": {
+       "resource": "0027004e",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[1]",
+   "site": "0062ac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iLetter)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00634c": {
+     "dialogue": "mpere_introremisebillet",
+     "matches": {
+      "grenier/mpere_introremisebillet#1": {
+       "resource": "0027004f",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "1753"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mNicePigeon.Rule[2]",
+   "site": "021c08",
+   "guard": "If((Global.d[3] == iLetter))",
+   "field": "Global.d[3]",
+   "calls": {
+    "021e00": {
+     "dialogue": "mnicepigeon_introreussi",
+     "matches": {
+      "jardin/mnicepigeon_introreussi#1": {
+       "resource": "00270053",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "1811"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iMagicWand": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009c10",
+   "guard": "If((MainActor.d[18] == iMagicWand))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009c48": {
+     "dialogue": "mgrandpere_tentededonnerbaguette",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerbaguette": {
+       "resource": "002a0026",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iMushrooms": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009d70",
+   "guard": "If((MainActor.d[18] == iMushrooms))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009da8": {
+     "dialogue": "mgrandpere_tentededonnerchampignon",
+     "matches": {
+      "2etage/mgrandpere_tentededonnerchampignon": {
+       "resource": "002a002a",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iMusicBox": [
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007d20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iMusicBox)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007d80": {
+     "dialogue": "mpere_tentededonnerboitemusique",
+     "matches": {
+      "grenier/mpere_tentededonnerboitemusique": {
+       "resource": "00240029",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iOs": [
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007da0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iOs)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007e00": {
+     "dialogue": "mpere_tentededonnermilkbone",
+     "matches": {
+      "grenier/mpere_tentededonnermilkbone": {
+       "resource": "0024002c",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iPetal1": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "010e00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "012124",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009598",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01be30",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mTommy.Rule[1]",
+   "site": "00ae88",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "00a02c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iPetal1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00a08c": {
+     "dialogue": "lumina_petal",
+     "matches": {
+      "caverne/lumina_petal#1": {
+       "resource": "0027008b",
+       "port": [
+        "other scene",
+        "port/childpetal",
+        "0065",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c65c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iPetal1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c6bc": {
+     "dialogue": "amelys_petal",
+     "matches": {
+      "caverne/amelys_petal#1": {
+       "resource": "0027008b",
+       "port": [
+        "other scene",
+        "port/childpetal",
+        "0065",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00de04",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iPetal1)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00de64": {
+     "dialogue": "eliade_petal",
+     "matches": {
+      "caverne/eliade_petal#1": {
+       "resource": "0027008b",
+       "port": [
+        "other scene",
+        "port/childpetal",
+        "0065",
+        [
+         "jardin"
+        ]
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007460",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e28c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "0103c4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "01281c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014b5c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "017fb4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[2]",
+   "site": "03c98c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049918",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mAnnaLolypop.Rule[1]",
+   "site": "04abb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[6]",
+   "site": "04fc44",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mLBJardin.Rule[2]",
+   "site": "05a520",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "0061ac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "0092e0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00a404",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00d748",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00eeb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "014a84",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMadameParapluie.Rule[6]",
+   "site": "023b00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mBonne3.Rule[1]",
+   "site": "025b9c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "028c20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLadyCafe.Rule[4]",
+   "site": "02b704",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c018",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[1]",
+   "site": "032874",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[1]",
+   "site": "0391c0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[2]",
+   "site": "039570",
+   "guard": "If((MainActor.d[18] == iPetal1))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "0395a8": {
+     "dialogue": "lbvillage_indicefleur",
+     "matches": {
+      "village/lbvillage_indicefleur": {
+       "resource": "00400022",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iSpoon": [
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009d18",
+   "guard": "If((MainActor.d[18] == iSpoon))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "009d50": {
+     "dialogue": "mgrandpere_tentededonnercuilliere",
+     "matches": {
+      "2etage/mgrandpere_tentededonnercuilliere": {
+       "resource": "002a0029",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iStatuette": [
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007c20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iStatuette)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "007c80": {
+     "dialogue": "mpere_tentededonnerstatuette",
+     "matches": {
+      "grenier/mpere_tentededonnerstatuette": {
+       "resource": "00240026",
+       "port": [
+        "unobserved"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iTeddyBear": [
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[2]",
+   "site": "00674c",
+   "guard": "If((IsValidObject(Global.d[3]) && (Global.d[3] == iTeddyBear)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "006adc": {
+     "dialogue": "mbaby_introteddybear",
+     "matches": {
+      "3rdfloor/mbaby_introteddybear#1": {
+       "resource": "002700c9",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "1310"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009434",
+   "guard": "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009844": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "00997c": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009b14": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    },
+    "009cfc": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mBaby.Rule[11]",
+   "site": "009b34",
+   "guard": "If((Global.d[3] == iTeddyBear))",
+   "field": "Global.d[3]",
+   "calls": {
+    "009cfc": {
+     "dialogue": "mbaby_introtendingbaby",
+     "matches": {
+      "3rdfloor/mbaby_introtendingbaby#1": {
+       "resource": "0027010c",
+       "port": [
+        "single",
+        "port/afterbaby",
+        "0090"
+       ],
+       "retail": [
+        "single",
+        "retail/p3-nursery",
+        4060
+       ]
+      }
+     }
+    }
+   }
+  }
+ ],
+ "iTornTissue": [
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[9]",
+   "site": "010e00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "1etage",
+   "behavior": "DS3_Model_Maid.Rule[11]",
+   "site": "012124",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mGrandPere.Rule[10]",
+   "site": "009598",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "2etage",
+   "behavior": "mMere.Rule[15]",
+   "site": "01be30",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "3rdfloor",
+   "behavior": "mTommy.Rule[1]",
+   "site": "00ae88",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mLumina.Rule[19]",
+   "site": "00a0d4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iTornTissue)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00a134": {
+     "dialogue": "lumina_torntissue",
+     "matches": {
+      "caverne/lumina_torntissue#1": {
+       "resource": "002700a8",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0155"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeBlue.Rule[7]",
+   "site": "00c704",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iTornTissue)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00c764": {
+     "dialogue": "amelys_torntissue",
+     "matches": {
+      "caverne/amelys_torntissue#1": {
+       "resource": "002700a8",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0155"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "caverne",
+   "behavior": "mFeeGreen.Rule[7]",
+   "site": "00deac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iTornTissue)))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "00df0c": {
+     "dialogue": "eliade_torntissue",
+     "matches": {
+      "caverne/eliade_torntissue": {
+       "resource": "00300006",
+       "port": [
+        "ambiguous",
+        "port/damagedflower",
+        "0152"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      },
+      "caverne/eliade_torntissue#1": {
+       "resource": "002700a8",
+       "port": [
+        "ambiguous",
+        "port/fairyclues",
+        "0155"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "scene": "grenier",
+   "behavior": "mPere.Rule[8]",
+   "site": "007460",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[1]",
+   "site": "00e28c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "0103c4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[1]",
+   "site": "01281c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mVagabond.Rule[14]",
+   "site": "014b5c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mClairevoyante.Rule[1]",
+   "site": "017fb4",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconBrouette.Rule[2]",
+   "site": "03c98c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mGarconGlace.Rule[1]",
+   "site": "049918",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mAnnaLolypop.Rule[1]",
+   "site": "04abb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mCarosse.Rule[6]",
+   "site": "04fc44",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "jardin",
+   "behavior": "mLBJardin.Rule[2]",
+   "site": "05a520",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mJester.Rule[1]",
+   "site": "0061ac",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[1]",
+   "site": "0092e0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mFruitiere.Rule[6]",
+   "site": "00a404",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[1]",
+   "site": "00d748",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLaitier.Rule[7]",
+   "site": "00eeb8",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mVagabondEmployed.Rule[1]",
+   "site": "014a84",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMadameParapluie.Rule[6]",
+   "site": "023b00",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mBonne3.Rule[1]",
+   "site": "025b9c",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mArtiste.Rule[1]",
+   "site": "028c20",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLadyCafe.Rule[4]",
+   "site": "02b704",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mMonsieurTerrasse.Rule[0]",
+   "site": "02c018",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mKidsBall.Rule[1]",
+   "site": "032874",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  },
+  {
+   "scene": "village",
+   "behavior": "mLBVillage.Rule[1]",
+   "site": "0391c0",
+   "guard": "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))",
+   "field": "MainActor.d[18]",
+   "calls": {},
+   "kim68": true
+  }
+ ],
+ "iWateringCan": [
+  {
+   "scene": "jardin",
+   "behavior": "mFleuriste.Rule[10]",
+   "site": "01068c",
+   "guard": "If((MainActor.d[18] == iWateringCan))",
+   "field": "MainActor.d[18]",
+   "calls": {
+    "010934": {
+     "dialogue": "mfleuriste_introarrosoirplein",
+     "matches": {
+      "jardin/mfleuriste_introarrosoirplein#1": {
+       "resource": "0027005c",
+       "port": [
+        "single",
+        "port/purpleplay",
+        "2029"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    },
+    "0109dc": {
+     "dialogue": "mfleuriste_reparrosoirplein",
+     "matches": {
+      "jardin/mfleuriste_reparrosoirplein": {
+       "resource": "00260004",
+       "port": [
+        "single",
+        "port/florist5353",
+        "0040"
+       ],
+       "retail": [
+        "unobserved"
+       ]
+      }
+     }
+    }
+   }
+  }
+ ]
+}

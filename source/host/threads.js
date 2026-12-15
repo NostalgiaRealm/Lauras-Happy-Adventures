@@ -110,8 +110,23 @@ export function installThreads(m,h) {
   function scheduleFrame(callback, delay) {
     // Only the live 3D motor uses the faster cadence. The pause menu and
     // menu count input polls when repeating a held direction.
-    if((u8[0x6fac20]===9 && delay<1))queueFrame(callback);
+    if((u8[h.engine]===9 && delay<1))queueFrame(callback);
     else setTimeout(callback,Math.max(1,delay));
+  }
+  // Three menu handlers in 00415bb0 synchronously poll a sound serial
+  // until the mixer finishes. Yield *before* acquiring the sound mutex,
+  // or that polling loop starves the translated mixer and waveOut timers.
+  // Check all three return addresses so ordinary queries (including the
+  // synchronous skip callback) never park. The sound manager has a +80h
+  // offset on the Dutch / Italian family.
+  const soundShift=h.family==='nlit'?0x80:0;
+  function menuSoundWait() {
+    const sp=m.esp>>>2;
+    // The purple revision retains only the first of these loops.
+    if(h.family==='p3')return u32[sp]===0x508abd && u32[sp+0x10c/4]===0x5015d8 && u32[sp+0x114/4]===0x419fb4;
+    if(u32[sp]!==0x4e04dd+soundShift || u32[sp+0x10c/4]!==0x4d95b8+soundShift)return false;
+    const pc=u32[sp+0x114/4];
+    return pc===0x415c9a || pc===0x415da5 || pc===0x416b60;
   }
   function objects(ids,all,timeout) {
     const os=ids.map(get),tid=active.id;
@@ -120,6 +135,11 @@ export function installThreads(m,h) {
       if(all){if(!os.every(o=>can(o,tid)))return null;os.forEach(o=>consume(o,tid));return 0;}
       const i=os.findIndex(o=>can(o,tid));if(i<0)return null;consume(os[i],tid);return i;
     };
+    if(ids.length===1 && timeout===0xffffffff && menuSoundWait()){
+      h.pollCinematic?.();
+      const thread=park();
+      return new Promise(resolve=>setTimeout(()=>enqueue(thread,()=>resolve(wait(test,timeout))),4));
+    }
     const frameWait=os[0]?.name==='EXEFRAMEEVT' && ids.length===2 && timeout===0xffffffff;
     if(frameWait){
       h.frameBoundary?.();
@@ -130,10 +150,16 @@ export function installThreads(m,h) {
           h.frameTime=performance.now();
           resolve(wait(test,timeout));
         });
-        const loading=h.pendingLoad;
-        h.pendingLoad=null;
-        if(loading)loading.then(resume,resume);
-        else resume();
+        // A skip or action may have requested new assets while the GPU
+        // was busy. Read the load barrier just before waking the frame.
+        const loaded=()=>{
+          const loading=h.pendingLoad;
+          h.pendingLoad=null;
+          if(loading)loading.then(resume,resume);
+          else resume();
+        };
+        if(h.graphics?.queue)h.graphics.queue.ready(loaded);
+        else loaded();
       },delay));
     }
     return wait(test,timeout);

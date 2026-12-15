@@ -1,0 +1,456 @@
+{
+  "scope": "Matched final handoffs, party, credits and automatic title returns. Each source indicates whether the original started from a test checkpoint. A repeated save transfer is a diagnostic of the selected interaction. All durations use first observations and include different capture intervals. Browser and original clocks may begin at different times around Space. Voice checks compare requested resource IDs on the sampled original dialogue channel with browser requests between the two party music cues. Actor checks compare names.",
+  "count": 12,
+  "runs": {
+    "en-GB": {
+      "finalHelper": "Grandpa",
+      "source": "original UK playthrough",
+      "stock": "probe.json",
+      "browser": "../earned/grandpa/frames.json",
+      "comparison": "endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 1.485,
+      "medianHeadingDifference": 13.83,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 25447,
+          "partyAtMs": 77274,
+          "creditsAtMs": 296004,
+          "titleAtMs": 415131,
+          "partyMs": 218730,
+          "creditsMs": 119127,
+          "samples": 81
+        },
+        "browser": {
+          "firstCompleteMs": 25306,
+          "partyAtMs": 78220,
+          "creditsAtMs": 303232,
+          "titleAtMs": 425181,
+          "partyMs": 225012,
+          "creditsMs": 121949,
+          "samples": 185
+        }
+      }
+    },
+    "fr": {
+      "finalHelper": "Grandpa",
+      "source": "UK original files copied to fr",
+      "stock": "resume-before-credits-fr.json",
+      "browser": "../finalfr/french/frames.json",
+      "comparison": "endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.6181,
+      "medianHeadingDifference": 25.48,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 34471,
+          "partyAtMs": 85293,
+          "creditsAtMs": 304012,
+          "titleAtMs": 423174,
+          "partyMs": 218719,
+          "creditsMs": 119162,
+          "samples": 85
+        },
+        "browser": {
+          "firstCompleteMs": 34110,
+          "partyAtMs": 86826,
+          "creditsAtMs": 312768,
+          "titleAtMs": 436815,
+          "partyMs": 225942,
+          "creditsMs": 124047,
+          "samples": 141
+        }
+      }
+    },
+    "de": {
+      "finalHelper": "Grandpa",
+      "source": "UK original files copied to de",
+      "stock": "resume-before-credits-de.json",
+      "browser": "../finalde/german/frames.json",
+      "comparison": "endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.7208,
+      "medianHeadingDifference": 29.73,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 34519,
+          "partyAtMs": 85726,
+          "creditsAtMs": 304454,
+          "titleAtMs": 423870,
+          "partyMs": 218728,
+          "creditsMs": 119416,
+          "samples": 85
+        },
+        "browser": {
+          "firstCompleteMs": 34103,
+          "partyAtMs": 86819,
+          "creditsAtMs": 314078,
+          "titleAtMs": 435005,
+          "partyMs": 227259,
+          "creditsMs": 120927,
+          "samples": 140
+        }
+      }
+    },
+    "en-GB-p3": {
+      "finalHelper": "Tommy",
+      "source": "en-GB-p3 browser files",
+      "stock": "p3-ending.json",
+      "browser": "../purpleplay/caseen/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 0.8487,
+      "medianHeadingDifference": 3.62,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 42834,
+          "partyAtMs": 99803,
+          "creditsAtMs": 318501,
+          "titleAtMs": 555835,
+          "partyMs": 218698,
+          "creditsMs": 237334,
+          "samples": 101
+        },
+        "browser": {
+          "firstCompleteMs": 44265,
+          "partyAtMs": 100328,
+          "creditsAtMs": 324567,
+          "titleAtMs": 557690,
+          "partyMs": 224239,
+          "creditsMs": 233123,
+          "samples": 190
+        }
+      }
+    },
+    "fr-p3": {
+      "finalHelper": "Tommy",
+      "source": "en-GB-p3 browser files copied to fr-p3",
+      "stock": "p3-late-fr.json",
+      "browser": "../actualfr/casefr/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 0.133,
+      "medianHeadingDifference": 0.455,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 38004,
+          "partyAtMs": 95035,
+          "creditsAtMs": 313601,
+          "titleAtMs": 550250,
+          "partyMs": 218566,
+          "creditsMs": 236649,
+          "samples": 100
+        },
+        "browser": {
+          "firstCompleteMs": 41309,
+          "partyAtMs": 97372,
+          "creditsAtMs": 318663,
+          "titleAtMs": 551761,
+          "partyMs": 221291,
+          "creditsMs": 233098,
+          "samples": 188
+        }
+      }
+    },
+    "de-p3": {
+      "finalHelper": "Tommy",
+      "source": "en-GB-p3 browser files copied to de-p3",
+      "stock": "p3-late-de.json",
+      "browser": "../actualde/casede/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 0.0892,
+      "medianHeadingDifference": 0.255,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 38131,
+          "partyAtMs": 93659,
+          "creditsAtMs": 312244,
+          "titleAtMs": 548908,
+          "partyMs": 218585,
+          "creditsMs": 236664,
+          "samples": 99
+        },
+        "browser": {
+          "firstCompleteMs": 41310,
+          "partyAtMs": 97379,
+          "creditsAtMs": 318680,
+          "titleAtMs": 551761,
+          "partyMs": 221301,
+          "creditsMs": 233081,
+          "samples": 188
+        }
+      }
+    },
+    "it": {
+      "finalHelper": "Tommy",
+      "source": "nl browser files copied to it",
+      "stock": "tommy-it.json",
+      "browser": "../finalit/italian/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.5758,
+      "medianHeadingDifference": 21.14,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 34030,
+          "partyAtMs": 84943,
+          "creditsAtMs": 303649,
+          "titleAtMs": 422015,
+          "partyMs": 218706,
+          "creditsMs": 118366,
+          "samples": 85
+        },
+        "browser": {
+          "firstCompleteMs": 34806,
+          "partyAtMs": 84115,
+          "creditsAtMs": 311055,
+          "titleAtMs": 435790,
+          "partyMs": 226940,
+          "creditsMs": 124735,
+          "samples": 150
+        }
+      }
+    },
+    "nl": {
+      "finalHelper": "Tommy",
+      "source": "nl browser files",
+      "stock": "tommy-nl-return.json",
+      "browser": "../nlstory/tommynl/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.5251,
+      "medianHeadingDifference": 28.53,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 33994,
+          "partyAtMs": 84210,
+          "creditsAtMs": 302941,
+          "titleAtMs": 428400,
+          "partyMs": 218731,
+          "creditsMs": 125459,
+          "samples": 86
+        },
+        "browser": {
+          "firstCompleteMs": 34511,
+          "partyAtMs": 85121,
+          "creditsAtMs": 311664,
+          "titleAtMs": 435886,
+          "partyMs": 226543,
+          "creditsMs": 124222,
+          "samples": 189
+        }
+      }
+    },
+    "pt-BR": {
+      "finalHelper": "Tommy",
+      "source": "pt-BR browser files",
+      "stock": "br-handoff.json",
+      "browser": "../brstory/brtommy/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.6673,
+      "medianHeadingDifference": 27.4,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 39906,
+          "partyAtMs": 89230,
+          "creditsAtMs": 307696,
+          "titleAtMs": 420722,
+          "partyMs": 218466,
+          "creditsMs": 113026,
+          "samples": 88
+        },
+        "browser": {
+          "firstCompleteMs": 38957,
+          "partyAtMs": 90210,
+          "creditsAtMs": 315250,
+          "titleAtMs": 440323,
+          "partyMs": 225040,
+          "creditsMs": 125073,
+          "samples": 214
+        }
+      }
+    },
+    "pt-PT": {
+      "finalHelper": "Tommy",
+      "source": "pt-PT browser files",
+      "stock": "pt-handoff.json",
+      "browser": "../lusitania/european/frames.json",
+      "comparison": "tommy-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 2.4106,
+      "medianHeadingDifference": 22.405,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 39893,
+          "partyAtMs": 89003,
+          "creditsAtMs": 307533,
+          "titleAtMs": 420363,
+          "partyMs": 218530,
+          "creditsMs": 112830,
+          "samples": 88
+        },
+        "browser": {
+          "firstCompleteMs": 40604,
+          "partyAtMs": 89916,
+          "creditsAtMs": 315543,
+          "titleAtMs": 440261,
+          "partyMs": 225627,
+          "creditsMs": 124718,
+          "samples": 152
+        }
+      }
+    },
+    "en-US": {
+      "finalHelper": "Maid",
+      "source": "en-US browser files",
+      "stock": "maid-us.json",
+      "browser": "../usstory/us-ending/frames.json",
+      "comparison": "maid-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.7402,
+      "medianHeadingDifference": 31.555,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 25141,
+          "partyAtMs": 75499,
+          "creditsAtMs": 294092,
+          "titleAtMs": 414102,
+          "partyMs": 218593,
+          "creditsMs": 120010,
+          "samples": 81
+        },
+        "browser": {
+          "firstCompleteMs": 24713,
+          "partyAtMs": 76029,
+          "creditsAtMs": 302556,
+          "titleAtMs": 427984,
+          "partyMs": 226527,
+          "creditsMs": 125428,
+          "samples": 223
+        }
+      }
+    },
+    "es": {
+      "finalHelper": "Maid",
+      "source": "en-US browser files copied to es",
+      "stock": "maid-es.json",
+      "browser": "../esending/es-ending/frames.json",
+      "comparison": "maid-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.4708,
+      "medianHeadingDifference": 27.48,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 21442,
+          "partyAtMs": 73342,
+          "creditsAtMs": 292057,
+          "titleAtMs": 414121,
+          "partyMs": 218715,
+          "creditsMs": 122064,
+          "samples": 78
+        },
+        "browser": {
+          "firstCompleteMs": 20908,
+          "partyAtMs": 72233,
+          "creditsAtMs": 298251,
+          "titleAtMs": 423686,
+          "partyMs": 226018,
+          "creditsMs": 125435,
+          "samples": 221
+        }
+      }
+    }
+  },
+  "extraRuns": {
+    "Mother": {
+      "finalHelper": "Mother",
+      "source": "en-GB browser files",
+      "stock": "uk-mother.json",
+      "browser": "../motherlast/mother/frames.json",
+      "comparison": "parent-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.5673,
+      "medianHeadingDifference": 50.34,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 34074,
+          "partyAtMs": 84913,
+          "creditsAtMs": 303387,
+          "titleAtMs": 421041,
+          "partyMs": 218474,
+          "creditsMs": 117654,
+          "samples": 85
+        },
+        "browser": {
+          "firstCompleteMs": 33607,
+          "partyAtMs": 84020,
+          "creditsAtMs": 314017,
+          "titleAtMs": 436454,
+          "partyMs": 229997,
+          "creditsMs": 122437,
+          "samples": 180
+        }
+      }
+    },
+    "Father": {
+      "finalHelper": "Father",
+      "source": "en-GB browser files",
+      "stock": "uk-father.json",
+      "browser": "../fatherlast/father/frames.json",
+      "comparison": "parent-endings.json",
+      "sameSceneModeAndRewards": true,
+      "namedActors": 21,
+      "matchedVoiceRequests": 7,
+      "medianCameraDistance": 4.2552,
+      "medianHeadingDifference": 31.55,
+      "samples": {
+        "retail": {
+          "firstCompleteMs": 99253,
+          "partyAtMs": 153060,
+          "creditsAtMs": 371803,
+          "titleAtMs": 484774,
+          "partyMs": 218743,
+          "creditsMs": 112971,
+          "samples": 115
+        },
+        "browser": {
+          "firstCompleteMs": 98924,
+          "partyAtMs": 154140,
+          "creditsAtMs": 381981,
+          "titleAtMs": 501615,
+          "partyMs": 227841,
+          "creditsMs": 119634,
+          "samples": 217
+        }
+      }
+    }
+  }
+}

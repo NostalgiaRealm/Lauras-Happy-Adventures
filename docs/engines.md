@@ -1,6 +1,19 @@
 # Shared engine storage
 
-The browser and desktop packages carry one baseline plus regional differences for each execution mode. The normal build first compiles the three executable families into six complete WebAssembly modules. The packer reads those exact files, their metadata and their code maps. The 12 inputs total **140,916,200 bytes**. Nine compressed files plus a 2,089-byte index occupy **11,389,353 bytes** together, a 91.9% reduction from the raw inputs.
+The browser and desktop packages carry one baseline plus regional differences for each execution mode. Version 1.1.0 compiles four families to eight modules. Together with metadata and code maps, the inputs total 191,186,596 bytes. The engine index and twelve compressed blobs occupy 21,262,731 bytes. [Compilation checks](../evidence/desktop/v1.1.0/compiler.log) and [browser checks](../evidence/hosting/v1.1.0/engines/engines.json) cover both paths.
+
+| Family | JSPI bytes | Asyncify bytes |
+| --- | ---: | ---: |
+| efg | 2,866,668 | 8,474,806 |
+| esus | 2,894,583 | 8,508,480 |
+| nlit | 3,531,319 | 9,123,134 |
+| p3 | 5,589,101 | 16,519,656 |
+
+The table counts stored bytes for the selected mode and family including the shared index. The live server compressed that JSON index in transit, reducing the encoded bodies by 1,386 bytes per cold test. [The loader check](../tools/engine-check.mjs) measures both encoded and decoded body sizes using Resource Timing. This avoids treating a streamed response with no Content-Length as a missing size. It also checks the actual SHA-256 values of the reconstructed WebAssembly, metadata and code map before opening the menu in each mode. All eight [public runs](../evidence/hosting/v1.1.0/engines/engines.json) passed.
+
+## Version 1.0.0 reference
+
+The first build compiled the three executable families into six complete WebAssembly modules. The packer reads those exact files, their metadata and their code maps. The 12 inputs total **140,916,200 bytes**. Nine compressed files plus a 2,089-byte index occupy **11,389,353 bytes** together, a 91.9% reduction from the raw inputs.
 
 ## What one launch requests
 
@@ -35,7 +48,7 @@ For esus and nlit, xdelta3 3.1.0 locates matching source slices at build time. T
 The normal build invokes the packer after recompilation. To test it separately against existing public/game compiler outputs, use Python 3 and xdelta3 on PATH. The first command places a comparison copy under work. The next steps exercise the integrated loader in the regular dist tree from the normal build. The test uses the project's Playwright dependency and installed Chrome.
 
 ```bash
-python3 tools/engine-pack.py --out work/engine-comparison
+python3 tools/engine-pack.py --p3 --out work/engine-comparison
 diff -qr work/engine-comparison build/engines
 npm run serve
 ```

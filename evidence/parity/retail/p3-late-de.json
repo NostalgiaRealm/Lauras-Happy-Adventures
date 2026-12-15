@@ -1,0 +1,6201 @@
+{
+ "session": "p3-late-de",
+ "media": {
+  "locale": "de-p3",
+  "disc": "p3",
+  "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+  "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "verifiedFiles": 435
+ },
+ "preflight": false,
+ "runs": 2,
+ "exitCodes": [
+  255,
+  0
+ ],
+ "privateCpuCompatibility": {
+  "address": "0x9540f8",
+  "offset": "0x2028f8",
+  "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+  "source": "GenuineIntel",
+  "host": "AuthenticAMD",
+  "PECodeUnchanged": true
+ },
+ "p3Language": {
+  "configuredSection": "LAURA P3",
+  "configured": "German",
+  "defaulted": false,
+  "effective": "German"
+ },
+ "checkpoint": {
+  "source": "UK Pentium III browser finale copied to de-p3 in browser, then read into private test",
+  "sourceLocale": "en-GB-p3",
+  "sourceSha256": "3114489dc1eb638e96126bae0c18c49efced1e984900a39ccb08fa0a6eeb9466",
+  "sha256": {
+   "1etage.sav": "2080ee4ed239860060ded3cb913a900ee666734060fdad2b636e03b2558d00e2",
+   "2etage.sav": "15b5e8b75c54d70a5f1968fb2014d3169fb4b09fcd8befbf8aa352eb2a62c707",
+   "3rdfloor.sav": "333815d8b58a54940a3c463be884902a869a6cc519d730408f587cb3886fa37f",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "1e43b5ac429187c3ff0b4a9355988a57a7aa19953819074f748d05176e9786d1",
+   "Level000.sav": "31a03c065f8cf4b3dab11886248c93e0eae4223833f3eb85905ad04798898a18",
+   "Liv#1.UBI": "5111d991bdb9b6163f35afb010536e4e6ad97d05049d1b6fb6350d699a02524e",
+   "cave.sav": "ab8aa4b3ac0853dda5bdb335a30b77559c080b5456df118fff0c341dac632501",
+   "caverne.sav": "2080af744e29e7d9de2553b5e225494679f33d1cbdc27b9254cef28ac67eb335",
+   "grenier.sav": "aeae4229993c9b03ead6e6ddcc0c0de9dae9c49e67fdf4b69995376f76690142",
+   "intro.sav": "e1e7aa3e83fe98e9ac853bf5ad92e03cbe9d8b86239ffd53453c367a5223a1c7",
+   "jardin.sav": "e6ac25f8ebce539939758f3d2e487ef75a529178e59757d111f5b9dfc9f2c2e0",
+   "village.sav": "038963d8f5b9ad27ee53df6328bdbb47c93fffca6cdad9d6af782ffd7fe7d91c"
+  },
+  "diagnosticCrossLanguageCopy": true,
+  "targetLocale": "de-p3"
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 6403,
+   "input": "wait:5900",
+   "s": "",
+   "k": 0,
+   "tick": 0
+  },
+  {
+   "ms": 6435,
+   "input": "shot:cpu-rejection",
+   "s": "",
+   "k": 0,
+   "tick": 0,
+   "view": "p3-late-de/cpu-rejection.webp",
+   "sounds": []
+  },
+  {
+   "ms": 7541,
+   "input": "Enter:155:950"
+  },
+  {
+   "ms": 11165,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 13415,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 113,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 13566,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5,
+    "d73": 1
+   },
+   "view": "p3-late-de/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005002b"
+    ]
+   ]
+  },
+  {
+   "ms": 15333,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 15333,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 15934,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 16920,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 17043,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 122,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "p3-late-de/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "002f0009"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 20326,
+   "input": "Enter:180:3100",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 157,
+   "language": "German",
+   "p": [
+    4.8103,
+    -1.265,
+    -0.1056,
+    20.92
+   ],
+   "r": 10
+  },
+  {
+   "ms": 25128,
+   "input": "wait:4800",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 486,
+   "language": "German",
+   "p": [
+    4.8103,
+    -1.265,
+    -0.1056,
+    0.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 25128,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 486,
+   "language": "German",
+   "p": [
+    4.8103,
+    -1.265,
+    -0.1056,
+    0.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 25259,
+   "input": "shot:stockrestore",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 494,
+   "language": "German",
+   "p": [
+    4.8103,
+    -1.265,
+    -0.1056,
+    0.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTommy": {
+     "r": 1,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    },
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0
+    },
+    "iCrib": {
+     "r": 1,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iGameIntroKim": {
+     "r": 0
+    },
+    "iBinoculars": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBinocularsWithCase": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "playerObjects": {},
+    "tommyWalk": {
+     "14": false,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": 3,
+    "facets": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "remaining": 1,
+    "d73": 0
+   },
+   "view": "p3-late-de/stockrestore.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 29233,
+   "input": "go:6.25:-3.6",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 716,
+   "language": "German",
+   "p": [
+    6.288,
+    -3.4459,
+    -0.1056,
+    32.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 32335,
+   "input": "go:5.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 885,
+   "language": "German",
+   "p": [
+    5.8323,
+    -2.5667,
+    -0.1056,
+    -152.6
+   ],
+   "r": 1
+  },
+  {
+   "ms": 36691,
+   "input": "go:5.77:1.8",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1128,
+   "language": "German",
+   "p": [
+    5.7284,
+    1.7498,
+    -0.1056,
+    169.76
+   ],
+   "r": 1
+  },
+  {
+   "ms": 39034,
+   "input": "go:3.35:3.05",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1293,
+   "language": "German",
+   "p": [
+    3.4774,
+    3.0636,
+    -0.1056,
+    -118.7
+   ],
+   "r": 1
+  },
+  {
+   "ms": 39998,
+   "input": "go:2.66:3.08",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1366,
+   "language": "German",
+   "p": [
+    2.859,
+    3.1149,
+    -0.1056,
+    -94.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 40143,
+   "input": "face:1.55:3.04",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1376,
+   "language": "German",
+   "p": [
+    2.8589,
+    3.1149,
+    -0.1056,
+    -87.89
+   ],
+   "r": 1
+  },
+  {
+   "ms": 43510,
+   "input": "Space:160:3200",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1530,
+   "language": "German",
+   "p": [
+    0.1346,
+    2.9138,
+    -0.0908,
+    -90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 43879,
+   "input": "go:-0.31:3.03",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1553,
+   "language": "German",
+   "p": [
+    -0.2213,
+    2.9706,
+    -0.0908,
+    -99.09
+   ],
+   "r": 1
+  },
+  {
+   "ms": 46686,
+   "input": "go:-0.6:0",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1739,
+   "language": "German",
+   "p": [
+    -0.5608,
+    0.1125,
+    -0.0908,
+    -3.27
+   ],
+   "r": 1
+  },
+  {
+   "ms": 48056,
+   "input": "go:-0.55:-2.92",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1869,
+   "language": "German",
+   "p": [
+    -0.5895,
+    -2.8442,
+    -0.09,
+    2.49
+   ],
+   "r": 1
+  },
+  {
+   "ms": 48574,
+   "input": "face:0.59:-3.8",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1920,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 48580,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1921,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 48690,
+   "input": "shot:tback",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1930,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1,
+   "view": "p3-late-de/tback.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 51169,
+   "input": "Tab:170:2300",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 1932,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 52195,
+   "input": "Left:165:860",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 1932,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 52301,
+   "input": "shot:final-item",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 1932,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1,
+   "view": "p3-late-de/final-item.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 55077,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2193,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55078,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2193,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55078,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2193,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55084,
+   "input": "look:iTommy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2194,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55206,
+   "input": "shot:final-boy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2205,
+   "language": "German",
+   "p": [
+    -0.5898,
+    -2.8443,
+    -0.09,
+    50.01
+   ],
+   "r": 1,
+   "view": "p3-late-de/final-boy.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 56241,
+   "input": "Space:165:860",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2293,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 10,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTommy"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 56369,
+   "input": "shot:empty-response",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2304,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 10,
+   "view": "p3-late-de/empty-response.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 58377,
+   "input": "wait:2000",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2467,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9
+  },
+  {
+   "ms": 58500,
+   "input": "shot:empty-second",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2477,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "actorChanges": {
+    "iTommy": {
+     "r": 2,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   },
+   "view": "p3-late-de/empty-second.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700b0"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 70238,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3452,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTommy": {
+     "r": 1,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 70361,
+   "input": "shot:empty-reply",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3462,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "view": "p3-late-de/empty-reply.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 72840,
+   "input": "Tab:170:2300",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3464,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 73869,
+   "input": "Left:165:860",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3464,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 73981,
+   "input": "shot:held-item",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3464,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "view": "p3-late-de/held-item.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 74887,
+   "input": "Space:165:740",
+   "s": "3rdfloor",
+   "k": 37,
+   "tick": 3464,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 77664,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3724,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 77664,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3724,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 79565,
+   "input": "wait:1900",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3905,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 79565,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3905,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1
+  },
+  {
+   "ms": 79572,
+   "input": "look:iTommy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3905,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "actorDepartures": [
+    "iBinocularsWithCase"
+   ],
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTommy",
+     "18": "iBinocularsWithCase"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 79689,
+   "input": "shot:held-case",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3916,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "view": "p3-late-de/held-case.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 82244,
+   "input": "shot:late-handover",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4147,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-handover.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 82676,
+   "input": "Space:165:260",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4184,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 10
+  },
+  {
+   "ms": 82821,
+   "input": "shot:late-reward",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4195,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 10,
+   "view": "p3-late-de/late-reward.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 85040,
+   "input": "shot:late-reward-003",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4372,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "actorChanges": {
+    "iTommy": {
+     "r": 2,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": true
+    }
+   },
+   "view": "p3-late-de/late-reward-003.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     2,
+     "002700af"
+    ]
+   ]
+  },
+  {
+   "ms": 87256,
+   "input": "shot:late-reward-005",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4565,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-005.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700af"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 89466,
+   "input": "shot:late-reward-007",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4764,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-007.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700af"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 91689,
+   "input": "shot:late-reward-009",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4959,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-009.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700af"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 93905,
+   "input": "shot:late-reward-012",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5152,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-012.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700af"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 96115,
+   "input": "shot:late-reward-014",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5334,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-014.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "002700af"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 98331,
+   "input": "shot:late-reward-016",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5522,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "actorChanges": {
+    "iTommy": {
+     "r": 10,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   },
+   "view": "p3-late-de/late-reward-016.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 100535,
+   "input": "shot:late-reward-018",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5709,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-018.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 102739,
+   "input": "shot:late-reward-020",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5903,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-020.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 104947,
+   "input": "shot:late-reward-023",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6097,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-023.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 107154,
+   "input": "shot:late-reward-025",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6308,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-025.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 109354,
+   "input": "shot:late-reward-027",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6515,
+   "language": "German",
+   "p": [
+    -0.649,
+    -2.4587,
+    -0.09,
+    42.84
+   ],
+   "r": 9,
+   "view": "p3-late-de/late-reward-027.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290009"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 111555,
+   "input": "shot:late-reward-029",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6731,
+   "language": "German",
+   "p": [
+    -0.9418,
+    -2.1807,
+    -0.0907,
+    42.84
+   ],
+   "r": 11,
+   "actorChanges": {
+    "iTommy": {
+     "r": 4,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    },
+    "iBinocularsWithCase": {
+     "r": 1,
+     "d0": 0,
+     "d1": 1
+    },
+    "playerObjects": {
+     "13": "iBinocularsWithCase",
+     "14": "iTommy",
+     "18": "iBinocularsWithCase"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": true,
+     "27": false,
+     "28": false,
+     "29": true,
+     "31": false,
+     "33": false,
+     "34": true
+    }
+   },
+   "Global": {
+    "set": [
+     3,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": 3,
+    "facets": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "remaining": 1,
+    "d73": 0
+   },
+   "view": "p3-late-de/late-reward-029.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "000d0003"
+    ]
+   ]
+  },
+  {
+   "ms": 113763,
+   "input": "shot:late-reward-031",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6964,
+   "language": "German",
+   "p": [
+    -1.914,
+    -1.1252,
+    -0.0908,
+    42.84
+   ],
+   "r": 10,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTommy"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": 3,
+    "facets": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "remaining": 1,
+    "d73": 0
+   },
+   "view": "p3-late-de/late-reward-031.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290004"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     1,
+     "000d0004"
+    ]
+   ]
+  },
+  {
+   "ms": 115962,
+   "input": "shot:late-reward-034",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7221,
+   "language": "German",
+   "p": [
+    -1.914,
+    -1.1252,
+    -0.0908,
+    42.84
+   ],
+   "r": 10,
+   "view": "p3-late-de/late-reward-034.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     2,
+     "00290004"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     1,
+     "000d0007"
+    ]
+   ]
+  },
+  {
+   "ms": 118169,
+   "input": "shot:late-reward-036",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7496,
+   "language": "German",
+   "p": [
+    -1.914,
+    -1.1252,
+    -0.0908,
+    42.84
+   ],
+   "r": 10,
+   "view": "p3-late-de/late-reward-036.webp",
+   "sounds": [
+    [
+     3,
+     "0039001f"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 120375,
+   "input": "shot:late-reward-038",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7719,
+   "language": "German",
+   "p": [
+    -1.708,
+    0.9648,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "actorChanges": {
+    "iTommy": {
+     "r": 8,
+     "d0": 1,
+     "d1": 2,
+     "d2": 0
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "remaining": 0,
+    "d73": 0
+   },
+   "view": "p3-late-de/late-reward-038.webp",
+   "sounds": [
+    [
+     1,
+     "00020025"
+    ],
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 122598,
+   "input": "shot:late-reward-040",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 7909,
+   "language": "German",
+   "p": [
+    -1.838,
+    1.0355,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-040.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 124811,
+   "input": "shot:late-reward-042",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8089,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-042.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 127032,
+   "input": "shot:late-reward-045",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8271,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-045.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 129255,
+   "input": "shot:late-reward-047",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8460,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-047.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 131483,
+   "input": "shot:late-reward-049",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8661,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-049.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 133721,
+   "input": "shot:late-reward-051",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 8875,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-051.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 135930,
+   "input": "shot:late-reward-054",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9065,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-054.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 138138,
+   "input": "shot:late-reward-056",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9270,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-056.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 140354,
+   "input": "shot:late-reward-058",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9459,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-058.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 142559,
+   "input": "shot:late-reward-060",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9642,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-060.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 144773,
+   "input": "shot:late-reward-062",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 9865,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-062.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 146995,
+   "input": "shot:late-reward-065",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10055,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-065.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 149205,
+   "input": "shot:late-reward-067",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10229,
+   "language": "German",
+   "p": [
+    -2.3704,
+    1.3192,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-067.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 151433,
+   "input": "shot:late-reward-069",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10422,
+   "language": "German",
+   "p": [
+    -2.3846,
+    1.3374,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-069.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 153663,
+   "input": "shot:late-reward-071",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10608,
+   "language": "German",
+   "p": [
+    -2.3846,
+    1.3374,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-071.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 155881,
+   "input": "shot:late-reward-073",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10781,
+   "language": "German",
+   "p": [
+    -2.8966,
+    1.9915,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-073.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00010027"
+    ],
+    [
+     1,
+     "00010027"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 158112,
+   "input": "shot:late-reward-076",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 10964,
+   "language": "German",
+   "p": [
+    -2.9107,
+    2.0098,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-076.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 160337,
+   "input": "shot:late-reward-078",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 11160,
+   "language": "German",
+   "p": [
+    -2.9107,
+    2.0098,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-078.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 162559,
+   "input": "shot:late-reward-080",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 11347,
+   "language": "German",
+   "p": [
+    -2.9977,
+    2.1201,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-080.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020026"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 164785,
+   "input": "shot:late-reward-082",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 11529,
+   "language": "German",
+   "p": [
+    -2.9977,
+    2.1201,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-082.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 167022,
+   "input": "shot:late-reward-085",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 11704,
+   "language": "German",
+   "p": [
+    -2.9977,
+    2.1201,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-085.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 169249,
+   "input": "shot:late-reward-087",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 11872,
+   "language": "German",
+   "p": [
+    -2.9977,
+    2.1201,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-087.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "0032001c"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 171471,
+   "input": "shot:late-reward-089",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 12039,
+   "language": "German",
+   "p": [
+    -2.9977,
+    2.1201,
+    -0.0908,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-089.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 173695,
+   "input": "shot:late-reward-091",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 12247,
+   "language": "German",
+   "p": [
+    -0.3703,
+    -0.7788,
+    -0.09,
+    -172.39
+   ],
+   "r": 64,
+   "view": "p3-late-de/late-reward-091.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00020026"
+    ]
+   ]
+  },
+  {
+   "ms": 175903,
+   "input": "shot:late-fin",
+   "s": "fin",
+   "k": 9,
+   "tick": 5,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 2
+    },
+    "iToy": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 2,
+     "d0": 0,
+     "d1": 1
+    },
+    "iBagOfNuts": {
+     "r": 2,
+     "d0": 0,
+     "d1": 1
+    },
+    "iHelpWantedAd": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 1,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 2,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 2,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 3,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 2,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 2,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 2,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 1,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 4,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 2,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 2,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 2,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 2,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 2,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 2,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0,
+     "d3": 0
+    },
+    "iConclusionLaura": {
+     "r": 0
+    },
+    "iConclusionDance": {
+     "r": 0
+    },
+    "iConclusionHype": {
+     "r": 0
+    },
+    "iConclusionGateRight": {
+     "r": 0
+    },
+    "iConclusionGateLeft": {
+     "r": 0
+    },
+    "iFireworks": {
+     "r": 1
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      -4.4031,
+      2.8435,
+      0.7503,
+      -128.47
+     ]
+    },
+    "iDummyDJ": {
+     "r": 5
+    },
+    "iFireworks2a": {
+     "r": 0
+    },
+    "iFireworks3": {
+     "r": 1
+    },
+    "iFireworks4a": {
+     "r": 0
+    },
+    "iFireworks5": {
+     "r": 1
+    },
+    "iFireworks8": {
+     "r": 1
+    },
+    "iFireworks7": {
+     "r": 1
+    },
+    "iFireworks12": {
+     "r": 1
+    },
+    "iFireworks6": {
+     "r": 1
+    },
+    "iFireworks11": {
+     "r": 1
+    },
+    "iFireworks9": {
+     "r": 1
+    },
+    "iFireworks16": {
+     "r": 1
+    },
+    "iFireworks13": {
+     "r": 1
+    },
+    "iFireworks10": {
+     "r": 1
+    },
+    "iFireworks15": {
+     "r": 1
+    },
+    "playerObjects": {}
+   },
+   "view": "p3-late-de/late-fin.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 182123,
+   "input": "shot:late-fin-100",
+   "s": "fin",
+   "k": 9,
+   "tick": 572,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      -0.5945,
+      6.0017,
+      1.9436,
+      98.11
+     ]
+    },
+    "iDummyDJ": {
+     "r": 3
+    }
+   },
+   "view": "p3-late-de/late-fin-100.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160016"
+    ]
+   ]
+  },
+  {
+   "ms": 188355,
+   "input": "shot:late-fin-106",
+   "s": "fin",
+   "k": 9,
+   "tick": 1121,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      12.4094,
+      7.5974,
+      2.4515,
+      122.61
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-106.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0016001d"
+    ]
+   ]
+  },
+  {
+   "ms": 194538,
+   "input": "shot:late-fin-112",
+   "s": "fin",
+   "k": 9,
+   "tick": 1631,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      21.4309,
+      17.8689,
+      3.5706,
+      91.73
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-112.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160025"
+    ]
+   ]
+  },
+  {
+   "ms": 200759,
+   "input": "shot:late-fin-118",
+   "s": "fin",
+   "k": 9,
+   "tick": 2247,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      45.9387,
+      7.3084,
+      2.1663,
+      163.26
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-118.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 206956,
+   "input": "shot:late-fin-125",
+   "s": "fin",
+   "k": 9,
+   "tick": 2815,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      75.7465,
+      30.6032,
+      2.3845,
+      84.92
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-125.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 213184,
+   "input": "shot:late-fin-131",
+   "s": "fin",
+   "k": 9,
+   "tick": 3222,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      103.624,
+      2.7815,
+      -1.3438,
+      64.57
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-131.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0016002c"
+    ],
+    [
+     2,
+     "002c0005"
+    ]
+   ]
+  },
+  {
+   "ms": 219399,
+   "input": "shot:late-fin-137",
+   "s": "fin",
+   "k": 9,
+   "tick": 3583,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      106.336,
+      1.5187,
+      -1.4439,
+      69.83
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-137.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "002c0005"
+    ],
+    [
+     1,
+     "0016002d"
+    ],
+    [
+     1,
+     "0016002e"
+    ]
+   ]
+  },
+  {
+   "ms": 225663,
+   "input": "shot:late-fin-143",
+   "s": "fin",
+   "k": 9,
+   "tick": 3902,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      110.035,
+      6.1064,
+      -1.4448,
+      148.79
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-143.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "002a000b"
+    ],
+    [
+     1,
+     "0016002f"
+    ]
+   ]
+  },
+  {
+   "ms": 231879,
+   "input": "shot:late-fin-149",
+   "s": "fin",
+   "k": 9,
+   "tick": 4304,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      111.982,
+      6.7999,
+      -1.4448,
+      170.83
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-149.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "002a000b"
+    ],
+    [
+     1,
+     "00160030"
+    ]
+   ]
+  },
+  {
+   "ms": 238116,
+   "input": "shot:late-fin-156",
+   "s": "fin",
+   "k": 9,
+   "tick": 4748,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      113.312,
+      6.0395,
+      -1.4448,
+      76.85
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-156.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 244333,
+   "input": "shot:late-fin-162",
+   "s": "fin",
+   "k": 9,
+   "tick": 5151,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      114.054,
+      5.7271,
+      -1.4448,
+      55.7
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-162.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160033"
+    ]
+   ]
+  },
+  {
+   "ms": 250560,
+   "input": "shot:late-fin-168",
+   "s": "fin",
+   "k": 9,
+   "tick": 5568,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      115.697,
+      7.6772,
+      -1.4448,
+      12.42
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-168.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160033"
+    ],
+    [
+     2,
+     "002d0003"
+    ]
+   ]
+  },
+  {
+   "ms": 256793,
+   "input": "shot:late-fin-174",
+   "s": "fin",
+   "k": 9,
+   "tick": 5980,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      117.397,
+      9.1781,
+      -1.4448,
+      155.66
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-174.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0016000e"
+    ],
+    [
+     1,
+     "00160035"
+    ],
+    [
+     2,
+     "00280005"
+    ]
+   ]
+  },
+  {
+   "ms": 263014,
+   "input": "shot:late-fin-181",
+   "s": "fin",
+   "k": 9,
+   "tick": 6426,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      120.862,
+      8.7564,
+      -1.8234,
+      36.62
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-181.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 269205,
+   "input": "shot:late-fin-187",
+   "s": "fin",
+   "k": 9,
+   "tick": 6936,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      123.289,
+      7.4851,
+      -1.4447,
+      -17.66
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-187.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "00350003"
+    ]
+   ]
+  },
+  {
+   "ms": 275401,
+   "input": "shot:late-fin-193",
+   "s": "fin",
+   "k": 9,
+   "tick": 7587,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      121.998,
+      6.7763,
+      -1.4727,
+      112.69
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-193.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160040"
+    ]
+   ]
+  },
+  {
+   "ms": 281585,
+   "input": "shot:late-fin-199",
+   "s": "fin",
+   "k": 9,
+   "tick": 8384,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      122.922,
+      7.876,
+      -1.5781,
+      96.34
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-199.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ]
+   ]
+  },
+  {
+   "ms": 287767,
+   "input": "shot:late-fin-205",
+   "s": "fin",
+   "k": 9,
+   "tick": 9080,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      124.512,
+      8.0617,
+      -1.5809,
+      89.52
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-205.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ],
+    [
+     1,
+     "00030001"
+    ]
+   ]
+  },
+  {
+   "ms": 293959,
+   "input": "shot:late-fin-212",
+   "s": "fin",
+   "k": 9,
+   "tick": 9661,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      129.083,
+      9.0263,
+      -0.7775,
+      -78.17
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-212.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ],
+    [
+     1,
+     "00030001"
+    ]
+   ]
+  },
+  {
+   "ms": 300167,
+   "input": "shot:late-fin-218",
+   "s": "fin",
+   "k": 9,
+   "tick": 10004,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-fin-218.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ],
+    [
+     1,
+     "00030001"
+    ]
+   ]
+  },
+  {
+   "ms": 306384,
+   "input": "shot:late-fin-224",
+   "s": "fin",
+   "k": 9,
+   "tick": 10376,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      117.147,
+      7.0092,
+      1.7314,
+      99.62
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-224.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ],
+    [
+     1,
+     "00030001"
+    ]
+   ]
+  },
+  {
+   "ms": 312585,
+   "input": "shot:late-fin-230",
+   "s": "fin",
+   "k": 9,
+   "tick": 10754,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      129.083,
+      9.0263,
+      -0.7775,
+      -78.17
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-230.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     2,
+     "0027004a"
+    ],
+    [
+     1,
+     "00030001"
+    ]
+   ]
+  },
+  {
+   "ms": 318786,
+   "input": "shot:late-fin-236",
+   "s": "fin",
+   "k": 9,
+   "tick": 11091,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      129.083,
+      9.0262,
+      -0.7775,
+      -78.17
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-236.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0027011c"
+    ]
+   ]
+  },
+  {
+   "ms": 324990,
+   "input": "shot:late-fin-243",
+   "s": "fin",
+   "k": 9,
+   "tick": 11534,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      124.512,
+      7.842,
+      -1.5809,
+      96.01
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-243.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0027011c"
+    ],
+    [
+     1,
+     "0016000d"
+    ]
+   ]
+  },
+  {
+   "ms": 331196,
+   "input": "shot:late-fin-249",
+   "s": "fin",
+   "k": 9,
+   "tick": 12165,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iConclusionDance": {
+     "r": 1
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      116.53,
+      8.4915,
+      -1.3248,
+      93.98
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-249.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 337405,
+   "input": "shot:late-fin-255",
+   "s": "fin",
+   "k": 9,
+   "tick": 12645,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      119.29,
+      3.5838,
+      -1.2996,
+      136.02
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-255.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160051"
+    ]
+   ]
+  },
+  {
+   "ms": 343584,
+   "input": "shot:late-fin-261",
+   "s": "fin",
+   "k": 9,
+   "tick": 13150,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iConclusionDance": {
+     "r": 0
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      121.266,
+      3.8396,
+      7.7826,
+      104.87
+     ]
+    }
+   },
+   "view": "p3-late-de/late-fin-261.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 349731,
+   "input": "shot:late-fin-267",
+   "s": "fin",
+   "k": 9,
+   "tick": 13748,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      121.685,
+      4.0077,
+      12.9398,
+      105.87
+     ]
+    },
+    "iFireworks2a": {
+     "r": 13
+    },
+    "iFireworks5": {
+     "r": 12
+    },
+    "iFireworks8": {
+     "r": 15
+    },
+    "iFireworks7": {
+     "r": 10
+    },
+    "iFireworks6": {
+     "r": 10
+    },
+    "iFireworks11": {
+     "r": 9
+    },
+    "iFireworks9": {
+     "r": 13
+    },
+    "iFireworks16": {
+     "r": 12
+    },
+    "iFireworks13": {
+     "r": 12
+    },
+    "iFireworks10": {
+     "r": 8
+    },
+    "iFireworks15": {
+     "r": 6
+    }
+   },
+   "view": "p3-late-de/late-fin-267.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160001"
+    ],
+    [
+     1,
+     "00160001"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160001"
+    ],
+    [
+     1,
+     "00160001"
+    ],
+    [
+     1,
+     "00160001"
+    ],
+    [
+     1,
+     "00160001"
+    ]
+   ]
+  },
+  {
+   "ms": 355875,
+   "input": "shot:late-fin-274",
+   "s": "fin",
+   "k": 9,
+   "tick": 14412,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks": {
+     "r": 10
+    },
+    "iFireworks2a": {
+     "r": 2
+    },
+    "iFireworks4a": {
+     "r": 2
+    },
+    "iFireworks5": {
+     "r": 2
+    },
+    "iFireworks8": {
+     "r": 5
+    },
+    "iFireworks7": {
+     "r": 2
+    },
+    "iFireworks6": {
+     "r": 4
+    },
+    "iFireworks9": {
+     "r": 2
+    },
+    "iFireworks16": {
+     "r": 2
+    },
+    "iFireworks13": {
+     "r": 2
+    },
+    "iFireworks15": {
+     "r": 7
+    }
+   },
+   "view": "p3-late-de/late-fin-274.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160009"
+    ],
+    [
+     1,
+     "00160009"
+    ],
+    [
+     1,
+     "00160002"
+    ],
+    [
+     1,
+     "00160002"
+    ],
+    [
+     1,
+     "00160002"
+    ]
+   ]
+  },
+  {
+   "ms": 362022,
+   "input": "shot:late-fin-280",
+   "s": "fin",
+   "k": 9,
+   "tick": 15078,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks2a": {
+     "r": 5
+    },
+    "iFireworks3": {
+     "r": 3
+    },
+    "iFireworks4a": {
+     "r": 4
+    },
+    "iFireworks5": {
+     "r": 3
+    },
+    "iFireworks8": {
+     "r": 7
+    },
+    "iFireworks7": {
+     "r": 4
+    },
+    "iFireworks6": {
+     "r": 9
+    },
+    "iFireworks11": {
+     "r": 3
+    },
+    "iFireworks9": {
+     "r": 3
+    },
+    "iFireworks13": {
+     "r": 4
+    },
+    "iFireworks10": {
+     "r": 2
+    },
+    "iFireworks15": {
+     "r": 2
+    }
+   },
+   "view": "p3-late-de/late-fin-280.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "0016000a"
+    ],
+    [
+     1,
+     "00160002"
+    ],
+    [
+     1,
+     "0016000a"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160008"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160008"
+    ],
+    [
+     1,
+     "0016000a"
+    ]
+   ]
+  },
+  {
+   "ms": 368177,
+   "input": "shot:late-fin-286",
+   "s": "fin",
+   "k": 9,
+   "tick": 15647,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks": {
+     "r": 4
+    },
+    "iFireworks2a": {
+     "r": 1
+    },
+    "iFireworks3": {
+     "r": 4
+    },
+    "iFireworks4a": {
+     "r": 8
+    },
+    "iFireworks5": {
+     "r": 7
+    },
+    "iFireworks8": {
+     "r": 1
+    },
+    "iFireworks7": {
+     "r": 1
+    },
+    "iFireworks12": {
+     "r": 3
+    },
+    "iFireworks6": {
+     "r": 2
+    },
+    "iFireworks11": {
+     "r": 1
+    },
+    "iFireworks9": {
+     "r": 6
+    },
+    "iFireworks16": {
+     "r": 6
+    },
+    "iFireworks13": {
+     "r": 5
+    },
+    "iFireworks10": {
+     "r": 1
+    }
+   },
+   "view": "p3-late-de/late-fin-286.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0016000c"
+    ],
+    [
+     1,
+     "00160002"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "0016000a"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160002"
+    ]
+   ]
+  },
+  {
+   "ms": 374318,
+   "input": "shot:late-fin-292",
+   "s": "fin",
+   "k": 9,
+   "tick": 16230,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks": {
+     "r": 8
+    },
+    "iFireworks2a": {
+     "r": 10
+    },
+    "iFireworks4a": {
+     "r": 12
+    },
+    "iFireworks5": {
+     "r": 9
+    },
+    "iFireworks8": {
+     "r": 13
+    },
+    "iFireworks7": {
+     "r": 6
+    },
+    "iFireworks9": {
+     "r": 11
+    },
+    "iFireworks16": {
+     "r": 7
+    },
+    "iFireworks13": {
+     "r": 6
+    },
+    "iFireworks15": {
+     "r": 1
+    }
+   },
+   "view": "p3-late-de/late-fin-292.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "0016000a"
+    ],
+    [
+     1,
+     "00160008"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160001"
+    ]
+   ]
+  },
+  {
+   "ms": 380462,
+   "input": "shot:late-fin-298",
+   "s": "fin",
+   "k": 9,
+   "tick": 16868,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks": {
+     "r": 6
+    },
+    "iFireworks2a": {
+     "r": 7
+    },
+    "iFireworks4a": {
+     "r": 10
+    },
+    "iFireworks5": {
+     "r": 14
+    },
+    "iFireworks8": {
+     "r": 11
+    },
+    "iFireworks7": {
+     "r": 8
+    },
+    "iFireworks6": {
+     "r": 8
+    },
+    "iFireworks11": {
+     "r": 6
+    },
+    "iFireworks9": {
+     "r": 8
+    },
+    "iFireworks16": {
+     "r": 9
+    },
+    "iFireworks13": {
+     "r": 7
+    }
+   },
+   "view": "p3-late-de/late-fin-298.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "00160003"
+    ],
+    [
+     1,
+     "0016000a"
+    ],
+    [
+     1,
+     "00160002"
+    ],
+    [
+     1,
+     "00160002"
+    ]
+   ]
+  },
+  {
+   "ms": 386598,
+   "input": "shot:late-fin-304",
+   "s": "fin",
+   "k": 9,
+   "tick": 17600,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFireworks": {
+     "r": 7
+    },
+    "iFireworks2a": {
+     "r": 8
+    },
+    "iFireworks3": {
+     "r": 5
+    },
+    "iFireworks4a": {
+     "r": 7
+    },
+    "iFireworks5": {
+     "r": 6
+    },
+    "iFireworks8": {
+     "r": 12
+    },
+    "iFireworks7": {
+     "r": 9
+    },
+    "iFireworks12": {
+     "r": 4
+    },
+    "iFireworks6": {
+     "r": 13
+    },
+    "iFireworks11": {
+     "r": 7
+    },
+    "iFireworks9": {
+     "r": 10
+    },
+    "iFireworks16": {
+     "r": 10
+    },
+    "iFireworks13": {
+     "r": 8
+    },
+    "iFireworks10": {
+     "r": 6
+    }
+   },
+   "view": "p3-late-de/late-fin-304.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ],
+    [
+     1,
+     "00160008"
+    ],
+    [
+     1,
+     "00160008"
+    ],
+    [
+     1,
+     "00160008"
+    ]
+   ]
+  },
+  {
+   "ms": 392733,
+   "input": "shot:late-fin-310",
+   "s": "fin",
+   "k": 9,
+   "tick": 18251,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-fin-310.webp",
+   "sounds": [
+    [
+     3,
+     "003e0003"
+    ]
+   ]
+  },
+  {
+   "ms": 394494,
+   "input": "shot:late-credits",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 406538,
+   "input": "shot:late-credits-324",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-324.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 418583,
+   "input": "shot:late-credits-336",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-336.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 430627,
+   "input": "shot:late-credits-348",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-348.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 442684,
+   "input": "shot:late-credits-360",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-360.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 454753,
+   "input": "shot:late-credits-372",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-372.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 466810,
+   "input": "shot:late-credits-385",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-385.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 478885,
+   "input": "shot:late-credits-397",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-397.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 490945,
+   "input": "shot:late-credits-409",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-409.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 503030,
+   "input": "shot:late-credits-421",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-421.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 515121,
+   "input": "shot:late-credits-433",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-433.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 527207,
+   "input": "shot:late-credits-445",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-445.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 539349,
+   "input": "shot:late-credits-457",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-457.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 551446,
+   "input": "shot:late-credits-469",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-469.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 563557,
+   "input": "shot:late-credits-481",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-481.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 575658,
+   "input": "shot:late-credits-493",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-493.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 587778,
+   "input": "shot:late-credits-505",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-505.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 599901,
+   "input": "shot:late-credits-518",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-518.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 612018,
+   "input": "shot:late-credits-530",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-530.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 624110,
+   "input": "shot:late-credits-542",
+   "s": "fin",
+   "k": 22,
+   "tick": 18425,
+   "language": "German",
+   "p": [
+    -5.3427,
+    9.1024,
+    0.0322,
+    -73.29
+   ],
+   "r": 1,
+   "view": "p3-late-de/late-credits-542.webp",
+   "sounds": [
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 631154,
+   "input": "shot:late-title",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 117,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5,
+    "d73": 1
+   },
+   "view": "p3-late-de/late-title.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005002b"
+    ]
+   ]
+  },
+  {
+   "ms": 632226,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 178,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 633827,
+   "input": "wait:1600",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 266,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 635427,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 369,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 637023,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 448,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 638620,
+   "input": "Right:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 552,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 644977,
+   "input": "Enter:155:6200",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 953,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 644977,
+   "input": "mode:15",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 954,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 645145,
+   "input": "shot:close-menu",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 963,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "p3-late-de/close-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 646263,
+   "input": "Left:165:920",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1031,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 646424,
+   "input": "shot:confirmed",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1040,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "p3-late-de/confirmed.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 646848,
+   "input": "Enter:165:240",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1041,
+   "language": "German",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  }
+ ],
+ "transitions": [
+  [
+   10928,
+   "marelle_4",
+   3
+  ],
+  [
+   11129,
+   "marelle_4",
+   9
+  ],
+  [
+   13599,
+   "marelle_4",
+   19
+  ],
+  [
+   17082,
+   "3rdfloor",
+   3
+  ],
+  [
+   17727,
+   "3rdfloor",
+   9
+  ],
+  [
+   48725,
+   "3rdfloor",
+   37
+  ],
+  [
+   52313,
+   "3rdfloor",
+   9
+  ],
+  [
+   70395,
+   "3rdfloor",
+   37
+  ],
+  [
+   74924,
+   "3rdfloor",
+   9
+  ],
+  [
+   175158,
+   "3rdfloor",
+   6
+  ],
+  [
+   175199,
+   "fin",
+   5
+  ],
+  [
+   175844,
+   "fin",
+   9
+  ],
+  [
+   394444,
+   "fin",
+   22
+  ],
+  [
+   628438,
+   "fin",
+   4
+  ],
+  [
+   628478,
+   "marelle_4",
+   3
+  ],
+  [
+   628965,
+   "marelle_4",
+   9
+  ],
+  [
+   638660,
+   "marelle_4",
+   15
+  ],
+  [
+   649966,
+   "marelle_4",
+   2
+  ]
+ ],
+ "voices": [
+  [
+   57728,
+   "002700b0"
+  ],
+  [
+   67278,
+   "00290008"
+  ],
+  [
+   83285,
+   "002700af"
+  ],
+  [
+   97891,
+   "00290009"
+  ],
+  [
+   112112,
+   "00290004"
+  ],
+  [
+   211170,
+   "002c0005"
+  ],
+  [
+   222808,
+   "002a000b"
+  ],
+  [
+   238216,
+   "00250006"
+  ],
+  [
+   244363,
+   "002d0003"
+  ],
+  [
+   254317,
+   "00280005"
+  ],
+  [
+   265124,
+   "00350003"
+  ],
+  [
+   278909,
+   "0027004a"
+  ],
+  [
+   631444,
+   "0027003c"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 7028,
+  "Liv#1/2etage.sav": 7203,
+  "Liv#1/3rdfloor.sav": 6232,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 34,
+  "Liv#1/Level000.sav": 12703,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2463,
+  "Liv#1/caverne.sav": 3910,
+  "Liv#1/grenier.sav": 6202,
+  "Liv#1/intro.sav": 1809,
+  "Liv#1/jardin.sav": 8207,
+  "Liv#1/village.sav": 8694
+ },
+ "endingCaptures": [
+  {
+   "afterSpaceMs": 580,
+   "view": "late-reward",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 4195
+  },
+  {
+   "afterSpaceMs": 2796,
+   "view": "late-reward-003",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 4372
+  },
+  {
+   "afterSpaceMs": 5013,
+   "view": "late-reward-005",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 4565
+  },
+  {
+   "afterSpaceMs": 7222,
+   "view": "late-reward-007",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 4764
+  },
+  {
+   "afterSpaceMs": 9447,
+   "view": "late-reward-009",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 4959
+  },
+  {
+   "afterSpaceMs": 11661,
+   "view": "late-reward-012",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 5152
+  },
+  {
+   "afterSpaceMs": 13871,
+   "view": "late-reward-014",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 5334
+  },
+  {
+   "afterSpaceMs": 16088,
+   "view": "late-reward-016",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 5522
+  },
+  {
+   "afterSpaceMs": 18293,
+   "view": "late-reward-018",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 5709
+  },
+  {
+   "afterSpaceMs": 20495,
+   "view": "late-reward-020",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 5903
+  },
+  {
+   "afterSpaceMs": 22704,
+   "view": "late-reward-023",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 6097
+  },
+  {
+   "afterSpaceMs": 24909,
+   "view": "late-reward-025",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 6308
+  },
+  {
+   "afterSpaceMs": 27111,
+   "view": "late-reward-027",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 6515
+  },
+  {
+   "afterSpaceMs": 29312,
+   "view": "late-reward-029",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 6731
+  },
+  {
+   "afterSpaceMs": 31519,
+   "view": "late-reward-031",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 6964
+  },
+  {
+   "afterSpaceMs": 33717,
+   "view": "late-reward-034",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 7221
+  },
+  {
+   "afterSpaceMs": 35926,
+   "view": "late-reward-036",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 7496
+  },
+  {
+   "afterSpaceMs": 38131,
+   "view": "late-reward-038",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 7719
+  },
+  {
+   "afterSpaceMs": 40353,
+   "view": "late-reward-040",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 7909
+  },
+  {
+   "afterSpaceMs": 42567,
+   "view": "late-reward-042",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 8089
+  },
+  {
+   "afterSpaceMs": 44788,
+   "view": "late-reward-045",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 8271
+  },
+  {
+   "afterSpaceMs": 47010,
+   "view": "late-reward-047",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 8460
+  },
+  {
+   "afterSpaceMs": 49241,
+   "view": "late-reward-049",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 8661
+  },
+  {
+   "afterSpaceMs": 51477,
+   "view": "late-reward-051",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 8875
+  },
+  {
+   "afterSpaceMs": 53685,
+   "view": "late-reward-054",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 9065
+  },
+  {
+   "afterSpaceMs": 55894,
+   "view": "late-reward-056",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 9270
+  },
+  {
+   "afterSpaceMs": 58109,
+   "view": "late-reward-058",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 9459
+  },
+  {
+   "afterSpaceMs": 60313,
+   "view": "late-reward-060",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 9642
+  },
+  {
+   "afterSpaceMs": 62530,
+   "view": "late-reward-062",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 9865
+  },
+  {
+   "afterSpaceMs": 64749,
+   "view": "late-reward-065",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10055
+  },
+  {
+   "afterSpaceMs": 66959,
+   "view": "late-reward-067",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10229
+  },
+  {
+   "afterSpaceMs": 69189,
+   "view": "late-reward-069",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10422
+  },
+  {
+   "afterSpaceMs": 71419,
+   "view": "late-reward-071",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10608
+  },
+  {
+   "afterSpaceMs": 73637,
+   "view": "late-reward-073",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10781
+  },
+  {
+   "afterSpaceMs": 75867,
+   "view": "late-reward-076",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 10964
+  },
+  {
+   "afterSpaceMs": 78093,
+   "view": "late-reward-078",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 11160
+  },
+  {
+   "afterSpaceMs": 80316,
+   "view": "late-reward-080",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 11347
+  },
+  {
+   "afterSpaceMs": 82541,
+   "view": "late-reward-082",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 11529
+  },
+  {
+   "afterSpaceMs": 84779,
+   "view": "late-reward-085",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 11704
+  },
+  {
+   "afterSpaceMs": 87004,
+   "view": "late-reward-087",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 11872
+  },
+  {
+   "afterSpaceMs": 89226,
+   "view": "late-reward-089",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 12039
+  },
+  {
+   "afterSpaceMs": 91452,
+   "view": "late-reward-091",
+   "scene": "3rdfloor",
+   "mode": 9,
+   "tick": 12247
+  },
+  {
+   "afterSpaceMs": 93659,
+   "view": "late-fin",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 5
+  },
+  {
+   "afterSpaceMs": 99878,
+   "view": "late-fin-100",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 572
+  },
+  {
+   "afterSpaceMs": 106113,
+   "view": "late-fin-106",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 1121
+  },
+  {
+   "afterSpaceMs": 112295,
+   "view": "late-fin-112",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 1631
+  },
+  {
+   "afterSpaceMs": 118514,
+   "view": "late-fin-118",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 2247
+  },
+  {
+   "afterSpaceMs": 124715,
+   "view": "late-fin-125",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 2815
+  },
+  {
+   "afterSpaceMs": 130943,
+   "view": "late-fin-131",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 3222
+  },
+  {
+   "afterSpaceMs": 137157,
+   "view": "late-fin-137",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 3583
+  },
+  {
+   "afterSpaceMs": 143420,
+   "view": "late-fin-143",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 3902
+  },
+  {
+   "afterSpaceMs": 149635,
+   "view": "late-fin-149",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 4304
+  },
+  {
+   "afterSpaceMs": 155875,
+   "view": "late-fin-156",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 4748
+  },
+  {
+   "afterSpaceMs": 162088,
+   "view": "late-fin-162",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 5151
+  },
+  {
+   "afterSpaceMs": 168317,
+   "view": "late-fin-168",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 5568
+  },
+  {
+   "afterSpaceMs": 174550,
+   "view": "late-fin-174",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 5980
+  },
+  {
+   "afterSpaceMs": 180771,
+   "view": "late-fin-181",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 6426
+  },
+  {
+   "afterSpaceMs": 186961,
+   "view": "late-fin-187",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 6936
+  },
+  {
+   "afterSpaceMs": 193156,
+   "view": "late-fin-193",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 7587
+  },
+  {
+   "afterSpaceMs": 199341,
+   "view": "late-fin-199",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 8384
+  },
+  {
+   "afterSpaceMs": 205521,
+   "view": "late-fin-205",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 9080
+  },
+  {
+   "afterSpaceMs": 211717,
+   "view": "late-fin-212",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 9661
+  },
+  {
+   "afterSpaceMs": 217922,
+   "view": "late-fin-218",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 10004
+  },
+  {
+   "afterSpaceMs": 224141,
+   "view": "late-fin-224",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 10376
+  },
+  {
+   "afterSpaceMs": 230342,
+   "view": "late-fin-230",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 10754
+  },
+  {
+   "afterSpaceMs": 236541,
+   "view": "late-fin-236",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 11091
+  },
+  {
+   "afterSpaceMs": 242745,
+   "view": "late-fin-243",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 11534
+  },
+  {
+   "afterSpaceMs": 248953,
+   "view": "late-fin-249",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 12165
+  },
+  {
+   "afterSpaceMs": 255160,
+   "view": "late-fin-255",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 12645
+  },
+  {
+   "afterSpaceMs": 261341,
+   "view": "late-fin-261",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 13150
+  },
+  {
+   "afterSpaceMs": 267486,
+   "view": "late-fin-267",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 13748
+  },
+  {
+   "afterSpaceMs": 273633,
+   "view": "late-fin-274",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 14412
+  },
+  {
+   "afterSpaceMs": 279780,
+   "view": "late-fin-280",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 15078
+  },
+  {
+   "afterSpaceMs": 285936,
+   "view": "late-fin-286",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 15647
+  },
+  {
+   "afterSpaceMs": 292074,
+   "view": "late-fin-292",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 16230
+  },
+  {
+   "afterSpaceMs": 298218,
+   "view": "late-fin-298",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 16868
+  },
+  {
+   "afterSpaceMs": 304353,
+   "view": "late-fin-304",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 17600
+  },
+  {
+   "afterSpaceMs": 310489,
+   "view": "late-fin-310",
+   "scene": "fin",
+   "mode": 9,
+   "tick": 18251
+  },
+  {
+   "afterSpaceMs": 312244,
+   "view": "late-credits",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 324288,
+   "view": "late-credits-324",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 336333,
+   "view": "late-credits-336",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 348377,
+   "view": "late-credits-348",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 360433,
+   "view": "late-credits-360",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 372503,
+   "view": "late-credits-372",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 384560,
+   "view": "late-credits-385",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 396635,
+   "view": "late-credits-397",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 408695,
+   "view": "late-credits-409",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 420780,
+   "view": "late-credits-421",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 432871,
+   "view": "late-credits-433",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 444958,
+   "view": "late-credits-445",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 457099,
+   "view": "late-credits-457",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 469195,
+   "view": "late-credits-469",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 481307,
+   "view": "late-credits-481",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 493407,
+   "view": "late-credits-493",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 505528,
+   "view": "late-credits-505",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 517652,
+   "view": "late-credits-518",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 529769,
+   "view": "late-credits-530",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 541860,
+   "view": "late-credits-542",
+   "scene": "fin",
+   "mode": 22,
+   "tick": 18425
+  },
+  {
+   "afterSpaceMs": 548908,
+   "view": "late-title",
+   "scene": "marelle_4",
+   "mode": 9,
+   "tick": 117
+  }
+ ]
+}

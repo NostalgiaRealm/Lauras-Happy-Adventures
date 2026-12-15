@@ -1,0 +1,641 @@
+{
+ "session": "pt-credits-60",
+ "media": {
+  "locale": "pt-PT",
+  "disc": "pt",
+  "iso": "794c20cac7ff196ef97b1f167209a266389f2739de6deb2ae9eff82dd4550a8c",
+  "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "verifiedFiles": 370
+ },
+ "preflight": false,
+ "runs": 1,
+ "exitCodes": [
+  0
+ ],
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 18122,
+   "input": "shot:menu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 923,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "pt-credits-60/menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "00010034"
+    ],
+    [
+     1,
+     "003d0006"
+    ]
+   ]
+  },
+  {
+   "ms": 19720,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1019,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 19842,
+   "input": "shot:menubottom",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1026,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/menubottom.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005001a"
+    ],
+    [
+     5,
+     "002f0005"
+    ],
+    [
+     1,
+     "003d0006"
+    ]
+   ]
+  },
+  {
+   "ms": 21439,
+   "input": "Right:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1122,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 21571,
+   "input": "shot:exitselected",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1130,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/exitselected.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "00050019"
+    ],
+    [
+     1,
+     "00050019"
+    ],
+    [
+     1,
+     "00010033"
+    ],
+    [
+     5,
+     "002f0003"
+    ]
+   ]
+  },
+  {
+   "ms": 23167,
+   "input": "Up:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1226,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 23285,
+   "input": "shot:credits-choice",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1232,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-choice.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005001b"
+    ],
+    [
+     1,
+     "00010034"
+    ],
+    [
+     1,
+     "00010035"
+    ],
+    [
+     5,
+     "002f0008"
+    ],
+    [
+     1,
+     "003d0006"
+    ]
+   ]
+  },
+  {
+   "ms": 33835,
+   "input": "Enter:165:4350",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 33868,
+   "input": "shot:credits-start",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-start.webp",
+   "sounds": [
+    [
+     4,
+     "00170002"
+    ],
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 53380,
+   "input": "wait:12900",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 53429,
+   "input": "shot:credits-1",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-1.webp",
+   "sounds": [
+    [
+     4,
+     "00170002"
+    ],
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 81429,
+   "input": "wait:28000",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 81466,
+   "input": "shot:credits-2",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-2.webp",
+   "sounds": [
+    [
+     4,
+     "00170002"
+    ],
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 112466,
+   "input": "wait:31000",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 112524,
+   "input": "shot:credits-3",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-3.webp",
+   "sounds": [
+    [
+     4,
+     "00170002"
+    ],
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 140324,
+   "input": "wait:27800",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 140358,
+   "input": "shot:credits-4",
+   "s": "marelle_4",
+   "k": 22,
+   "tick": 1595,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/credits-4.webp",
+   "sounds": [
+    [
+     4,
+     "00170002"
+    ],
+    [
+     3,
+     "003e0006"
+    ]
+   ]
+  },
+  {
+   "ms": 156911,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1596,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 158511,
+   "input": "wait:1600",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1690,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 158659,
+   "input": "shot:automatic-return",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1698,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/automatic-return.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005001a"
+    ]
+   ]
+  },
+  {
+   "ms": 163663,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1995,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 170020,
+   "input": "Enter:155:6200",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2236,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 170021,
+   "input": "mode:15",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2236,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 170151,
+   "input": "shot:close-menu",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2244,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/close-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 172617,
+   "input": "Left:165:920",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2391,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 172755,
+   "input": "shot:close-menu-yes",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2400,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-credits-60/close-menu-yes.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 173171,
+   "input": "Enter:165:240",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 2400,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  }
+ ],
+ "transitions": [
+  [
+   1867,
+   "marelle_4",
+   3
+  ],
+  [
+   2431,
+   "marelle_4",
+   9
+  ],
+  [
+   29373,
+   "marelle_4",
+   22
+  ],
+  [
+   156907,
+   "marelle_4",
+   9
+  ],
+  [
+   166011,
+   "marelle_4",
+   15
+  ],
+  [
+   176024,
+   "marelle_4",
+   2
+  ]
+ ],
+ "voices": [
+  [
+   23929,
+   "0027003c"
+  ]
+ ],
+ "saveFileLengths": {}
+}

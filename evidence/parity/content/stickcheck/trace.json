@@ -1,0 +1,1247 @@
+[
+ {
+  "id": "0001",
+  "command": "start",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G15": 0,
+   "G16": 0,
+   "G17": 0,
+   "G18": 0,
+   "G19": 0,
+   "G20": 0,
+   "G21": 0,
+   "G22": 0,
+   "G23": 0,
+   "G24": 0,
+   "G25": 0,
+   "G26": 0,
+   "G27": 0,
+   "G28": 0,
+   "G29": 0,
+   "G30": 0,
+   "G31": 0,
+   "G32": 0,
+   "G33": 0,
+   "G34": 0,
+   "G35": 0,
+   "G36": 0,
+   "G37": 0,
+   "G38": 0,
+   "G39": 0,
+   "G40": 0,
+   "G41": 0,
+   "G42": 0,
+   "G43": 0,
+   "G44": 0,
+   "G45": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G48": 0,
+   "G49": 0,
+   "G50": 0,
+   "G51": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "G56": 0,
+   "G57": 0,
+   "G58": 0,
+   "G59": 0
+  },
+  "token": "dialogue-3"
+ },
+ {
+  "id": "0002",
+  "command": "pressure",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0003",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-21"
+ },
+ {
+  "id": "0004",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-21"
+ },
+ {
+  "id": "0005",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0006",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0007",
+  "command": "Enter",
+  "scene": "1etage",
+  "p": [
+   10.053,
+   2.938,
+   0.39,
+   180
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G28": 1,
+   "G46": 1,
+   "G55": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ {
+  "id": "0008",
+  "command": "wait:7100",
+  "scene": "1etage",
+  "p": [
+   8.179,
+   4.543,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0009",
+  "command": "settle:11800",
+  "scene": "1etage",
+  "p": [
+   8.179,
+   4.543,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0010",
+  "command": "shot:stick-cellar",
+  "scene": "1etage",
+  "p": [
+   8.179,
+   4.543,
+   -0.128,
+   -28.56
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-cellar.jpg"
+ },
+ {
+  "id": "0011",
+  "command": "go:8.94:-1.1:.11",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   91.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0012",
+  "command": "turn:90",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   91.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0013",
+  "command": "settle:5200",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   91.72
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0014",
+  "command": "go:8.94:-1.1:.11",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0015",
+  "command": "turn:90",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0016",
+  "command": "bag:2",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0017",
+  "command": "settle:4700",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0018",
+  "command": "shot:stick-key-ready",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-key-ready.jpg"
+ },
+ {
+  "id": "0019",
+  "command": "Space",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0020",
+  "command": "wait:1750",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0021",
+  "command": "shot:stick-key-open",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-key-open.jpg"
+ },
+ {
+  "id": "0022",
+  "command": "settle:14600",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0023",
+  "command": "shot:stick-key-opened",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.095,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-key-opened.jpg"
+ },
+ {
+  "id": "0024",
+  "command": "go:11.59:-1.04",
+  "scene": "1etage",
+  "p": [
+   8.477,
+   -1.153,
+   -0.127,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0025",
+  "command": "go:12.67:-2.32",
+  "scene": "1etage",
+  "p": [
+   9.301,
+   -2.365,
+   -0.128,
+   87.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0026",
+  "command": "go:14.45:-2.95",
+  "scene": "1etage",
+  "p": [
+   9.301,
+   -2.584,
+   -0.128,
+   87.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0027",
+  "command": "go:15.74:-2.81",
+  "scene": "1etage",
+  "p": [
+   9.301,
+   -2.806,
+   -0.128,
+   87.02
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0028",
+  "command": "go:15.67:-.49:.09",
+  "scene": "1etage",
+  "p": [
+   9.301,
+   -1.693,
+   -0.128,
+   106.08
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0029",
+  "command": "look:iStick",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0030",
+  "command": "shot:stick-front",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-front.jpg"
+ },
+ {
+  "id": "0031",
+  "command": "wait:2650",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0032",
+  "command": "shot:stick-near",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-near.jpg"
+ },
+ {
+  "id": "0033",
+  "command": "settle:8200",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0034",
+  "command": "shot:stick-after",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-after.jpg"
+ },
+ {
+  "id": "0035",
+  "command": "bag:0",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0036",
+  "command": "settle:4300",
+  "scene": "1etage",
+  "p": [
+   9.3,
+   -1.693,
+   -0.128,
+   72.54
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0037",
+  "command": "go:7.84:-1.43",
+  "scene": "1etage",
+  "p": [
+   8.002,
+   -1.506,
+   -0.127,
+   -108
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0038",
+  "command": "go:7.93:.44",
+  "scene": "1etage",
+  "p": [
+   7.892,
+   0.234,
+   -0.127,
+   175.58
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0039",
+  "command": "go:8.32:.432:.08",
+  "scene": "1etage",
+  "p": [
+   8.298,
+   0.456,
+   -0.127,
+   109.5
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0040",
+  "command": "turn:90",
+  "scene": "1etage",
+  "p": [
+   8.297,
+   0.456,
+   -0.127,
+   90.46
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0041",
+  "command": "Space",
+  "scene": "1etage",
+  "p": [
+   8.35,
+   0.542,
+   -0.127,
+   141.9
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0042",
+  "command": "skip:4700",
+  "scene": "cave",
+  "p": [
+   5.588,
+   -3.452,
+   3.748,
+   -2.81
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0043",
+  "command": "wait:4000",
+  "scene": "cave",
+  "p": [
+   8.346,
+   -3.508,
+   1.466,
+   171.43
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0044",
+  "command": "settle:6800",
+  "scene": "cave",
+  "p": [
+   8.444,
+   -2.898,
+   0.95,
+   166.12
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0045",
+  "command": "shot:real-stick-cellar",
+  "scene": "cave",
+  "p": [
+   8.444,
+   -2.898,
+   0.95,
+   166.12
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-cellar.jpg"
+ },
+ {
+  "id": "0046",
+  "command": "go:8.94:-1.1:.11",
+  "scene": "cave",
+  "p": [
+   8.662,
+   -1.705,
+   0.814,
+   160.32
+  ],
+  "mode": 9,
+  "rule": 9
+ },
+ {
+  "id": "0047",
+  "command": "turn:90",
+  "scene": "cave",
+  "p": [
+   8.661,
+   -1.705,
+   0.814,
+   95.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0048",
+  "command": "settle:5200",
+  "scene": "cave",
+  "p": [
+   8.661,
+   -1.705,
+   0.814,
+   95.11
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0049",
+  "command": "go:8.94:-1.1:.11",
+  "scene": "cave",
+  "p": [
+   8.946,
+   -1.122,
+   0.814,
+   162.6
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0050",
+  "command": "turn:90",
+  "scene": "cave",
+  "p": [
+   8.945,
+   -1.122,
+   0.814,
+   92.75
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0051",
+  "command": "bag:2",
+  "scene": "cave",
+  "p": [
+   8.945,
+   -1.122,
+   0.814,
+   92.75
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0052",
+  "command": "settle:4700",
+  "scene": "cave",
+  "p": [
+   8.945,
+   -1.122,
+   0.814,
+   92.75
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0053",
+  "command": "shot:real-stick-key-ready",
+  "scene": "cave",
+  "p": [
+   8.945,
+   -1.122,
+   0.814,
+   92.75
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-key-ready.jpg"
+ },
+ {
+  "id": "0054",
+  "command": "Space",
+  "scene": "cave",
+  "p": [
+   8.988,
+   -1.008,
+   0.814,
+   139.01
+  ],
+  "mode": 9,
+  "rule": 11
+ },
+ {
+  "id": "0055",
+  "command": "wait:1750",
+  "scene": "cave",
+  "p": [
+   8.984,
+   -0.927,
+   0.814,
+   90
+  ],
+  "mode": 9,
+  "rule": 6
+ },
+ {
+  "id": "0056",
+  "command": "shot:real-stick-key-open",
+  "scene": "cave",
+  "p": [
+   8.997,
+   -0.926,
+   0.814,
+   90
+  ],
+  "mode": 9,
+  "rule": 6,
+  "image": "real-stick-key-open.jpg"
+ },
+ {
+  "id": "0057",
+  "command": "settle:14600",
+  "scene": "cave",
+  "p": [
+   10.986,
+   -0.998,
+   0.786,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0058",
+  "command": "shot:real-stick-key-opened",
+  "scene": "cave",
+  "p": [
+   10.986,
+   -0.998,
+   0.786,
+   90
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-key-opened.jpg"
+ },
+ {
+  "id": "0059",
+  "command": "go:11.59:-1.04",
+  "scene": "cave",
+  "p": [
+   11.341,
+   -0.999,
+   0.786,
+   85.58
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0060",
+  "command": "go:12.67:-2.32",
+  "scene": "cave",
+  "p": [
+   12.574,
+   -2.166,
+   0.786,
+   40.25
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0061",
+  "command": "go:14.45:-2.95",
+  "scene": "cave",
+  "p": [
+   14.255,
+   -3.018,
+   0.786,
+   103.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0062",
+  "command": "go:15.74:-2.81",
+  "scene": "cave",
+  "p": [
+   15.596,
+   -2.797,
+   0.786,
+   92.98
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0063",
+  "command": "go:15.67:-.49:.09",
+  "scene": "cave",
+  "p": [
+   15.682,
+   -0.497,
+   0.786,
+   -168.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0064",
+  "command": "look:iStick",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0065",
+  "command": "shot:real-stick-front",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-front.jpg"
+ },
+ {
+  "id": "0066",
+  "command": "wait:2650",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0067",
+  "command": "shot:real-stick-near",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-near.jpg"
+ },
+ {
+  "id": "0068",
+  "command": "settle:8200",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0069",
+  "command": "shot:real-stick-after",
+  "scene": "cave",
+  "p": [
+   15.683,
+   -0.497,
+   0.786,
+   -35.1
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "real-stick-after.jpg"
+ },
+ {
+  "id": "0070",
+  "command": "go:15.49:-.89:.12",
+  "scene": "cave",
+  "p": [
+   15.512,
+   -0.804,
+   0.786,
+   -24.85
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0071",
+  "command": "look:iStick",
+  "scene": "cave",
+  "p": [
+   15.512,
+   -0.804,
+   0.786,
+   -36.74
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0072",
+  "command": "Space",
+  "scene": "cave",
+  "p": [
+   15.525,
+   -0.787,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 58
+ },
+ {
+  "id": "0073",
+  "command": "wait:1550",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 58
+ },
+ {
+  "id": "0074",
+  "command": "shot:stick-grab",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 58,
+  "image": "stick-grab.jpg"
+ },
+ {
+  "id": "0075",
+  "command": "settle:9500",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0076",
+  "command": "shot:stick-taken",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "stick-taken.jpg"
+ },
+ {
+  "id": "0077",
+  "command": "Tab:155:780",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0078",
+  "command": "ArrowLeft:145:500",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 37,
+  "rule": 1
+ },
+ {
+  "id": "0079",
+  "command": "shot:stick-slot",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 37,
+  "rule": 1,
+  "image": "stick-slot.jpg"
+ },
+ {
+  "id": "0080",
+  "command": "Tab:155:840",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0081",
+  "command": "Escape",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 15,
+  "rule": 1
+ },
+ {
+  "id": "0082",
+  "command": "wait:880",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-261"
+ },
+ {
+  "id": "0083",
+  "command": "ArrowDown:125:850",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-261"
+ },
+ {
+  "id": "0084",
+  "command": "ArrowDown:125:850",
+  "scene": "cave",
+  "p": [
+   15.356,
+   -1.009,
+   0.786,
+   -37.24
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-264"
+ },
+ {
+  "id": "0085",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 0,
+   "G28": 0,
+   "G46": 4294967295,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "0086",
+  "command": "wait:5300",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0087",
+  "command": "shot:menu-stick",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "menu-stick.jpg"
+ },
+ {
+  "id": "0088",
+  "command": "checkpoint:afterstick",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ }
+]

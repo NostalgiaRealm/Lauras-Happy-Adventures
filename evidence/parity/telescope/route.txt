@@ -1,0 +1,35 @@
+pressure wait:1500 Enter wait:1550 skip:2200 ArrowDown:85:850 shot:slot Enter wait:7100 settle:11800 shot:restored go:-5.5:2.79 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 shot:bedroomreturn go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 shot:atticentrance
+go:2.95:-2.83 face:1.04:-2.83 settle:5800 shot:seat KeyZ:125 ArrowUp:610 wait:1100 shot:jumpseat look:iDummyTelescope shot:scopeface Space wait:3500 shot:scope
+shot:opening ArrowRight:860 wait:570 shot:east ArrowUp:610 wait:510 shot:north ArrowLeft:910 wait:540 shot:west ArrowDown:790 wait:530 shot:south
+shot:home Enter:350 wait:580 shot:confirm
+look:iDummyTelescope Space wait:3100 shot:view2 Space:300 wait:1000 shot:use
+look:iDummyTelescope Space wait:3100 shot:view3 Escape wait:1100 shot:escape
+tap:use:1400 wait:3300 shot:view4 stick:0.93,0:1550 shot:toucheast stick:0,-0.91:1290 shot:touchnorth wait:9400 shot:touchquiet tap:ok:1350 shot:touchclose
+go:2.62:1.25 go:3.64:-2.8 go:3.15:-2.83:.13 face:1.04:-2.83 settle:5800 shot:seat2 KeyZ:125 ArrowUp:610 wait:1100 shot:jumpseat2 look:iDummyTelescope shot:scopeface2
+settle:4500 go:2.9:-2.85:.14 turn:-90 shot:seat3 KeyZ:125 ArrowUp:817 wait:1500 shot:landed look:iDummyTelescope settle:4700 shot:touchfacing tap:use:2200 shot:touchscope
+stick:0.93,0:1550 shot:toucheast2 stick:0,-0.91:1290 shot:touchnorth2 wait:6000 shot:touchquiet2 tap:ok:1350 shot:touchclose wait:3400
+look:iDummyTelescope pad:0:270 wait:3100 shot:pad-open
+pad:0:430 wait:3200 shot:padonce
+pad:15:1380 shot:padright pad:13:980 shot:paddown pad:14:1900 shot:padleft pad:12:1370 shot:padup pad:1:360 wait:1200 shot:padback
+look:iDummyTelescope Space wait:2200 shot:again-scope scope KeyE:125 wait:800 shot:scope-skipped scope:ArrowRight shot:rightedge scope:ArrowUp shot:topedge scope:ArrowLeft shot:leftedge scope:ArrowDown shot:bottomedge
+tap:back:1750 shot:edge-exit
+go:2.79:-2.65 shot:offseat go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere settle:4700 Space skip:4900 shot:f4offer remaining Enter settle:13100 shot:f4yes
+go:-2.84:-.26 go:-.64:1.13 go:2.62:1.25 go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:7.84:-1.43 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 shot:father-garden
+go:-2.36:4.89 face:-1.16:4.95 Space settle:5700 run:4:4.7 shot:fatherfront run:8.6:4.7 follow:iGarconBrouette:1.35 shot:wheelbarrow Space wait:1200 shot:fatherwheel settle:14600 shot:fatherwheel2
+run:9.55:5.22 follow:iGKite:1.26 look:iGKite shot:near-kite Space wait:1400 shot:father-kite settle:15500 shot:kite-answered
+run:8.6:4.7 run:16:5:0.6 run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19:.55 run:75:-27.8:.6 go:74.1:-29.62:.14 follow:iGKite:1.45 Space wait:1200 shot:kitefather settle:14300 shot:kitefather2
+run:63:-18.5 run:70:-19 follow:iGarconBrouette:1.26 look:iGarconBrouette shot:wheeltry Space wait:1400 shot:fatherwheel3 settle:14500 shot:fatherwheel4
+follow:iGarconBrouette:1.04 Space:195:1350 shot:fatherwheel5 settle:17500 shot:fatherwheel6
+follow:iGarconBrouette:1.04 Space wait:1200 shot:fatherwheel7 settle:15300 shot:fatherwheel8 run:70:-19 run:75:-27.8 run:75:-27.4 run:75:-37:.54 run:77.5:-45:.5 follow:iMonsieurBanc:1.55 Space wait:1050 shot:benchmaid settle:11200 look:iMonsieurBanc Space settle:12500 shot:benchmaid2 run:77.5:-45:.5 run:75:-37:.54 run:75:-27.8:0.6
+run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:7500 shot:father-enter
+run:273:-58 run:279:-53 run:279:-46 run:295:-46 run:297:-56 run:300:-60 run:312:-60:0.7 run:313.22:-60.72 near:iMTerrasse:1.55 Space:150:860 shot:father-terrace settle:15500 look:iMTerrasse Space settle:14100 shot:father-terrace2
+run:313.22:-60.72 run:319:-61:0.55 run:323:-48:0.5 run:324:-34:0.6 run:321.8:-30.9 run:315.5:-30.15 run:308:-28 run:305:-24 run:305:-19 near:iKidsTalk1:1.24 shot:kidsfather Space:190:1050 shot:kidsfather-talk settle:15500 shot:kidsfather-end look:iKidsTalk1 Space settle:10400 shot:kidsfather-again
+run:305:-23.6 run:294:-23.6 run:277:-24 near:iMNPaper:1.42 Space settle:12500 shot:paperF
+follow:iMNPaper:1.04 Space:185:1330 shot:paperF2 settle:14500 shot:paperFdone
+run:268:-20 run:265:-8 run:260:-.55 turn:-90 run:251:-.55 wait:5000 settle:7300 shot:fatherreturn run:68:30 run:60.7:30 run:47.61:20.55 run:47:13 run:40:13 run:39:18 run:27.5:18.2 run:17:18.2 run:16:5 shot:kiteapproach
+go:5.7:5.61 go:5.51:6.42 look:iGKite shot:kiteclose Space wait:1400 shot:frontkite settle:15500 shot:kite-end
+look:iGKite Space wait:1400 shot:kite-repeat settle:15500 shot:kite-last
+go:.27:4.84:.16 turn:-90 Space settle:5700 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:tm-homestory go:7.85:-1.7 go:7.9:4.44 go:10.1:4.46 go:10.16:1.75 skip:4100 wait:3200 settle:6800 go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7000 go:6.25:-3.6 go:5.7:-2.45 go:5.77:1.8 go:3.35:3.05 go:2.66:3.08 face:1.55:3.04 Space wait:2500 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 look:iTommy shot:tommyfather Space settle:12900 shot:tommyfatherend
+go:-0.68:0 go:0.5:3.05 face:1.6:3.06 Space skip:2700 wait:830 go:4.7:2.99 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 wait:14600 shot:voiceattic go:4.47:-3.79 go:3.64:-2.8 go:2.9:-2.85:.14 turn:-90 turn:-90 shot:firstjump KeyZ:125 ArrowUp:817 wait:1500 shot:seat-audio look:iDummyTelescope shot:beforelisten
+listen:scope-audio:20000 shot:scope-uk
+Escape wait:1600 shot:audio-return

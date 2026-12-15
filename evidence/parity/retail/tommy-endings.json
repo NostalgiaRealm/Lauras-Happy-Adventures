@@ -1,0 +1,6819 @@
+{
+  "scope": "Late diagnostic checkpoints earned in browser tests. P3 uses its own UK save. Dutch and Italian runs use the Dutch save. Portuguese runs use separate local slots. All control after restoring the slot uses ordinary keyboard actions. One final Space starts passive sampling through the title return. Durations use sampled phase changes. Actor counts can include moving props.",
+  "runs": {
+    "p3-ending": {
+      "source": "p3-ending.json",
+      "sourceLocale": "en-GB-p3",
+      "targetLocale": "en-GB-p3",
+      "exitCodes": [
+        255,
+        0
+      ],
+      "handoverCheck": {
+        "control": "p3-artist",
+        "controlShot": "bedroomreturn",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 89,
+        "controlCount": 90,
+        "missing": [
+          [
+            0,
+            46,
+            46
+          ]
+        ],
+        "extra": [],
+        "sameSaveAsControl": false
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1,
+        "d73": 0
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35256,
+          "002c0005"
+        ],
+        [
+          46885,
+          "002a000b"
+        ],
+        [
+          62359,
+          "00250006"
+        ],
+        [
+          68542,
+          "002d0003"
+        ],
+        [
+          78462,
+          "00280005"
+        ],
+        [
+          89223,
+          "00350003"
+        ],
+        [
+          103072,
+          "0027004a"
+        ]
+      ],
+      "emptyHand": {
+        "reply": {
+          "set": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39,
+            40,
+            45
+          ],
+          "task": 3,
+          "facets": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "remaining": 1,
+          "d73": 0
+        },
+        "voices": [
+          "002700b0",
+          "00290008"
+        ]
+      },
+      "comparison": {
+        "retailSource": "p3-ending.json",
+        "browserSource": "../purpleplay/caseen/frames.json",
+        "retail": {
+          "samples": 101,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 606,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 99803,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 318501,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 555835,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 42834,
+            "label": "late-reward-043"
+          },
+          "partyMs": 218698,
+          "creditsMs": 237334,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "iFireworks16": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              3,
+              5,
+              7,
+              8,
+              11,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              10,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              11
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              12,
+              13,
+              16
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        },
+        "browser": {
+          "samples": 190,
+          "phases": [
+            {
+              "label": "caseen-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "caseen-034",
+              "elapsed": 100328,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "caseen-110",
+              "elapsed": 324567,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "caseen-189",
+              "elapsed": 557690,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 44265,
+            "label": "caseen-015"
+          },
+          "partyMs": 224239,
+          "creditsMs": 233123,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              1,
+              2,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              7,
+              8,
+              11,
+              12,
+              13,
+              14,
+              16
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../purpleplay/progress.jsonl",
+          "step": "3243",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35256,
+              "002c0005"
+            ],
+            [
+              46885,
+              "002a000b"
+            ],
+            [
+              62359,
+              "00250006"
+            ],
+            [
+              68542,
+              "002d0003"
+            ],
+            [
+              78462,
+              "00280005"
+            ],
+            [
+              89223,
+              "00350003"
+            ],
+            [
+              103072,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 0.8487,
+        "medianHeadingDifference": 3.62,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "caseen-034",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-106",
+            "browser": "caseen-036",
+            "partyMs": 6268,
+            "browserOffsetMs": -368,
+            "cameraDistance": 3.3796,
+            "headingDifference": 133.55
+          },
+          {
+            "retail": "late-fin-112",
+            "browser": "caseen-038",
+            "partyMs": 12527,
+            "browserOffsetMs": -726,
+            "cameraDistance": 8.5603,
+            "headingDifference": 29.28
+          },
+          {
+            "retail": "late-fin-118",
+            "browser": "caseen-040",
+            "partyMs": 18847,
+            "browserOffsetMs": -1145,
+            "cameraDistance": 14.1216,
+            "headingDifference": 86.56
+          },
+          {
+            "retail": "late-fin-125",
+            "browser": "caseen-043",
+            "partyMs": 25172,
+            "browserOffsetMs": 1380,
+            "cameraDistance": 6.4039,
+            "headingDifference": 65.23
+          },
+          {
+            "retail": "late-fin-131",
+            "browser": "caseen-045",
+            "partyMs": 31413,
+            "browserOffsetMs": 1040,
+            "cameraDistance": 15.6949,
+            "headingDifference": 28.2
+          },
+          {
+            "retail": "late-fin-137",
+            "browser": "caseen-047",
+            "partyMs": 37659,
+            "browserOffsetMs": 696,
+            "cameraDistance": 10.6725,
+            "headingDifference": 23.16
+          },
+          {
+            "retail": "late-fin-144",
+            "browser": "caseen-049",
+            "partyMs": 43928,
+            "browserOffsetMs": 331,
+            "cameraDistance": 0.6541,
+            "headingDifference": 0.5
+          },
+          {
+            "retail": "late-fin-150",
+            "browser": "caseen-051",
+            "partyMs": 50172,
+            "browserOffsetMs": -13,
+            "cameraDistance": 4.7876,
+            "headingDifference": 8.8
+          },
+          {
+            "retail": "late-fin-156",
+            "browser": "caseen-053",
+            "partyMs": 56484,
+            "browserOffsetMs": -425,
+            "cameraDistance": 0.6187,
+            "headingDifference": 9.39
+          },
+          {
+            "retail": "late-fin-162",
+            "browser": "caseen-055",
+            "partyMs": 62804,
+            "browserOffsetMs": -843,
+            "cameraDistance": 1.2833,
+            "headingDifference": 118.15
+          },
+          {
+            "retail": "late-fin-169",
+            "browser": "caseen-057",
+            "partyMs": 69051,
+            "browserOffsetMs": -1189,
+            "cameraDistance": 0.5129,
+            "headingDifference": 3.38
+          },
+          {
+            "retail": "late-fin-175",
+            "browser": "caseen-060",
+            "partyMs": 75308,
+            "browserOffsetMs": 1405,
+            "cameraDistance": 0.8076,
+            "headingDifference": 1.54
+          },
+          {
+            "retail": "late-fin-181",
+            "browser": "caseen-062",
+            "partyMs": 81537,
+            "browserOffsetMs": 1075,
+            "cameraDistance": 0.8898,
+            "headingDifference": 9.84
+          },
+          {
+            "retail": "late-fin-187",
+            "browser": "caseen-064",
+            "partyMs": 87786,
+            "browserOffsetMs": 728,
+            "cameraDistance": 0.9075,
+            "headingDifference": 115.47
+          },
+          {
+            "retail": "late-fin-194",
+            "browser": "caseen-066",
+            "partyMs": 94050,
+            "browserOffsetMs": 368,
+            "cameraDistance": 1.2636,
+            "headingDifference": 8.98
+          },
+          {
+            "retail": "late-fin-200",
+            "browser": "caseen-068",
+            "partyMs": 100298,
+            "browserOffsetMs": 22,
+            "cameraDistance": 0.4101,
+            "headingDifference": 1.55
+          },
+          {
+            "retail": "late-fin-206",
+            "browser": "caseen-070",
+            "partyMs": 106574,
+            "browserOffsetMs": -354,
+            "cameraDistance": 1.5341,
+            "headingDifference": 8.89
+          },
+          {
+            "retail": "late-fin-212",
+            "browser": "caseen-072",
+            "partyMs": 112821,
+            "browserOffsetMs": -700,
+            "cameraDistance": 0.0003,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-219",
+            "browser": "caseen-074",
+            "partyMs": 119070,
+            "browserOffsetMs": -1049,
+            "cameraDistance": 4.7402,
+            "headingDifference": 167.71
+          },
+          {
+            "retail": "late-fin-225",
+            "browser": "caseen-076",
+            "partyMs": 125307,
+            "browserOffsetMs": -1385,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-231",
+            "browser": "caseen-079",
+            "partyMs": 131579,
+            "browserOffsetMs": 1196,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-237",
+            "browser": "caseen-081",
+            "partyMs": 137811,
+            "browserOffsetMs": 866,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-244",
+            "browser": "caseen-083",
+            "partyMs": 144036,
+            "browserOffsetMs": 541,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-250",
+            "browser": "caseen-085",
+            "partyMs": 150265,
+            "browserOffsetMs": 214,
+            "cameraDistance": 1.8489,
+            "headingDifference": 141.36
+          },
+          {
+            "retail": "late-fin-256",
+            "browser": "caseen-087",
+            "partyMs": 156479,
+            "browserOffsetMs": -100,
+            "cameraDistance": 10.6874,
+            "headingDifference": 1.84
+          },
+          {
+            "retail": "late-fin-262",
+            "browser": "caseen-089",
+            "partyMs": 162742,
+            "browserOffsetMs": -461,
+            "cameraDistance": 2.9294,
+            "headingDifference": 9.67
+          },
+          {
+            "retail": "late-fin-269",
+            "browser": "caseen-091",
+            "partyMs": 168923,
+            "browserOffsetMs": -741,
+            "cameraDistance": 6.5899,
+            "headingDifference": 3.86
+          },
+          {
+            "retail": "late-fin-275",
+            "browser": "caseen-093",
+            "partyMs": 175098,
+            "browserOffsetMs": -1015,
+            "cameraDistance": 0.1943,
+            "headingDifference": 0.08
+          },
+          {
+            "retail": "late-fin-281",
+            "browser": "caseen-095",
+            "partyMs": 181251,
+            "browserOffsetMs": -1267,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-287",
+            "browser": "caseen-098",
+            "partyMs": 187430,
+            "browserOffsetMs": 1404,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-293",
+            "browser": "caseen-100",
+            "partyMs": 193581,
+            "browserOffsetMs": 1154,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-299",
+            "browser": "caseen-102",
+            "partyMs": 199751,
+            "browserOffsetMs": 885,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-306",
+            "browser": "caseen-104",
+            "partyMs": 205921,
+            "browserOffsetMs": 615,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-312",
+            "browser": "caseen-106",
+            "partyMs": 212088,
+            "browserOffsetMs": 350,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-318",
+            "browser": "caseen-108",
+            "partyMs": 218206,
+            "browserOffsetMs": 133,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "p3-late-fr": {
+      "source": "p3-late-fr.json",
+      "sourceLocale": "en-GB-p3",
+      "targetLocale": "fr-p3",
+      "exitCodes": [
+        255,
+        0
+      ],
+      "handoverCheck": {
+        "control": "p3-ending",
+        "controlShot": "late-handover",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 89,
+        "controlCount": 89,
+        "missing": [],
+        "extra": [],
+        "sameSaveAsControl": true
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1,
+        "d73": 0
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35243,
+          "002c0005"
+        ],
+        [
+          46901,
+          "002a000b"
+        ],
+        [
+          62299,
+          "00250006"
+        ],
+        [
+          68462,
+          "002d0003"
+        ],
+        [
+          78415,
+          "00280005"
+        ],
+        [
+          89140,
+          "00350003"
+        ],
+        [
+          102971,
+          "0027004a"
+        ]
+      ],
+      "comparedWith": "p3-ending",
+      "comparedActors": {
+        "stockrestore": {
+          "control": 90,
+          "loaded": 90,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-handover": {
+          "control": 89,
+          "loaded": 89,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-fin": {
+          "control": 98,
+          "loaded": 98,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        }
+      },
+      "emptyHand": {
+        "reply": {
+          "set": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39,
+            40,
+            45
+          ],
+          "task": 3,
+          "facets": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "remaining": 1,
+          "d73": 0
+        },
+        "voices": [
+          "002700b0",
+          "00290008"
+        ]
+      },
+      "comparison": {
+        "retailSource": "p3-late-fr.json",
+        "browserSource": "../actualfr/casefr/frames.json",
+        "retail": {
+          "samples": 100,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 560,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 95035,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 313601,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 550250,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 38004,
+            "label": "late-reward-038"
+          },
+          "partyMs": 218566,
+          "creditsMs": 236649,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              1,
+              2,
+              6,
+              7,
+              9,
+              10,
+              12
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              5,
+              7,
+              8,
+              10,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              12
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              11,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "browser": {
+          "samples": 188,
+          "phases": [
+            {
+              "label": "casefr-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "casefr-033",
+              "elapsed": 97372,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "casefr-108",
+              "elapsed": 318663,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "casefr-187",
+              "elapsed": 551761,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 41309,
+            "label": "casefr-014"
+          },
+          "partyMs": 221291,
+          "creditsMs": 233098,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              11,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../actualfr/progress.jsonl",
+          "step": "0044",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35243,
+              "002c0005"
+            ],
+            [
+              46901,
+              "002a000b"
+            ],
+            [
+              62299,
+              "00250006"
+            ],
+            [
+              68462,
+              "002d0003"
+            ],
+            [
+              78415,
+              "00280005"
+            ],
+            [
+              89140,
+              "00350003"
+            ],
+            [
+              102971,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 0.133,
+        "medianHeadingDifference": 0.455,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "casefr-033",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-101",
+            "browser": "casefr-035",
+            "partyMs": 6249,
+            "browserOffsetMs": -348,
+            "cameraDistance": 3.0788,
+            "headingDifference": 83.09
+          },
+          {
+            "retail": "late-fin-107",
+            "browser": "casefr-037",
+            "partyMs": 12502,
+            "browserOffsetMs": -701,
+            "cameraDistance": 4.8783,
+            "headingDifference": 19.42
+          },
+          {
+            "retail": "late-fin-114",
+            "browser": "casefr-039",
+            "partyMs": 18727,
+            "browserOffsetMs": -1025,
+            "cameraDistance": 7.3449,
+            "headingDifference": 67.95
+          },
+          {
+            "retail": "late-fin-120",
+            "browser": "casefr-041",
+            "partyMs": 24969,
+            "browserOffsetMs": -1366,
+            "cameraDistance": 10.5939,
+            "headingDifference": 140.0
+          },
+          {
+            "retail": "late-fin-126",
+            "browser": "casefr-044",
+            "partyMs": 31168,
+            "browserOffsetMs": 1287,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-132",
+            "browser": "casefr-046",
+            "partyMs": 37396,
+            "browserOffsetMs": 960,
+            "cameraDistance": 1.3207,
+            "headingDifference": 2.35
+          },
+          {
+            "retail": "late-fin-138",
+            "browser": "casefr-048",
+            "partyMs": 43608,
+            "browserOffsetMs": 649,
+            "cameraDistance": 0.1821,
+            "headingDifference": 0.01
+          },
+          {
+            "retail": "late-fin-145",
+            "browser": "casefr-050",
+            "partyMs": 49810,
+            "browserOffsetMs": 349,
+            "cameraDistance": 1.6005,
+            "headingDifference": 1.28
+          },
+          {
+            "retail": "late-fin-151",
+            "browser": "casefr-052",
+            "partyMs": 55997,
+            "browserOffsetMs": 64,
+            "cameraDistance": 0.2465,
+            "headingDifference": 3.64
+          },
+          {
+            "retail": "late-fin-157",
+            "browser": "casefr-054",
+            "partyMs": 62190,
+            "browserOffsetMs": -229,
+            "cameraDistance": 0.6445,
+            "headingDifference": 86.11
+          },
+          {
+            "retail": "late-fin-163",
+            "browser": "casefr-056",
+            "partyMs": 68387,
+            "browserOffsetMs": -526,
+            "cameraDistance": 0.2766,
+            "headingDifference": 1.71
+          },
+          {
+            "retail": "late-fin-169",
+            "browser": "casefr-058",
+            "partyMs": 74587,
+            "browserOffsetMs": -825,
+            "cameraDistance": 1.4183,
+            "headingDifference": 21.49
+          },
+          {
+            "retail": "late-fin-176",
+            "browser": "casefr-060",
+            "partyMs": 80782,
+            "browserOffsetMs": -1118,
+            "cameraDistance": 0.9473,
+            "headingDifference": 13.61
+          },
+          {
+            "retail": "late-fin-182",
+            "browser": "casefr-062",
+            "partyMs": 86995,
+            "browserOffsetMs": -1429,
+            "cameraDistance": 1.2818,
+            "headingDifference": 135.47
+          },
+          {
+            "retail": "late-fin-188",
+            "browser": "casefr-065",
+            "partyMs": 93191,
+            "browserOffsetMs": 1226,
+            "cameraDistance": 0.0839,
+            "headingDifference": 0.77
+          },
+          {
+            "retail": "late-fin-194",
+            "browser": "casefr-067",
+            "partyMs": 99398,
+            "browserOffsetMs": 921,
+            "cameraDistance": 0.0688,
+            "headingDifference": 0.39
+          },
+          {
+            "retail": "late-fin-200",
+            "browser": "casefr-069",
+            "partyMs": 105604,
+            "browserOffsetMs": 616,
+            "cameraDistance": 0.4527,
+            "headingDifference": 2.39
+          },
+          {
+            "retail": "late-fin-207",
+            "browser": "casefr-071",
+            "partyMs": 111793,
+            "browserOffsetMs": 327,
+            "cameraDistance": 0.0003,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-213",
+            "browser": "casefr-073",
+            "partyMs": 118010,
+            "browserOffsetMs": 11,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-219",
+            "browser": "casefr-075",
+            "partyMs": 124226,
+            "browserOffsetMs": -305,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-225",
+            "browser": "casefr-077",
+            "partyMs": 130458,
+            "browserOffsetMs": -635,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-232",
+            "browser": "casefr-079",
+            "partyMs": 136663,
+            "browserOffsetMs": -939,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-238",
+            "browser": "casefr-081",
+            "partyMs": 142884,
+            "browserOffsetMs": -1259,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-244",
+            "browser": "casefr-084",
+            "partyMs": 149106,
+            "browserOffsetMs": 1370,
+            "cameraDistance": 0.0001,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-250",
+            "browser": "casefr-086",
+            "partyMs": 155324,
+            "browserOffsetMs": 1054,
+            "cameraDistance": 2.1501,
+            "headingDifference": 0.52
+          },
+          {
+            "retail": "late-fin-256",
+            "browser": "casefr-088",
+            "partyMs": 161523,
+            "browserOffsetMs": 755,
+            "cameraDistance": 0.4476,
+            "headingDifference": 5.38
+          },
+          {
+            "retail": "late-fin-263",
+            "browser": "casefr-090",
+            "partyMs": 167690,
+            "browserOffsetMs": 490,
+            "cameraDistance": 1.8608,
+            "headingDifference": 0.85
+          },
+          {
+            "retail": "late-fin-269",
+            "browser": "casefr-092",
+            "partyMs": 173827,
+            "browserOffsetMs": 253,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-275",
+            "browser": "casefr-094",
+            "partyMs": 179966,
+            "browserOffsetMs": 15,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-281",
+            "browser": "casefr-096",
+            "partyMs": 186109,
+            "browserOffsetMs": -227,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-287",
+            "browser": "casefr-098",
+            "partyMs": 192246,
+            "browserOffsetMs": -464,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-293",
+            "browser": "casefr-100",
+            "partyMs": 198392,
+            "browserOffsetMs": -709,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-299",
+            "browser": "casefr-102",
+            "partyMs": 204543,
+            "browserOffsetMs": -959,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-306",
+            "browser": "casefr-104",
+            "partyMs": 210674,
+            "browserOffsetMs": -1188,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-312",
+            "browser": "casefr-106",
+            "partyMs": 216814,
+            "browserOffsetMs": -1425,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "p3-late-de": {
+      "source": "p3-late-de.json",
+      "sourceLocale": "en-GB-p3",
+      "targetLocale": "de-p3",
+      "exitCodes": [
+        255,
+        0
+      ],
+      "handoverCheck": {
+        "control": "p3-ending",
+        "controlShot": "late-handover",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 89,
+        "controlCount": 89,
+        "missing": [],
+        "extra": [],
+        "sameSaveAsControl": true
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1,
+        "d73": 0
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35267,
+          "002c0005"
+        ],
+        [
+          46905,
+          "002a000b"
+        ],
+        [
+          62313,
+          "00250006"
+        ],
+        [
+          68460,
+          "002d0003"
+        ],
+        [
+          78414,
+          "00280005"
+        ],
+        [
+          89221,
+          "00350003"
+        ],
+        [
+          103006,
+          "0027004a"
+        ]
+      ],
+      "comparedWith": "p3-ending",
+      "comparedActors": {
+        "stockrestore": {
+          "control": 90,
+          "loaded": 90,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-handover": {
+          "control": 89,
+          "loaded": 89,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-fin": {
+          "control": 98,
+          "loaded": 98,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        }
+      },
+      "emptyHand": {
+        "reply": {
+          "set": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            22,
+            23,
+            24,
+            25,
+            26,
+            28,
+            29,
+            33,
+            34,
+            35,
+            36,
+            37,
+            39,
+            40,
+            45
+          ],
+          "task": 3,
+          "facets": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "remaining": 1,
+          "d73": 0
+        },
+        "voices": [
+          "002700b0",
+          "00290008"
+        ]
+      },
+      "comparison": {
+        "retailSource": "p3-late-de.json",
+        "browserSource": "../actualde/casede/frames.json",
+        "retail": {
+          "samples": 99,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 580,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 93659,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 312244,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 548908,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 38131,
+            "label": "late-reward-038"
+          },
+          "partyMs": 218585,
+          "creditsMs": 236664,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              1,
+              2,
+              6,
+              7,
+              9,
+              10,
+              12
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              5,
+              7,
+              8,
+              10,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              12
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              11,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "browser": {
+          "samples": 188,
+          "phases": [
+            {
+              "label": "casede-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "casede-033",
+              "elapsed": 97379,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "casede-108",
+              "elapsed": 318680,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "casede-187",
+              "elapsed": 551761,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 41310,
+            "label": "casede-014"
+          },
+          "partyMs": 221301,
+          "creditsMs": 233081,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../actualde/progress.jsonl",
+          "step": "0044",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35267,
+              "002c0005"
+            ],
+            [
+              46905,
+              "002a000b"
+            ],
+            [
+              62313,
+              "00250006"
+            ],
+            [
+              68460,
+              "002d0003"
+            ],
+            [
+              78414,
+              "00280005"
+            ],
+            [
+              89221,
+              "00350003"
+            ],
+            [
+              103006,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 0.0892,
+        "medianHeadingDifference": 0.255,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "casede-033",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-100",
+            "browser": "casede-035",
+            "partyMs": 6219,
+            "browserOffsetMs": -318,
+            "cameraDistance": 2.9387,
+            "headingDifference": 69.59
+          },
+          {
+            "retail": "late-fin-106",
+            "browser": "casede-037",
+            "partyMs": 12454,
+            "browserOffsetMs": -651,
+            "cameraDistance": 3.8767,
+            "headingDifference": 16.29
+          },
+          {
+            "retail": "late-fin-112",
+            "browser": "casede-039",
+            "partyMs": 18636,
+            "browserOffsetMs": -930,
+            "cameraDistance": 6.0905,
+            "headingDifference": 33.87
+          },
+          {
+            "retail": "late-fin-118",
+            "browser": "casede-041",
+            "partyMs": 24855,
+            "browserOffsetMs": -1246,
+            "cameraDistance": 9.2175,
+            "headingDifference": 110.13
+          },
+          {
+            "retail": "late-fin-125",
+            "browser": "casede-044",
+            "partyMs": 31056,
+            "browserOffsetMs": 1404,
+            "cameraDistance": 4.8963,
+            "headingDifference": 3.78
+          },
+          {
+            "retail": "late-fin-131",
+            "browser": "casede-046",
+            "partyMs": 37284,
+            "browserOffsetMs": 1080,
+            "cameraDistance": 0.2281,
+            "headingDifference": 0.4
+          },
+          {
+            "retail": "late-fin-137",
+            "browser": "casede-048",
+            "partyMs": 43498,
+            "browserOffsetMs": 767,
+            "cameraDistance": 0.0555,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-143",
+            "browser": "casede-050",
+            "partyMs": 49761,
+            "browserOffsetMs": 405,
+            "cameraDistance": 0.6878,
+            "headingDifference": 1.0
+          },
+          {
+            "retail": "late-fin-149",
+            "browser": "casede-052",
+            "partyMs": 55976,
+            "browserOffsetMs": 91,
+            "cameraDistance": 0.1563,
+            "headingDifference": 2.31
+          },
+          {
+            "retail": "late-fin-156",
+            "browser": "casede-054",
+            "partyMs": 62216,
+            "browserOffsetMs": -247,
+            "cameraDistance": 0.5054,
+            "headingDifference": 75.0
+          },
+          {
+            "retail": "late-fin-162",
+            "browser": "casede-056",
+            "partyMs": 68429,
+            "browserOffsetMs": -558,
+            "cameraDistance": 0.2362,
+            "headingDifference": 1.22
+          },
+          {
+            "retail": "late-fin-168",
+            "browser": "casede-058",
+            "partyMs": 74658,
+            "browserOffsetMs": -887,
+            "cameraDistance": 1.2134,
+            "headingDifference": 16.86
+          },
+          {
+            "retail": "late-fin-174",
+            "browser": "casede-060",
+            "partyMs": 80891,
+            "browserOffsetMs": -1218,
+            "cameraDistance": 0.9238,
+            "headingDifference": 10.97
+          },
+          {
+            "retail": "late-fin-181",
+            "browser": "casede-063",
+            "partyMs": 87112,
+            "browserOffsetMs": 1413,
+            "cameraDistance": 0.1919,
+            "headingDifference": 5.36
+          },
+          {
+            "retail": "late-fin-187",
+            "browser": "casede-065",
+            "partyMs": 93302,
+            "browserOffsetMs": 1123,
+            "cameraDistance": 0.081,
+            "headingDifference": 0.98
+          },
+          {
+            "retail": "late-fin-193",
+            "browser": "casede-067",
+            "partyMs": 99497,
+            "browserOffsetMs": 828,
+            "cameraDistance": 0.0198,
+            "headingDifference": 0.13
+          },
+          {
+            "retail": "late-fin-199",
+            "browser": "casede-069",
+            "partyMs": 105682,
+            "browserOffsetMs": 544,
+            "cameraDistance": 0.272,
+            "headingDifference": 1.36
+          },
+          {
+            "retail": "late-fin-205",
+            "browser": "casede-071",
+            "partyMs": 111862,
+            "browserOffsetMs": 267,
+            "cameraDistance": 0.0003,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-212",
+            "browser": "casede-073",
+            "partyMs": 118058,
+            "browserOffsetMs": -27,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-218",
+            "browser": "casede-075",
+            "partyMs": 124263,
+            "browserOffsetMs": -331,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-224",
+            "browser": "casede-077",
+            "partyMs": 130482,
+            "browserOffsetMs": -649,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-230",
+            "browser": "casede-079",
+            "partyMs": 136683,
+            "browserOffsetMs": -948,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-236",
+            "browser": "casede-081",
+            "partyMs": 142882,
+            "browserOffsetMs": -1245,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-243",
+            "browser": "casede-084",
+            "partyMs": 149086,
+            "browserOffsetMs": 1404,
+            "cameraDistance": 0.0001,
+            "headingDifference": 0.02
+          },
+          {
+            "retail": "late-fin-249",
+            "browser": "casede-086",
+            "partyMs": 155294,
+            "browserOffsetMs": 1097,
+            "cameraDistance": 0.3321,
+            "headingDifference": 0.08
+          },
+          {
+            "retail": "late-fin-255",
+            "browser": "casede-088",
+            "partyMs": 161501,
+            "browserOffsetMs": 790,
+            "cameraDistance": 0.0973,
+            "headingDifference": 2.14
+          },
+          {
+            "retail": "late-fin-261",
+            "browser": "casede-090",
+            "partyMs": 167682,
+            "browserOffsetMs": 510,
+            "cameraDistance": 1.0556,
+            "headingDifference": 0.38
+          },
+          {
+            "retail": "late-fin-267",
+            "browser": "casede-092",
+            "partyMs": 173827,
+            "browserOffsetMs": 266,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-274",
+            "browser": "casede-094",
+            "partyMs": 179974,
+            "browserOffsetMs": 21,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-280",
+            "browser": "casede-096",
+            "partyMs": 186121,
+            "browserOffsetMs": -225,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-286",
+            "browser": "casede-098",
+            "partyMs": 192277,
+            "browserOffsetMs": -481,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-292",
+            "browser": "casede-100",
+            "partyMs": 198415,
+            "browserOffsetMs": -717,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-298",
+            "browser": "casede-102",
+            "partyMs": 204559,
+            "browserOffsetMs": -959,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-304",
+            "browser": "casede-104",
+            "partyMs": 210694,
+            "browserOffsetMs": -1193,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-310",
+            "browser": "casede-106",
+            "partyMs": 216830,
+            "browserOffsetMs": -1428,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "tommy-it": {
+      "source": "tommy-it.json",
+      "sourceLocale": "nl",
+      "targetLocale": "it",
+      "exitCodes": [
+        0
+      ],
+      "handoverCheck": {
+        "control": "tommy-nl-return",
+        "controlShot": "late-handover",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 86,
+        "controlCount": 86,
+        "missing": [],
+        "extra": [],
+        "sameSaveAsControl": true
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35296,
+          "002c0005"
+        ],
+        [
+          46959,
+          "002a000b"
+        ],
+        [
+          62383,
+          "00250006"
+        ],
+        [
+          68629,
+          "002d0003"
+        ],
+        [
+          78552,
+          "00280005"
+        ],
+        [
+          89307,
+          "00350003"
+        ],
+        [
+          103163,
+          "0027004a"
+        ]
+      ],
+      "comparedWith": "tommy-nl-return",
+      "comparedActors": {
+        "stockrestore": {
+          "control": 87,
+          "loaded": 87,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-handover": {
+          "control": 86,
+          "loaded": 86,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        },
+        "late-fin": {
+          "control": 98,
+          "loaded": 98,
+          "missing": [],
+          "extra": [],
+          "sameStory": true
+        }
+      },
+      "comparison": {
+        "retailSource": "tommy-it.json",
+        "browserSource": "../finalit/italian/frames.json",
+        "retail": {
+          "samples": 85,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 571,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 84943,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 303649,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 422015,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 34030,
+            "label": "late-reward-034"
+          },
+          "partyMs": 218706,
+          "creditsMs": 118366,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              3,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              10,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              4,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              3,
+              5,
+              7,
+              8,
+              11,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              4,
+              6,
+              7,
+              10,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              11
+            ],
+            "iFireworks8": [
+              1,
+              4,
+              5,
+              7,
+              12,
+              13
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        },
+        "browser": {
+          "samples": 150,
+          "phases": [
+            {
+              "label": "italian-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "italian-029",
+              "elapsed": 84115,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "italian-106",
+              "elapsed": 311055,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "italian-149",
+              "elapsed": 435790,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 34806,
+            "label": "italian-012"
+          },
+          "partyMs": 226940,
+          "creditsMs": 124735,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              14,
+              15
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../finalit/progress.jsonl",
+          "step": "0036",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35296,
+              "002c0005"
+            ],
+            [
+              46959,
+              "002a000b"
+            ],
+            [
+              62383,
+              "00250006"
+            ],
+            [
+              68629,
+              "002d0003"
+            ],
+            [
+              78552,
+              "00280005"
+            ],
+            [
+              89307,
+              "00350003"
+            ],
+            [
+              103163,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 2.5758,
+        "medianHeadingDifference": 21.14,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "italian-029",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-091",
+            "browser": "italian-030",
+            "partyMs": 6310,
+            "browserOffsetMs": 180,
+            "cameraDistance": 5.2306,
+            "headingDifference": 136.1
+          },
+          {
+            "retail": "late-fin-097",
+            "browser": "italian-032",
+            "partyMs": 12680,
+            "browserOffsetMs": -388,
+            "cameraDistance": 13.8354,
+            "headingDifference": 8.3
+          },
+          {
+            "retail": "late-fin-104",
+            "browser": "italian-034",
+            "partyMs": 18944,
+            "browserOffsetMs": -850,
+            "cameraDistance": 16.6526,
+            "headingDifference": 20.63
+          },
+          {
+            "retail": "late-fin-110",
+            "browser": "italian-036",
+            "partyMs": 25210,
+            "browserOffsetMs": -1314,
+            "cameraDistance": 32.4811,
+            "headingDifference": 77.66
+          },
+          {
+            "retail": "late-fin-116",
+            "browser": "italian-039",
+            "partyMs": 31508,
+            "browserOffsetMs": 1090,
+            "cameraDistance": 37.4666,
+            "headingDifference": 100.25
+          },
+          {
+            "retail": "late-fin-123",
+            "browser": "italian-041",
+            "partyMs": 37777,
+            "browserOffsetMs": 622,
+            "cameraDistance": 34.4321,
+            "headingDifference": 2.21
+          },
+          {
+            "retail": "late-fin-129",
+            "browser": "italian-043",
+            "partyMs": 44078,
+            "browserOffsetMs": 122,
+            "cameraDistance": 2.0747,
+            "headingDifference": 3.4
+          },
+          {
+            "retail": "late-fin-135",
+            "browser": "italian-045",
+            "partyMs": 50267,
+            "browserOffsetMs": -267,
+            "cameraDistance": 6.19,
+            "headingDifference": 80.46
+          },
+          {
+            "retail": "late-fin-141",
+            "browser": "italian-047",
+            "partyMs": 56540,
+            "browserOffsetMs": -739,
+            "cameraDistance": 2.5135,
+            "headingDifference": 24.0
+          },
+          {
+            "retail": "late-fin-148",
+            "browser": "italian-049",
+            "partyMs": 62814,
+            "browserOffsetMs": -1211,
+            "cameraDistance": 1.8697,
+            "headingDifference": 108.32
+          },
+          {
+            "retail": "late-fin-154",
+            "browser": "italian-052",
+            "partyMs": 69079,
+            "browserOffsetMs": 1226,
+            "cameraDistance": 0.5418,
+            "headingDifference": 4.64
+          },
+          {
+            "retail": "late-fin-160",
+            "browser": "italian-054",
+            "partyMs": 75428,
+            "browserOffsetMs": 677,
+            "cameraDistance": 2.7361,
+            "headingDifference": 37.61
+          },
+          {
+            "retail": "late-fin-166",
+            "browser": "italian-056",
+            "partyMs": 81676,
+            "browserOffsetMs": 230,
+            "cameraDistance": 2.1937,
+            "headingDifference": 141.81
+          },
+          {
+            "retail": "late-fin-173",
+            "browser": "italian-058",
+            "partyMs": 88003,
+            "browserOffsetMs": -296,
+            "cameraDistance": 3.7026,
+            "headingDifference": 128.94
+          },
+          {
+            "retail": "late-fin-179",
+            "browser": "italian-060",
+            "partyMs": 94391,
+            "browserOffsetMs": -882,
+            "cameraDistance": 2.6381,
+            "headingDifference": 45.67
+          },
+          {
+            "retail": "late-fin-185",
+            "browser": "italian-062",
+            "partyMs": 100725,
+            "browserOffsetMs": -1413,
+            "cameraDistance": 1.8356,
+            "headingDifference": 131.21
+          },
+          {
+            "retail": "late-fin-192",
+            "browser": "italian-065",
+            "partyMs": 107027,
+            "browserOffsetMs": 988,
+            "cameraDistance": 1.9961,
+            "headingDifference": 15.59
+          },
+          {
+            "retail": "late-fin-198",
+            "browser": "italian-067",
+            "partyMs": 113278,
+            "browserOffsetMs": 538,
+            "cameraDistance": 0.6692,
+            "headingDifference": 2.77
+          },
+          {
+            "retail": "late-fin-204",
+            "browser": "italian-069",
+            "partyMs": 119508,
+            "browserOffsetMs": 108,
+            "cameraDistance": 4.7402,
+            "headingDifference": 167.71
+          },
+          {
+            "retail": "late-fin-211",
+            "browser": "italian-071",
+            "partyMs": 125731,
+            "browserOffsetMs": -315,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-217",
+            "browser": "italian-073",
+            "partyMs": 131955,
+            "browserOffsetMs": -736,
+            "cameraDistance": 12.3626,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-223",
+            "browser": "italian-075",
+            "partyMs": 138175,
+            "browserOffsetMs": -1156,
+            "cameraDistance": 12.3624,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-229",
+            "browser": "italian-078",
+            "partyMs": 144389,
+            "browserOffsetMs": 1330,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-235",
+            "browser": "italian-080",
+            "partyMs": 150610,
+            "browserOffsetMs": 912,
+            "cameraDistance": 0.9413,
+            "headingDifference": 149.22
+          },
+          {
+            "retail": "late-fin-242",
+            "browser": "italian-082",
+            "partyMs": 156833,
+            "browserOffsetMs": 490,
+            "cameraDistance": 10.902,
+            "headingDifference": 0.39
+          },
+          {
+            "retail": "late-fin-248",
+            "browser": "italian-084",
+            "partyMs": 163044,
+            "browserOffsetMs": 81,
+            "cameraDistance": 7.4298,
+            "headingDifference": 26.78
+          },
+          {
+            "retail": "late-fin-254",
+            "browser": "italian-086",
+            "partyMs": 169217,
+            "browserOffsetMs": -290,
+            "cameraDistance": 11.4031,
+            "headingDifference": 21.65
+          },
+          {
+            "retail": "late-fin-260",
+            "browser": "italian-088",
+            "partyMs": 175374,
+            "browserOffsetMs": -645,
+            "cameraDistance": 4.2861,
+            "headingDifference": 1.15
+          },
+          {
+            "retail": "late-fin-266",
+            "browser": "italian-090",
+            "partyMs": 181525,
+            "browserOffsetMs": -993,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-273",
+            "browser": "italian-092",
+            "partyMs": 187739,
+            "browserOffsetMs": -1406,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-279",
+            "browser": "italian-095",
+            "partyMs": 193919,
+            "browserOffsetMs": 1115,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-285",
+            "browser": "italian-097",
+            "partyMs": 200104,
+            "browserOffsetMs": 729,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-291",
+            "browser": "italian-099",
+            "partyMs": 206281,
+            "browserOffsetMs": 353,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-297",
+            "browser": "italian-101",
+            "partyMs": 212446,
+            "browserOffsetMs": -10,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-303",
+            "browser": "italian-103",
+            "partyMs": 218570,
+            "browserOffsetMs": -332,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "tommy-nl-return": {
+      "source": "tommy-nl-return.json",
+      "sourceLocale": "nl",
+      "targetLocale": "nl",
+      "exitCodes": [
+        0
+      ],
+      "handoverCheck": {
+        "control": "tour-nl",
+        "controlShot": "bedroom",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 86,
+        "controlCount": 87,
+        "missing": [
+          [
+            0,
+            46,
+            46
+          ]
+        ],
+        "extra": [],
+        "sameSaveAsControl": false
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35333,
+          "002c0005"
+        ],
+        [
+          46943,
+          "002a000b"
+        ],
+        [
+          62377,
+          "00250006"
+        ],
+        [
+          68577,
+          "002d0003"
+        ],
+        [
+          78491,
+          "00280005"
+        ],
+        [
+          89287,
+          "00350003"
+        ],
+        [
+          103090,
+          "0027004a"
+        ]
+      ],
+      "comparison": {
+        "retailSource": "tommy-nl-return.json",
+        "browserSource": "../nlstory/tommynl/frames.json",
+        "retail": {
+          "samples": 86,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 556,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 84210,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 302941,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 428400,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 33994,
+            "label": "late-reward-034"
+          },
+          "partyMs": 218731,
+          "creditsMs": 125459,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              3,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              5,
+              7,
+              8,
+              10,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              3,
+              4,
+              9,
+              11
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              12,
+              13,
+              16
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              4,
+              6,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        },
+        "browser": {
+          "samples": 189,
+          "phases": [
+            {
+              "label": "tommynl-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "tommynl-037",
+              "elapsed": 85121,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "tommynl-134",
+              "elapsed": 311664,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "tommynl-188",
+              "elapsed": 435886,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 34511,
+            "label": "tommynl-015"
+          },
+          "partyMs": 226543,
+          "creditsMs": 124222,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              11
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              11,
+              12,
+              13,
+              14,
+              16
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../nlstory/progress.jsonl",
+          "step": "2740",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35333,
+              "002c0005"
+            ],
+            [
+              46943,
+              "002a000b"
+            ],
+            [
+              62377,
+              "00250006"
+            ],
+            [
+              68577,
+              "002d0003"
+            ],
+            [
+              78491,
+              "00280005"
+            ],
+            [
+              89287,
+              "00350003"
+            ],
+            [
+              103090,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 2.5251,
+        "medianHeadingDifference": 28.53,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "tommynl-037",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-090",
+            "browser": "tommynl-038",
+            "partyMs": 6249,
+            "browserOffsetMs": -543,
+            "cameraDistance": 5.0154,
+            "headingDifference": 131.89
+          },
+          {
+            "retail": "late-fin-097",
+            "browser": "tommynl-041",
+            "partyMs": 12494,
+            "browserOffsetMs": 114,
+            "cameraDistance": 12.4793,
+            "headingDifference": 32.61
+          },
+          {
+            "retail": "late-fin-103",
+            "browser": "tommynl-044",
+            "partyMs": 18733,
+            "browserOffsetMs": 774,
+            "cameraDistance": 13.8418,
+            "headingDifference": 65.76
+          },
+          {
+            "retail": "late-fin-109",
+            "browser": "tommynl-046",
+            "partyMs": 25019,
+            "browserOffsetMs": -911,
+            "cameraDistance": 28.2478,
+            "headingDifference": 74.52
+          },
+          {
+            "retail": "late-fin-115",
+            "browser": "tommynl-049",
+            "partyMs": 31312,
+            "browserOffsetMs": -304,
+            "cameraDistance": 37.1182,
+            "headingDifference": 92.29
+          },
+          {
+            "retail": "late-fin-122",
+            "browser": "tommynl-052",
+            "partyMs": 37576,
+            "browserOffsetMs": 334,
+            "cameraDistance": 32.2695,
+            "headingDifference": 20.31
+          },
+          {
+            "retail": "late-fin-128",
+            "browser": "tommynl-055",
+            "partyMs": 43811,
+            "browserOffsetMs": 1001,
+            "cameraDistance": 1.3563,
+            "headingDifference": 2.56
+          },
+          {
+            "retail": "late-fin-134",
+            "browser": "tommynl-057",
+            "partyMs": 50050,
+            "browserOffsetMs": -636,
+            "cameraDistance": 5.982,
+            "headingDifference": 79.61
+          },
+          {
+            "retail": "late-fin-140",
+            "browser": "tommynl-060",
+            "partyMs": 56358,
+            "browserOffsetMs": -44,
+            "cameraDistance": 1.5963,
+            "headingDifference": 19.77
+          },
+          {
+            "retail": "late-fin-147",
+            "browser": "tommynl-063",
+            "partyMs": 62607,
+            "browserOffsetMs": 608,
+            "cameraDistance": 1.4109,
+            "headingDifference": 109.18
+          },
+          {
+            "retail": "late-fin-153",
+            "browser": "tommynl-065",
+            "partyMs": 68864,
+            "browserOffsetMs": -1048,
+            "cameraDistance": 0.8855,
+            "headingDifference": 24.45
+          },
+          {
+            "retail": "late-fin-159",
+            "browser": "tommynl-068",
+            "partyMs": 75153,
+            "browserOffsetMs": -436,
+            "cameraDistance": 2.6991,
+            "headingDifference": 41.35
+          },
+          {
+            "retail": "late-fin-165",
+            "browser": "tommynl-071",
+            "partyMs": 81412,
+            "browserOffsetMs": 206,
+            "cameraDistance": 1.8739,
+            "headingDifference": 128.51
+          },
+          {
+            "retail": "late-fin-172",
+            "browser": "tommynl-074",
+            "partyMs": 87632,
+            "browserOffsetMs": 886,
+            "cameraDistance": 2.4658,
+            "headingDifference": 137.74
+          },
+          {
+            "retail": "late-fin-178",
+            "browser": "tommynl-076",
+            "partyMs": 93850,
+            "browserOffsetMs": -732,
+            "cameraDistance": 2.5843,
+            "headingDifference": 47.05
+          },
+          {
+            "retail": "late-fin-184",
+            "browser": "tommynl-079",
+            "partyMs": 100065,
+            "browserOffsetMs": -45,
+            "cameraDistance": 0.944,
+            "headingDifference": 116.86
+          },
+          {
+            "retail": "late-fin-190",
+            "browser": "tommynl-082",
+            "partyMs": 106273,
+            "browserOffsetMs": 648,
+            "cameraDistance": 1.6505,
+            "headingDifference": 14.76
+          },
+          {
+            "retail": "late-fin-197",
+            "browser": "tommynl-084",
+            "partyMs": 112481,
+            "browserOffsetMs": -959,
+            "cameraDistance": 1.5603,
+            "headingDifference": 6.62
+          },
+          {
+            "retail": "late-fin-203",
+            "browser": "tommynl-087",
+            "partyMs": 118754,
+            "browserOffsetMs": -330,
+            "cameraDistance": 4.7402,
+            "headingDifference": 167.71
+          },
+          {
+            "retail": "late-fin-209",
+            "browser": "tommynl-090",
+            "partyMs": 125008,
+            "browserOffsetMs": 316,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-215",
+            "browser": "tommynl-093",
+            "partyMs": 131252,
+            "browserOffsetMs": 974,
+            "cameraDistance": 12.3626,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-222",
+            "browser": "tommynl-095",
+            "partyMs": 137482,
+            "browserOffsetMs": -655,
+            "cameraDistance": 12.3624,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-228",
+            "browser": "tommynl-098",
+            "partyMs": 143715,
+            "browserOffsetMs": 14,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-234",
+            "browser": "tommynl-101",
+            "partyMs": 149928,
+            "browserOffsetMs": 701,
+            "cameraDistance": 4.7898,
+            "headingDifference": 174.18
+          },
+          {
+            "retail": "late-fin-240",
+            "browser": "tommynl-103",
+            "partyMs": 156139,
+            "browserOffsetMs": -908,
+            "cameraDistance": 10.6377,
+            "headingDifference": 2.61
+          },
+          {
+            "retail": "late-fin-246",
+            "browser": "tommynl-106",
+            "partyMs": 162360,
+            "browserOffsetMs": -227,
+            "cameraDistance": 7.3142,
+            "headingDifference": 33.15
+          },
+          {
+            "retail": "late-fin-253",
+            "browser": "tommynl-109",
+            "partyMs": 168548,
+            "browserOffsetMs": 486,
+            "cameraDistance": 9.5457,
+            "headingDifference": 14.76
+          },
+          {
+            "retail": "late-fin-259",
+            "browser": "tommynl-111",
+            "partyMs": 174718,
+            "browserOffsetMs": -1084,
+            "cameraDistance": 4.9182,
+            "headingDifference": 1.04
+          },
+          {
+            "retail": "late-fin-265",
+            "browser": "tommynl-114",
+            "partyMs": 180913,
+            "browserOffsetMs": -377,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-271",
+            "browser": "tommynl-117",
+            "partyMs": 187134,
+            "browserOffsetMs": 303,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-277",
+            "browser": "tommynl-120",
+            "partyMs": 193340,
+            "browserOffsetMs": 998,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-284",
+            "browser": "tommynl-122",
+            "partyMs": 199564,
+            "browserOffsetMs": -627,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-290",
+            "browser": "tommynl-125",
+            "partyMs": 205720,
+            "browserOffsetMs": 118,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-296",
+            "browser": "tommynl-128",
+            "partyMs": 211935,
+            "browserOffsetMs": 804,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-302",
+            "browser": "tommynl-130",
+            "partyMs": 218055,
+            "browserOffsetMs": -714,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "br-handoff": {
+      "source": "br-handoff.json",
+      "sourceLocale": "pt-BR",
+      "targetLocale": "pt-BR",
+      "exitCodes": [
+        0,
+        0
+      ],
+      "handoverCheck": {
+        "control": "tour-pt-BR",
+        "controlShot": "bedroom",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 87,
+        "controlCount": 87,
+        "missing": [],
+        "extra": [],
+        "sameSaveAsControl": false
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35248,
+          "002c0005"
+        ],
+        [
+          46856,
+          "002a000b"
+        ],
+        [
+          62293,
+          "00250006"
+        ],
+        [
+          68456,
+          "002d0003"
+        ],
+        [
+          78371,
+          "00280005"
+        ],
+        [
+          89126,
+          "00350003"
+        ],
+        [
+          102942,
+          "0027004a"
+        ]
+      ],
+      "automaticCase": {
+        "before": {},
+        "beforeFlags": {
+          "14": 0,
+          "18": 0,
+          "28": 0
+        },
+        "firstHeldMs": 541,
+        "introOnReload": 1,
+        "introAtSpace": 0,
+        "whenHeld": {
+          "14": "iTommy",
+          "18": "iBinocularsWithCase"
+        },
+        "voices": [
+          "002700af",
+          "00290009",
+          "00290004"
+        ]
+      },
+      "comparison": {
+        "retailSource": "br-handoff.json",
+        "browserSource": "../brstory/brtommy/frames.json",
+        "retail": {
+          "samples": 88,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 541,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 89230,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 307696,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 420722,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 39906,
+            "label": "late-reward-040"
+          },
+          "partyMs": 218466,
+          "creditsMs": 113026,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              6,
+              7,
+              9,
+              10,
+              12
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              5,
+              7,
+              8,
+              10,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              11,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              11,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "browser": {
+          "samples": 214,
+          "phases": [
+            {
+              "label": "brtommy-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "brtommy-044",
+              "elapsed": 90210,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "brtommy-152",
+              "elapsed": 315250,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "brtommy-213",
+              "elapsed": 440323,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 38957,
+            "label": "brtommy-019"
+          },
+          "partyMs": 225040,
+          "creditsMs": 125073,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              1,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              2,
+              3,
+              6,
+              7,
+              8,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              4,
+              5,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              11,
+              12
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              12,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              14,
+              16
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../brstory/progress.jsonl",
+          "step": "2721",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35248,
+              "002c0005"
+            ],
+            [
+              46856,
+              "002a000b"
+            ],
+            [
+              62293,
+              "00250006"
+            ],
+            [
+              68456,
+              "002d0003"
+            ],
+            [
+              78371,
+              "00280005"
+            ],
+            [
+              89126,
+              "00350003"
+            ],
+            [
+              102942,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 2.6673,
+        "medianHeadingDifference": 27.4,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "brtommy-044",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-095",
+            "browser": "brtommy-045",
+            "partyMs": 6210,
+            "browserOffsetMs": -557,
+            "cameraDistance": 4.9411,
+            "headingDifference": 130.22
+          },
+          {
+            "retail": "late-fin-101",
+            "browser": "brtommy-048",
+            "partyMs": 12430,
+            "browserOffsetMs": -627,
+            "cameraDistance": 12.9905,
+            "headingDifference": 21.46
+          },
+          {
+            "retail": "late-fin-108",
+            "browser": "brtommy-051",
+            "partyMs": 18621,
+            "browserOffsetMs": -668,
+            "cameraDistance": 13.6665,
+            "headingDifference": 28.2
+          },
+          {
+            "retail": "late-fin-114",
+            "browser": "brtommy-054",
+            "partyMs": 24824,
+            "browserOffsetMs": -721,
+            "cameraDistance": 27.3631,
+            "headingDifference": 68.42
+          },
+          {
+            "retail": "late-fin-120",
+            "browser": "brtommy-057",
+            "partyMs": 31022,
+            "browserOffsetMs": -768,
+            "cameraDistance": 38.428,
+            "headingDifference": 63.74
+          },
+          {
+            "retail": "late-fin-126",
+            "browser": "brtommy-060",
+            "partyMs": 37218,
+            "browserOffsetMs": -811,
+            "cameraDistance": 41.707,
+            "headingDifference": 22.13
+          },
+          {
+            "retail": "late-fin-132",
+            "browser": "brtommy-063",
+            "partyMs": 43397,
+            "browserOffsetMs": -840,
+            "cameraDistance": 4.6841,
+            "headingDifference": 8.45
+          },
+          {
+            "retail": "late-fin-139",
+            "browser": "brtommy-066",
+            "partyMs": 49588,
+            "browserOffsetMs": -880,
+            "cameraDistance": 5.8794,
+            "headingDifference": 78.57
+          },
+          {
+            "retail": "late-fin-145",
+            "browser": "brtommy-069",
+            "partyMs": 55785,
+            "browserOffsetMs": -927,
+            "cameraDistance": 2.6539,
+            "headingDifference": 22.55
+          },
+          {
+            "retail": "late-fin-151",
+            "browser": "brtommy-072",
+            "partyMs": 61978,
+            "browserOffsetMs": -968,
+            "cameraDistance": 1.5598,
+            "headingDifference": 81.97
+          },
+          {
+            "retail": "late-fin-157",
+            "browser": "brtommy-075",
+            "partyMs": 68179,
+            "browserOffsetMs": -1021,
+            "cameraDistance": 1.0469,
+            "headingDifference": 64.07
+          },
+          {
+            "retail": "late-fin-163",
+            "browser": "brtommy-079",
+            "partyMs": 74391,
+            "browserOffsetMs": 968,
+            "cameraDistance": 2.1942,
+            "headingDifference": 41.31
+          },
+          {
+            "retail": "late-fin-170",
+            "browser": "brtommy-082",
+            "partyMs": 80590,
+            "browserOffsetMs": 920,
+            "cameraDistance": 1.5448,
+            "headingDifference": 123.99
+          },
+          {
+            "retail": "late-fin-176",
+            "browser": "brtommy-085",
+            "partyMs": 86782,
+            "browserOffsetMs": 879,
+            "cameraDistance": 2.6808,
+            "headingDifference": 118.28
+          },
+          {
+            "retail": "late-fin-182",
+            "browser": "brtommy-088",
+            "partyMs": 92972,
+            "browserOffsetMs": 840,
+            "cameraDistance": 2.4525,
+            "headingDifference": 46.17
+          },
+          {
+            "retail": "late-fin-188",
+            "browser": "brtommy-091",
+            "partyMs": 99177,
+            "browserOffsetMs": 786,
+            "cameraDistance": 0.9143,
+            "headingDifference": 117.84
+          },
+          {
+            "retail": "late-fin-194",
+            "browser": "brtommy-094",
+            "partyMs": 105379,
+            "browserOffsetMs": 736,
+            "cameraDistance": 1.2737,
+            "headingDifference": 14.04
+          },
+          {
+            "retail": "late-fin-201",
+            "browser": "brtommy-097",
+            "partyMs": 111575,
+            "browserOffsetMs": 692,
+            "cameraDistance": 1.0819,
+            "headingDifference": 4.49
+          },
+          {
+            "retail": "late-fin-207",
+            "browser": "brtommy-100",
+            "partyMs": 117767,
+            "browserOffsetMs": 650,
+            "cameraDistance": 4.7402,
+            "headingDifference": 167.71
+          },
+          {
+            "retail": "late-fin-213",
+            "browser": "brtommy-103",
+            "partyMs": 123967,
+            "browserOffsetMs": 602,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-219",
+            "browser": "brtommy-106",
+            "partyMs": 130159,
+            "browserOffsetMs": 563,
+            "cameraDistance": 12.3626,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-225",
+            "browser": "brtommy-109",
+            "partyMs": 136362,
+            "browserOffsetMs": 510,
+            "cameraDistance": 12.3624,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-232",
+            "browser": "brtommy-112",
+            "partyMs": 142554,
+            "browserOffsetMs": 469,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-238",
+            "browser": "brtommy-115",
+            "partyMs": 148748,
+            "browserOffsetMs": 425,
+            "cameraDistance": 4.7898,
+            "headingDifference": 174.18
+          },
+          {
+            "retail": "late-fin-244",
+            "browser": "brtommy-118",
+            "partyMs": 154937,
+            "browserOffsetMs": 387,
+            "cameraDistance": 6.5751,
+            "headingDifference": 1.7
+          },
+          {
+            "retail": "late-fin-250",
+            "browser": "brtommy-121",
+            "partyMs": 161145,
+            "browserOffsetMs": 329,
+            "cameraDistance": 6.6307,
+            "headingDifference": 45.23
+          },
+          {
+            "retail": "late-fin-256",
+            "browser": "brtommy-124",
+            "partyMs": 167328,
+            "browserOffsetMs": 297,
+            "cameraDistance": 8.671,
+            "headingDifference": 26.6
+          },
+          {
+            "retail": "late-fin-263",
+            "browser": "brtommy-127",
+            "partyMs": 173472,
+            "browserOffsetMs": 307,
+            "cameraDistance": 4.5363,
+            "headingDifference": 1.1
+          },
+          {
+            "retail": "late-fin-269",
+            "browser": "brtommy-130",
+            "partyMs": 179612,
+            "browserOffsetMs": 320,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-275",
+            "browser": "brtommy-133",
+            "partyMs": 185746,
+            "browserOffsetMs": 337,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-281",
+            "browser": "brtommy-136",
+            "partyMs": 191892,
+            "browserOffsetMs": 340,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-287",
+            "browser": "brtommy-139",
+            "partyMs": 198030,
+            "browserOffsetMs": 354,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-293",
+            "browser": "brtommy-142",
+            "partyMs": 204179,
+            "browserOffsetMs": 355,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-299",
+            "browser": "brtommy-145",
+            "partyMs": 210317,
+            "browserOffsetMs": 368,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-306",
+            "browser": "brtommy-148",
+            "partyMs": 216452,
+            "browserOffsetMs": 386,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    },
+    "pt-handoff": {
+      "source": "pt-handoff.json",
+      "sourceLocale": "pt-PT",
+      "targetLocale": "pt-PT",
+      "exitCodes": [
+        0,
+        0
+      ],
+      "handoverCheck": {
+        "control": "tour-pt-PT",
+        "controlShot": "bedroom",
+        "roleIds": {
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ]
+        },
+        "actorCount": 87,
+        "controlCount": 87,
+        "missing": [],
+        "extra": [],
+        "sameSaveAsControl": false
+      },
+      "sceneOnLoad": "3rdfloor",
+      "firstHeld": "late-reward",
+      "before": {
+        "set": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          22,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          33,
+          34,
+          35,
+          36,
+          37,
+          39,
+          40,
+          45
+        ],
+        "task": 3,
+        "facets": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "partyChannel2ElapsedMs": [
+        [
+          35207,
+          "002c0005"
+        ],
+        [
+          46852,
+          "002a000b"
+        ],
+        [
+          62248,
+          "00250006"
+        ],
+        [
+          68434,
+          "002d0003"
+        ],
+        [
+          78359,
+          "00280005"
+        ],
+        [
+          89109,
+          "00350003"
+        ],
+        [
+          102959,
+          "0027004a"
+        ]
+      ],
+      "automaticCase": {
+        "before": {},
+        "beforeFlags": {
+          "14": 0,
+          "18": 0,
+          "28": 0
+        },
+        "firstHeldMs": 532,
+        "introOnReload": 1,
+        "introAtSpace": 0,
+        "whenHeld": {
+          "14": "iTommy",
+          "18": "iBinocularsWithCase"
+        },
+        "voices": [
+          "002700af",
+          "00290009",
+          "00290004"
+        ]
+      },
+      "comparison": {
+        "retailSource": "pt-handoff.json",
+        "browserSource": "../lusitania/european/frames.json",
+        "retail": {
+          "samples": 88,
+          "phases": [
+            {
+              "label": "late-reward",
+              "elapsed": 532,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "late-fin",
+              "elapsed": 89003,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-credits",
+              "elapsed": 307533,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "late-title",
+              "elapsed": 420363,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 39893,
+            "label": "late-reward-040"
+          },
+          "partyMs": 218530,
+          "creditsMs": 112830,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              1,
+              4,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              1,
+              2,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              1,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12
+            ],
+            "iFireworks15": [
+              1,
+              2,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              6,
+              7,
+              9,
+              10,
+              12
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              5,
+              7,
+              8,
+              10,
+              13
+            ],
+            "iFireworks3": [
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              4,
+              7,
+              8,
+              10,
+              12
+            ],
+            "iFireworks5": [
+              1,
+              2,
+              3,
+              6,
+              7,
+              9,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              1,
+              2,
+              4,
+              6,
+              8,
+              9,
+              10
+            ],
+            "iFireworks8": [
+              1,
+              5,
+              7,
+              11,
+              12,
+              13,
+              15
+            ],
+            "iFireworks9": [
+              1,
+              2,
+              3,
+              6,
+              8,
+              10,
+              11,
+              13
+            ]
+          }
+        },
+        "browser": {
+          "samples": 152,
+          "phases": [
+            {
+              "label": "european-000",
+              "elapsed": 0,
+              "state": [
+                "3rdfloor",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                0,
+                1,
+                1
+              ],
+              "remaining": 1
+            },
+            {
+              "label": "european-031",
+              "elapsed": 89916,
+              "state": [
+                "fin",
+                9
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "european-108",
+              "elapsed": 315543,
+              "state": [
+                "fin",
+                22
+              ],
+              "flags": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "remaining": 0
+            },
+            {
+              "label": "european-151",
+              "elapsed": 440261,
+              "state": [
+                "marelle_4",
+                9
+              ],
+              "flags": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "remaining": 5
+            }
+          ],
+          "firstComplete": {
+            "elapsed": 40604,
+            "label": "european-014"
+          },
+          "partyMs": 225627,
+          "creditsMs": 124718,
+          "rulesSeen": {
+            "iConclusionDance": [
+              0,
+              1
+            ],
+            "iConclusionGateLeft": [
+              0
+            ],
+            "iConclusionGateRight": [
+              0
+            ],
+            "iConclusionHype": [
+              0
+            ],
+            "iConclusionLaura": [
+              0
+            ],
+            "iDummyDJ": [
+              0,
+              1,
+              2,
+              3,
+              5
+            ],
+            "iFireworks": [
+              0,
+              1,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10
+            ],
+            "iFireworks10": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8
+            ],
+            "iFireworks11": [
+              0,
+              1,
+              3,
+              6,
+              7,
+              9
+            ],
+            "iFireworks12": [
+              0,
+              1,
+              3,
+              4
+            ],
+            "iFireworks13": [
+              0,
+              1,
+              2,
+              4,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "iFireworks15": [
+              0,
+              1,
+              2,
+              5,
+              6,
+              7
+            ],
+            "iFireworks16": [
+              0,
+              2,
+              4,
+              6,
+              7,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks2a": [
+              0,
+              1,
+              2,
+              3,
+              5,
+              7,
+              8,
+              10,
+              11,
+              12,
+              13
+            ],
+            "iFireworks3": [
+              0,
+              1,
+              3,
+              4,
+              5
+            ],
+            "iFireworks4a": [
+              0,
+              2,
+              3,
+              4,
+              7,
+              8,
+              10
+            ],
+            "iFireworks5": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              7,
+              9,
+              10,
+              12,
+              14
+            ],
+            "iFireworks6": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              9,
+              10,
+              13
+            ],
+            "iFireworks7": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              8,
+              9,
+              10,
+              11
+            ],
+            "iFireworks8": [
+              0,
+              1,
+              4,
+              5,
+              6,
+              7,
+              8,
+              12,
+              13,
+              14,
+              15
+            ],
+            "iFireworks9": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              6,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        },
+        "partySound": {
+          "browserSource": "../lusitania/progress.jsonl",
+          "step": "2686",
+          "browserBetweenMusicCues": [
+            "002c0005",
+            "002a000b",
+            "00250006",
+            "002d0003",
+            "00280005",
+            "00350003",
+            "0027004a"
+          ],
+          "retailChannel2Ms": [
+            [
+              35207,
+              "002c0005"
+            ],
+            [
+              46852,
+              "002a000b"
+            ],
+            [
+              62248,
+              "00250006"
+            ],
+            [
+              68434,
+              "002d0003"
+            ],
+            [
+              78359,
+              "00280005"
+            ],
+            [
+              89109,
+              "00350003"
+            ],
+            [
+              102959,
+              "0027004a"
+            ]
+          ],
+          "match": true
+        },
+        "sameStatesAndRewards": true,
+        "sameActorNames": true,
+        "medianCameraDistance": 2.4106,
+        "medianHeadingDifference": 22.405,
+        "pairedCameras": [
+          {
+            "retail": "late-fin",
+            "browser": "european-031",
+            "partyMs": 0,
+            "browserOffsetMs": 0,
+            "cameraDistance": 7.3626,
+            "headingDifference": 55.15
+          },
+          {
+            "retail": "late-fin-095",
+            "browser": "european-032",
+            "partyMs": 6211,
+            "browserOffsetMs": -1020,
+            "cameraDistance": 5.0154,
+            "headingDifference": 131.89
+          },
+          {
+            "retail": "late-fin-101",
+            "browser": "european-034",
+            "partyMs": 12424,
+            "browserOffsetMs": -1433,
+            "cameraDistance": 13.3906,
+            "headingDifference": 2.97
+          },
+          {
+            "retail": "late-fin-107",
+            "browser": "european-037",
+            "partyMs": 18620,
+            "browserOffsetMs": 1072,
+            "cameraDistance": 13.9655,
+            "headingDifference": 79.5
+          },
+          {
+            "retail": "late-fin-114",
+            "browser": "european-039",
+            "partyMs": 24838,
+            "browserOffsetMs": 653,
+            "cameraDistance": 15.9155,
+            "headingDifference": 78.02
+          },
+          {
+            "retail": "late-fin-120",
+            "browser": "european-041",
+            "partyMs": 31050,
+            "browserOffsetMs": 243,
+            "cameraDistance": 33.3575,
+            "headingDifference": 96.45
+          },
+          {
+            "retail": "late-fin-126",
+            "browser": "european-043",
+            "partyMs": 37237,
+            "browserOffsetMs": -144,
+            "cameraDistance": 33.1703,
+            "headingDifference": 4.51
+          },
+          {
+            "retail": "late-fin-132",
+            "browser": "european-045",
+            "partyMs": 43421,
+            "browserOffsetMs": -528,
+            "cameraDistance": 1.9471,
+            "headingDifference": 3.52
+          },
+          {
+            "retail": "late-fin-138",
+            "browser": "european-047",
+            "partyMs": 49620,
+            "browserOffsetMs": -927,
+            "cameraDistance": 5.846,
+            "headingDifference": 78.75
+          },
+          {
+            "retail": "late-fin-145",
+            "browser": "european-049",
+            "partyMs": 55822,
+            "browserOffsetMs": -1327,
+            "cameraDistance": 2.554,
+            "headingDifference": 22.63
+          },
+          {
+            "retail": "late-fin-151",
+            "browser": "european-052",
+            "partyMs": 62031,
+            "browserOffsetMs": 1165,
+            "cameraDistance": 1.1686,
+            "headingDifference": 91.55
+          },
+          {
+            "retail": "late-fin-157",
+            "browser": "european-054",
+            "partyMs": 68224,
+            "browserOffsetMs": 773,
+            "cameraDistance": 0.4275,
+            "headingDifference": 4.9
+          },
+          {
+            "retail": "late-fin-163",
+            "browser": "european-056",
+            "partyMs": 74422,
+            "browserOffsetMs": 376,
+            "cameraDistance": 2.2672,
+            "headingDifference": 41.81
+          },
+          {
+            "retail": "late-fin-169",
+            "browser": "european-058",
+            "partyMs": 80625,
+            "browserOffsetMs": -27,
+            "cameraDistance": 1.7699,
+            "headingDifference": 135.75
+          },
+          {
+            "retail": "late-fin-176",
+            "browser": "european-060",
+            "partyMs": 86833,
+            "browserOffsetMs": -434,
+            "cameraDistance": 3.2328,
+            "headingDifference": 114.58
+          },
+          {
+            "retail": "late-fin-182",
+            "browser": "european-062",
+            "partyMs": 93035,
+            "browserOffsetMs": -834,
+            "cameraDistance": 2.8815,
+            "headingDifference": 58.19
+          },
+          {
+            "retail": "late-fin-188",
+            "browser": "european-064",
+            "partyMs": 99255,
+            "browserOffsetMs": -1252,
+            "cameraDistance": 1.8127,
+            "headingDifference": 133.2
+          },
+          {
+            "retail": "late-fin-194",
+            "browser": "european-067",
+            "partyMs": 105468,
+            "browserOffsetMs": 1237,
+            "cameraDistance": 1.2361,
+            "headingDifference": 11.86
+          },
+          {
+            "retail": "late-fin-201",
+            "browser": "european-069",
+            "partyMs": 111677,
+            "browserOffsetMs": 829,
+            "cameraDistance": 0.7044,
+            "headingDifference": 2.94
+          },
+          {
+            "retail": "late-fin-207",
+            "browser": "european-071",
+            "partyMs": 117892,
+            "browserOffsetMs": 415,
+            "cameraDistance": 4.7402,
+            "headingDifference": 167.71
+          },
+          {
+            "retail": "late-fin-213",
+            "browser": "european-073",
+            "partyMs": 124134,
+            "browserOffsetMs": -27,
+            "cameraDistance": 0.0006,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-219",
+            "browser": "european-075",
+            "partyMs": 130360,
+            "browserOffsetMs": -453,
+            "cameraDistance": 12.3626,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-225",
+            "browser": "european-077",
+            "partyMs": 136559,
+            "browserOffsetMs": -851,
+            "cameraDistance": 12.3624,
+            "headingDifference": 177.79
+          },
+          {
+            "retail": "late-fin-232",
+            "browser": "european-079",
+            "partyMs": 142770,
+            "browserOffsetMs": -1260,
+            "cameraDistance": 0.0005,
+            "headingDifference": 0.0
+          },
+          {
+            "retail": "late-fin-238",
+            "browser": "european-082",
+            "partyMs": 148977,
+            "browserOffsetMs": 1235,
+            "cameraDistance": 0.9413,
+            "headingDifference": 149.22
+          },
+          {
+            "retail": "late-fin-244",
+            "browser": "european-084",
+            "partyMs": 155181,
+            "browserOffsetMs": 832,
+            "cameraDistance": 7.668,
+            "headingDifference": 1.97
+          },
+          {
+            "retail": "late-fin-250",
+            "browser": "european-086",
+            "partyMs": 161378,
+            "browserOffsetMs": 436,
+            "cameraDistance": 6.9115,
+            "headingDifference": 41.97
+          },
+          {
+            "retail": "late-fin-256",
+            "browser": "european-088",
+            "partyMs": 167552,
+            "browserOffsetMs": 64,
+            "cameraDistance": 8.8076,
+            "headingDifference": 22.18
+          },
+          {
+            "retail": "late-fin-263",
+            "browser": "european-090",
+            "partyMs": 173713,
+            "browserOffsetMs": -295,
+            "cameraDistance": 4.4117,
+            "headingDifference": 1.15
+          },
+          {
+            "retail": "late-fin-269",
+            "browser": "european-092",
+            "partyMs": 179846,
+            "browserOffsetMs": -627,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-275",
+            "browser": "european-094",
+            "partyMs": 185987,
+            "browserOffsetMs": -968,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-281",
+            "browser": "european-096",
+            "partyMs": 192132,
+            "browserOffsetMs": -1311,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-287",
+            "browser": "european-099",
+            "partyMs": 198261,
+            "browserOffsetMs": 1260,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-293",
+            "browser": "european-101",
+            "partyMs": 204411,
+            "browserOffsetMs": 911,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-299",
+            "browser": "european-103",
+            "partyMs": 210561,
+            "browserOffsetMs": 562,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          },
+          {
+            "retail": "late-fin-306",
+            "browser": "european-105",
+            "partyMs": 216701,
+            "browserOffsetMs": 223,
+            "cameraDistance": 0.0004,
+            "headingDifference": 0.03
+          }
+        ]
+      }
+    }
+  }
+}

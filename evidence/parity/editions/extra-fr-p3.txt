@@ -1,0 +1,17 @@
+settle:9000 map:grenier settle:10000 shot:attic go:4.7:-3.3 run:1.55:-3.13 face:0.51:-3.83 shot:telescope Space:200:1000 shot:telescope-use wait:1800 settle:5500 shot:telescope-reply
+run:1.1:-2.2 run:-2.1:-2.54 near:iPere:1.5 shot:father Space:200:1000 skip:6000 shot:request
+go:-1.85:-3.86 near:iPere:1.28 shot:father-side Space:185:1500 shot:father-dialogue skip:9600 shot:father-choice
+Space:195:1400 shot:father-yes settle:15500 shot:accepted
+map:caverne shot:mine settle:12500 shot:mine-idle
+go:2.5:0.03 look:iSourisMine shot:mouse1 wait:950 shot:mouse2 run:4.7:-0.1 look:iSourisMine shot:mouse3 wait:1550 shot:mouse4
+face:3.26:-5.62 shot:bat-start run:3.3:-4.3 shot:bat-near wait:1100 shot:bat-fly turn:178 shot:bat-return
+run:3.85:-1 turn:179 shot:bat-aisle run:5.7:3.2 shot:bat-far near:iMineCart:1.55 shot:cart Space:160:900 shot:cart-start wait:1900 shot:cart-follow
+go:4.39:5.7 turn:179 shot:jumpfrom KeyZ:125 ArrowUp:610 shot:jump wait:2200 shot:cart-now
+ArrowUp:460 shot:cart-in Space:135:500 shot:cart-press wait:3400 shot:cart-ride wait:4800 shot:cart-ride2
+wait:2200 shot:cart-end settle:15500 shot:cart-exit
+wait:900 shot:ride-late settle:16000 shot:arrival
+wait:1250 shot:turncart settle:21000 shot:cart-finish settle:16000 shot:unload
+go:95.97:-42.06 turn:0 shot:ladder ArrowUp:610 shot:ladder-use Space:145:1200 shot:ladder-try settle:12500 shot:ladder-exit
+run:95.1:-53.9 near:iFairyDoor:1.75 shot:fairygate Space:150:1100 shot:locked settle:7500 shot:locked-rest Tab:160:2900 shot:bag
+Tab:155:1450 settle:4300 shot:returned
+exit

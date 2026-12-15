@@ -1,0 +1,49 @@
+pressure Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:case-start go:7.84:3.72 go:7.84:-1.43 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 go:-2.36:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:milk-retry run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19:.55 run:75:-27.8:.6 run:75:-39.25:.37 run:68:-38 go:66.2:-39.76 settle:8400 go:66.05:-41.48:.11 look:iEmptyCase shot:case-outer Space:170:880 shot:case-outer-after settle:7500 shot:case-outer-ctrl
+go:65.91:-40.95:.04 look:iEmptyCase shot:case-edge Space:130:880 settle:5200 shot:edge-done
+settle:7400 shot:items Tab wait:750 ArrowRight wait:360 shot:case-selected-item Space wait:350 Tab wait:750 settle:5000 shot:case-in-hand run:68:-38 run:75:-37 run:75:-27.8:0.6 run:70:-19:0.55 run:63:-18.5:0.55 run:56.56:-18.6:0.4 run:56.6:-2.1:0.4 run:56.2:6.5 run:44:6.5 run:48.6:14 shot:child-route
+settle:9900 go:56.64:-18.66:.12 run:56.6:-2.1:0.35 run:56.2:6.5 run:44:6.5 run:48.6:14 shot:child-route2
+wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs
+wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs wait:2500 obs
+obs
+run:48.6:23.5 run:62:23.5 run:63:30.54 run:70:30.5 shot:wait-child
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs
+obs shot:active
+obs
+follow:iLBJardin:0.93 Space:170:850 shot:case-greeting wait:4300 shot:case-reply wait:7200 shot:case-late wait:7800 shot:case-later
+wait:4200 shot:unskipped ArrowUp:1400:560 shot:after-up Tab:180:830 shot:after-tab Escape:165:820 shot:after-escape checkpoint:afterstall
+e:165:750 Enter:155:450 shot:after-enter reload wait:1450 pressure Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:restored-after-stall
+Tab:165:820 ArrowRight:160:560 shot:after-recover-case ArrowRight:160:560 shot:after-recover-petal ArrowRight:160:560 shot:after-recover-bottle Tab:175:640 Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 shot:menu-recovered checkpoint:afterrecovered

@@ -1,12 +1,20 @@
 # Laura’s Happy Adventures (1999, PC)
 
-The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.0.0**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.0.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.0.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.0**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+
+## Full functional parity testing
+
+Full functional parity testing is required. Derive a checklist from the original program, authored content, manuals and actual play. Compare the running port with the original for every reachable feature, menu, mode, level, activity, interaction and meaningful branch. Cover progression from a fresh start through every available ending or completion loop, including wrong actions, failure, retry, rewards, persistence, reload, replay and exit. Exercise supported inputs, graphics, dialogue, sound, timing, media, printing and other available features. Check every edition and all regional differences. Reuse shared tests where equivalent behavior is demonstrated and record the coverage per edition.
+
+Record the tested build and a feature-by-feature matrix in [docs/functional-parity.md](docs/functional-parity.md), linking any machine-readable results, reproducible tests and evidence. Show the original behavior, observed port result, status, fixes and retests. Separate runtime comparisons from static inferences, diagnostic jumps and untested cases. Fix discrepancies and rerun affected tests and progression paths. Keep intentional adaptations explicit. Report missing evidence and unresolved blockers honestly. Completion requires verified coverage, including normal progression. Limit only performance benchmarks to representative scenes. Retain the heap checks through the ending and across repeated play. Do not use a separate final critic.
+
+Compare all eleven scenes across the installed language profiles. Follow the normal playable path through errands, object collection and use, conversations, choices, rewards, transitions, saving and resuming, the earned ending and credits. Include alternative branches, the notebook and wardrobe. A diagnostic visit to Fin cannot establish that the ending is reachable.
 
 ## Sources and directories
 
 * Maintainer root is `/home/rick/Documents/Rebuilds/Laura's Happy Adventures (1999, PC)/`. The local commissioning brief is docs/request.txt. The portable checkout includes everything required to rebuild the game after installing the compiler tools.
 * The original EFG and Spanish/US images are in `/mnt/Storage/Cloud/YouTube/Games/Laura's Happy Adventures (1999, PC)/`. The Dutch/Italian image is in `/mnt/Storage/Cloud/YouTube/Games/Laura's Het Geheim van de Diamant (1999, PC)/`. Preserve the media, setup records and optional XP patch. Use extracted copies under working-media. See [verified identities](docs/media-comparison.json), [prior work](docs/research.md), [six disc sources](docs/editions.md) and [original comparison](docs/original.md).
-* All releases offer Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal). UK and US recordings differ, as do both Portuguese recordings. European Portuguese uses the internal Greek folder. Brazilian-disc English duplicates UK speech. The Pentium III revision repeats three languages. Preserve all thirteen research profiles and the nine distinct player choices. No further PC-language edition or separate subtitle track was verified.
+* All releases offer Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal). UK and US recordings differ, as do both Portuguese recordings. European Portuguese uses the internal Greek folder. Brazilian-disc English duplicates UK speech. The Pentium III revision adds characters and interactions in UK English, French and German. Preserve all thirteen research profiles and the twelve distinct player choices. No further PC-language edition or separate subtitle track was verified.
 * [original-game-decompiled](original-game-decompiled/README.md) contains the indexed input objects, install maps, [native reconstructions](original-game-decompiled/native/README.md), [OpenSpace scripts](original-game-decompiled/openspace/README.md), localized tables, audio and resource catalogs. The [coverage](original-game-decompiled/COVERAGE.md) spans 41 analyzed PE images, 88 assembled scenes and 42,519 script instances. Listings are reconstructed and may contain inferred types or unresolved control flow. Keep the entire tree and MANIFEST.jsonl in Git. Consult the entry guides before changing a hook.
 * work, working-media and analysis-databases hold local scratch files, disc copies, captures, profiles and regenerable databases. Never publish those directories. The build writes uncompressed development outputs in public/game, build and tools/recomp/out. Only dist goes to the website and desktop payload. desktop contains the application wrapper, and release holds the final archives, hashes and post-publication verification.
 * The shared tool archive is `/mnt/Storage/Cloud/YouTube/Games/Laura's Happy Adventures (1999, PC)/Tools/`. Keep its parent catalog intact. Run `python3 tools/archive-tools.py` for the Laura-1.0 supplement. Follow the [archived example](docs/file-tools.md). The archived EFG Bnk_51.bnm stream 2 extraction returned 9,094,470 stereo frames, passed full FFmpeg decode and matched the live score. Keep general tools under `/mnt/Storage/Cloud/Programs/`.
@@ -20,35 +28,86 @@ npm ci
 bash tools/recomp/setup.sh
 python3 tools/research-manifest.py --git
 npm run build
-bash tools/recomp/verify.sh
-node tools/checks/shared.mjs
+bash tools/recomp/verify.sh --p3
+LAURA_VERIFIED=work/reads.json node tools/checks/shared.mjs --p3
+node tools/checks/basket.mjs
+node tools/checks/arrival.mjs
+node tools/checks/credit-clock.mjs
+python3 tools/parity/errands/fixtures.py
 npm run serve
 ```
 
-For archive checkouts omit --git. Open http://127.0.0.1:4209/playmobil_laura/. For an existing build use `python3 tools/build.py --stage-only` only when the compiler and asset inputs are unchanged. The system python3 handles packing, and the isolated Python 3.12 compiler uses Capstone and Binaryen 130. Compression implementations can change encoded hashes. The release environment [reproduced the 701 files](evidence/compiler/clean.json) with `python3 tools/checks/clean-build.py work/clean` against a second checkout after rebuilding there.
+For archive checkouts omit --git. Open http://127.0.0.1:4209/playmobil_laura/. For an existing build use `python3 tools/build.py --stage-only` only when the compiler and asset inputs are unchanged. The system python3 handles packing, and the isolated Python 3.12 compiler uses Capstone and Binaryen 130. Compression implementations can change encoded hashes. The release environment [reproduced the 907 files](evidence/desktop/v1.1.0/clean.json) with `python3 tools/checks/clean-build.py work/clean` against a second checkout after rebuilding there.
 
-1. tools/build.py checks recovery coverage and stages the [lossless shared data](docs/storage.md) from the indexed inputs. tools/reads.json records preload ranges and never limits which levels are present. tools/warm.py is a historical experiment outside this build.
-2. tools/recomp/build.py translates the three retail Direct3D programs and matched BVR libraries to WebAssembly JSPI and Asyncify. It uses original instruction bytes and recovered function ranges. tools/engine-pack.py stores [compact versions](docs/engines.md) and source/web/engines.js verifies the restored bytes. Preserve the stock Glide and Pentium III alternatives for research.
-3. public/index.html opens the chooser. source/web/main.js handles sound, graphics settings, input and worker lifetime. source/web/worker.js creates the virtual install and starts the translated program via source/host/runtime.js. The native interpreter reads the original scripts. The host implements Win32, CRT, file access, timers, DirectInput, sound output and DirectDraw/Direct3D through source/host and source/render/d3d.js. The port uses IndexedDB playmobil_laura/saves per locale and localStorage laura.display.v1.
+1. tools/build.py checks recovery coverage and stages the [lossless shared data](docs/storage.md) from the indexed inputs. tools/reads-p3.json records preload ranges and never limits which levels are present. tools/warm.py is a historical experiment outside this build.
+2. tools/recomp/build.py translates the four retail Direct3D programs and matched BVR libraries to WebAssembly JSPI and Asyncify. It uses original instruction bytes and recovered function ranges. tools/engine-pack.py stores [compact versions](docs/engines.md) and source/web/engines.js verifies the restored bytes. The p3 engine uses the purple disc. Preserve the stock Glide alternatives for research.
+3. public/index.html opens the chooser. source/web/main.js handles sound, graphics settings, input and worker lifetime. source/web/worker.js creates the virtual install and starts the translated program via source/host/runtime.js. The native interpreter reads the original scripts. source/host/basket.js repairs the [two Pentium III conversations](docs/parity-basket.md) in memory after relocation. actors.js reads the live rule tables. arrival.js coordinates the camera and its walk helper, errands.js protects the gate and handover, and credits.js carries over timer remainders. The host implements Win32, CRT, file access, timers, DirectInput, sound output and DirectDraw/Direct3D through source/host and source/render/d3d.js. The port uses IndexedDB playmobil_laura/saves per locale and localStorage laura.display.v1.
 4. controls.js maps touch and standard controller input to the original bindings. skip-input.js owns a press through release. host/dialogue.js checks the active sound request and calls the family-specific stop routine. host/cutscenes.js submits one Escape scan and schedules the original intro camera listener after sector changes. Name editing keeps E for text. Use Skip there. The intro and ending are native scenes.
 5. The [printing audit](evidence/print.json) checked all seven game executables, 156 tables and the English manual. No game printing option was found. Setup and configuration utilities reference printer APIs. Repeat `python3 tools/checks/print.py work/manual.txt` if another disc appears.
 
-## Focused checks
+## Existing test commands and previous coverage
 
 In a second terminal run the following against the local server. Chrome and a working graphics context are required. LAURA_URL can select the deployed URL with a trailing slash. The debug flag exposes observations and does not change player progress.
 
 ```bash
 node tools/engine-check.mjs
-OUT=work/display node tools/checks/graphics.mjs
-OUT=work/route node tools/checks/wardrobe.mjs
-OUT=work/editions node tools/checks/language-audio.mjs
+OUT=work/display node tools/checks/graphics.mjs --all-settings --scale
+OUT=work/route node tools/checks/wardrobe.mjs --scale
+OUT=work/editions bash tools/checks/site-languages.sh --local
 node tools/checks/control-layout.mjs
+node tools/checks/present-queue.mjs
+node tools/checks/playback.mjs
+OUT=work/slow-render node tools/checks/slow-render.mjs
+OUT=work/scale node tools/checks/scale/renderer.mjs
+OUT=work/scale node tools/checks/scale/ui.mjs
+node tools/checks/arrival.mjs
+node tools/checks/basket.mjs
+node tools/checks/credit-clock.mjs
+python3 tools/checks/android-scale.py
 node tools/checks/performance/verify-walk.mjs
 python3 tools/checks/heap-summary.py
 ```
 
-* [All nine public profiles](evidence/hosting/editions/) passed the menu, notebook, intro, bedroom and pause/resume sequence. Match recordings using the [edition guide](docs/editions.md). The [wardrobe trace](docs/action.md) follows Space through 0x5151b0, the script and audible resource 0x210004. E, a simulated Square/X and a tap passed dialogue and early and late intro checks. Natural completion was checked in UK English. Checks are focused. Later errands, choices, earned credits and a full playthrough remain unverified.
-* [Graphics](evidence/hosting/live/results.json) covered actual Off, 2×, 4× and 8× counts, fixed height, Auto, persisted 600p 8×, fullscreen, portrait and ultrawide. [Android Chrome](docs/android-touch.md) passed touch, simultaneous movement and run, inventory, rotation, restored bars, pause and 8× fallback to 4×. The wide view can expose room edges.
+* The Android scale and performance verification commands audit recorded samples. See [touch replay](docs/android-touch.md), [performance setup](docs/mobile-performance.md) and [the bug retests](docs/functional-parity.md#version-110-corrections) to collect fresh results. To reproduce a garden or handoff failure, use the [basket](docs/parity-basket.md), [gate and bench](docs/parity-errands.md) and [camera entry](source/host/arrival.js) records. Use only disposable checkpoints. The original source data in Git must remain unchanged when correcting runtime behavior.
+* The [software rendering regression](docs/functional-parity.md#audio-under-software-rendering) compares Web Audio packet scheduling and the [desktop recording](docs/desktop.md#sound-regression-and-retest). In the browser host, keep GPU waits off the translated mixer, preserve the order of overdue waveOut callbacks and test reset while a notification is queued. A successful scheduling check alone cannot establish that the mixed sound played correctly.
+* [The nine original public profiles](evidence/hosting/editions/) passed the menu, notebook, intro, bedroom and pause/resume sequence. Match recordings using the [edition guide](docs/editions.md). The [wardrobe trace](docs/action.md) follows Space through 0x5151b0, the script and audible resource 0x210004. E, a simulated Square/X and a tap passed dialogue and early and late intro checks. Natural completion was checked in UK English. These earlier checks left later errands, choices, earned credits and a full playthrough unverified. See the [parity report](docs/functional-parity.md) for subsequent results.
+* The [version 1.1.0 public checks](evidence/hosting/v1.1.0/) cover the twelve-profile chooser and the [render scale slider](evidence/hosting/v1.1.0/live/results.json). The [cogwheel menu](docs/scale.md) scales the selected native or fixed base from 0.25× to 5× in quarter steps. Keep MSAA independent.
+* [Version 1.0.0 graphics](evidence/hosting/live/results.json) covered actual Off, 2×, 4× and 8× counts, fixed height, Auto, persisted 600p 8×, fullscreen, portrait and ultrawide. [Android Chrome](docs/android-touch.md) passed touch, simultaneous movement and run, inventory, rotation, restored bars, pause and 8× fallback to 4×. The wide view can expose room edges.
 * [Android loading](docs/loading.md) at a 90% single-core quota and 12 Mbit/s plus 80 ms reached the menu in 31.13 s cold and 8.41 s warm, down from 60.20 and 53.92. [Active play](docs/mobile-performance.md) averaged 59.23 FPS, minimum 53 in full one-second windows, at 800 × 360 DPR 2, 8× throttle, Auto 1600 × 720, MSAA Off. Competing games degraded earlier runs. The [heap probe](docs/heap.md) retained 131.82 MiB contiguous headroom in a 256 MiB fixed memory and returned to the same live size six times. All eleven UK maps loaded via a diagnostic, including Fin.
 * [Desktop packaging and Wine](docs/desktop.md) covers exact commands, hashes, fixes, first launch and save recovery. Rerun on the actual archives each release. Windows was tested under Wine, Linux natively and macOS structurally. Check signing limits before describing platform support.
-* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.0.0.json`. Do not replace the first-release rollback target or deploy sibling folders.
+* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.1.0.json`. Do not replace the first-release rollback target or deploy sibling folders.
+
+## Fix original and port bugs
+
+In every game, fix every bug you find, including defects inherited from the original, even when the corrected behavior differs from the native game. Cover visual glitches, audio and video errors, synchronization, input, gameplay, saves, crashes, deadlocks, softlocks and blocked progression. Preserve intended mechanics and keep the original files unchanged. Record the original symptom, reproduction steps and corrected outcome in the parity report. Test against the corrected outcome, add a regression check and replay the affected path through the next milestone. Never mark a reproduced original bug as a pass. Keep unresolved defects open.
+
+For each issue, record the affected version, scene, actions, observed native behavior, intended behavior, cause, fix and post-fix evidence. Correct the port even when the exact original exhibits the same fault. Preserve the source media and unmodified decompilation as references. Keep deliberate mechanics, art direction, difficulty and valid loss states intact.
+
+- Check graphics, animation, cameras, audio cues, missing or desynchronized media, collision, controls, menus, saves and state transitions. Investigate reported and newly discovered problems even outside the first test route.
+- Exercise interrupted dialogue and cutscenes, repeated actions, wrong-order choices, transitions, cancel and retry, lost focus, loading and restoring progress. Check for deadlocks where work stops and softlocks where the game still responds but progression becomes impossible.
+- Repair the cause and verify normal progression without debug jumps. Where possible, recover an affected save without erasing progress or granting unearned rewards. Retest the original failing sequence, adjacent branches, save/reload and the path through completion.
+- Mark a verified correction as an intentional fix in the matrix. Keep the original result visible as evidence and use the corrected result as the acceptance criterion. Never undo a fix just to match the original. Record any remaining blocker with its specific impact and continue other fixes.
+
+For 3D games also verify the [in-game cogwheel, scale slider and MSAA controls](#3d-rendering-resolution-and-msaa).
+
+## 3D rendering resolution and MSAA
+
+Apply these requirements to 3D gameplay in browsers and desktop builds. Include them in the game’s own instructions, implementation and testing prompts.
+
+### In-game settings and F9
+
+- Open the extra settings from a cogwheel available during play. Group render resolution, scaling, MSAA and any other applicable gameplay and graphics options added by the port here. Retain the original game’s own menus. Localize the controls and remember the player’s choices on web and desktop.
+- Press F9 to hide the cogwheel and press it again to restore it. Toggle only the cogwheel’s visibility. Ignore auto-repeat and consume the press and release so the game gets no stray action. If F9 previously served a game action, keep that action accessible by another binding. A hidden cogwheel must neither intercept input nor leave an invisible hit area.
+- Clicking, tapping or activating the cogwheel with a controller opens the settings. Keep an alternative way to reopen settings or restore the cogwheel without a keyboard, including after switching input devices. Keep the control clear of the HUD, touch targets and safe-area insets. Return focus to the game without losing progress.
+
+### Render scale and MSAA
+
+- **Base resolution.** Offer Auto/native and fixed presets. Auto at 1× uses viewport size in CSS pixels multiplied by the device pixel ratio once. A fixed preset at 1× uses its selected height and the current aspect ratio. A2 Racer 4’s 360p, 480p, 600p, 720p, 900p, 1080p and 1440p are examples of base heights.
+- **Required scale slider.** Provide all 20 stops, 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×, 2.25×, 2.5×, 2.75×, 3×, 3.25×, 3.5×, 3.75×, 4×, 4.25×, 4.5×, 4.75×, and 5×. Use 0.25× increments from 0.25× through 5×, with 1× as the default. These are linear multipliers on both internal 3D dimensions. For a 1600×720 base, 0.25× renders at 400×180, 1× at 1600×720 and 5× at 8000×3600. Render extra detail above native and downsample it for presentation. Keep the window, HUD, text, menus, video and hit areas independent of the scene buffer.
+- **MSAA.** Offer Off, 2×, 4× and 8× independently of scale. Check colour and depth sample support together. Resolve multisampled scene buffers correctly. Off uses one sample.
+- **Hardware limits.** Verify maximum texture and renderbuffer dimensions, sample counts and allocation success for the selected combination. At 5× the scene contains 25 times as many pixels as at 1× before MSAA. Keep the full scale range visible, identify unavailable combinations and explain any fallback. Preserve the last working configuration if allocation fails. Show the effective dimensions, scale and sample count. Do not silently clamp to 1× or 2×.
+- **Verification.** Exercise all slider stops, every supported MSAA level, unsupported combinations, return to 1×, saving and relaunch. Check actual render buffers, F9 hide/show, input conflicts, touch and controller access, portrait and landscape rotation, ultrawide resizing, fullscreen, stable HUD and correct pointer alignment. Keep the representative 30 FPS benchmark at Auto/native 1× and record the effective MSAA level. Functional checks cover the full range.
+
+## Coordinating tests
+
+Before starting or scheduling work, check for active or planned decompilation, porting and test runs on this host. Rick explicitly authorizes and directs you to coordinate scheduling with the other active game project chats, including each chat’s subagents. If runs overlap, agree who runs CPU-heavy work when, including parallel functional suites, builds and emulators. Reserve non-overlapping quiet benchmark windows with a date, start and end times and time zone. Wait for affected chats to confirm or reschedule before starting competing work. Protect uninterrupted live tests and continue lighter work while waiting. Leave other chats’ files and processes alone. Check actual resource contention before and during runs, release the slot promptly when finished and repeat measurements affected by overlap.

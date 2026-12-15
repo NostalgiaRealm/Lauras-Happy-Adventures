@@ -1,0 +1,95 @@
+{
+  "version": "1.1.0",
+  "runtimeManifestSha256": "1babb4b899d999d7ac42496b2686a4165959eb5beb4395ad0e45886b5b60776e",
+  "runtimeBytes": 764070044,
+  "languages": [
+    "de-p3",
+    "de",
+    "en-GB-p3",
+    "en-GB",
+    "en-US",
+    "es",
+    "fr-p3",
+    "fr",
+    "it",
+    "nl",
+    "pt-BR",
+    "pt-PT"
+  ],
+  "targets": [
+    {
+      "file": "Lauras-Happy-Adventures-1.1.0-win-x64.zip",
+      "bytes": 921287505,
+      "sha256": "0578129cf1bc39a7124836ac429e4aab31265f1b8bad969977091366d7b4915d",
+      "target": "win-x64",
+      "executable": "Lauras-Happy-Adventures.exe",
+      "asarSha256": "2fd628ab116a2c7d4a0a4b61aae0db3594ca6c7ed1d420f6a5eda01309d17b6f",
+      "members": 979,
+      "runtimeFiles": 907,
+      "links": 0,
+      "signedBinaries": 0,
+      "status": "passed"
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.0-linux-x64.tar.gz",
+      "bytes": 884195799,
+      "sha256": "b1a969791ae7742fd079478221f29ca739596f5da204d8bdf694274d3911ddf0",
+      "target": "linux-x64",
+      "executable": "lauras-happy-adventures",
+      "asarSha256": "2fd628ab116a2c7d4a0a4b61aae0db3594ca6c7ed1d420f6a5eda01309d17b6f",
+      "members": 978,
+      "runtimeFiles": 907,
+      "links": 0,
+      "signedBinaries": 0,
+      "status": "passed"
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.0-mac-x64.zip",
+      "bytes": 886905349,
+      "sha256": "39f443f730001e48ec299ad39d5d4e3d3246e940cd4719b498d056dca3f428fa",
+      "target": "mac-x64",
+      "executable": "Laura's Happy Adventures.app/Contents/MacOS/Laura's Happy Adventures",
+      "asarSha256": "2fd628ab116a2c7d4a0a4b61aae0db3594ca6c7ed1d420f6a5eda01309d17b6f",
+      "members": 1189,
+      "runtimeFiles": 907,
+      "links": 14,
+      "signedBinaries": 14,
+      "status": "passed",
+      "macOS": {
+        "CFBundleIdentifier": "com.nostalgiarealm.playmobil.laura",
+        "CFBundleVersion": "1.1.0",
+        "LSMinimumSystemVersion": "13.0",
+        "signer": "rcodesign 0.29.0",
+        "signature": "ad-hoc",
+        "sealedResources": 1145,
+        "codePages": 56968,
+        "developerId": false,
+        "notarized": false
+      }
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.0-mac-arm64.zip",
+      "bytes": 881821548,
+      "sha256": "25199732bcddea01cb41ec88dd11afcd60fd77663f7cdcf574afdce8eb112af1",
+      "target": "mac-arm64",
+      "executable": "Laura's Happy Adventures.app/Contents/MacOS/Laura's Happy Adventures",
+      "asarSha256": "2fd628ab116a2c7d4a0a4b61aae0db3594ca6c7ed1d420f6a5eda01309d17b6f",
+      "members": 1189,
+      "runtimeFiles": 907,
+      "links": 14,
+      "signedBinaries": 14,
+      "status": "passed",
+      "macOS": {
+        "CFBundleIdentifier": "com.nostalgiarealm.playmobil.laura",
+        "CFBundleVersion": "1.1.0",
+        "LSMinimumSystemVersion": "13.0",
+        "signer": "rcodesign 0.29.0",
+        "signature": "ad-hoc",
+        "sealedResources": 1145,
+        "codePages": 55538,
+        "developerId": false,
+        "notarized": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+settle:9000 go:3.85:0 go:3.35:3.05 go:2.86:3.08 face:1.55:3.04 Space skip:2300 go:0.45:3.02 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 shot:nearTommy Space skip:5700 shot:story
+settle:9000 go:2.86:3.08 face:1.55:3.04 Space skip:2300 go:0.45:3.02 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 shot:nearTommy2 Space skip:5700 shot:story2
+settle:9000 go:-0.55:-2.92 face:0.59:-3.8 shot:nearTommy3 Space skip:6500 shot:story3
+Space settle:10500 shot:accepted map:jardin settle:13500 shot:garden go:-2.65:4.89 face:-1.16:4.95 Space settle:5700 run:4.6:4.96 shot:out
+follow:iCarosse:1.75 shot:carriage Space:200:1000 shot:carriage-talk settle:15500 shot:carriage-end
+run:13.9:4.85 follow:iCarosse:1.75 shot:carriage2 Space:200:1000 shot:carriage2-talk settle:15500 shot:carriage2-end
+run:16:5 run:16:17.75 run:27.5:18 run:39.63:17.65 shot:north
+run:41:13 run:48.6:14 run:49:23.5 run:62:23.5 run:68:30 follow:iGarconBrouette:1.75 shot:barrow Space:200:1000 shot:barrow-talk settle:15500 shot:barrow-end
+go:59.4:26.8 run:56.2:25.85 follow:iGarconBrouette:1.55 shot:barrow2 Space:200:1000 shot:barrow2-talk settle:15500 shot:barrow2-end
+run:50.9:22.85 run:48.6:19.2 shot:intercept follow:iGarconBrouette:1.55 shot:barrow3 Space:200:1000 shot:barrow3-talk settle:15500 shot:barrow3-end
+run:49:23.5 run:62:23.5 run:68:30 run:74.95:30.81 shot:westgate run:79.22:31.21 settle:12000 shot:westarrival
+run:82:31.5 turn:90 Space:230:900 settle:9000 shot:arrivalretry
+run:85:32 settle:9500 shot:northstair
+run:260:-.55 run:265:-8 run:267:-24 run:278:-24 run:292:-23 run:291:-19.5 near:iArtiste2:1.55 shot:artist Space:190:1150 shot:artist-talk settle:15500 shot:artist-end
+run:292:-21 run:299:-21 follow:iLBVillage:1.55 shot:companion Space:190:1000 shot:companion-talk settle:15500 shot:companion-end
+run:301.1:-20.4 turn:175 Space:180:1200 shot:companion-front settle:8500 map:cave settle:9500 shot:cellar
+look:iSourisChat shot:chase near:iSourisChat:1.55 shot:chase-close Space:150:800 shot:chase-attempt settle:6500 run:10:-2 run:12.2:-1.9 look:iDummyStick shot:stick Space:180:1600 shot:stick-talk settle:6500
+go:8.12:-1.07 turn:90 shot:doornear Space:210:1200 shot:doortry settle:8000 run:10.58:-1.05 shot:doorafter
+settle:7000 Tab:165:1300 shot:empty-tab Tab:160:900 settle:6000 map:2etage settle:10500 shot:hall
+Tab:175:1650 settle:5500 shot:empty-tab-closed map:2etage settle:10500 shot:hall
+run:-4.7:0.14 run:-4.55:2.91 run:-1.55:2.82 shot:doorroom run:0.75:2.8 shot:doorroomafter near:iChatOrange:1.55 shot:orange Space:190:1000 shot:orange-touch settle:9000 shot:orange-rest
+run:3.72:2.55 near:iChatOrange:1.55 shot:catclose Space:190:850 shot:cat-action settle:4000 shot:cat-rest
+go:4.7:2.55 go:4.52:0.31 go:5.86:0.36 shot:stairs run:6.81:0.33 run:6.8:-1.6 settle:12500 shot:down
+go:4.89:-3.35 run:6.82:-3.37 shot:stairs-end go:6.82:-1.31 settle:12000 shot:arrival
+go:7.9:3.26 run:5.86:3.25 look:iPetit_Chat shot:kitten follow:iPetit_Chat:1.55 shot:kitten-close Space:150:800 shot:kitten-touch wait:2200 look:iPetit_Chat shot:kitten-moved settle:4500
+exit

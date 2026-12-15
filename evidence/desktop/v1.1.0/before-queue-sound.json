@@ -1,0 +1,471 @@
+{
+  "candidate": "Superseded 1.1.0 package before frame pacing",
+  "runs": [
+    {
+      "target": "win",
+      "profile": "de-p3",
+      "sha256": "85c076981563336228b1e04f50aaab9ff3501b8b0d931965828e02e54c0bc020",
+      "runtime": {
+        "files": 905,
+        "sha256": "807093b58d9be4590457b889f7bd8a553f25164dcb460a88e8e76289b4e0a69f"
+      },
+      "launches": [
+        {
+          "mode": "fresh",
+          "start": "2026-12-15T22:38:36.974+00:00",
+          "sink": "laura_release_110_win",
+          "screen": ":946",
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-15T22:47:25.070+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "5ad45a4276006bc1a317e703f43ed90c7fe46f48ea4045c9cf64f6d5caa10dcf"
+        },
+        {
+          "mode": "resume",
+          "start": "2026-12-15T22:50:31.064+00:00",
+          "sink": "laura_release_110_win",
+          "screen": ":946",
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-15T22:53:18.339+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "67c7c40cff91877cdb13b878e15694b0ea560bb4454ba1ad51d1fc3e253bff7d"
+        }
+      ],
+      "recordings": [
+        {
+          "time": "2026-12-15T22:39:56.956+00:00",
+          "mode": "fresh",
+          "action": "audio:intro:148"
+        },
+        {
+          "time": "2026-12-15T22:41:26.224+00:00",
+          "mode": "fresh",
+          "action": "audio:intro-late:94"
+        },
+        {
+          "time": "2026-12-15T22:43:51.364+00:00",
+          "mode": "fresh",
+          "action": "audio:bedroom:14"
+        },
+        {
+          "time": "2026-12-15T22:51:25.957+00:00",
+          "mode": "resume",
+          "action": "audio:intro-solo:80"
+        }
+      ],
+      "audio": [
+        {
+          "stage": "bedroom",
+          "sink": "laura_release_110_win",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 13.92,
+          "sha256": "2821694b4108c8934d9ca4619e1170322798752c2a9d77c2fc34f4910bad812d",
+          "peak_dBFS": -11.6,
+          "rms_dBFS": -31.45,
+          "leftChannelAllZero220SampleWindowFraction": 0.1341
+        },
+        {
+          "stage": "intro",
+          "sink": "laura_release_110_win",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 147.92,
+          "sha256": "c43f9769c05143e68dbf4a86e0fcaa8cc25bb3e44be3f39294089a109c61252b",
+          "peak_dBFS": -8.2,
+          "rms_dBFS": -31.18,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 86.753,
+              "normalized_envelope_correlation": 0.4419
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 62.907,
+              "normalized_envelope_correlation": 0.333
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 64.793,
+              "normalized_envelope_correlation": 0.316
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 61.086,
+              "normalized_envelope_correlation": 0.3038
+            }
+          ],
+          "matched": false,
+          "leftChannelAllZero220SampleWindowFraction": 0.5258,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 803,
+            "transitions": 17
+          }
+        },
+        {
+          "stage": "intro-late",
+          "sink": "laura_release_110_win",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 93.92,
+          "sha256": "af5a695431c3df45dc96318d25fa01993883d045a8711c4514ca436d5eab3fc1",
+          "peak_dBFS": -10.87,
+          "rms_dBFS": -37.03,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 59.34,
+              "normalized_envelope_correlation": 0.4478
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 41.211,
+              "normalized_envelope_correlation": 0.3173
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 56.382,
+              "normalized_envelope_correlation": 0.2725
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 53.898,
+              "normalized_envelope_correlation": 0.3237
+            }
+          ],
+          "matched": false,
+          "leftChannelAllZero220SampleWindowFraction": 0.4441,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 668,
+            "transitions": 10
+          }
+        },
+        {
+          "stage": "intro-solo",
+          "sink": "laura_release_110_win",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 79.92,
+          "sha256": "d12f563cbd21dd126f583c4d4c7f6ffd72a2e31144a91aa0fbdd6d3c99cca2ed",
+          "leftChannelAllZero220SampleWindowFraction": 0.0446,
+          "peak_dBFS": -8.83,
+          "rms_dBFS": -29.39,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 50.326,
+              "normalized_envelope_correlation": 0.9613
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 44.988,
+              "normalized_envelope_correlation": 0.3403
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 57.669,
+              "normalized_envelope_correlation": 0.292
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 44.913,
+              "normalized_envelope_correlation": 0.3193
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 50.326,
+            "endSec": 57.139,
+            "framesPerWindow": 220,
+            "windows": 682,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          }
+        }
+      ]
+    },
+    {
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "sha256": "79b84970c9e7e17c412942ca51c046ed9c9ae1c2e65f9e5ae5e2aad291516fd5",
+      "runtime": {
+        "files": 905,
+        "sha256": "807093b58d9be4590457b889f7bd8a553f25164dcb460a88e8e76289b4e0a69f"
+      },
+      "launches": [
+        {
+          "mode": "fresh",
+          "start": "2026-12-15T22:38:14.730+00:00",
+          "sink": "laura_release_110_linux",
+          "screen": ":947",
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-15T22:46:40.225+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "d82a9288cbd5c5669ab69d9a1e617a5b5420124e7934748018019eb962011717"
+        },
+        {
+          "mode": "resume",
+          "start": "2026-12-15T22:46:42.416+00:00",
+          "sink": "laura_release_110_linux",
+          "screen": ":947",
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-15T22:51:22.254+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "a36a05aa6a2444dda89ff31b48121597ea603c32a5976bc780cf12bf96668fe4"
+        }
+      ],
+      "recordings": [
+        {
+          "time": "2026-12-15T22:39:15.051+00:00",
+          "mode": "fresh",
+          "action": "audio:intro:114"
+        },
+        {
+          "time": "2026-12-15T22:40:48.882+00:00",
+          "mode": "fresh",
+          "action": "audio:intro-late:69"
+        },
+        {
+          "time": "2026-12-15T22:43:51.772+00:00",
+          "mode": "fresh",
+          "action": "audio:bedroom:14"
+        },
+        {
+          "time": "2026-12-15T22:47:33.848+00:00",
+          "mode": "resume",
+          "action": "audio:intro-solo:78"
+        },
+        {
+          "time": "2026-12-15T22:49:18.196+00:00",
+          "mode": "resume",
+          "action": "audio:intro-native:76"
+        }
+      ],
+      "audio": [
+        {
+          "stage": "bedroom",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 13.92,
+          "sha256": "f691b3aa59d179e1ce5947647714947aeb2e99067d409628abeb2ec8a1e05fb1",
+          "peak_dBFS": -11.25,
+          "rms_dBFS": -31.98,
+          "leftChannelAllZero220SampleWindowFraction": 0.1878
+        },
+        {
+          "stage": "intro",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 113.92,
+          "sha256": "e7529031ff48aabd1752362214619933cd7831571323ca3d96732ad39e2a18fe",
+          "peak_dBFS": -8.52,
+          "rms_dBFS": -34.43,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 77.918,
+              "normalized_envelope_correlation": 0.3232
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 71.996,
+              "normalized_envelope_correlation": 0.2975
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 47.228,
+              "normalized_envelope_correlation": 0.3075
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 6.839,
+              "normalized_envelope_correlation": 0.348
+            }
+          ],
+          "matched": false,
+          "leftChannelAllZero220SampleWindowFraction": 0.6183,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 600,
+            "transitions": 50
+          }
+        },
+        {
+          "stage": "intro-late",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 68.88,
+          "sha256": "6c9755c6ea9183debf6c302c21ab787fdae028e50b563d2d0cd065c962ced34c",
+          "peak_dBFS": -11.74,
+          "rms_dBFS": -35.0,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 6.525,
+              "normalized_envelope_correlation": 0.3143
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 35.923,
+              "normalized_envelope_correlation": 0.3214
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 38.887,
+              "normalized_envelope_correlation": 0.295
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 13.499,
+              "normalized_envelope_correlation": 0.3172
+            }
+          ],
+          "matched": false,
+          "leftChannelAllZero220SampleWindowFraction": 0.6241,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 728,
+            "transitions": 44
+          }
+        },
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "686460657ad5b52ec1c97c096a67eb9cbfc9887859617c2848885adbcafe3003",
+          "leftChannelAllZero220SampleWindowFraction": 0.5521,
+          "peak_dBFS": -9.1,
+          "rms_dBFS": -34.32,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 1.731,
+              "normalized_envelope_correlation": 0.3821
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 21.746,
+              "normalized_envelope_correlation": 0.3324
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 66.559,
+              "normalized_envelope_correlation": 0.2951
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 15.769,
+              "normalized_envelope_correlation": 0.3678
+            }
+          ],
+          "matched": false,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 568,
+            "transitions": 50
+          }
+        },
+        {
+          "stage": "intro-solo",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 77.92,
+          "sha256": "a840f46abcba301062bdd17d0af0cc746bef272c60101d241da63695c72ec987",
+          "leftChannelAllZero220SampleWindowFraction": 0.1863,
+          "peak_dBFS": -8.46,
+          "rms_dBFS": -30.66,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 66.778,
+              "normalized_envelope_correlation": 0.3888
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 42.853,
+              "normalized_envelope_correlation": 0.9238
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 65.057,
+              "normalized_envelope_correlation": 0.2734
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 61.046,
+              "normalized_envelope_correlation": 0.3507
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 42.853,
+            "endSec": 49.528,
+            "framesPerWindow": 220,
+            "windows": 669,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          }
+        }
+      ]
+    }
+  ]
+}

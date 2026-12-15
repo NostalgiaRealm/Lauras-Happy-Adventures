@@ -1,0 +1,255 @@
+{
+ "id": "en-US",
+ "build": "6a513c64bb292dda66aab66cc44a7da90ce2e6a5b97722018495fa90190b2a24",
+ "fallback": true,
+ "browser": "159.0.8154.58",
+ "states": [
+  {
+   "tag": "title",
+   "token": "dialogue-2",
+   "editing": false,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 9,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 88000,
+   "frames": 66,
+   "fallback": true,
+   "events": [
+    [
+     "marelle_4",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "book",
+   "token": "dialogue-5",
+   "editing": false,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 283360,
+   "frames": 164,
+   "fallback": true,
+   "events": [
+    [
+     "marelle_4",
+     19
+    ]
+   ]
+  },
+  {
+   "tag": "opened",
+   "token": "dialogue-7",
+   "editing": true,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 741840,
+   "frames": 475,
+   "fallback": true,
+   "events": []
+  },
+  {
+   "tag": "name",
+   "token": null,
+   "editing": true,
+   "name": "Liv",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 1182720,
+   "frames": 778,
+   "fallback": true,
+   "events": []
+  },
+  {
+   "tag": "intro",
+   "token": "intro",
+   "editing": false,
+   "name": "",
+   "scene": "intro",
+   "state": 9,
+   "position": [
+    107.63903045654297,
+    12.776172637939453,
+    -3.175290107727051
+   ],
+   "issue": null,
+   "pcm": 1259280,
+   "frames": 870,
+   "fallback": true,
+   "events": [
+    [
+     "intro",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "room",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.773627758026123,
+    -1.2535964250564575,
+    -0.08799850940704346
+   ],
+   "issue": null,
+   "pcm": 2917200,
+   "frames": 2053,
+   "fallback": true,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "bag",
+   "token": "dialogue-33",
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 31,
+   "position": [
+    4.773627758026123,
+    -1.2535964250564575,
+    -0.08799850940704346
+   ],
+   "issue": null,
+   "pcm": 3029840,
+   "frames": 2126,
+   "fallback": true,
+   "events": [
+    [
+     "3rdfloor",
+     31
+    ]
+   ]
+  },
+  {
+   "tag": "pause",
+   "token": "dialogue-37",
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 15,
+   "position": [
+    4.773627758026123,
+    -1.2535964250564575,
+    -0.08799850940704346
+   ],
+   "issue": null,
+   "pcm": 3656400,
+   "frames": 2558,
+   "fallback": true,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ],
+    [
+     "3rdfloor",
+     15
+    ]
+   ]
+  },
+  {
+   "tag": "resume",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.773627758026123,
+    -1.2535964250564575,
+    -0.08799850940704346
+   ],
+   "issue": null,
+   "pcm": 3984640,
+   "frames": 2786,
+   "fallback": true,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "chooser",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.773627758026123,
+    -1.2535964250564575,
+    -0.08799850940704346
+   ],
+   "issue": null,
+   "pcm": 3984640,
+   "frames": 2786,
+   "fallback": true,
+   "events": []
+  }
+ ],
+ "errors": [],
+ "actions": [
+  "[data-profile=\"en-US\"]",
+  "pad 0",
+  "pad 2",
+  "[data-action=ok]",
+  "pad 2",
+  "[data-letter=L]",
+  "[data-letter=I]",
+  "[data-letter=V]",
+  "pad 9",
+  "#skip",
+  "pad 3",
+  "pad 2",
+  "[data-action=bag]",
+  "[data-action=pause]",
+  "pad 2",
+  "pad 0",
+  "#home"
+ ],
+ "complete": true,
+ "language": {
+  "family": "esus",
+  "locale": "en-US",
+  "requested": "US",
+  "address": "7356a0",
+  "actual": "US"
+ }
+}

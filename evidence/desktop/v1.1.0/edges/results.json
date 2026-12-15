@@ -1,0 +1,714 @@
+{
+  "method": "Two WebGL renderers, one live guest frame. Before omits the scene metadata needed by sceneEdges.",
+  "scope": "Disposable profiles. Normal keyboard to crib. P3 village via native map loader and two test-only actor placements.",
+  "order": [
+    "before",
+    "after"
+  ],
+  "source": {
+    "edges.js": "a69d7475325cf86d150e568df0202c8fd227ace6b6363f15b5b3bb56134cda2e",
+    "d3d.js": "f38519e0fa8cc145baccc59b641722db864f02ac4583996fbec6ed1e88872501"
+  },
+  "pairs": [
+    {
+      "case": "ukwide",
+      "width": 1600,
+      "height": 720,
+      "nativeWidth": 1600,
+      "nativeHeight": 720,
+      "msaa": 0,
+      "family": "efg",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.569,
+          -2.977,
+          -0.091,
+          155.15
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        152,
+        152
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 43439,
+      "previousBlack": 43439,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        166,
+        4
+      ],
+      "sha256": [
+        "92721ac083c779f1c54b694b67448cf778fe99120cd7592b8ba3bab74a2f88cb",
+        "77701b296b6bc66140b4895095cef09dfbc1cd1f98b5b56441ba6a393087e512"
+      ],
+      "examples": [
+        "ukwide-before.png",
+        "ukwide-after.png"
+      ]
+    },
+    {
+      "case": "ukstandard",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "efg",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.569,
+          -2.977,
+          -0.091,
+          155.15
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        131,
+        131
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        3,
+        3
+      ],
+      "sha256": [
+        "7649da6a594beae48071a8249e005b8e750dbbfbf59af9c9d98ad7e8860051d1",
+        "7649da6a594beae48071a8249e005b8e750dbbfbf59af9c9d98ad7e8860051d1"
+      ],
+      "examples": []
+    },
+    {
+      "case": "ukextra",
+      "width": 1920,
+      "height": 600,
+      "nativeWidth": 1920,
+      "nativeHeight": 600,
+      "msaa": 0,
+      "family": "efg",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.569,
+          -2.977,
+          -0.091,
+          155.15
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        158,
+        158
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 151580,
+      "previousBlack": 151580,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        432,
+        4
+      ],
+      "sha256": [
+        "099e89abcff34e328810a5ef701a44dbe4b3ec23c539141544eb8ab903b9c4da",
+        "ba9a5aad9ccacd946285e13bc6e8fe606a017243b2654abfedcad2a727e1a393"
+      ],
+      "examples": []
+    },
+    {
+      "case": "enUSwide",
+      "width": 1600,
+      "height": 720,
+      "nativeWidth": 1600,
+      "nativeHeight": 720,
+      "msaa": 0,
+      "family": "esus",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.767,
+          -2.803,
+          -0.089,
+          165.59
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        152,
+        152
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 43439,
+      "previousBlack": 43439,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        166,
+        3
+      ],
+      "sha256": [
+        "7c6f2ed1dc7025a2e9f0716f58f9d00479a0d1c9fb87ad7e7e587413f2802417",
+        "5d222dc8be593ba4665eb29d69554cd3e838a1994d33cf574f5ddbc5b71f9457"
+      ],
+      "examples": []
+    },
+    {
+      "case": "enUSstandard",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "esus",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.767,
+          -2.803,
+          -0.089,
+          165.59
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        129,
+        129
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        7,
+        7
+      ],
+      "sha256": [
+        "b107b7c34a4386cf8c769ce1614e51d66cb29ed52f6037a0c77129297285cca6",
+        "b107b7c34a4386cf8c769ce1614e51d66cb29ed52f6037a0c77129297285cca6"
+      ],
+      "examples": []
+    },
+    {
+      "case": "enUSextra",
+      "width": 1920,
+      "height": 600,
+      "nativeWidth": 1920,
+      "nativeHeight": 600,
+      "msaa": 0,
+      "family": "esus",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.767,
+          -2.803,
+          -0.089,
+          165.59
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        159,
+        159
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 151580,
+      "previousBlack": 151580,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        432,
+        8
+      ],
+      "sha256": [
+        "a8810bdcf35eda6c6442977b5c8582e4a40ebe8045200a86ab1fab7c88b96413",
+        "86deb936cced35a4e4967d106af521e35b5e388e6e87a1f3bb75b0d39406b0bb"
+      ],
+      "examples": []
+    },
+    {
+      "case": "dutchwide",
+      "width": 1600,
+      "height": 720,
+      "nativeWidth": 1600,
+      "nativeHeight": 720,
+      "msaa": 0,
+      "family": "nlit",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.694,
+          -2.852,
+          -0.09,
+          160.55
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        130,
+        130
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        0,
+        0
+      ],
+      "sha256": [
+        "98174a0052d90ca33df9a61834cde1a0c0bf3aefd94c3f2b9dff5ca3a3b08308",
+        "98174a0052d90ca33df9a61834cde1a0c0bf3aefd94c3f2b9dff5ca3a3b08308"
+      ],
+      "examples": []
+    },
+    {
+      "case": "dutchstandard",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "nlit",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.694,
+          -2.852,
+          -0.09,
+          160.55
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        130,
+        130
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        5,
+        5
+      ],
+      "sha256": [
+        "5aaeef2afeacbe655e5263b08964ebbf4f3859e983009b03e191c0deca48fdc0",
+        "5aaeef2afeacbe655e5263b08964ebbf4f3859e983009b03e191c0deca48fdc0"
+      ],
+      "examples": []
+    },
+    {
+      "case": "dutchextra",
+      "width": 1920,
+      "height": 600,
+      "nativeWidth": 1920,
+      "nativeHeight": 600,
+      "msaa": 0,
+      "family": "nlit",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.694,
+          -2.852,
+          -0.09,
+          160.55
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        131,
+        131
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        0,
+        0
+      ],
+      "sha256": [
+        "0936e1ee6554dbe9b47797fdcda93d3cfd58462c0c0684f1e5c0261b2f07d521",
+        "0936e1ee6554dbe9b47797fdcda93d3cfd58462c0c0684f1e5c0261b2f07d521"
+      ],
+      "examples": []
+    },
+    {
+      "case": "purplewide",
+      "width": 1600,
+      "height": 720,
+      "nativeWidth": 1600,
+      "nativeHeight": 720,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.617,
+          -2.886,
+          -0.09,
+          154.97
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        322,
+        322
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 38185,
+      "previousBlack": 38185,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        147,
+        10
+      ],
+      "sha256": [
+        "fcd4dda106ff493576f9ed968d0b182bc12c67247135684cbc49d87a92c4f861",
+        "66cdff328a33b992e57841cf81d0d16980de8b2401952a1170410dd69efbe17c"
+      ],
+      "examples": [
+        "purplewide-before.png",
+        "purplewide-after.png"
+      ]
+    },
+    {
+      "case": "purplestandard",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.617,
+          -2.886,
+          -0.09,
+          154.97
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        295,
+        295
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        7,
+        7
+      ],
+      "sha256": [
+        "ade47b6c264b3e284cd3c1ff2a64226e97792a8171ea79d6035ee7fd2d674311",
+        "ade47b6c264b3e284cd3c1ff2a64226e97792a8171ea79d6035ee7fd2d674311"
+      ],
+      "examples": []
+    },
+    {
+      "case": "purpleextra",
+      "width": 1920,
+      "height": 600,
+      "nativeWidth": 1920,
+      "nativeHeight": 600,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "3rdfloor",
+        "k": 9,
+        "p": [
+          3.617,
+          -2.886,
+          -0.09,
+          154.97
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        335,
+        335
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 145959,
+      "previousBlack": 145959,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        415,
+        9
+      ],
+      "sha256": [
+        "b158adfbe8155fc800f334ee8c7e338e58a77dbd75e5be354242551ba5b74dc7",
+        "ec94f7df8386e3c11b2d9c34cb581364546343f68842c00f1485be634e2ae956"
+      ],
+      "examples": []
+    },
+    {
+      "case": "treeangle",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "village",
+        "k": 9,
+        "p": [
+          321.226,
+          -26.006,
+          0.021,
+          36.82
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        89,
+        89
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 17995,
+      "previousBlack": 10363,
+      "previousBlue": 7628,
+      "remainingChanged": 4,
+      "remainingMaxChannelDelta": 2,
+      "longestInteriorBlackRun": [
+        266,
+        6
+      ],
+      "sha256": [
+        "6f10b22a860a886ba96a35fb9780f0b640ac23beb225c6ddb667e754f73375a6",
+        "f0f5264b0948a055cd865ddd969e92c836cc089bd94863d62413721c9ac25be6"
+      ],
+      "examples": [
+        "treeangle-before.png",
+        "treeangle-after.png"
+      ]
+    },
+    {
+      "case": "treewide",
+      "width": 1600,
+      "height": 720,
+      "nativeWidth": 1600,
+      "nativeHeight": 720,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "village",
+        "k": 9,
+        "p": [
+          321.226,
+          -26.006,
+          0.021,
+          36.82
+        ],
+        "r": 1,
+        "t": "dialogue-375"
+      },
+      "draws": [
+        178,
+        178
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 70408,
+      "previousBlack": 49709,
+      "previousBlue": 20688,
+      "remainingChanged": 11,
+      "remainingMaxChannelDelta": 2,
+      "longestInteriorBlackRun": [
+        467,
+        27
+      ],
+      "sha256": [
+        "e95f18ea40f7aa8630cd14b792e1b639298ba7eb6774beb32faaa763cd9acc9d",
+        "0e61a4dd089a3131fb5b7b397d743b23d63f1bef6a179fff7c61175c86488192"
+      ],
+      "examples": []
+    },
+    {
+      "case": "treepath",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "village",
+        "k": 9,
+        "p": [
+          321.682,
+          -27.628,
+          0.021,
+          12.35
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        205,
+        205
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 13076,
+      "previousBlack": 8941,
+      "previousBlue": 4134,
+      "remainingChanged": 1,
+      "remainingMaxChannelDelta": 1,
+      "longestInteriorBlackRun": [
+        169,
+        9
+      ],
+      "sha256": [
+        "478fe2312be222bd31db1ff67aaaa62c1b14b3aa98d2aa80a361e9daaceb6562",
+        "e8e638b9598f8896b681d8f704b46963b91e35dd2f9e9605549cdcf471ae7296"
+      ],
+      "examples": [
+        "treepath-before.png",
+        "treepath-after.png"
+      ]
+    },
+    {
+      "case": "treecontrol",
+      "width": 640,
+      "height": 480,
+      "nativeWidth": 640,
+      "nativeHeight": 480,
+      "msaa": 0,
+      "family": "p3",
+      "scene": {
+        "s": "village",
+        "k": 9,
+        "p": [
+          323.745,
+          -32.489,
+          0.021,
+          178.63
+        ],
+        "r": 1,
+        "t": null
+      },
+      "draws": [
+        101,
+        101
+      ],
+      "glErrors": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "previousBlack": 0,
+      "previousBlue": 0,
+      "remainingChanged": 0,
+      "remainingMaxChannelDelta": 0,
+      "longestInteriorBlackRun": [
+        8,
+        8
+      ],
+      "sha256": [
+        "5320a3d4390e52c738867c3bcab71de29aeb2c495096b0945539359e57d55c8a",
+        "5320a3d4390e52c738867c3bcab71de29aeb2c495096b0945539359e57d55c8a"
+      ],
+      "examples": []
+    }
+  ]
+}

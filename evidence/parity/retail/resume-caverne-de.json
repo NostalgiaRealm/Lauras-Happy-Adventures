@@ -1,0 +1,1143 @@
+{
+ "session": "resume-caverne-de",
+ "media": {
+  "locale": "de",
+  "disc": "efg",
+  "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+  "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+  "verifiedFiles": 420
+ },
+ "preflight": false,
+ "runs": 1,
+ "exitCodes": [
+  0
+ ],
+ "checkpoint": {
+  "source": "probe",
+  "sourceLocale": "en-GB",
+  "sceneCandidate": "caverne",
+  "run": 6,
+  "sha256": {
+   "1etage.sav": "915a93ebf47560662d3df273231b74680ea3cf798cfb1336d48af2081984964f",
+   "2etage.sav": "eca454537df954cf0a5374102759921621386c0647ddd4f3b22d7d5aacbd3077",
+   "3rdfloor.sav": "3ace2e8db6265713aa0a3af3efa331611973d7f1faaa83f30900b169956cc9b5",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "1b498dedb2e354b30b3d81078cd924a06b7b905f7d5ed21b705bc8402819d7d8",
+   "Level000.sav": "cb4d88b4897c35877b944929a7c8b57c72a2e82d2c9f83eded34c2c5d079a639",
+   "Liv#1.UBI": "0db006ed7e084e6947e8d13da03f2f8b12cda73951b6b6d0096d0527a3446208",
+   "cave.sav": "c27680674f11e05e263c6efcce6fde7f6577bc92203f2024f4a69fa52347857d",
+   "caverne.sav": "7e5e2e9e73fb203547e02191789e0dc3af4c11f57cf8001bd68cb0050bcfcccc",
+   "grenier.sav": "fff09a1495962a0e4b85f5b95a125e8c4d5cc1f7251eb2e3c0d327699a0e6670",
+   "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+   "jardin.sav": "3034fbd3b79066dcc6be5aade94d788f6fc4fa158830d413514f08dc2e3f563f",
+   "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+  }
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 4144,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 2,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 6244,
+   "input": "wait:2100",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 88,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 6417,
+   "input": "shot:late-menu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "resume-caverne-de/late-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 7785,
+   "input": "Enter:165:1200",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 7786,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8736,
+   "input": "wait:950",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 9706,
+   "input": "Down:165:800",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 9889,
+   "input": "shot:late-select",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 95,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "resume-caverne-de/late-select.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 12256,
+   "input": "Enter:165:2200",
+   "s": "caverne",
+   "k": 9,
+   "tick": 92,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 12256,
+   "input": "scene:caverne",
+   "s": "caverne",
+   "k": 9,
+   "tick": 92,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16756,
+   "input": "wait:4500",
+   "s": "caverne",
+   "k": 9,
+   "tick": 357,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 18130,
+   "input": "settle",
+   "s": "caverne",
+   "k": 9,
+   "tick": 441,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatue": {
+     "r": 1
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iFairyDoor": {
+     "r": 3,
+     "d0": 0,
+     "d1": 0,
+     "d2": 1,
+     "d3": 1
+    },
+    "iLumina": {
+     "r": 31,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iFeeBlue": {
+     "r": 2,
+     "d0": 0
+    },
+    "iFeeGreen": {
+     "r": 1,
+     "d0": 0
+    },
+    "iGemPurple": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemPurple2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemBlue": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemGreen": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemBlue2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemGreen2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWorldCavern": {
+     "r": 2,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 1
+    },
+    "iPortal_Exit": {
+     "r": 3,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iMineCart": {
+     "r": 2,
+     "d0": 0,
+     "d1": 1
+    },
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     31,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": 1,
+    "facets": [
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "remaining": 1
+   }
+  },
+  {
+   "ms": 18356,
+   "input": "shot:late-caverne",
+   "s": "caverne",
+   "k": 9,
+   "tick": 453,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/late-caverne.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ]
+   ]
+  },
+  {
+   "ms": 26840,
+   "input": "Tab:165:2400",
+   "s": "caverne",
+   "k": 31,
+   "tick": 826,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 27607,
+   "input": "Left:145:620",
+   "s": "caverne",
+   "k": 31,
+   "tick": 826,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 27748,
+   "input": "shot:late-last",
+   "s": "caverne",
+   "k": 31,
+   "tick": 826,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/late-last.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 30014,
+   "input": "Tab:165:2100",
+   "s": "caverne",
+   "k": 9,
+   "tick": 975,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 30014,
+   "input": "mode:9",
+   "s": "caverne",
+   "k": 9,
+   "tick": 975,
+   "p": [
+    95.3879,
+    -62.8623,
+    -27.0804,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 36367,
+   "input": "go:92.47:-68:.26",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1352,
+   "p": [
+    92.5211,
+    -67.7794,
+    -27.9378,
+    -28.24
+   ],
+   "r": 1
+  },
+  {
+   "ms": 36607,
+   "input": "shot:late-grotto",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1364,
+   "p": [
+    92.5211,
+    -67.7794,
+    -27.9378,
+    -28.24
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/late-grotto.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ]
+   ]
+  },
+  {
+   "ms": 38441,
+   "input": "near:iLumina:1.55",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1480,
+   "p": [
+    91.4977,
+    -67.7548,
+    -27.9402,
+    -105.44
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iLumina": {
+     "r": 7,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    }
+   }
+  },
+  {
+   "ms": 40816,
+   "input": "Space:165:2200",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1620,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 9,
+   "actorChanges": {
+    "iLumina": {
+     "r": 3,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "playerObjects": {
+     "13": "iLumina",
+     "14": "iLumina"
+    }
+   }
+  },
+  {
+   "ms": 41068,
+   "input": "shot:late-lumina",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1632,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 9,
+   "view": "resume-caverne-de/late-lumina.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ],
+    [
+     2,
+     "002f0027"
+    ]
+   ]
+  },
+  {
+   "ms": 43816,
+   "input": "settle",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1792,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iLumina": {
+     "r": 7,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    }
+   }
+  },
+  {
+   "ms": 44051,
+   "input": "shot:late-spoken",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1806,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/late-spoken.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ]
+   ]
+  },
+  {
+   "ms": 44281,
+   "input": "shot:late-look",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1821,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/late-look.webp",
+   "sounds": [
+    [
+     3,
+     "00370002"
+    ]
+   ]
+  },
+  {
+   "ms": 44588,
+   "input": "Escape",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1838,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1
+  },
+  {
+   "ms": 44588,
+   "input": "mode:15",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1838,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1
+  },
+  {
+   "ms": 45439,
+   "input": "wait:850",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1885,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1
+  },
+  {
+   "ms": 46427,
+   "input": "Down:145:840",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1942,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1
+  },
+  {
+   "ms": 47414,
+   "input": "Down:145:840",
+   "s": "caverne",
+   "k": 15,
+   "tick": 2000,
+   "p": [
+    92.6242,
+    -68.0909,
+    -27.9394,
+    -107.12
+   ],
+   "r": 1
+  },
+  {
+   "ms": 52060,
+   "input": "Enter:145:4500",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 203,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 52061,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 203,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 53261,
+   "input": "wait:1200",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 268,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 53440,
+   "input": "shot:restored-return",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 276,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "resume-caverne-de/restored-return.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005001a"
+    ],
+    [
+     1,
+     "00050019"
+    ]
+   ]
+  },
+  {
+   "ms": 55042,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 350,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 56638,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 435,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 58240,
+   "input": "Right:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 510,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 64900,
+   "input": "Enter:155:6500",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 689,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 65104,
+   "input": "shot:close-menu",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 699,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/close-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 70607,
+   "input": "shot:close-menu-yes",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 999,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "resume-caverne-de/close-menu-yes.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 71031,
+   "input": "Enter:165:240",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1000,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  }
+ ],
+ "transitions": [
+  [
+   3406,
+   "marelle_4",
+   3
+  ],
+  [
+   3931,
+   "marelle_4",
+   9
+  ],
+  [
+   6539,
+   "marelle_4",
+   19
+  ],
+  [
+   9915,
+   "caverne",
+   3
+  ],
+  [
+   10766,
+   "caverne",
+   9
+  ],
+  [
+   24289,
+   "caverne",
+   30
+  ],
+  [
+   24329,
+   "caverne",
+   31
+  ],
+  [
+   27788,
+   "caverne",
+   9
+  ],
+  [
+   44309,
+   "caverne",
+   15
+  ],
+  [
+   47469,
+   "marelle_4",
+   3
+  ],
+  [
+   47874,
+   "marelle_4",
+   9
+  ],
+  [
+   61278,
+   "marelle_4",
+   15
+  ],
+  [
+   74230,
+   "marelle_4",
+   2
+  ]
+ ],
+ "voices": [
+  [
+   39393,
+   "002f0027"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 6631,
+  "Liv#1/2etage.sav": 7724,
+  "Liv#1/3rdfloor.sav": 5357,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 32,
+  "Liv#1/Level000.sav": 9704,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2127,
+  "Liv#1/caverne.sav": 3998,
+  "Liv#1/grenier.sav": 5329,
+  "Liv#1/intro.sav": 1909,
+  "Liv#1/jardin.sav": 6470,
+  "Liv#1/village.sav": 6655
+ }
+}

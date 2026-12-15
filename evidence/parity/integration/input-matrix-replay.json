@@ -1,0 +1,450 @@
+{
+  "files": 898,
+  "manifest": "889543c91eab89538c6a95dabb3d895c9e41a6b614f4e80b3528f85cbf15c5cd",
+  "engineIndex": "6a513c64bb292dda66aab66cc44a7da90ce2e6a5b97722018495fa90190b2a24",
+  "stages": [
+    "title",
+    "book",
+    "opened",
+    "name",
+    "intro",
+    "room",
+    "bag",
+    "pause",
+    "resume",
+    "chooser"
+  ],
+  "scenes": [
+    "marelle_4",
+    "marelle_4",
+    "marelle_4",
+    "marelle_4",
+    "intro",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor"
+  ],
+  "hardware": "Chrome touch events, software gamepad polling",
+  "passed": 16,
+  "planned": 16,
+  "runs": {
+    "de": {
+      "log": "controls-replay/de.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4003120,
+      "bagImage": "controls-replay/de-bag.jpg",
+      "language": {
+        "family": "efg",
+        "locale": "de",
+        "requested": "German",
+        "address": "7356a0",
+        "actual": "German"
+      },
+      "notebook": "controls-replay/de-book.jpg"
+    },
+    "de-p3": {
+      "log": "controls-replay/de-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3994320,
+      "bagImage": "controls-replay/de-p3-bag.jpg",
+      "language": {
+        "family": "p3",
+        "locale": "de-p3",
+        "requested": "German",
+        "address": "815540",
+        "actual": "German"
+      },
+      "notebook": "controls-replay/de-p3-book.jpg"
+    },
+    "en-GB": {
+      "log": "controls-replay/en-GB.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4019840,
+      "bagImage": "controls-replay/en-GB-bag.jpg",
+      "language": {
+        "family": "efg",
+        "locale": "en-GB",
+        "requested": "English",
+        "address": "7356a0",
+        "actual": "English"
+      },
+      "notebook": "controls-replay/en-GB-book.jpg"
+    },
+    "en-GB-p3": {
+      "log": "controls-replay/en-GB-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4003120,
+      "bagImage": "controls-replay/en-GB-p3-bag.jpg",
+      "language": {
+        "family": "p3",
+        "locale": "en-GB-p3",
+        "requested": "English",
+        "address": "815540",
+        "actual": "English"
+      },
+      "notebook": "controls-replay/en-GB-p3-book.jpg"
+    },
+    "en-US": {
+      "log": "controls-replay/en-US.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4006640,
+      "bagImage": "controls-replay/en-US-bag.jpg",
+      "language": {
+        "family": "esus",
+        "locale": "en-US",
+        "requested": "US",
+        "address": "7356a0",
+        "actual": "US"
+      },
+      "notebook": "controls-replay/en-US-book.jpg"
+    },
+    "es": {
+      "log": "controls-replay/es.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4015440,
+      "bagImage": "controls-replay/es-bag.jpg",
+      "language": {
+        "family": "esus",
+        "locale": "es",
+        "requested": "Spanish",
+        "address": "7356a0",
+        "actual": "Spanish"
+      },
+      "notebook": "controls-replay/es-book.jpg"
+    },
+    "fr": {
+      "log": "controls-replay/fr.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4015440,
+      "bagImage": "controls-replay/fr-bag.jpg",
+      "language": {
+        "family": "efg",
+        "locale": "fr",
+        "requested": "French",
+        "address": "7356a0",
+        "actual": "French"
+      },
+      "notebook": "controls-replay/fr-book.jpg"
+    },
+    "fr-p3": {
+      "log": "controls-replay/fr-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4012800,
+      "bagImage": "controls-replay/fr-p3-bag.jpg",
+      "language": {
+        "family": "p3",
+        "locale": "fr-p3",
+        "requested": "French",
+        "address": "815540",
+        "actual": "French"
+      },
+      "notebook": "controls-replay/fr-p3-book.jpg"
+    },
+    "it": {
+      "log": "controls-replay/it.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4003120,
+      "bagImage": "controls-replay/it-bag.jpg",
+      "language": {
+        "family": "nlit",
+        "locale": "it",
+        "requested": "Italian",
+        "address": "7356a0",
+        "actual": "Italian"
+      },
+      "notebook": "controls-replay/it-book.jpg"
+    },
+    "nl": {
+      "log": "controls-replay/nl.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4004000,
+      "bagImage": "controls-replay/nl-bag.jpg",
+      "language": {
+        "family": "nlit",
+        "locale": "nl",
+        "requested": "Dutch",
+        "address": "7356a0",
+        "actual": "Dutch"
+      },
+      "notebook": "controls-replay/nl-book.jpg"
+    },
+    "pt-BR": {
+      "log": "controls-replay/pt-BR.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4004880,
+      "bagImage": "controls-replay/pt-BR-bag.jpg",
+      "language": {
+        "family": "nlit",
+        "locale": "pt-BR",
+        "requested": "Portuguese",
+        "address": "7356a0",
+        "actual": "Portuguese"
+      },
+      "notebook": "controls-replay/pt-BR-book.jpg"
+    },
+    "pt-PT": {
+      "log": "controls-replay/pt-PT.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4019840,
+      "bagImage": "controls-replay/pt-PT-bag.jpg",
+      "language": {
+        "family": "nlit",
+        "locale": "pt-PT",
+        "requested": "Greek",
+        "address": "7356a0",
+        "actual": "Greek"
+      },
+      "notebook": "controls-replay/pt-PT-book.jpg"
+    },
+    "en-GB-fallback": {
+      "log": "controls-replay/en-GB-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3964400,
+      "bagImage": "controls-replay/en-GB-fallback-bag.jpg",
+      "language": {
+        "family": "efg",
+        "locale": "en-GB",
+        "requested": "English",
+        "address": "7356a0",
+        "actual": "English"
+      },
+      "notebook": "controls-replay/en-GB-fallback-book.jpg"
+    },
+    "nl-fallback": {
+      "log": "controls-replay/nl-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3967920,
+      "bagImage": "controls-replay/nl-fallback-bag.jpg",
+      "language": {
+        "family": "nlit",
+        "locale": "nl",
+        "requested": "Dutch",
+        "address": "7356a0",
+        "actual": "Dutch"
+      },
+      "notebook": "controls-replay/nl-fallback-book.jpg"
+    },
+    "en-US-fallback": {
+      "log": "controls-replay/en-US-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3984640,
+      "bagImage": "controls-replay/en-US-fallback-bag.jpg",
+      "language": {
+        "family": "esus",
+        "locale": "en-US",
+        "requested": "US",
+        "address": "7356a0",
+        "actual": "US"
+      },
+      "notebook": "controls-replay/en-US-fallback-book.jpg"
+    },
+    "en-GB-p3-fallback": {
+      "log": "controls-replay/en-GB-p3-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3967920,
+      "bagImage": "controls-replay/en-GB-p3-fallback-bag.jpg",
+      "language": {
+        "family": "p3",
+        "locale": "en-GB-p3",
+        "requested": "English",
+        "address": "815540",
+        "actual": "English"
+      },
+      "notebook": "controls-replay/en-GB-p3-fallback-book.jpg"
+    }
+  }
+}

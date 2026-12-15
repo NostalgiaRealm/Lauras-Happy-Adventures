@@ -1,0 +1,5311 @@
+{
+ "1etage": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "tiroir": [
+   {
+    "answer": "tiroir1",
+    "callback": "tiroir.Rule[4]"
+   }
+  ],
+  "bonne_oui": [
+   {
+    "answer": "Bonne_RepOui",
+    "dialogue": "bonne_acceptehistoire"
+   }
+  ],
+  "bonne_non": [
+   {
+    "answer": "Bonne_RepNon",
+    "dialogue": "bonne_refusehistoire"
+   }
+  ],
+  "bonne_aide": [
+   {
+    "answer": "Bonne_RepAide",
+    "dialogue": "bonne_repetehistoire"
+   }
+  ],
+  "bonne_introhistoire": [
+   {
+    "answer": "Bonne_RepIntroHistoire",
+    "dialogue": "bonne_racontehistoire"
+   }
+  ],
+  "bonne_racontehistoire": [
+   {
+    "answer": "Bonne_Rep1",
+    "callback": "DS3_Model_Maid.Rule[6]"
+   },
+   {
+    "answer": "Bonne_Rep2",
+    "dialogue": "bonne_non"
+   },
+   {
+    "answer": "Bonne_Rep3",
+    "dialogue": "bonne_aide"
+   }
+  ],
+  "bonne_repetehistoire": [
+   {
+    "answer": "Bonne_Rep1",
+    "callback": "DS3_Model_Maid.Rule[6]"
+   },
+   {
+    "answer": "Bonne_Rep2",
+    "dialogue": "bonne_non"
+   },
+   {
+    "answer": "Bonne_Rep3",
+    "dialogue": "bonne_aide"
+   }
+  ],
+  "bonne_refusehistoire": [
+   {
+    "answer": "Bonne_RepEndTalk",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_introhistoirerepete": [
+   {
+    "answer": "Bonne_RepIntroHistoireRepete",
+    "dialogue": "bonne_racontehistoirerepete"
+   }
+  ],
+  "bonne_racontehistoirerepete": [
+   {
+    "answer": "Bonne_Rep1",
+    "callback": "DS3_Model_Maid.Rule[6]"
+   },
+   {
+    "answer": "Bonne_Rep2",
+    "dialogue": "bonne_non"
+   },
+   {
+    "answer": "Bonne_Rep3",
+    "dialogue": "bonne_aide"
+   }
+  ],
+  "bonne_acceptehistoire": [
+   {
+    "answer": "Bonne_RepEndTalk",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_attendlesnoix": [
+   {
+    "answer": "Bonne_RepEndTalk",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_intronoixvoler": [
+   {
+    "answer": "Bonne_RepIntroNoixVoler",
+    "dialogue": "bonne_noixvoler"
+   }
+  ],
+  "bonne_noixvoler": [
+   {
+    "answer": "Bonne_RepNoixVolerSuite",
+    "dialogue": "bonne_noixvolersuite"
+   }
+  ],
+  "bonne_noixvolersuite": [
+   {
+    "answer": "Bonne_RepEndTalk",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_introrecoitlesnoix": [
+   {
+    "answer": "Bonne_RepIntroRecoitLesNoix",
+    "callback": "DS3_Model_Maid.Rule[3]"
+   }
+  ],
+  "bonne_recoitlesnoix": [
+   {
+    "answer": "Bonne_RepRecoitLesNoixSuite",
+    "dialogue": "bonne_recoitlesnoixsuite"
+   }
+  ],
+  "bonne_recoitlesnoixsuite": [
+   {
+    "answer": "Bonne_RepRecoitLesNoixEnd",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_introrecoitlelait": [
+   {
+    "answer": "Bonne_RepIntroRecoitLeLait",
+    "callback": "DS3_Model_Maid.Rule[4]"
+   }
+  ],
+  "bonne_recoitlelait": [
+   {
+    "answer": "Bonne_RepEndTalkHistoireReussi",
+    "callback": "DS3_Model_Maid.Rule[7]"
+   }
+  ],
+  "bonne_apreshistoirereussi": [
+   {
+    "answer": "Bonne_RepEndTalk",
+    "callback": "DS3_Model_Maid.Rule[2]"
+   }
+  ],
+  "bonne_tentededonneremptycase": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introlait": [
+   {
+    "answer": "Bonne_RepIntroLait",
+    "dialogue": "bonne_questionsurlait"
+   }
+  ],
+  "bonne_questionsurlait": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introlaitrepete": [
+   {
+    "answer": "Bonne_RepIntroLaitRepete",
+    "dialogue": "bonne_questionsurlaitrepete"
+   }
+  ],
+  "bonne_questionsurlaitrepete": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introflower": [
+   {
+    "answer": "Bonne_RepIntroFlower",
+    "dialogue": "bonne_questionsurflower"
+   }
+  ],
+  "bonne_questionsurflower": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introflowerrep": [
+   {
+    "answer": "Bonne_RepIntroFlowerRep",
+    "dialogue": "bonne_questionsurflowerrep"
+   }
+  ],
+  "bonne_questionsurflowerrep": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introaidesurbebe": [
+   {
+    "answer": "Bonne_RepIntroAideSurBebe",
+    "dialogue": "bonne_aidesurbebe"
+   }
+  ],
+  "bonne_aidesurbebe": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_introaidesurbebeapprofondie": [
+   {
+    "answer": "Bonne_RepIntroAideSurBebeApprofondie",
+    "dialogue": "bonne_aidesurbebeapprofondie"
+   }
+  ],
+  "bonne_aidesurbebeapprofondie": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_generique": [
+   {
+    "answer": "Bonne_RepGenerique",
+    "dialogue": "bonne_generiquebeta"
+   }
+  ],
+  "bonne_generiquebeta": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_generiqueapreshistoire": [
+   {
+    "answer": "Bonne_RepGeneriqueApresHistoire",
+    "dialogue": "bonne_generiqueapreshistoirebeta"
+   }
+  ],
+  "bonne_generiqueapreshistoirebeta": [
+   {
+    "answer": "Bonne_RepEndTalkNormal",
+    "callback": "DS3_Model_Maid.Rule[10]"
+   }
+  ],
+  "bonne_gateau": [
+   {
+    "answer": "Bonne_RepGateau",
+    "dialogue": "bonne_parlegateau"
+   }
+  ],
+  "bonne_parlegateau": [
+   {
+    "answer": "Bonne_RepParleGateau",
+    "callback": "DS3_Model_Maid.Rule[8]"
+   }
+  ],
+  "bonne_gateauattentenormal": [
+   {
+    "answer": "Bonne_RepGateauAttenteNormal",
+    "dialogue": "bonne_parlegateauattentenormal"
+   }
+  ],
+  "bonne_parlegateauattentenormal": [
+   {
+    "answer": "Bonne_RepParleGateauAttenteNormal",
+    "callback": "DS3_Model_Maid.Rule[9]"
+   }
+  ],
+  "mparrot_cacahuete_histoire": [
+   {
+    "answer": "mParrot_RepCacahuete_Histoire",
+    "callback": "____Model_Parakeet.Rule[1]"
+   }
+  ],
+  "mparrot_introremercilaura": [
+   {
+    "answer": "mParrot_RepRemerciLaura",
+    "callback": "____Model_Parakeet.Rule[2]"
+   }
+  ],
+  "mdummytommycry_tommypleure": [
+   {
+    "answer": "mDummyTommyCry_RepTommyPleure",
+    "callback": "mDummyTommyCry.Rule[2]"
+   }
+  ]
+ },
+ "2etage": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "mgrandpere_introlaura": [
+   {
+    "answer": "mGrandPere_RepIntro",
+    "dialogue": "mgrandpere_introhistoire"
+   }
+  ],
+  "mgrandpere_oui": [
+   {
+    "answer": "mGrandPere_RepOui",
+    "dialogue": "mgrandpere_racontehistoire"
+   }
+  ],
+  "mgrandpere_non": [
+   {
+    "answer": "mGrandPere_RepNon",
+    "dialogue": "mgrandpere_refusehistoire"
+   }
+  ],
+  "mgrandpere_aide": [
+   {
+    "answer": "mGrandPere_RepAide",
+    "dialogue": "mgrandpere_repetehistoire"
+   }
+  ],
+  "mgrandpere_introhistoire": [
+   {
+    "answer": "mGrandPere_Rep1",
+    "callback": "mGrandPere.Rule[2]"
+   },
+   {
+    "answer": "mGrandPere_Rep2",
+    "dialogue": "mgrandpere_non"
+   },
+   {
+    "answer": "mGrandPere_Rep3",
+    "dialogue": "mgrandpere_aide"
+   }
+  ],
+  "mgrandpere_repetehistoire": [
+   {
+    "answer": "mGrandPere_Rep1",
+    "callback": "mGrandPere.Rule[2]"
+   },
+   {
+    "answer": "mGrandPere_Rep2",
+    "dialogue": "mgrandpere_non"
+   },
+   {
+    "answer": "mGrandPere_Rep3",
+    "dialogue": "mgrandpere_aide"
+   }
+  ],
+  "mgrandpere_refusehistoire": [
+   {
+    "answer": "mGrandPere_Rep4",
+    "callback": "mGrandPere.Rule[6]"
+   }
+  ],
+  "mgrandpere_introlaurarepete": [
+   {
+    "answer": "mGrandPere_RepIntro2",
+    "dialogue": "mgrandpere_redemandehistoire"
+   }
+  ],
+  "mgrandpere_redemandehistoire": [
+   {
+    "answer": "mGrandPere_Rep1",
+    "callback": "mGrandPere.Rule[2]"
+   },
+   {
+    "answer": "mGrandPere_Rep2",
+    "dialogue": "mgrandpere_non"
+   },
+   {
+    "answer": "mGrandPere_Rep3",
+    "dialogue": "mgrandpere_aide"
+   }
+  ],
+  "mgrandpere_racontehistoire": [
+   {
+    "answer": "mGrandPere_RepBracelet",
+    "callback": "mGrandPere.Rule[14]"
+   }
+  ],
+  "mgrandpere_racontehistoire2": [
+   {
+    "answer": "mGrandPere_Rep5",
+    "callback": "mGrandPere.Rule[4]"
+   }
+  ],
+  "mgrandpere_brisebracelet": [
+   {
+    "answer": "mGrandPere_Rep6",
+    "callback": "mGrandPere.Rule[8]"
+   }
+  ],
+  "mgrandpere_apresbraceletbriser": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_attentedelanote": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_tentededonnerbraceletavanttraduction": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_recoitlanote": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_tentededonnerbraceletaprestraduction": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_oubliedeprendrelesobjets": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_apresavoirlanote": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_recoitlamusicbox": [
+   {
+    "answer": "mGrandPere_RepIntroMusicBox",
+    "dialogue": "mgrandpere_discoursmusicbox"
+   }
+  ],
+  "mgrandpere_discoursmusicbox": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_attendlaboite": [
+   {
+    "answer": "mGrandPere_RepEndtalk",
+    "callback": "mGrandPere.Rule[5]"
+   }
+  ],
+  "mgrandpere_recoitlaboite": [
+   {
+    "answer": "mGrandPere_Rep7",
+    "callback": "mGrandPere.Rule[9]"
+   }
+  ],
+  "mgrandpere_rendortsurmusique": [
+   {
+    "answer": "mGrandPere_RepEndTalkHistoireCompleter",
+    "callback": "mGrandPere.Rule[21]"
+   }
+  ],
+  "mgrandpere_musicbox": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_normal": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introbinoculars": [
+   {
+    "answer": "mGrandPere_RepIntroBinoculars",
+    "dialogue": "mgrandpere_questionsurbinoculars"
+   }
+  ],
+  "mgrandpere_questionsurbinoculars": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introbinocularsrepete": [
+   {
+    "answer": "mGrandPere_RepIntroBinocularsRepete",
+    "dialogue": "mgrandpere_questionsurbinocularsrepete"
+   }
+  ],
+  "mgrandpere_questionsurbinocularsrepete": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introlait": [
+   {
+    "answer": "mGrandPere_RepIntroLait",
+    "dialogue": "mgrandpere_questionsurlait"
+   }
+  ],
+  "mgrandpere_questionsurlait": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introflower": [
+   {
+    "answer": "mGrandPere_RepIntroFlower",
+    "dialogue": "mgrandpere_questionsurflower"
+   }
+  ],
+  "mgrandpere_questionsurflower": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introaidesurpigeon": [
+   {
+    "answer": "mGrandPere_RepIntroAideSurPigeon",
+    "dialogue": "mgrandpere_aidesurpigeon"
+   }
+  ],
+  "mgrandpere_aidesurpigeon": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_introaidesurpigeon2": [
+   {
+    "answer": "mGrandPere_RepIntroAideSurPigeon2",
+    "dialogue": "mgrandpere_aidesurpigeon2"
+   }
+  ],
+  "mgrandpere_aidesurpigeon2": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_tentededonnerbaguette": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_tentededonnerbandaid": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_tentededonnerpuree": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_tentededonnercuilliere": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mgrandpere_tentededonnerchampignon": [
+   {
+    "answer": "mGrandPere_RepEndTalkNormal",
+    "callback": "mGrandPere.Rule[11]"
+   }
+  ],
+  "mportesecretaire_introbarrer": [
+   {
+    "answer": "mPorteSecretaire_RepBarrer",
+    "callback": "mportesecretaire.Rule[5]"
+   }
+  ],
+  "journal_mom": [
+   {
+    "answer": "journal1",
+    "callback": "mnightdrawer.Rule[3]"
+   }
+  ],
+  "mere_intropigeon1": [
+   {
+    "answer": "mere_RepIntroPigeon1",
+    "callback": "mMere.Rule[10]"
+   }
+  ],
+  "mere_intropigeon2": [
+   {
+    "answer": "mere_RepIntroPigeon2",
+    "callback": "mMere.Rule[11]"
+   }
+  ],
+  "mere_intropigeon3": [
+   {
+    "answer": "mere_RepIntroPigeon3",
+    "callback": "mMere.Rule[5]"
+   }
+  ],
+  "mere_gotnoteforfather": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_intro": [
+   {
+    "answer": "mere_RepIntro",
+    "dialogue": "mere_racontehistoire"
+   }
+  ],
+  "mere_racontehistoire": [
+   {
+    "answer": "mere_RepRaconteHistoire",
+    "dialogue": "mere_racontehistoire2"
+   }
+  ],
+  "mere_racontehistoire2": [
+   {
+    "answer": "mere_rep1",
+    "callback": "mMere.Rule[2]"
+   },
+   {
+    "answer": "mere_rep2",
+    "dialogue": "mere_intrononhistoire"
+   },
+   {
+    "answer": "mere_Rep3",
+    "dialogue": "mere_introrepetehistoire"
+   }
+  ],
+  "mere_intrononhistoire": [
+   {
+    "answer": "mere_RepNonHistoire",
+    "dialogue": "mere_refusehistoire"
+   }
+  ],
+  "mere_refusehistoire": [
+   {
+    "answer": "mere_RepEndTalk",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introrepetehistoire": [
+   {
+    "answer": "mere_RepIntroRepeteHistoire",
+    "dialogue": "mere_repetehistoire"
+   }
+  ],
+  "mere_repetehistoire": [
+   {
+    "answer": "mere_rep1",
+    "callback": "mMere.Rule[2]"
+   },
+   {
+    "answer": "mere_rep2",
+    "dialogue": "mere_intrononhistoire"
+   },
+   {
+    "answer": "mere_Rep3",
+    "dialogue": "mere_introrepetehistoire"
+   }
+  ],
+  "mere_introrepete": [
+   {
+    "answer": "mere_rep1",
+    "callback": "mMere.Rule[2]"
+   },
+   {
+    "answer": "mere_rep2",
+    "dialogue": "mere_intrononhistoire"
+   },
+   {
+    "answer": "mere_Rep3",
+    "dialogue": "mere_introrepetehistoire"
+   }
+  ],
+  "mere_introouihistoire": [
+   {
+    "answer": "mere_RepOuiHistoire",
+    "dialogue": "mere_debuthistoire"
+   }
+  ],
+  "mere_debuthistoire": [
+   {
+    "answer": "mere_RepDebutHistoire",
+    "dialogue": "mere_expliquebebe"
+   }
+  ],
+  "mere_expliquebebe": [
+   {
+    "answer": "mere_rep4",
+    "dialogue": "mere_introouibebe"
+   },
+   {
+    "answer": "mere_rep5",
+    "dialogue": "mere_intrononbebe"
+   }
+  ],
+  "mere_introouibebe": [
+   {
+    "answer": "mere_repOuiBebe",
+    "dialogue": "mere_continuebebe"
+   }
+  ],
+  "mere_intrononbebe": [
+   {
+    "answer": "mere_RepNonBebe",
+    "dialogue": "mere_nonbebe"
+   }
+  ],
+  "mere_nonbebe": [
+   {
+    "answer": "mere_rep4",
+    "dialogue": "mere_introouibebe"
+   },
+   {
+    "answer": "mere_rep5",
+    "dialogue": "mere_intrononbebe"
+   }
+  ],
+  "mere_continuebebe": [
+   {
+    "answer": "mere_RepContinueBebe",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introgenerique": [
+   {
+    "answer": "mere_RepIntroGenerique",
+    "dialogue": "mere_generique"
+   }
+  ],
+  "mere_generique": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introgeneriqueapreshistoire": [
+   {
+    "answer": "mere_RepIntroGeneriqueApresHistoire",
+    "dialogue": "mere_generiqueapreshistoire"
+   }
+  ],
+  "mere_generiqueapreshistoire": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introgeneriquehistoire": [
+   {
+    "answer": "mere_RepIntroGeneriqueHistoire",
+    "dialogue": "mere_generiquehistoire"
+   }
+  ],
+  "mere_generiquehistoire": [
+   {
+    "answer": "mere_RepEndTalk",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introaide": [
+   {
+    "answer": "mere_RepIntroAide",
+    "dialogue": "mere_aide"
+   }
+  ],
+  "mere_aide": [
+   {
+    "answer": "mere_RepEndTalk",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introaideplus": [
+   {
+    "answer": "mere_RepIntroAidePlus",
+    "dialogue": "mere_aideplus"
+   }
+  ],
+  "mere_aideplus": [
+   {
+    "answer": "mere_RepEndTalk",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introbabysleep": [
+   {
+    "answer": "mere_repIntroBabySleep",
+    "dialogue": "mere_babysleep"
+   }
+  ],
+  "mere_babysleep": [
+   {
+    "answer": "mere_RepGiveInvitations",
+    "callback": "mMere.Rule[6]"
+   }
+  ],
+  "mere_giveinvitations": [
+   {
+    "answer": "mere_RepInvitations",
+    "callback": "mMere.Rule[16]"
+   }
+  ],
+  "mere_posteraucune": [
+   {
+    "answer": "mere_RepEndTalkAvecDisours",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_postercertaine": [
+   {
+    "answer": "mere_RepEndTalkAvecDisours",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_frerepleure": [
+   {
+    "answer": "mere_RepEndTalk",
+    "callback": "mMere.Rule[4]"
+   }
+  ],
+  "mere_introhistoirecompleter": [
+   {
+    "answer": "mere_RepIntroHistoireCompleter",
+    "dialogue": "mere_histoirecompleter"
+   }
+  ],
+  "mere_histoirecompleter": [
+   {
+    "answer": "mere_RepHistoireCompleter",
+    "dialogue": "mere_histoirecompleter2"
+   }
+  ],
+  "mere_histoirecompleter2": [
+   {
+    "answer": "mere_RepEndStory",
+    "callback": "mMere.Rule[12]"
+   }
+  ],
+  "mere_introbouquettroptot": [
+   {
+    "answer": "mere_RepIntroBouquetTropTot",
+    "dialogue": "mere_bouquettroptot"
+   }
+  ],
+  "mere_bouquettroptot": [
+   {
+    "answer": "mere_RepBouquetTropTot",
+    "dialogue": "mere_bouquettroptot2"
+   }
+  ],
+  "mere_bouquettroptot2": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_bouquettroptotrepete": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introbouquet": [
+   {
+    "answer": "mere_RepIntroBouquet",
+    "dialogue": "mere_bouquet"
+   }
+  ],
+  "mere_bouquet": [
+   {
+    "answer": "mere_RepTakeBouquet",
+    "callback": "mMere.Rule[8]"
+   }
+  ],
+  "mere_introtakebouquet": [
+   {
+    "answer": "mere_RepIntroTakeBouquet",
+    "callback": "mMere.Rule[17]"
+   }
+  ],
+  "mere_introlecturecarte": [
+   {
+    "answer": "mere_RepLectureCarte",
+    "callback": "mMere.Rule[9]"
+   }
+  ],
+  "mere_apreslecturecarte": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_forgotmusic": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_lettre": [
+   {
+    "answer": "mere_RepLettre",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introetui": [
+   {
+    "answer": "mere_RepIntroEtui",
+    "dialogue": "mere_etui"
+   }
+  ],
+  "mere_etui": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introetuirepete": [
+   {
+    "answer": "mere_RepIntroEtuiRepete",
+    "dialogue": "mere_etuirepete"
+   }
+  ],
+  "mere_etuirepete": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_intromilkbottle": [
+   {
+    "answer": "mere_RepIntroMilkBottle",
+    "dialogue": "mere_milkbottle"
+   }
+  ],
+  "mere_milkbottle": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_intromilkbottlerepete": [
+   {
+    "answer": "mere_RepIntroMilkBottleRepete",
+    "dialogue": "mere_milkbottlerepete"
+   }
+  ],
+  "mere_milkbottlerepete": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introfleur": [
+   {
+    "answer": "mere_RepIntroFleur",
+    "dialogue": "mere_fleur"
+   }
+  ],
+  "mere_fleur": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_introfleurrepete": [
+   {
+    "answer": "mere_RepIntroFleurRepete",
+    "dialogue": "mere_fleurrepete"
+   }
+  ],
+  "mere_fleurrepete": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_bracelet": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "mere_helpwantedad": [
+   {
+    "answer": "mere_RepEndTalkNormal",
+    "callback": "mMere.Rule[14]"
+   }
+  ],
+  "lockeddrawer": [
+   {
+    "answer": "lockeddrawer1",
+    "callback": "Actor_Model2.Rule[6]"
+   }
+  ],
+  "bijoux_maman": [
+   {
+    "answer": "Bijoux_1",
+    "callback": "mtiroirgau.Rule[3]"
+   }
+  ],
+  "armoire_maman": [
+   {
+    "answer": "Armoire1",
+    "callback": "mPorteAmoireGauche.Rule[2]"
+   }
+  ]
+ },
+ "3rdfloor": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "mbaby_introwithnofood": [
+   {
+    "answer": "mBaby_RepWithNoFood",
+    "callback": "mBaby.Rule[1]"
+   }
+  ],
+  "mbaby_introunhappy1": [
+   {
+    "answer": "mBaby_RepUnhappy1",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introunhappy2": [
+   {
+    "answer": "mBaby_RepUnhappy2",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introunhappy3": [
+   {
+    "answer": "mBaby_RepUnhappy3",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introunhappy4": [
+   {
+    "answer": "mBaby_RepUnhappy4",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introunhappydiapers": [
+   {
+    "answer": "mBaby_RepUnhappyDiapers",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introforgotrocking": [
+   {
+    "answer": "mBaby_RepForgotRocking",
+    "callback": "mBaby.Rule[8]"
+   }
+  ],
+  "mbaby_introdrank": [
+   {
+    "answer": "mBaby_RepDrank",
+    "callback": "mBaby.Rule[8]"
+   }
+  ],
+  "mbaby_intronospoon": [
+   {
+    "answer": "mBaby_RepNoSpoon",
+    "callback": "mBaby.Rule[9]"
+   }
+  ],
+  "mbaby_introate": [
+   {
+    "answer": "mBaby_RepAte",
+    "callback": "mBaby.Rule[8]"
+   }
+  ],
+  "mbaby_introcleaned": [
+   {
+    "answer": "mBaby_RepCleaned",
+    "callback": "mBaby.Rule[8]"
+   }
+  ],
+  "mbaby_introteddybear": [
+   {
+    "answer": "mBaby_RepTeddyBear",
+    "callback": "mBaby.Rule[8]"
+   }
+  ],
+  "mbaby_introsleeping": [
+   {
+    "answer": "mBaby_RepSleeping",
+    "callback": "mBaby.Rule[11]"
+   }
+  ],
+  "mbaby_introtendingbaby": [
+   {
+    "answer": "mBaby_RepTendingBaby",
+    "callback": "mBaby.Rule[11]"
+   }
+  ],
+  "mbaby_introafterstory": [
+   {
+    "answer": "mBaby_RepAfterStory",
+    "callback": "mBaby.Rule[11]"
+   }
+  ],
+  "mbaby_introbeforestory": [
+   {
+    "answer": "mBaby_RepBeforeStory",
+    "callback": "mBaby.Rule[10]"
+   }
+  ],
+  "mbaby_introrockingcrib": [
+   {
+    "answer": "mBaby_RepRockingCrib",
+    "callback": "mBaby.Rule[11]"
+   }
+  ],
+  "mbaby_introbabyisok": [
+   {
+    "answer": "mBaby_RepBabyIsOk",
+    "callback": "mBaby.Rule[11]"
+   }
+  ],
+  "mtommy_oui": [
+   {
+    "answer": "mTommy_RepOui",
+    "dialogue": "mtommy_acceptehistoire"
+   }
+  ],
+  "mtommy_non": [
+   {
+    "answer": "mTommy_RepNon",
+    "dialogue": "mtommy_refusehistoire"
+   }
+  ],
+  "mtommy_aide": [
+   {
+    "answer": "mTommy_RepAide",
+    "dialogue": "mtommy_repetehistoire"
+   }
+  ],
+  "mtommy_introhistoire": [
+   {
+    "answer": "mTommy_RepIntroHistoire",
+    "dialogue": "mtommy_racontehistoire"
+   }
+  ],
+  "mtommy_racontehistoire": [
+   {
+    "answer": "mTommy_Rep1",
+    "callback": "mTommy.Rule[3]"
+   },
+   {
+    "answer": "mTommy_Rep2",
+    "dialogue": "mtommy_non"
+   },
+   {
+    "answer": "mTommy_Rep3",
+    "dialogue": "mtommy_aide"
+   }
+  ],
+  "mtommy_repetehistoire": [
+   {
+    "answer": "mTommy_Rep1",
+    "callback": "mTommy.Rule[3]"
+   },
+   {
+    "answer": "mTommy_Rep2",
+    "dialogue": "mtommy_non"
+   },
+   {
+    "answer": "mTommy_Rep3",
+    "dialogue": "mtommy_aide"
+   }
+  ],
+  "mtommy_refusehistoire": [
+   {
+    "answer": "mTommy_RepEndTalk",
+    "callback": "mTommy.Rule[5]"
+   }
+  ],
+  "mtommy_racontehistoirerepete": [
+   {
+    "answer": "mTommy_Rep1",
+    "callback": "mTommy.Rule[3]"
+   },
+   {
+    "answer": "mTommy_Rep2",
+    "dialogue": "mtommy_non"
+   },
+   {
+    "answer": "mTommy_Rep3",
+    "dialogue": "mtommy_aide"
+   }
+  ],
+  "mtommy_acceptehistoire": [
+   {
+    "answer": "mTommy_RepAccepteHistoire",
+    "dialogue": "mtommy_acceptehistoire2"
+   }
+  ],
+  "mtommy_acceptehistoire2": [
+   {
+    "answer": "mTommy_RepAccepteHistoire2",
+    "callback": "mTommy.Rule[5]"
+   }
+  ],
+  "mtommy_introsansindice": [
+   {
+    "answer": "mTommy_RepIntroSansIndice",
+    "dialogue": "mtommy_sansindice"
+   }
+  ],
+  "mtommy_sansindice": [
+   {
+    "answer": "mTommy_RepEndTalk",
+    "callback": "mTommy.Rule[5]"
+   }
+  ],
+  "mtommy_introavecindice": [
+   {
+    "answer": "mTommy_RepIntroAvecIndice",
+    "dialogue": "mtommy_avecindice"
+   }
+  ],
+  "mtommy_avecindice": [
+   {
+    "answer": "mTommy_RepEndTalk",
+    "callback": "mTommy.Rule[5]"
+   }
+  ],
+  "mtommy_introrecoitbinoculars": [
+   {
+    "answer": "mTommy_RepIntroRecoitBinoculars",
+    "callback": "mTommy.Rule[9]"
+   }
+  ],
+  "mtommy_recoitbinoculars": [
+   {
+    "answer": "mTommy_RepRecoitBinoculars",
+    "callback": "mTommy.Rule[4]"
+   }
+  ],
+  "mtommy_apreshistoirereussi": [
+   {
+    "answer": "mTommy_RepEndTalk",
+    "callback": "mTommy.Rule[5]"
+   }
+  ],
+  "mtommy_generique": [
+   {
+    "answer": "mTommy_RepEndTalkNormal",
+    "callback": "mTommy.Rule[7]"
+   }
+  ],
+  "mtommy_generiqueapreshistoire": [
+   {
+    "answer": "mTommy_RepEndTalkNormal",
+    "callback": "mTommy.Rule[7]"
+   }
+  ],
+  "mtommy_generiqueavanthistoire": [
+   {
+    "answer": "mTommy_RepEndTalkNormal",
+    "callback": "mTommy.Rule[7]"
+   }
+  ],
+  "armoiregauche3": [
+   {
+    "answer": "Armoiregauche1",
+    "callback": "mParmoireGauche3.Rule[3]"
+   }
+  ],
+  "armoiredroite3": [
+   {
+    "answer": "Armoiredroite1",
+    "callback": "mParmoireDroite3.Rule[3]"
+   }
+  ],
+  "toiletdoor3": [
+   {
+    "answer": "toiletdoor1",
+    "callback": "mToiletDoorLeft.Rule[2]"
+   }
+  ],
+  "mcrib_introrockingcrib": [
+   {
+    "answer": "mCrib_RepRockingCrib",
+    "callback": "mCrib.Rule[1]"
+   }
+  ]
+ },
+ "cave": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "portegrille_hint": [
+   {
+    "answer": "PorteGrille_Rep1",
+    "callback": "Mod_PorteGrille.Rule[1]"
+   }
+  ],
+  "portebois_hint": [
+   {
+    "answer": "PorteBois_Rep1",
+    "callback": "Mod_PorteBois.Rule[4]"
+   }
+  ],
+  "wineshelf_hint": [
+   {
+    "answer": "WineShelf_Rep1",
+    "callback": "M_WineShelf.Rule[1]"
+   }
+  ],
+  "mtommycave_introtriste": [
+   {
+    "answer": "mTommyCave_RepIntroTriste",
+    "dialogue": "mtommycave_triste"
+   }
+  ],
+  "mtommycave_triste": [
+   {
+    "answer": "mTommyCave_RepEndTalk",
+    "callback": "mtommycave.Rule[3]"
+   }
+  ],
+  "mtommycave_tristerepete": [
+   {
+    "answer": "mTommyCave_RepEndTalk",
+    "callback": "mtommycave.Rule[3]"
+   }
+  ],
+  "mtommycave_pensement": [
+   {
+    "answer": "mTommyCave_RepEndTalk",
+    "callback": "mtommycave.Rule[3]"
+   }
+  ]
+ },
+ "caverne": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "fairydoor_hint": [
+   {
+    "answer": "FairyDoor_Rep1",
+    "callback": "mFairyDoor.Rule[8]"
+   }
+  ],
+  "lumina_introstory": [
+   {
+    "answer": "Lumina_Rep1",
+    "dialogue": "lumina_diamantportebonneheure_intro"
+   }
+  ],
+  "lumina_diamantportebonneheure_intro": [
+   {
+    "answer": "Lumina_Rep2",
+    "callback": "mLumina.Rule[4]"
+   }
+  ],
+  "lumina_statuetterepeat": [
+   {
+    "answer": "Lumina_Rep3",
+    "callback": "mLumina.Rule[4]"
+   }
+  ],
+  "lumina_statuette": [
+   {
+    "answer": "Lumina_Rep4",
+    "callback": "mLumina.Rule[5]"
+   }
+  ],
+  "lumina_musicbox": [
+   {
+    "answer": "Lumina_Rep5",
+    "callback": "mLumina.Rule[6]"
+   }
+  ],
+  "lumina_goexplore": [
+   {
+    "answer": "Lumina_Rep6",
+    "callback": "mLumina.Rule[23]"
+   }
+  ],
+  "lumina_continuecrystals": [
+   {
+    "answer": "Lumina_Rep6",
+    "callback": "mLumina.Rule[23]"
+   }
+  ],
+  "lumina_firstpurple": [
+   {
+    "answer": "Lumina_Rep6",
+    "callback": "mLumina.Rule[23]"
+   }
+  ],
+  "lumina_lastpurple": [
+   {
+    "answer": "Lumina_Rep6",
+    "callback": "mLumina.Rule[23]"
+   }
+  ],
+  "lumina_allcrystals": [
+   {
+    "answer": "Lumina_Rep7",
+    "callback": "mLumina.Rule[22]"
+   }
+  ],
+  "lumina_magicwand": [
+   {
+    "answer": "Lumina_Rep8",
+    "callback": "mLumina.Rule[11]"
+   }
+  ],
+  "lumina_exitdoor": [
+   {
+    "answer": "Lumina_Rep13",
+    "callback": "mLumina.Rule[21]"
+   }
+  ],
+  "lumina_introemptycase": [
+   {
+    "answer": "Lumina_Rep9",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_introlait": [
+   {
+    "answer": "Lumina_Rep9",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_introflower1": [
+   {
+    "answer": "Lumina_Rep9",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_petal": [
+   {
+    "answer": "Lumina_Rep10",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_torntissue": [
+   {
+    "answer": "Lumina_Rep11",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_flower": [
+   {
+    "answer": "Lumina_Rep12",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "lumina_generic": [
+   {
+    "answer": "Lumina_Rep9",
+    "callback": "mLumina.Rule[24]"
+   }
+  ],
+  "amelys_intro": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_encourage": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_firstblue": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_lastblue": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_allcrystals": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_introemptycase": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_introlait": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_introflower1": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_petal": [
+   {
+    "answer": "Amelys_Rep2",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_torntissue": [
+   {
+    "answer": "Amelys_Rep3",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_flower": [
+   {
+    "answer": "Amelys_Rep4",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "amelys_generic": [
+   {
+    "answer": "Amelys_Rep1",
+    "callback": "mFeeBlue.Rule[4]"
+   }
+  ],
+  "eliade_intro": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_encourage": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_firstgreen": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_lastgreen": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_allcrystals": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_introemptycase": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_introlait": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_introflower1": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_torntissue": [
+   {
+    "answer": "Eliade_Rep3",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_flower": [
+   {
+    "answer": "Eliade_Rep4",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_petal": [
+   {
+    "answer": "Eliade_Rep2",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "eliade_generic": [
+   {
+    "answer": "Eliade_Rep1",
+    "callback": "mFeeGreen.Rule[2]"
+   }
+  ],
+  "portal_exit_hint": [
+   {
+    "answer": "Portal_Exit_Rep1",
+    "callback": "mPortal_Exit.Rule[3]"
+   }
+  ],
+  "portal_exit_gotgems": [
+   {
+    "answer": "Portal_Exit_Rep2",
+    "callback": "mPortal_Exit.Rule[3]"
+   }
+  ],
+  "minecart_hint": [
+   {
+    "answer": "MineCart_Rep1",
+    "callback": "M_MineCart.Rule[1]"
+   }
+  ],
+  "mdummy_minecart_intro": [
+   {
+    "answer": "mDummy_MineCart_Intro_Rep1",
+    "callback": "mDummyHumCart.Rule[0]"
+   }
+  ]
+ },
+ "fin": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ]
+ },
+ "grenier": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "mpere_introlaura": [
+   {
+    "answer": "mPere_RepIntro",
+    "dialogue": "mpere_introhistoire"
+   }
+  ],
+  "mpere_oui": [
+   {
+    "answer": "mPere_RepOui",
+    "dialogue": "mpere_racontehistoire"
+   }
+  ],
+  "mpere_non": [
+   {
+    "answer": "mPere_RepNon",
+    "dialogue": "mpere_refusehistoire"
+   }
+  ],
+  "mpere_aide": [
+   {
+    "answer": "mPere_RepAide",
+    "dialogue": "mpere_repetehistoire"
+   }
+  ],
+  "mpere_introhistoire": [
+   {
+    "answer": "mPere_Rep1",
+    "callback": "mPere.Rule[4]"
+   },
+   {
+    "answer": "mPere_Rep2",
+    "dialogue": "mpere_non"
+   },
+   {
+    "answer": "mPere_Rep3",
+    "dialogue": "mpere_aide"
+   }
+  ],
+  "mpere_repetehistoire": [
+   {
+    "answer": "mPere_Rep1",
+    "callback": "mPere.Rule[4]"
+   },
+   {
+    "answer": "mPere_Rep2",
+    "dialogue": "mpere_non"
+   },
+   {
+    "answer": "mPere_Rep3",
+    "dialogue": "mpere_aide"
+   }
+  ],
+  "mpere_refusehistoire": [
+   {
+    "answer": "mPere_Rep4",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_introlaurarepete": [
+   {
+    "answer": "mPere_RepIntro2",
+    "dialogue": "mpere_redemandehistoire"
+   }
+  ],
+  "mpere_redemandehistoire": [
+   {
+    "answer": "mPere_Rep1",
+    "callback": "mPere.Rule[4]"
+   },
+   {
+    "answer": "mPere_Rep2",
+    "dialogue": "mpere_non"
+   },
+   {
+    "answer": "mPere_Rep3",
+    "dialogue": "mpere_aide"
+   }
+  ],
+  "mpere_racontehistoire": [
+   {
+    "answer": "mPere_RepRireLaura",
+    "dialogue": "mpere_racontehistoire2"
+   }
+  ],
+  "mpere_racontehistoire2": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_apreshistoire": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_apreshistoiredebout": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_introremisebillet": [
+   {
+    "answer": "mPere_RepIntroRemiseBillet",
+    "dialogue": "mpere_remisebillet"
+   }
+  ],
+  "mpere_remisebillet": [
+   {
+    "answer": "mPere_RepRemercie",
+    "dialogue": "mpere_convaincue"
+   }
+  ],
+  "mpere_convaincue": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_introaidesurpigeon": [
+   {
+    "answer": "mPere_RepIntroAideSurPigeon",
+    "dialogue": "mpere_aidesurpigeon"
+   }
+  ],
+  "mpere_aidesurpigeon": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_intromessageenvoyer": [
+   {
+    "answer": "mPere_RepIntroMessageEnvoyer",
+    "dialogue": "mpere_messageenvoyer"
+   }
+  ],
+  "mpere_messageenvoyer": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_intromot": [
+   {
+    "answer": "mPere_RepIntroMot",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_attentemot": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_recumot": [
+   {
+    "answer": "mPere_RepEndTalkLectureMot",
+    "callback": "mPere.Rule[24]"
+   }
+  ],
+  "mpere_lecturemot": [
+   {
+    "answer": "mPere_RepEndTalkReponseAuMot",
+    "callback": "mPere.Rule[25]"
+   }
+  ],
+  "mpere_reponseaumot": [
+   {
+    "answer": "mPere_RepChercheFleur",
+    "callback": "mPere.Rule[10]"
+   }
+  ],
+  "mpere_apresmot": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_introbouquet": [
+   {
+    "answer": "mPere_RepIntroBouquet",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_attentebouquet": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_recubouquet": [
+   {
+    "answer": "mPere_RepMontreBouquet",
+    "callback": "mPere.Rule[6]"
+   }
+  ],
+  "mpere_apresbouquet": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_sansmusique": [
+   {
+    "answer": "mPere_RepSansMusique",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_avecmusique": [
+   {
+    "answer": "mPere_RepEndTalk",
+    "callback": "mPere.Rule[3]"
+   }
+  ],
+  "mpere_introreceptionmusique": [
+   {
+    "answer": "mPere_RepAvecMusique",
+    "callback": "mPere.Rule[7]"
+   }
+  ],
+  "mpere_receptionmusique": [
+   {
+    "answer": "mPere_RepDanceCommence",
+    "callback": "mPere.Rule[15]"
+   }
+  ],
+  "mpere_remercielaura": [
+   {
+    "answer": "mPere_EndTalkCompleteStory",
+    "callback": "mPere.Rule[21]"
+   }
+  ],
+  "mpere_remercielaurarepete": [
+   {
+    "answer": "mPere_RepEndTalkHistoireCompleter",
+    "callback": "mPere.Rule[27]"
+   }
+  ],
+  "mpere_introbinoculars": [
+   {
+    "answer": "mPere_RepIntroBinoculars",
+    "dialogue": "mpere_questionsurbinoculars"
+   }
+  ],
+  "mpere_questionsurbinoculars": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introbinocularsrepete": [
+   {
+    "answer": "mPere_RepIntroBinocularsRepete",
+    "dialogue": "mpere_questionsurbinocularsrepete"
+   }
+  ],
+  "mpere_questionsurbinocularsrepete": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introlait": [
+   {
+    "answer": "mPere_RepIntroLait",
+    "dialogue": "mpere_questionsurlait"
+   }
+  ],
+  "mpere_questionsurlait": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introlaitrepete": [
+   {
+    "answer": "mPere_RepIntroLaitRepete",
+    "dialogue": "mpere_questionsurlaitrepete"
+   }
+  ],
+  "mpere_questionsurlaitrepete": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introflower": [
+   {
+    "answer": "mPere_RepIntroFlower",
+    "dialogue": "mpere_questionsurflower"
+   }
+  ],
+  "mpere_questionsurflower": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introflowerrepete": [
+   {
+    "answer": "mPere_RepIntroFlowerRepete",
+    "dialogue": "mpere_questionsurflowerrepete"
+   }
+  ],
+  "mpere_questionsurflowerrepete": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerbinoculars": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnersacdenoix": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_introapreshistoirelucas": [
+   {
+    "answer": "mPere_RepIntroApresHistoireLucas",
+    "dialogue": "mpere_apreshistoirelucas"
+   }
+  ],
+  "mpere_apreshistoirelucas": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerplume": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerstatuette": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerclefsoussol": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerclefcave": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnerboitemusique": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_tentededonnermilkbone": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_generiqueapreshistoire": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_generique": [
+   {
+    "answer": "mPere_RepEndTalkNormal",
+    "callback": "mPere.Rule[14]"
+   }
+  ],
+  "mpere_apresdanse": [
+   {
+    "answer": "mPere_RepEndTalkDanse",
+    "callback": "mPere.Rule[20]"
+   }
+  ],
+  "coffreattic": [
+   {
+    "answer": "Coffre1",
+    "callback": "mCoffre.Rule[3]"
+   }
+  ],
+  "armoireattic": [
+   {
+    "answer": "ArmoireAttic1",
+    "callback": "mArmoireAttic.Rule[3]"
+   }
+  ],
+  "mmeregrenier_accord": [
+   {
+    "answer": "mMereGrenier_RepEndTalkApresDanse",
+    "callback": "mMereGrenier.Rule[6]"
+   }
+  ]
+ },
+ "intro": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ]
+ },
+ "jardin": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "mpigeon_intropigeon": [
+   {
+    "answer": "mPigeon_RepIntroPigeon",
+    "callback": "mPigeon.Rule[8]"
+   }
+  ],
+  "mchien_introchienavecfleur": [
+   {
+    "answer": "mChien_RepIntroChienAvecFleur",
+    "callback": "mChien.Rule[5]"
+   }
+  ],
+  "mchien_introchienrefuse": [
+   {
+    "answer": "mChien_RepIntroChienRefuse",
+    "callback": "mChien.Rule[5]"
+   }
+  ],
+  "mchien_introchienindice": [
+   {
+    "answer": "mChien_RepIntroChienIndice",
+    "callback": "mChien.Rule[5]"
+   }
+  ],
+  "mpigeonfontaine_intropigeon": [
+   {
+    "answer": "mPigeonFontaine_RepIntroPigeon",
+    "callback": "mPigeonFontaine.Rule[2]"
+   }
+  ],
+  "mfleuriste_intro": [
+   {
+    "answer": "mFleuriste_Rep20",
+    "dialogue": "mfleuriste_introbeta"
+   }
+  ],
+  "mfleuriste_introbeta": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introemptymilkbottle": [
+   {
+    "answer": "mFleuriste_Rep21",
+    "dialogue": "mfleuriste_introemptymilkbottlebeta"
+   }
+  ],
+  "mfleuriste_introemptymilkbottlebeta": [
+   {
+    "answer": "mFleuriste_Rep9",
+    "dialogue": "mfleuriste_emptymilkbottle"
+   }
+  ],
+  "mfleuriste_emptymilkbottle": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introemptymilkbottlerep": [
+   {
+    "answer": "mFleuriste_Rep22",
+    "dialogue": "mfleuriste_introemptymilkbottlerepbeta"
+   }
+  ],
+  "mfleuriste_introemptymilkbottlerepbeta": [
+   {
+    "answer": "mFleuriste_Rep14",
+    "dialogue": "mfleuriste_emptymilkbottlerep"
+   }
+  ],
+  "mfleuriste_emptymilkbottlerep": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introbinocularcase": [
+   {
+    "answer": "mFleuriste_Rep8",
+    "dialogue": "mfleuriste_binocularcase"
+   }
+  ],
+  "mfleuriste_binocularcase": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introbinocularcaserep": [
+   {
+    "answer": "mFleuriste_Rep13",
+    "dialogue": "mfleuriste_binocularcaserep"
+   }
+  ],
+  "mfleuriste_binocularcaserep": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introexoticbouquet": [
+   {
+    "answer": "mFleuriste_Rep6",
+    "dialogue": "mfleuriste_exoticflower"
+   }
+  ],
+  "mfleuriste_exoticflower": [
+   {
+    "answer": "mFleuriste_Rep16",
+    "callback": "mFleuriste.Rule[6]"
+   }
+  ],
+  "mfleuriste_introarrosoirplein": [
+   {
+    "answer": "mFleuriste_Rep7",
+    "dialogue": "mfleuriste_arrosoirplein"
+   }
+  ],
+  "mfleuriste_arrosoirplein": [
+   {
+    "answer": "mFleuriste_Rep4",
+    "callback": "mFleuriste.Rule[5]"
+   }
+  ],
+  "mfleuriste_reparrosoirplein": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_bouquetpousser": [
+   {
+    "answer": "mFleuriste_Rep12",
+    "callback": "mFleuriste.Rule[9]"
+   }
+  ],
+  "mfleuriste_bouquetpousserbeta": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introplasticflower": [
+   {
+    "answer": "mFleuriste_Rep10",
+    "dialogue": "mfleuriste_plasticflower"
+   }
+  ],
+  "mfleuriste_plasticflower": [
+   {
+    "answer": "mFleuriste_Rep11",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introplasticflowerrep": [
+   {
+    "answer": "mFleuriste_Rep15",
+    "dialogue": "mfleuriste_plasticflowerrep"
+   }
+  ],
+  "mfleuriste_plasticflowerrep": [
+   {
+    "answer": "mFleuriste_Rep5",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_completedflower": [
+   {
+    "answer": "mFleuriste_Rep17",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_torntissue": [
+   {
+    "answer": "mFleuriste_Rep18",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mfleuriste_introflowerpetal": [
+   {
+    "answer": "mFleuriste_Rep19",
+    "callback": "mFleuriste.Rule[2]"
+   }
+  ],
+  "mvagabond_intro": [
+   {
+    "answer": "mVagabond_Rep22",
+    "dialogue": "mvagabond_introbeta"
+   }
+  ],
+  "mvagabond_introbeta": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introhelpwantad": [
+   {
+    "answer": "mVagabond_Rep2",
+    "callback": "mVagabond.Rule[9]"
+   }
+  ],
+  "mvagabond_helpwantad": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introemptycase": [
+   {
+    "answer": "mVagabond_Rep4",
+    "dialogue": "mvagabond_emptycase"
+   }
+  ],
+  "mvagabond_emptycase": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introemptycaserep": [
+   {
+    "answer": "mVagabond_Rep15",
+    "dialogue": "mvagabond_emptycaserep"
+   }
+  ],
+  "mvagabond_emptycaserep": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introemptybottle": [
+   {
+    "answer": "mVagabond_Rep25",
+    "dialogue": "mvagabond_introemptybottlebeta"
+   }
+  ],
+  "mvagabond_introemptybottlebeta": [
+   {
+    "answer": "mVagabond_Rep5",
+    "dialogue": "mvagabond_emptybottle"
+   }
+  ],
+  "mvagabond_emptybottle": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introemptybottlerep": [
+   {
+    "answer": "mVagabond_Rep26",
+    "dialogue": "mvagabond_introemptybottlerepbeta"
+   }
+  ],
+  "mvagabond_introemptybottlerepbeta": [
+   {
+    "answer": "mVagabond_Rep16",
+    "dialogue": "mvagabond_emptybottlerep"
+   }
+  ],
+  "mvagabond_emptybottlerep": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introflower": [
+   {
+    "answer": "mVagabond_Rep6",
+    "dialogue": "mvagabond_flower"
+   }
+  ],
+  "mvagabond_flower": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introflowerrep": [
+   {
+    "answer": "mVagabond_Rep17",
+    "dialogue": "mvagabond_flowerrep"
+   }
+  ],
+  "mvagabond_flowerrep": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introunemployed": [
+   {
+    "answer": "mVagabond_Rep7",
+    "dialogue": "mvagabond_unemployed"
+   }
+  ],
+  "mvagabond_unemployed": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_employed": [
+   {
+    "answer": "mVagabond_Rep24",
+    "dialogue": "mvagabond_employedbeta"
+   }
+  ],
+  "mvagabond_employedbeta": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_introbagofnuts": [
+   {
+    "answer": "mVagabond_Rep23",
+    "dialogue": "mvagabond_introbagofnutsbeta"
+   }
+  ],
+  "mvagabond_introbagofnutsbeta": [
+   {
+    "answer": "mVagabond_Rep8",
+    "callback": "mVagabond.Rule[13]"
+   }
+  ],
+  "mvagabond_bagofnuts": [
+   {
+    "answer": "mVagabond_Rep9",
+    "callback": "mVagabond.Rule[7]"
+   }
+  ],
+  "mvagabond_scoldsquirrels": [
+   {
+    "answer": "mVagabond_Rep10",
+    "callback": "mVagabond.Rule[5]"
+   }
+  ],
+  "mvagabond_excused": [
+   {
+    "answer": "mVagabond_Rep11",
+    "dialogue": "mvagabond_excusedrep"
+   }
+  ],
+  "mvagabond_excusedrep": [
+   {
+    "answer": "mVagabond_Rep12",
+    "callback": "mVagabond.Rule[8]"
+   }
+  ],
+  "mvagabond_introrefusenuts": [
+   {
+    "answer": "mVagabond_Rep18",
+    "dialogue": "mvagabond_refusenuts"
+   }
+  ],
+  "mvagabond_refusenuts": [
+   {
+    "answer": "mVagabond_Rep3",
+    "callback": "mVagabond.Rule[4]"
+   }
+  ],
+  "mvagabond_scoldsquirrelsrepeat": [
+   {
+    "answer": "mVagabond_Rep13",
+    "callback": "mVagabond.Rule[6]"
+   }
+  ],
+  "mvagabond_excusedrepeat": [
+   {
+    "answer": "mVagabond_Rep14",
+    "callback": "mVagabond.Rule[10]"
+   }
+  ],
+  "clairevoyante_intro": [
+   {
+    "answer": "Clairevoyante_Rep16",
+    "dialogue": "clairevoyante_introbeta"
+   }
+  ],
+  "clairevoyante_introbeta": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_readfutureintro": [
+   {
+    "answer": "Clairevoyante_Rep15",
+    "callback": "mClairevoyante.Rule[9]"
+   }
+  ],
+  "clairevoyante_readfutureintroback": [
+   {
+    "answer": "Clairevoyante_Rep10",
+    "callback": "mClairevoyante.Rule[3]"
+   }
+  ],
+  "clairevoyante_readfuture1a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture1b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture2a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture2b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture3a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture3b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture4a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture4b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture5a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture5b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture6a": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_readfuture6b": [
+   {
+    "answer": "Clairevoyante_Rep13",
+    "callback": "mClairevoyante.Rule[8]"
+   }
+  ],
+  "clairevoyante_introbraceletrep": [
+   {
+    "answer": "Clairevoyante_Rep2",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introbraceletrepete": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_readbracelet": [
+   {
+    "answer": "Clairevoyante_Rep3",
+    "callback": "mClairevoyante.Rule[6]"
+   }
+  ],
+  "clairevoyante_deconcentrated1": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_deconcentrated2": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_deconcentrated3": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introbracelet": [
+   {
+    "answer": "Clairevoyante_Rep17",
+    "dialogue": "clairevoyante_introbraceletbeta"
+   }
+  ],
+  "clairevoyante_introbraceletbeta": [
+   {
+    "answer": "Clairevoyante_Rep14",
+    "dialogue": "clairevoyante_bodybracelet"
+   }
+  ],
+  "clairevoyante_bodybracelet": [
+   {
+    "answer": "Clairevoyante_Rep2",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_placedfeather": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_braceletextro": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introfeather": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introfeatherbeta": [
+   {
+    "answer": "Clairevoyante_Rep15",
+    "callback": "mClairevoyante.Rule[9]"
+   }
+  ],
+  "clairevoyante_introemptybottle": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introemptybottlerep": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introemptycase": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introemptycaserep": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_introplasticflower": [
+   {
+    "answer": "Clairevoyante_Rep11",
+    "dialogue": "clairevoyante_introplasticflowerrep"
+   }
+  ],
+  "clairevoyante_introplasticflowerrep": [
+   {
+    "answer": "Clairevoyante_Rep1",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "clairevoyante_readflower": [
+   {
+    "answer": "Clairevoyante_Rep4",
+    "dialogue": "clairevoyante_readflowerrep"
+   }
+  ],
+  "clairevoyante_readflowerrep": [
+   {
+    "answer": "Clairevoyante_Rep5",
+    "callback": "mClairevoyante.Rule[2]"
+   }
+  ],
+  "clairevoyante_plasticflower": [
+   {
+    "answer": "Clairevoyante_Rep6",
+    "callback": "mClairevoyante.Rule[7]"
+   }
+  ],
+  "clairevoyante_plasticflowerrep": [
+   {
+    "answer": "Clairevoyante_Rep7",
+    "callback": "mClairevoyante.Rule[5]"
+   }
+  ],
+  "mportegypsy_claraindice": [
+   {
+    "answer": "mPorteGypsy_Rep1",
+    "callback": "mPorteGypsy.Rule[2]"
+   }
+  ],
+  "mmailbox1_mailisin": [
+   {
+    "answer": "mMailBox1_Rep1",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox1_envelope1": [
+   {
+    "answer": "mMailBox1_Reponse5",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox1_envelope2": [
+   {
+    "answer": "mMailBox1_Reponse4",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox1_envelope3": [
+   {
+    "answer": "mMailBox1_Reponse3",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox1_envelope4": [
+   {
+    "answer": "mMailBox1_Reponse2",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox1_envelope5": [
+   {
+    "answer": "mMailBox1_Reponse1",
+    "callback": "mMailBox1.Rule[5]"
+   }
+  ],
+  "mmailbox2_mailisin": [
+   {
+    "answer": "mMailBox2_Rep1",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox2_envelope1": [
+   {
+    "answer": "mMailBox2_Reponse5",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox2_envelope2": [
+   {
+    "answer": "mMailBox2_Reponse4",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox2_envelope3": [
+   {
+    "answer": "mMailBox2_Reponse3",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox2_envelope4": [
+   {
+    "answer": "mMailBox2_Reponse2",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox2_envelope5": [
+   {
+    "answer": "mMailBox2_Reponse1",
+    "callback": "mMailBox2.Rule[5]"
+   }
+  ],
+  "mmailbox3_mailisin": [
+   {
+    "answer": "mMailBox3_Rep1",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mmailbox3_envelope1": [
+   {
+    "answer": "mMailBox3_Reponse5",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mmailbox3_envelope2": [
+   {
+    "answer": "mMailBox3_Reponse4",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mmailbox3_envelope3": [
+   {
+    "answer": "mMailBox3_Reponse3",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mmailbox3_envelope4": [
+   {
+    "answer": "mMailBox3_Reponse2",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mmailbox3_envelope5": [
+   {
+    "answer": "mMailBox3_Reponse1",
+    "callback": "mMailBox3.Rule[5]"
+   }
+  ],
+  "mballoon_introballoon": [
+   {
+    "answer": "mBalloon_RepIntroBalloon",
+    "callback": "mBalloon.Rule[5]"
+   }
+  ],
+  "mnicepigeon_introcontinue": [
+   {
+    "answer": "mNicePigeon_RepContinue",
+    "callback": "mNicePigeon.Rule[2]"
+   }
+  ],
+  "mnicepigeon_introattacher": [
+   {
+    "answer": "mNicePigeon_RepAttacher",
+    "callback": "mNicePigeon.Rule[2]"
+   }
+  ],
+  "mnicepigeon_introreussi": [
+   {
+    "answer": "mNicePigeon_RepReussi",
+    "callback": "mNicePigeon.Rule[4]"
+   }
+  ],
+  "mfontaine_arrosoirplein": [
+   {
+    "answer": "mFontaine_Rep1",
+    "callback": "mFontaine.Rule[3]"
+   }
+  ],
+  "mmissingitems_discovereditems": [
+   {
+    "answer": "mMissingItems_Rep1",
+    "callback": "mMissingItems.Rule[1]"
+   }
+  ],
+  "mcrimescene_stillsearching": [
+   {
+    "answer": "mCrimeScene_Rep1",
+    "callback": "mCrimeScene.Rule[1]"
+   }
+  ],
+  "mcheckpoint_founditems": [
+   {
+    "answer": "mCheckPoint_Rep1",
+    "callback": "mCheckPoint.Rule[1]"
+   }
+  ],
+  "mcheckpoint_notfounditems": [
+   {
+    "answer": "mCheckPoint_Rep2",
+    "callback": "mCheckPoint.Rule[1]"
+   }
+  ],
+  "mdummyhollowtree_hollowtree": [
+   {
+    "answer": "mDummyHollowTree_Rep1",
+    "callback": "mDummyHollowTree.Rule[3]"
+   }
+  ],
+  "mcheckpoint2_founditems": [
+   {
+    "answer": "mCheckPoint2_Rep1",
+    "callback": "mCheckPoint2.Rule[0]"
+   }
+  ],
+  "mcheckpoint2_notfounditems": [
+   {
+    "answer": "mCheckPoint2_Rep2",
+    "callback": "mCheckPoint2.Rule[0]"
+   }
+  ]
+ },
+ "marelle_4": {},
+ "village": {
+  "mmushrooms_mushroom1": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom2": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mmushrooms_mushroom3": [
+   {
+    "answer": "mMushrooms_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_tissueandpetal2": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mkim_nutswerestolen": [
+   {
+    "answer": "mKim_RepEndTalk",
+    "callback": "Kim1.Rule[1]"
+   }
+  ],
+  "mos_identify": [
+   {
+    "answer": "mOs_RepIdentify",
+    "callback": "mOs.Rule[2]"
+   }
+  ],
+  "mfeather_identify": [
+   {
+    "answer": "mFeather_RepIdentify",
+    "callback": "mFeather.Rule[2]"
+   }
+  ],
+  "mstatuette_identify": [
+   {
+    "answer": "mStatuette_RepIdentify",
+    "callback": "mStatuette.Rule[5]"
+   }
+  ],
+  "mmushrooms_identify": [
+   {
+    "answer": "mMushrooms_RepIdentify",
+    "callback": "mMushrooms.Rule[2]"
+   }
+  ],
+  "mbottleofmilk_identify": [
+   {
+    "answer": "mBottleOfMilk_RepIdentify",
+    "callback": "mBottleOfMilk.Rule[2]"
+   }
+  ],
+  "mmusicbox_identify": [
+   {
+    "answer": "mMusicBox_RepIdentify",
+    "callback": "mMusicBox.Rule[2]"
+   }
+  ],
+  "mbirdcaller_identify": [
+   {
+    "answer": "mBirdCaller_RepIdentify",
+    "callback": "mBirdCaller.Rule[2]"
+   }
+  ],
+  "msheetmusic_identify": [
+   {
+    "answer": "mSheetMusic_RepIdentify",
+    "callback": "mSheetMusic.Rule[2]"
+   }
+  ],
+  "mbandaid_identify": [
+   {
+    "answer": "mBandAid_RepIdentify",
+    "callback": "mBandAid.Rule[2]"
+   }
+  ],
+  "mstick_identify": [
+   {
+    "answer": "mStick_RepIdentify",
+    "callback": "mStick.Rule[3]"
+   }
+  ],
+  "mbabybottle_identify": [
+   {
+    "answer": "mBabyBottle_RepIdentify",
+    "callback": "mBabyBottle.Rule[2]"
+   }
+  ],
+  "mteddybear_identify": [
+   {
+    "answer": "mTeddyBear_RepIdentify",
+    "callback": "mTeddyBear.Rule[2]"
+   }
+  ],
+  "mdiapers_identify": [
+   {
+    "answer": "mDiapers_RepIdentify",
+    "callback": "mDiapers.Rule[2]"
+   }
+  ],
+  "mpeanut_identify": [
+   {
+    "answer": "mPeanut_RepIdentify",
+    "callback": "mPeanut.Rule[2]"
+   }
+  ],
+  "mwateringcan_identify": [
+   {
+    "answer": "mWateringCan_RepIdentify",
+    "callback": "mWateringCan.Rule[2]"
+   }
+  ],
+  "mspoon_identify": [
+   {
+    "answer": "mSpoon_RepIdentify",
+    "callback": "mSpoon.Rule[2]"
+   }
+  ],
+  "mtoy_identify": [
+   {
+    "answer": "mToy_RepIdentify",
+    "callback": "mToy.Rule[2]"
+   }
+  ],
+  "mbananas_identify": [
+   {
+    "answer": "mBananas_RepIdentify",
+    "callback": "mBananas.Rule[3]"
+   }
+  ],
+  "mcarrots_identify": [
+   {
+    "answer": "mCarrots_RepIdentify",
+    "callback": "mCarrots.Rule[3]"
+   }
+  ],
+  "mapples_identify": [
+   {
+    "answer": "mApples_RepIdentify",
+    "callback": "mApples.Rule[3]"
+   }
+  ],
+  "mmushroom2_identify": [
+   {
+    "answer": "mMushroom2_RepIdentify",
+    "callback": "mMushroom2.Rule[2]"
+   }
+  ],
+  "mmushroom3_identify": [
+   {
+    "answer": "mMushroom3_RepIdentify",
+    "callback": "mMushroom3.Rule[2]"
+   }
+  ],
+  "mjester_introbinoculars": [
+   {
+    "answer": "mJester_IntroRep1",
+    "dialogue": "mjester_introbinocularsbeta"
+   }
+  ],
+  "mjester_introbinocularsbeta": [
+   {
+    "answer": "mJester_RepBinoculars",
+    "dialogue": "mjester_questionsurbinoculars"
+   }
+  ],
+  "mjester_questionsurbinoculars": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introbinocularsrepete": [
+   {
+    "answer": "mJester_IntroRep4",
+    "dialogue": "mjester_introbinocularsrepetebeta"
+   }
+  ],
+  "mjester_introbinocularsrepetebeta": [
+   {
+    "answer": "mJester_RepBinocularsRepete",
+    "dialogue": "mjester_questionsurbinocularsrepete"
+   }
+  ],
+  "mjester_questionsurbinocularsrepete": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introbinoculars2": [
+   {
+    "answer": "mJester_RepBinoculars2",
+    "dialogue": "mjester_questionsurbinoculars2"
+   }
+  ],
+  "mjester_questionsurbinoculars2": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introbinocularsrepete2": [
+   {
+    "answer": "mJester_RepBinocularsRepete2",
+    "dialogue": "mjester_questionsurbinocularsrepete2"
+   }
+  ],
+  "mjester_questionsurbinocularsrepete2": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introbinoculars3": [
+   {
+    "answer": "mJester_RepBinoculars3",
+    "dialogue": "mjester_questionsurbinoculars3"
+   }
+  ],
+  "mjester_questionsurbinoculars3": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introbinocularsrepete3": [
+   {
+    "answer": "mJester_RepBinocularsRepete3",
+    "dialogue": "mjester_questionsurbinocularsrepete3"
+   }
+  ],
+  "mjester_questionsurbinocularsrepete3": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introlait": [
+   {
+    "answer": "mJester_IntroRep2",
+    "dialogue": "mjester_introlaitbeta"
+   }
+  ],
+  "mjester_introlaitbeta": [
+   {
+    "answer": "mJester_RepLait",
+    "dialogue": "mjester_questionsurlait"
+   }
+  ],
+  "mjester_questionsurlait": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introlaitrepete": [
+   {
+    "answer": "mJester_IntroRep3",
+    "dialogue": "mjester_introlaitrepetebeta"
+   }
+  ],
+  "mjester_introlaitrepetebeta": [
+   {
+    "answer": "mJester_RepLaitRepete",
+    "dialogue": "mjester_questionsurlaitrepete"
+   }
+  ],
+  "mjester_questionsurlaitrepete": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introflower": [
+   {
+    "answer": "mJester_RepFlower",
+    "dialogue": "mjester_questionsurflower"
+   }
+  ],
+  "mjester_questionsurflower": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introflowerrepete": [
+   {
+    "answer": "mJester_RepFlowerRepete",
+    "dialogue": "mjester_questionsurflowerrepete"
+   }
+  ],
+  "mjester_questionsurflowerrepete": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_introaccuse": [
+   {
+    "answer": "mJester_RepAccuse",
+    "dialogue": "mjester_dialogueaccuse"
+   }
+  ],
+  "mjester_dialogueaccuse": [
+   {
+    "answer": "mJester_RepAccuse2",
+    "callback": "mJester.Rule[9]"
+   }
+  ],
+  "mjester_dialogueaccuse2": [
+   {
+    "answer": "mJester_RepAccuse3",
+    "dialogue": "mjester_dialogueaccuse3"
+   }
+  ],
+  "mjester_dialogueaccuse3": [
+   {
+    "answer": "mJester_RepAccuse4",
+    "callback": "mJester.Rule[4]"
+   }
+  ],
+  "mjester_honte": [
+   {
+    "answer": "mJester_RepEndTalkAfterStory",
+    "callback": "mJester.Rule[10]"
+   }
+  ],
+  "mjester_generique": [
+   {
+    "answer": "mJester_IntroRep",
+    "dialogue": "mjester_generiquebeta"
+   }
+  ],
+  "mjester_generiquebeta": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_reussi": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_manque": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mjester_generiqueapreshistoire": [
+   {
+    "answer": "mJester_RepEndTalk",
+    "callback": "mJester.Rule[7]"
+   }
+  ],
+  "mfruitiere_intro": [
+   {
+    "answer": "mFruitiere_Rep1a",
+    "dialogue": "mfruitiere_introbeta"
+   }
+  ],
+  "mfruitiere_introbeta": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_intronuts": [
+   {
+    "answer": "mFruitiere_Rep19",
+    "dialogue": "mfruitiere_nutsalpha"
+   }
+  ],
+  "mfruitiere_nutsalpha": [
+   {
+    "answer": "mFruitiere_Rep2",
+    "dialogue": "mfruitiere_nuts"
+   }
+  ],
+  "mfruitiere_nuts": [
+   {
+    "answer": "mFruitiere_Rep3",
+    "callback": "mFruitiere.Rule[9]"
+   }
+  ],
+  "mfruitiere_nutsrep": [
+   {
+    "answer": "mFruitiere_Rep3a",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introemptycase": [
+   {
+    "answer": "mFruitiere_Rep4",
+    "dialogue": "mfruitiere_emptycase"
+   }
+  ],
+  "mfruitiere_emptycase": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introemptycaserep": [
+   {
+    "answer": "mFruitiere_Rep5",
+    "dialogue": "mfruitiere_emptycaserep"
+   }
+  ],
+  "mfruitiere_emptycaserep": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introemptybottle": [
+   {
+    "answer": "mFruitiere_Rep20",
+    "dialogue": "mfruitiere_introemptybottlebeta"
+   }
+  ],
+  "mfruitiere_introemptybottlebeta": [
+   {
+    "answer": "mFruitiere_Rep6",
+    "dialogue": "mfruitiere_emptybottle"
+   }
+  ],
+  "mfruitiere_emptybottle": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introemptybottlerep": [
+   {
+    "answer": "mFruitiere_Rep21",
+    "dialogue": "mfruitiere_introemptybottlerepbeta"
+   }
+  ],
+  "mfruitiere_introemptybottlerepbeta": [
+   {
+    "answer": "mFruitiere_Rep7",
+    "dialogue": "mfruitiere_emptybottlerep"
+   }
+  ],
+  "mfruitiere_emptybottlerep": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introflower": [
+   {
+    "answer": "mFruitiere_Rep8",
+    "dialogue": "mfruitiere_flower"
+   }
+  ],
+  "mfruitiere_flower": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introflowerrep": [
+   {
+    "answer": "mFruitiere_Rep9",
+    "dialogue": "mfruitiere_flowerrep"
+   }
+  ],
+  "mfruitiere_flowerrep": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introbabyfood": [
+   {
+    "answer": "mFruitiere_Rep10",
+    "dialogue": "mfruitiere_babyfood"
+   }
+  ],
+  "mfruitiere_babyfood": [
+   {
+    "answer": "mFruitiere_Rep11",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_intromushrooms": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_introexchange": [
+   {
+    "answer": "mFruitiere_Rep12",
+    "callback": "mFruitiere.Rule[8]"
+   }
+  ],
+  "mfruitiere_exchange": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_exchangerep": [
+   {
+    "answer": "mFruitiere_Rep1",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mfruitiere_fruits": [
+   {
+    "answer": "mFruitiere_Rep14",
+    "callback": "mFruitiere.Rule[10]"
+   }
+  ],
+  "mfruitiere_fruitrep": [
+   {
+    "answer": "mFruitiere_Rep15",
+    "callback": "mFruitiere.Rule[4]"
+   }
+  ],
+  "mlaitier_bonjour": [
+   {
+    "answer": "mLaitier_Rep22",
+    "dialogue": "mlaitier_bonjourbeta"
+   }
+  ],
+  "mlaitier_bonjourbeta": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_bonjourlait": [
+   {
+    "answer": "mLaitier_Rep23",
+    "dialogue": "mlaitier_bonjourlaitbeta"
+   }
+  ],
+  "mlaitier_bonjourlaitbeta": [
+   {
+    "answer": "mLaitier_Rep24",
+    "callback": "mLaitier.Rule[11]"
+   }
+  ],
+  "mlaitier_intromilkbottle": [
+   {
+    "answer": "mLaitier_Rep1",
+    "dialogue": "mlaitier_milkbottle"
+   }
+  ],
+  "mlaitier_milkbottle": [
+   {
+    "answer": "mLaitier_Rep21",
+    "dialogue": "mlaitier_milkbottleback"
+   }
+  ],
+  "mlaitier_milkbottleback": [
+   {
+    "answer": "mLaitier_Rep2",
+    "callback": "mLaitier.Rule[4]"
+   }
+  ],
+  "mlaitier_milkbottlerep": [
+   {
+    "answer": "mLaitier_Rep3",
+    "callback": "mLaitier.Rule[11]"
+   }
+  ],
+  "mlaitier_milkbottleafter": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_milkbottleafterlait": [
+   {
+    "answer": "mLaitier_Rep24",
+    "callback": "mLaitier.Rule[11]"
+   }
+  ],
+  "mlaitier_introemptycase": [
+   {
+    "answer": "mLaitier_Rep5",
+    "dialogue": "mlaitier_emptycase"
+   }
+  ],
+  "mlaitier_emptycase": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_introemptycasehobo": [
+   {
+    "answer": "mLaitier_Rep6",
+    "dialogue": "mlaitier_emptycasehobo"
+   }
+  ],
+  "mlaitier_emptycasehobo": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_introemptycaserep": [
+   {
+    "answer": "mLaitier_Rep7",
+    "dialogue": "mlaitier_emptycaserep"
+   }
+  ],
+  "mlaitier_emptycaserep": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_introemptybottle": [
+   {
+    "answer": "mLaitier_Rep8",
+    "dialogue": "mlaitier_emptybottle"
+   }
+  ],
+  "mlaitier_emptybottle": [
+   {
+    "answer": "mLaitier_Rep9",
+    "dialogue": "mlaitier_emptybottlecont"
+   }
+  ],
+  "mlaitier_emptybottlecont": [
+   {
+    "answer": "mLaitier_Rep10",
+    "callback": "mLaitier.Rule[5]"
+   }
+  ],
+  "mlaitier_introcarmensmessage": [
+   {
+    "answer": "mLaitier_Rep14",
+    "dialogue": "mlaitier_carmensmessage"
+   }
+  ],
+  "mlaitier_carmensmessage": [
+   {
+    "answer": "mLaitier_Rep15",
+    "dialogue": "mlaitier_carmensmessagecont"
+   }
+  ],
+  "mlaitier_carmensmessagecont": [
+   {
+    "answer": "mLaitier_Rep16",
+    "dialogue": "mlaitier_carmensmessageend"
+   }
+  ],
+  "mlaitier_introflower": [
+   {
+    "answer": "mLaitier_Rep11",
+    "dialogue": "mlaitier_flower"
+   }
+  ],
+  "mlaitier_flower": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_introflowerrep": [
+   {
+    "answer": "mLaitier_Rep12",
+    "dialogue": "mlaitier_flowerrep"
+   }
+  ],
+  "mlaitier_flowerrep": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_introhelpwantadrep": [
+   {
+    "answer": "mLaitier_Rep13",
+    "dialogue": "mlaitier_helpwantadrep"
+   }
+  ],
+  "mlaitier_introhelpwantadreplait": [
+   {
+    "answer": "mLaitier_Rep25",
+    "dialogue": "mlaitier_helpwantadreplait"
+   }
+  ],
+  "mlaitier_helpwantadrep": [
+   {
+    "answer": "mLaitier_Rep4",
+    "callback": "mLaitier.Rule[2]"
+   }
+  ],
+  "mlaitier_helpwantadreplait": [
+   {
+    "answer": "mLaitier_Rep24",
+    "callback": "mLaitier.Rule[11]"
+   }
+  ],
+  "mlaitier_vabonjour": [
+   {
+    "answer": "mLaitier_VaRep16",
+    "dialogue": "mlaitier_vabonjourbeta"
+   }
+  ],
+  "mlaitier_vabonjourbeta": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mlaitier_vamilkbottleafter": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mlaitier_vaintroemptycasehobo": [
+   {
+    "answer": "mLaitier_VaRep2",
+    "dialogue": "mlaitier_vaemptycasehobo"
+   }
+  ],
+  "mlaitier_vaemptycasehobo": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mlaitier_vaintroemptycaserep": [
+   {
+    "answer": "mLaitier_VaRep3",
+    "dialogue": "mlaitier_vaemptycaserep"
+   }
+  ],
+  "mlaitier_vaemptycaserep": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mlaitier_vaintroemptybottle": [
+   {
+    "answer": "mLaitier_VaRep4",
+    "dialogue": "mlaitier_vaemptybottle"
+   }
+  ],
+  "mlaitier_vaemptybottle": [
+   {
+    "answer": "mLaitier_VaRep5",
+    "dialogue": "mlaitier_vaemptybottlecont"
+   }
+  ],
+  "mlaitier_vaemptybottlecont": [
+   {
+    "answer": "mLaitier_VaRep6",
+    "callback": "mLaitier.Rule[5]"
+   }
+  ],
+  "mlaitier_vaintrocarmensmessage": [
+   {
+    "answer": "mLaitier_VaRep7",
+    "dialogue": "mlaitier_vacarmensmessage"
+   }
+  ],
+  "mlaitier_vacarmensmessage": [
+   {
+    "answer": "mLaitier_VaRep8",
+    "dialogue": "mlaitier_vacarmensmessagecont"
+   }
+  ],
+  "mlaitier_vacarmensmessagecont": [
+   {
+    "answer": "mLaitier_VaRep9",
+    "dialogue": "mlaitier_vacarmensmessageend"
+   }
+  ],
+  "mlaitier_vacarmensmessageend": [
+   {
+    "answer": "mLaitier_VaRep10",
+    "callback": "mLaitier.Rule[5]"
+   }
+  ],
+  "mlaitier_vaintroflower": [
+   {
+    "answer": "mLaitier_VaRep11",
+    "dialogue": "mlaitier_vaflower"
+   }
+  ],
+  "mlaitier_vaflower": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mlaitier_vaintroflowerrep": [
+   {
+    "answer": "mLaitier_VaRep12",
+    "dialogue": "mlaitier_vaflowerrep"
+   }
+  ],
+  "mlaitier_vaflowerrep": [
+   {
+    "answer": "mLaitier_VaRep1",
+    "callback": "mLaitier.Rule[9]"
+   }
+  ],
+  "mmailbox5_mailisin": [
+   {
+    "answer": "mMailBox5_Rep1",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox5_envelope1": [
+   {
+    "answer": "mMailBox5_Reponse5",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox5_envelope2": [
+   {
+    "answer": "mMailBox5_Reponse4",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox5_envelope3": [
+   {
+    "answer": "mMailBox5_Reponse3",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox5_envelope4": [
+   {
+    "answer": "mMailBox5_Reponse2",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox5_envelope5": [
+   {
+    "answer": "mMailBox5_Reponse1",
+    "callback": "mMailBox5.Rule[4]"
+   }
+  ],
+  "mmailbox4_mailisin": [
+   {
+    "answer": "mMailBox4_Rep1",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mmailbox4_envelope1": [
+   {
+    "answer": "mMailBox4_Reponse5",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mmailbox4_envelope2": [
+   {
+    "answer": "mMailBox4_Reponse4",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mmailbox4_envelope3": [
+   {
+    "answer": "mMailBox4_Reponse3",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mmailbox4_envelope4": [
+   {
+    "answer": "mMailBox4_Reponse2",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mmailbox4_envelope5": [
+   {
+    "answer": "mMailBox4_Reponse1",
+    "callback": "mMailBox4.Rule[4]"
+   }
+  ],
+  "mvagabondemployed_employed": [
+   {
+    "answer": "mVagabondEmployed_Rep11",
+    "dialogue": "mvagabondemployed_employedbeta"
+   }
+  ],
+  "mvagabondemployed_employedbeta": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introemptycase": [
+   {
+    "answer": "mVagabondEmployed_Rep2",
+    "dialogue": "mvagabondemployed_emptycase"
+   }
+  ],
+  "mvagabondemployed_emptycase": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introemptycaserep": [
+   {
+    "answer": "mVagabondEmployed_Rep3",
+    "dialogue": "mvagabondemployed_emptycaserep"
+   }
+  ],
+  "mvagabondemployed_emptycaserep": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introemptybottle": [
+   {
+    "answer": "mVagabondEmployed_Rep12",
+    "dialogue": "mvagabondemployed_introemptybottlebeta"
+   }
+  ],
+  "mvagabondemployed_introemptybottlebeta": [
+   {
+    "answer": "mVagabondEmployed_Rep4",
+    "dialogue": "mvagabondemployed_emptybottle"
+   }
+  ],
+  "mvagabondemployed_emptybottle": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introemptybottlerep": [
+   {
+    "answer": "mVagabondEmployed_Rep13",
+    "dialogue": "mvagabondemployed_introemptybottlerepbeta"
+   }
+  ],
+  "mvagabondemployed_introemptybottlerepbeta": [
+   {
+    "answer": "mVagabondEmployed_Rep5",
+    "dialogue": "mvagabondemployed_emptybottlerep"
+   }
+  ],
+  "mvagabondemployed_emptybottlerep": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introflower": [
+   {
+    "answer": "mVagabondEmployed_Rep6",
+    "dialogue": "mvagabondemployed_flower"
+   }
+  ],
+  "mvagabondemployed_flower": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mvagabondemployed_introflowerrep": [
+   {
+    "answer": "mVagabondEmployed_Rep7",
+    "dialogue": "mvagabondemployed_flowerrep"
+   }
+  ],
+  "mvagabondemployed_flowerrep": [
+   {
+    "answer": "mVagabondEmployed_Rep1",
+    "callback": "mVagabondEmployed.Rule[3]"
+   }
+  ],
+  "mhypehead_identify": [
+   {
+    "answer": "mHypeHead_RepIdentify",
+    "callback": "mHypeHead.Rule[3]"
+   }
+  ],
+  "mlaitier_carmensmessageend": [
+   {
+    "answer": "mLaitier_Rep17",
+    "callback": "mLaitier.Rule[5]"
+   }
+  ]
+ }
+}

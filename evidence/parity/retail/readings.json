@@ -1,0 +1,1492 @@
+{
+  "scope": "Each trial starts at the title in a private UK stock installation. The same near-reader checkpoint from the original fresh feather session is copied intact. The game selects the reading. No edits to game state, executable or save contents.",
+  "originalSlot": {
+    "source": "feather",
+    "sourceLocale": "en-GB",
+    "sceneCandidate": "before-reading",
+    "run": 1,
+    "sha256": {
+      "1etage.sav": "9623a4f8b71c2d06785541961cf56109b70132edddc3f61415a6600bc74a96cf",
+      "2etage.sav": "263de3c046067bf48b82083b486c96ee13dea46d0b666da452c98793885a5d76",
+      "3rdfloor.sav": "0bce4ab068e13493b44384588a5682343fa5d0ff1dd9b55444e8f2f0c0a0a110",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "fa940e541de330d5e3258dd23161c1ef7ce17da5076ab2ee56894fe539b25168",
+      "Level000.sav": "2dc9a44e98443be5b473eee94d84482c12f2430c3cfc0160375a931fb5a67f99",
+      "Liv#1.UBI": "bd1f441f9758a948f20504b2c6070b24b517ad24a028b23aac0c985f7c55ae4c",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc"
+    }
+  },
+  "nearTent": {
+    "source": "resume-reading1",
+    "sourceLocale": "en-GB",
+    "sceneCandidate": "near-reader",
+    "run": 2,
+    "sha256": {
+      "1etage.sav": "9eec0c833898d3a4b3e41d7f7cefa674f07faaedabd288946109a91ffebc604a",
+      "2etage.sav": "263de3c046067bf48b82083b486c96ee13dea46d0b666da452c98793885a5d76",
+      "3rdfloor.sav": "0bce4ab068e13493b44384588a5682343fa5d0ff1dd9b55444e8f2f0c0a0a110",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "b97eaa5f3e06192ea5b8a242f8937022efae26d7a9b1d1a87fb2669c0fe60afe",
+      "Level000.sav": "f6c837a37289e0307c9bf6bc423f1bdb6f5573285620bdbfec078b4f77d12127",
+      "Liv#1.UBI": "1880529d6cca29d33a201f26913b7a064ef72db3a1debb570fae0e46f2fdafbf",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc"
+    }
+  },
+  "expectedVoice": {
+    "1a": "00350018",
+    "1b": "00350019",
+    "2a": "0035001c",
+    "2b": "0035001d",
+    "3a": "0035001b",
+    "3b": "0035001a",
+    "4a": "0035001e",
+    "4b": "0035001f",
+    "5a": "00350016",
+    "5b": "00350017"
+  },
+  "runs": {
+    "resume-reading1": {
+      "locale": "en-GB",
+      "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+      "discTree": "efg",
+      "count": 12,
+      "launches": 2,
+      "exits": [
+        0,
+        0
+      ]
+    },
+    "resume-reading2": {
+      "locale": "en-GB",
+      "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+      "discTree": "efg",
+      "count": 12,
+      "launches": 1,
+      "exits": [
+        0
+      ]
+    },
+    "resume-reading3": {
+      "locale": "en-GB",
+      "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+      "discTree": "efg",
+      "count": 3,
+      "launches": 1,
+      "exits": [
+        0
+      ]
+    }
+  },
+  "observed": {
+    "3a": {
+      "session": "resume-reading1",
+      "trial": 1,
+      "views": {
+        "ready": "readings/resume-reading1-reading-01-ready.webp",
+        "voice": "readings/resume-reading1-reading-01-voice.webp",
+        "done": "readings/resume-reading1-reading-01-done.webp"
+      }
+    },
+    "4a": {
+      "session": "resume-reading1",
+      "trial": 2,
+      "views": {
+        "ready": "readings/resume-reading1-reading-02-ready.webp",
+        "voice": "readings/resume-reading1-reading-02-voice.webp",
+        "done": "readings/resume-reading1-reading-02-done.webp"
+      }
+    },
+    "5b": {
+      "session": "resume-reading1",
+      "trial": 3,
+      "views": {
+        "ready": "readings/resume-reading1-reading-03-ready.webp",
+        "voice": "readings/resume-reading1-reading-03-voice.webp",
+        "done": "readings/resume-reading1-reading-03-done.webp"
+      }
+    },
+    "3b": {
+      "session": "resume-reading1",
+      "trial": 4,
+      "views": {
+        "ready": "readings/resume-reading1-reading-04-ready.webp",
+        "voice": "readings/resume-reading1-reading-04-voice.webp",
+        "done": "readings/resume-reading1-reading-04-done.webp"
+      }
+    },
+    "2b": {
+      "session": "resume-reading1",
+      "trial": 5,
+      "views": {
+        "ready": "readings/resume-reading1-reading-05-ready.webp",
+        "voice": "readings/resume-reading1-reading-05-voice.webp",
+        "done": "readings/resume-reading1-reading-05-done.webp"
+      }
+    },
+    "1b": {
+      "session": "resume-reading1",
+      "trial": 7,
+      "views": {
+        "ready": "readings/resume-reading1-reading-07-ready.webp",
+        "voice": "readings/resume-reading1-reading-07-voice.webp",
+        "done": "readings/resume-reading1-reading-07-done.webp"
+      }
+    },
+    "1a": {
+      "session": "resume-reading1",
+      "trial": 9,
+      "views": {
+        "ready": "readings/resume-reading1-reading-09-ready.webp",
+        "voice": "readings/resume-reading1-reading-09-voice.webp",
+        "done": "readings/resume-reading1-reading-09-done.webp"
+      }
+    },
+    "4b": {
+      "session": "resume-reading1",
+      "trial": 11,
+      "views": {
+        "ready": "readings/resume-reading1-reading-11-ready.webp",
+        "voice": "readings/resume-reading1-reading-11-voice.webp",
+        "done": "readings/resume-reading1-reading-11-done.webp"
+      }
+    },
+    "5a": {
+      "session": "resume-reading1",
+      "trial": 12,
+      "views": {
+        "ready": "readings/resume-reading1-reading-12-ready.webp",
+        "voice": "readings/resume-reading1-reading-12-voice.webp",
+        "done": "readings/resume-reading1-reading-12-done.webp"
+      }
+    },
+    "2a": {
+      "session": "resume-reading2",
+      "trial": 3,
+      "views": {
+        "ready": "readings/resume-reading2-reading-03-ready.webp",
+        "voice": "readings/resume-reading2-reading-03-voice.webp",
+        "done": "readings/resume-reading2-reading-03-done.webp"
+      }
+    }
+  },
+  "trials": [
+    {
+      "session": "resume-reading1",
+      "trial": 1,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9838,
+        6.3351,
+        -1.047,
+        156.75
+      ],
+      "roll": [
+        3,
+        1
+      ],
+      "case": "3a",
+      "linesAfterReady": [
+        [
+          833,
+          "00350015"
+        ],
+        [
+          7582,
+          "00350014"
+        ],
+        [
+          21554,
+          "00350002"
+        ],
+        [
+          22972,
+          "0035001b"
+        ]
+      ],
+      "returnMs": 42006,
+      "after": [
+        68.5821,
+        6.7318,
+        -1.047,
+        175.68
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 2,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9298,
+        6.3036,
+        -1.047,
+        157.53
+      ],
+      "roll": [
+        4,
+        1
+      ],
+      "case": "4a",
+      "linesAfterReady": [
+        [
+          829,
+          "00350015"
+        ],
+        [
+          7572,
+          "00350014"
+        ],
+        [
+          21584,
+          "00350002"
+        ],
+        [
+          23043,
+          "0035001e"
+        ]
+      ],
+      "returnMs": 45312,
+      "after": [
+        68.5798,
+        6.7319,
+        -1.047,
+        175.55
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 3,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9795,
+        6.2396,
+        -1.047,
+        161.66
+      ],
+      "roll": [
+        5,
+        2
+      ],
+      "case": "5b",
+      "linesAfterReady": [
+        [
+          813,
+          "00350015"
+        ],
+        [
+          7525,
+          "00350014"
+        ],
+        [
+          21486,
+          "00350002"
+        ],
+        [
+          22907,
+          "00350017"
+        ]
+      ],
+      "returnMs": 45997,
+      "after": [
+        68.5602,
+        6.7329,
+        -1.047,
+        174.57
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 4,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.985,
+        6.2973,
+        -1.047,
+        160.1
+      ],
+      "roll": [
+        3,
+        2
+      ],
+      "case": "3b",
+      "linesAfterReady": [
+        [
+          784,
+          "00350015"
+        ],
+        [
+          7486,
+          "00350014"
+        ],
+        [
+          21458,
+          "00350002"
+        ],
+        [
+          22880,
+          "0035001a"
+        ]
+      ],
+      "returnMs": 44971,
+      "after": [
+        68.5689,
+        6.7325,
+        -1.047,
+        174.99
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 5,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9237,
+        6.2122,
+        -1.047,
+        157.74
+      ],
+      "roll": [
+        2,
+        2
+      ],
+      "case": "2b",
+      "linesAfterReady": [
+        [
+          877,
+          "00350015"
+        ],
+        [
+          7649,
+          "00350014"
+        ],
+        [
+          21625,
+          "00350002"
+        ],
+        [
+          23042,
+          "0035001d"
+        ]
+      ],
+      "returnMs": 45502,
+      "after": [
+        68.647,
+        6.7293,
+        -1.047,
+        179.44
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 6,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9004,
+        6.2284,
+        -1.047,
+        158.07
+      ],
+      "roll": [
+        3,
+        1
+      ],
+      "case": "3a",
+      "linesAfterReady": [
+        [
+          752,
+          "00350015"
+        ],
+        [
+          7527,
+          "00350014"
+        ],
+        [
+          21498,
+          "00350002"
+        ],
+        [
+          22960,
+          "0035001b"
+        ]
+      ],
+      "returnMs": 41982,
+      "after": [
+        68.5719,
+        6.7323,
+        -1.047,
+        175.15
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 7,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.8921,
+        6.3171,
+        -1.047,
+        154.96
+      ],
+      "roll": [
+        1,
+        2
+      ],
+      "case": "1b",
+      "linesAfterReady": [
+        [
+          779,
+          "00350015"
+        ],
+        [
+          7487,
+          "00350014"
+        ],
+        [
+          21431,
+          "00350002"
+        ],
+        [
+          22845,
+          "00350019"
+        ]
+      ],
+      "returnMs": 49067,
+      "after": [
+        68.5617,
+        6.7328,
+        -1.047,
+        174.56
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 8,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9617,
+        6.327,
+        -1.047,
+        158.31
+      ],
+      "roll": [
+        1,
+        2
+      ],
+      "case": "1b",
+      "linesAfterReady": [
+        [
+          782,
+          "00350015"
+        ],
+        [
+          7563,
+          "00350014"
+        ],
+        [
+          21498,
+          "00350002"
+        ],
+        [
+          22955,
+          "00350019"
+        ]
+      ],
+      "returnMs": 49193,
+      "after": [
+        68.5659,
+        6.7326,
+        -1.047,
+        174.81
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 9,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9337,
+        6.2415,
+        -1.047,
+        159.4
+      ],
+      "roll": [
+        1,
+        1
+      ],
+      "case": "1a",
+      "linesAfterReady": [
+        [
+          821,
+          "00350015"
+        ],
+        [
+          7584,
+          "00350014"
+        ],
+        [
+          21552,
+          "00350002"
+        ],
+        [
+          22971,
+          "00350018"
+        ]
+      ],
+      "returnMs": 46814,
+      "after": [
+        68.5591,
+        6.7329,
+        -1.047,
+        174.49
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 10,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9009,
+        6.2359,
+        -1.047,
+        158.07
+      ],
+      "roll": [
+        4,
+        1
+      ],
+      "case": "4a",
+      "linesAfterReady": [
+        [
+          815,
+          "00350015"
+        ],
+        [
+          7570,
+          "00350014"
+        ],
+        [
+          21514,
+          "00350002"
+        ],
+        [
+          22971,
+          "0035001e"
+        ]
+      ],
+      "returnMs": 45263,
+      "after": [
+        68.6455,
+        6.7293,
+        -1.047,
+        179.35
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 11,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9058,
+        6.276,
+        -1.047,
+        155.75
+      ],
+      "roll": [
+        4,
+        2
+      ],
+      "case": "4b",
+      "linesAfterReady": [
+        [
+          761,
+          "00350015"
+        ],
+        [
+          7504,
+          "00350014"
+        ],
+        [
+          21429,
+          "00350002"
+        ],
+        [
+          22884,
+          "0035001f"
+        ]
+      ],
+      "returnMs": 42313,
+      "after": [
+        68.5553,
+        6.7332,
+        -1.047,
+        174.26
+      ]
+    },
+    {
+      "session": "resume-reading1",
+      "trial": 12,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9059,
+        6.2465,
+        -1.047,
+        156.61
+      ],
+      "roll": [
+        5,
+        1
+      ],
+      "case": "5a",
+      "linesAfterReady": [
+        [
+          873,
+          "00350015"
+        ],
+        [
+          7583,
+          "00350014"
+        ],
+        [
+          21516,
+          "00350002"
+        ],
+        [
+          22968,
+          "00350016"
+        ]
+      ],
+      "returnMs": 41934,
+      "after": [
+        68.6525,
+        6.7291,
+        -1.047,
+        179.79
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 1,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9057,
+        6.2785,
+        -1.047,
+        157.52
+      ],
+      "roll": [
+        4,
+        1
+      ],
+      "case": "4a",
+      "linesAfterReady": [
+        [
+          700,
+          "00350015"
+        ],
+        [
+          7433,
+          "00350014"
+        ],
+        [
+          21385,
+          "00350002"
+        ],
+        [
+          22811,
+          "0035001e"
+        ]
+      ],
+      "returnMs": 45100,
+      "after": [
+        68.5579,
+        6.733,
+        -1.047,
+        174.39
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 2,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.8956,
+        6.2512,
+        -1.047,
+        156.31
+      ],
+      "roll": [
+        1,
+        2
+      ],
+      "case": "1b",
+      "linesAfterReady": [
+        [
+          836,
+          "00350015"
+        ],
+        [
+          7612,
+          "00350014"
+        ],
+        [
+          21585,
+          "00350002"
+        ],
+        [
+          23010,
+          "00350019"
+        ]
+      ],
+      "returnMs": 49277,
+      "after": [
+        68.5749,
+        6.7322,
+        -1.047,
+        175.3
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 3,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9159,
+        6.3262,
+        -1.047,
+        155.9
+      ],
+      "roll": [
+        2,
+        1
+      ],
+      "case": "2a",
+      "linesAfterReady": [
+        [
+          932,
+          "00350015"
+        ],
+        [
+          7679,
+          "00350014"
+        ],
+        [
+          21648,
+          "00350002"
+        ],
+        [
+          23069,
+          "0035001c"
+        ]
+      ],
+      "returnMs": 45104,
+      "after": [
+        68.5799,
+        6.7319,
+        -1.047,
+        175.55
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 4,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        68.0106,
+        6.5939,
+        -1.047,
+        151.25
+      ],
+      "roll": [
+        5,
+        2
+      ],
+      "case": "5b",
+      "linesAfterReady": [
+        [
+          907,
+          "00350015"
+        ],
+        [
+          7704,
+          "00350014"
+        ],
+        [
+          21653,
+          "00350002"
+        ],
+        [
+          23117,
+          "00350017"
+        ]
+      ],
+      "returnMs": 46247,
+      "after": [
+        68.5756,
+        6.7322,
+        -1.047,
+        175.23
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 5,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.91,
+        6.2576,
+        -1.047,
+        158.1
+      ],
+      "roll": [
+        2,
+        1
+      ],
+      "case": "2a",
+      "linesAfterReady": [
+        [
+          814,
+          "00350015"
+        ],
+        [
+          7542,
+          "00350014"
+        ],
+        [
+          21516,
+          "00350002"
+        ],
+        [
+          22937,
+          "0035001c"
+        ]
+      ],
+      "returnMs": 44933,
+      "after": [
+        68.5511,
+        6.7334,
+        -1.047,
+        174.06
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 6,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.917,
+        6.2075,
+        -1.047,
+        159.43
+      ],
+      "roll": [
+        5,
+        2
+      ],
+      "case": "5b",
+      "linesAfterReady": [
+        [
+          848,
+          "00350015"
+        ],
+        [
+          7549,
+          "00350014"
+        ],
+        [
+          21520,
+          "00350002"
+        ],
+        [
+          22939,
+          "00350017"
+        ]
+      ],
+      "returnMs": 46074,
+      "after": [
+        68.642,
+        6.7294,
+        -1.047,
+        179.14
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 7,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9375,
+        6.2449,
+        -1.047,
+        158.23
+      ],
+      "roll": [
+        2,
+        2
+      ],
+      "case": "2b",
+      "linesAfterReady": [
+        [
+          813,
+          "00350015"
+        ],
+        [
+          7481,
+          "00350014"
+        ],
+        [
+          21453,
+          "00350002"
+        ],
+        [
+          22867,
+          "0035001d"
+        ]
+      ],
+      "returnMs": 45356,
+      "after": [
+        68.5624,
+        6.7328,
+        -1.047,
+        174.66
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 8,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9263,
+        6.2279,
+        -1.047,
+        157.8
+      ],
+      "roll": [
+        1,
+        1
+      ],
+      "case": "1a",
+      "linesAfterReady": [
+        [
+          892,
+          "00350015"
+        ],
+        [
+          7714,
+          "00350014"
+        ],
+        [
+          21637,
+          "00350002"
+        ],
+        [
+          23101,
+          "00350018"
+        ]
+      ],
+      "returnMs": 47030,
+      "after": [
+        68.5499,
+        6.7334,
+        -1.047,
+        174.03
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 9,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.9401,
+        6.231,
+        -1.047,
+        156.71
+      ],
+      "roll": [
+        3,
+        1
+      ],
+      "case": "3a",
+      "linesAfterReady": [
+        [
+          808,
+          "00350015"
+        ],
+        [
+          7511,
+          "00350014"
+        ],
+        [
+          21493,
+          "00350002"
+        ],
+        [
+          22905,
+          "0035001b"
+        ]
+      ],
+      "returnMs": 41925,
+      "after": [
+        68.5588,
+        6.733,
+        -1.047,
+        174.48
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 10,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.977,
+        6.1972,
+        -1.047,
+        160.26
+      ],
+      "roll": [
+        2,
+        2
+      ],
+      "case": "2b",
+      "linesAfterReady": [
+        [
+          887,
+          "00350015"
+        ],
+        [
+          7623,
+          "00350014"
+        ],
+        [
+          21597,
+          "00350002"
+        ],
+        [
+          23012,
+          "0035001d"
+        ]
+      ],
+      "returnMs": 45484,
+      "after": [
+        68.5664,
+        6.7326,
+        -1.047,
+        174.91
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 11,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.8974,
+        6.2378,
+        -1.047,
+        156.37
+      ],
+      "roll": [
+        2,
+        2
+      ],
+      "case": "2b",
+      "linesAfterReady": [
+        [
+          770,
+          "00350015"
+        ],
+        [
+          7515,
+          "00350014"
+        ],
+        [
+          21441,
+          "00350002"
+        ],
+        [
+          22893,
+          "0035001d"
+        ]
+      ],
+      "returnMs": 45317,
+      "after": [
+        68.6446,
+        6.7294,
+        -1.047,
+        179.3
+      ]
+    },
+    {
+      "session": "resume-reading2",
+      "trial": 12,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.91,
+        6.2372,
+        -1.047,
+        156.79
+      ],
+      "roll": [
+        1,
+        1
+      ],
+      "case": "1a",
+      "linesAfterReady": [
+        [
+          824,
+          "00350015"
+        ],
+        [
+          7521,
+          "00350014"
+        ],
+        [
+          21516,
+          "00350002"
+        ],
+        [
+          22935,
+          "00350018"
+        ]
+      ],
+      "returnMs": 46760,
+      "after": [
+        68.6508,
+        6.7292,
+        -1.047,
+        179.68
+      ]
+    },
+    {
+      "session": "resume-reading3",
+      "trial": 1,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.909,
+        6.2133,
+        -1.047,
+        157.91
+      ],
+      "roll": [
+        4,
+        1
+      ],
+      "case": "4a",
+      "linesAfterReady": [
+        [
+          888,
+          "00350015"
+        ],
+        [
+          7610,
+          "00350014"
+        ],
+        [
+          21557,
+          "00350002"
+        ],
+        [
+          22983,
+          "0035001e"
+        ]
+      ],
+      "returnMs": 45281,
+      "after": [
+        68.6402,
+        6.7295,
+        -1.047,
+        179.02
+      ]
+    },
+    {
+      "session": "resume-reading3",
+      "trial": 2,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        180.0
+      ],
+      "offerPosition": [
+        67.9927,
+        6.2069,
+        -1.047,
+        161.86
+      ],
+      "roll": [
+        2,
+        1
+      ],
+      "case": "2a",
+      "linesAfterReady": [
+        [
+          858,
+          "00350015"
+        ],
+        [
+          7600,
+          "00350014"
+        ],
+        [
+          21566,
+          "00350002"
+        ],
+        [
+          22980,
+          "0035001c"
+        ]
+      ],
+      "returnMs": 45037,
+      "after": [
+        68.5782,
+        6.732,
+        -1.047,
+        175.52
+      ]
+    },
+    {
+      "session": "resume-reading3",
+      "trial": 3,
+      "startPosition": [
+        67.3961,
+        -0.1295,
+        -1.3236,
+        -180.0
+      ],
+      "offerPosition": [
+        67.93,
+        6.2387,
+        -1.047,
+        157.74
+      ],
+      "roll": [
+        2,
+        2
+      ],
+      "case": "2b",
+      "linesAfterReady": [
+        [
+          837,
+          "00350015"
+        ],
+        [
+          7671,
+          "00350014"
+        ],
+        [
+          21623,
+          "00350002"
+        ],
+        [
+          23041,
+          "0035001d"
+        ]
+      ],
+      "returnMs": 45533,
+      "after": [
+        68.5559,
+        6.7331,
+        -1.047,
+        174.33
+      ]
+    }
+  ],
+  "missing": [],
+  "browser": {
+    "source": "../integration/readings.json",
+    "sameRollAndVoice": {
+      "5b": {
+        "browserRun": "readings",
+        "browserStep": "0170",
+        "retailRun": "resume-reading1",
+        "retailTrial": 3,
+        "voice": "00350017"
+      },
+      "2a": {
+        "browserRun": "readings",
+        "browserStep": "0210",
+        "retailRun": "resume-reading2",
+        "retailTrial": 3,
+        "voice": "0035001c"
+      },
+      "3a": {
+        "browserRun": "readings",
+        "browserStep": "0251",
+        "retailRun": "resume-reading1",
+        "retailTrial": 1,
+        "voice": "0035001b"
+      },
+      "3b": {
+        "browserRun": "readings",
+        "browserStep": "0292",
+        "retailRun": "resume-reading1",
+        "retailTrial": 4,
+        "voice": "0035001a"
+      },
+      "4b": {
+        "browserRun": "readings",
+        "browserStep": "0333",
+        "retailRun": "resume-reading1",
+        "retailTrial": 11,
+        "voice": "0035001f"
+      },
+      "2b": {
+        "browserRun": "readings",
+        "browserStep": "0415",
+        "retailRun": "resume-reading1",
+        "retailTrial": 5,
+        "voice": "0035001d"
+      },
+      "1b": {
+        "browserRun": "readings",
+        "browserStep": "0456",
+        "retailRun": "resume-reading1",
+        "retailTrial": 7,
+        "voice": "00350019"
+      },
+      "1a": {
+        "browserRun": "readings",
+        "browserStep": "0579",
+        "retailRun": "resume-reading1",
+        "retailTrial": 9,
+        "voice": "00350018"
+      },
+      "5a": {
+        "browserRun": "readings",
+        "browserStep": "0784",
+        "retailRun": "resume-reading1",
+        "retailTrial": 12,
+        "voice": "00350016"
+      },
+      "4a": {
+        "browserRun": "readings",
+        "browserStep": "1071",
+        "retailRun": "resume-reading1",
+        "retailTrial": 2,
+        "voice": "0035001e"
+      }
+    }
+  }
+}

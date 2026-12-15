@@ -12,7 +12,7 @@ export function installCutscenes(m, h) {
   // The NL/IT family also has unaligned relocated pointers.
   const word = p => p + 4 <= m.u8.length ? m.view.getUint32(p, true) : 0;
   function scheduleSkipListener() {
-    const root = word(0x6fd7dc);
+    const root = word(h.family==='p3'?0x81833c:0x6fd7dc);
     if (!root) return;
     let obj = word(root + 8);
     for (let n = word(root + 16); obj && n > 0; --n, obj = word(obj + 0x14)) {

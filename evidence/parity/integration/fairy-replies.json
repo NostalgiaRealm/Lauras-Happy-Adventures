@@ -1,0 +1,310 @@
+{
+  "scope": "UK Pentium III, keyboard input. Actor rule changes and held-item references narrow the context. Repeated resources cannot uniquely identify a dialogue entry.",
+  "interactions": [
+    {
+      "step": "0155",
+      "person": "iLumina",
+      "held": "iTornTissue",
+      "emptyHandRef": 0,
+      "offerRef": 147415508,
+      "targetRef": 147415508,
+      "cues": [
+        "002700a8"
+      ],
+      "compatible": [
+        "caverne/amelys_torntissue#1",
+        "caverne/eliade_torntissue#1",
+        "caverne/lumina_torntissue#1"
+      ],
+      "rules": [
+        3,
+        13
+      ],
+      "after": "lumina-hankie.jpg"
+    },
+    {
+      "step": "0174",
+      "person": "iLumina",
+      "held": "iFlower",
+      "emptyHandRef": 0,
+      "offerRef": 147415508,
+      "targetRef": 147415508,
+      "cues": [
+        "002700a9"
+      ],
+      "compatible": [
+        "caverne/amelys_flower#1",
+        "caverne/eliade_flower#1",
+        "caverne/lumina_flower#1"
+      ],
+      "rules": [
+        3,
+        13
+      ],
+      "after": "lumina-whole.jpg"
+    },
+    {
+      "step": "0199",
+      "person": "iFeeBlue",
+      "held": "empty",
+      "emptyHandRef": 147886556,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "00310007"
+      ],
+      "compatible": [
+        "caverne/amelys_generic",
+        "caverne/amelys_intro"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "Blue-empty.jpg"
+    },
+    {
+      "step": "0207",
+      "person": "iFeeBlue",
+      "held": "iEmptyCase",
+      "emptyHandRef": 147886556,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "00310006"
+      ],
+      "compatible": [
+        "caverne/amelys_introemptycase",
+        "caverne/amelys_introflower1",
+        "caverne/amelys_introlait"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "Blue-case.jpg"
+    },
+    {
+      "step": "0224",
+      "person": "iFeeBlue",
+      "held": "iEmptyBottle",
+      "emptyHandRef": 147886556,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "00310006"
+      ],
+      "compatible": [
+        "caverne/amelys_introemptycase",
+        "caverne/amelys_introflower1",
+        "caverne/amelys_introlait"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "Blue-bottle.jpg"
+    },
+    {
+      "step": "0243",
+      "person": "iFeeBlue",
+      "held": "iFlower",
+      "emptyHandRef": 147886556,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "002700a9"
+      ],
+      "compatible": [
+        "caverne/amelys_flower#1",
+        "caverne/eliade_flower#1",
+        "caverne/lumina_flower#1"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "Blue-flower.jpg"
+    },
+    {
+      "step": "0264",
+      "person": "iFeeBlue",
+      "held": "iTornTissue",
+      "emptyHandRef": 147886556,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "002700a8"
+      ],
+      "compatible": [
+        "caverne/amelys_torntissue#1",
+        "caverne/eliade_torntissue#1",
+        "caverne/lumina_torntissue#1"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "Blue-cloth.jpg"
+    },
+    {
+      "step": "0283",
+      "person": "iFeeGreen",
+      "held": "empty",
+      "emptyHandRef": 148067772,
+      "offerRef": 0,
+      "targetRef": 148067772,
+      "cues": [
+        "00300007"
+      ],
+      "compatible": [
+        "caverne/eliade_generic",
+        "caverne/eliade_intro"
+      ],
+      "rules": [
+        4,
+        5
+      ],
+      "after": "Green-empty.jpg"
+    },
+    {
+      "step": "0291",
+      "person": "iFeeGreen",
+      "held": "iEmptyCase",
+      "emptyHandRef": 148067772,
+      "offerRef": 148067772,
+      "targetRef": 148067772,
+      "cues": [
+        "00300006"
+      ],
+      "compatible": [
+        "caverne/eliade_flower",
+        "caverne/eliade_introemptycase",
+        "caverne/eliade_introflower1",
+        "caverne/eliade_introlait",
+        "caverne/eliade_torntissue"
+      ],
+      "rules": [
+        7,
+        5
+      ],
+      "after": "Green-case.jpg"
+    },
+    {
+      "step": "0308",
+      "person": "iFeeGreen",
+      "held": "iEmptyBottle",
+      "emptyHandRef": 148067772,
+      "offerRef": 148067772,
+      "targetRef": 148067772,
+      "cues": [
+        "00300006"
+      ],
+      "compatible": [
+        "caverne/eliade_flower",
+        "caverne/eliade_introemptycase",
+        "caverne/eliade_introflower1",
+        "caverne/eliade_introlait",
+        "caverne/eliade_torntissue"
+      ],
+      "rules": [
+        7,
+        5
+      ],
+      "after": "Green-bottle.jpg"
+    },
+    {
+      "step": "0327",
+      "person": "iFeeGreen",
+      "held": "iFlower",
+      "emptyHandRef": 148067772,
+      "offerRef": 148067772,
+      "targetRef": 148067772,
+      "cues": [
+        "00300006",
+        "002700a9",
+        "00300000"
+      ],
+      "compatible": [
+        "caverne/amelys_flower#1",
+        "caverne/eliade_flower#1",
+        "caverne/lumina_flower#1"
+      ],
+      "rules": [
+        7,
+        5
+      ],
+      "after": "Green-flower.jpg"
+    },
+    {
+      "step": "0348",
+      "person": "iFeeGreen",
+      "held": "iTornTissue",
+      "emptyHandRef": 148067772,
+      "offerRef": 0,
+      "targetRef": 148067772,
+      "cues": [
+        "00300006",
+        "002700a8"
+      ],
+      "compatible": [
+        "caverne/amelys_torntissue#1",
+        "caverne/eliade_torntissue#1",
+        "caverne/lumina_torntissue#1"
+      ],
+      "rules": [
+        7,
+        5
+      ],
+      "after": "Green-cloth.jpg"
+    }
+  ],
+  "damaged": [
+    {
+      "step": "0134",
+      "person": "iFeeBlue",
+      "held": "iFlower1",
+      "emptyHandRef": 0,
+      "offerRef": 0,
+      "targetRef": 147886556,
+      "cues": [
+        "00310000",
+        "00310006",
+        "00310000"
+      ],
+      "compatible": [
+        "caverne/amelys_introemptycase",
+        "caverne/amelys_introflower1",
+        "caverne/amelys_introlait"
+      ],
+      "rules": [
+        3,
+        5
+      ],
+      "after": "blue-answer.jpg"
+    },
+    {
+      "step": "0151",
+      "person": "iFeeGreen",
+      "held": "iFlower1",
+      "emptyHandRef": 0,
+      "offerRef": 148067772,
+      "targetRef": 148067772,
+      "cues": [
+        "00300006"
+      ],
+      "compatible": [
+        "caverne/eliade_flower",
+        "caverne/eliade_introemptycase",
+        "caverne/eliade_introflower1",
+        "caverne/eliade_introlait",
+        "caverne/eliade_torntissue"
+      ],
+      "rules": [
+        7,
+        5
+      ],
+      "after": "green-answer.jpg"
+    }
+  ]
+}

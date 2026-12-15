@@ -1,0 +1,27 @@
+launch:en-GB shot:play Enter state:19 shot:empty-book
+ArrowUp shot:back-link ArrowDown shot:empty-wrap
+Enter edit shot:empty-name Enter shot:empty-submit
+Enter edit spell:ABCDEFGHIJKL shot:limit Backspace shot:backspace Escape shot:cancel
+Enter edit spell:eve Enter scene:intro shot:first-intro e scene:3rdfloor pause:2400 shot:first-room home
+launch:en-GB Enter state:19 shot:slot-one
+Enter edit spell:eve Enter scene:intro e scene:3rdfloor pause:2400 shot:room-2 home launch:en-GB Enter state:19 shot:slot-2
+Enter edit spell:mia Enter scene:intro e scene:3rdfloor pause:2400 shot:room-3 home launch:en-GB Enter state:19 shot:slot-3
+Enter edit spell:zoe Enter scene:intro e scene:3rdfloor pause:2400 shot:room-4 home launch:en-GB Enter state:19 shot:slot-4
+Enter edit spell:bob Enter scene:intro e scene:3rdfloor pause:2400 shot:room-5 home launch:en-GB Enter state:19 shot:slot-5
+Enter edit spell:pat Enter scene:intro e scene:3rdfloor pause:2400 shot:room-6 home launch:en-GB Enter state:19 shot:slot-6
+Enter edit spell:tom Enter scene:intro e scene:3rdfloor pause:2400 shot:room-7 home launch:en-GB Enter state:19 shot:slot-7
+Enter edit spell:joy Enter scene:intro e scene:3rdfloor pause:2400 shot:room-8 home launch:en-GB Enter state:19 shot:slot-8
+Enter shot:full-enter ArrowUp shot:full-wrap-up ArrowDown shot:full-wrap-down ArrowDown shot:full-next Enter edit shot:full-replace spell:new shot:full-typed Escape shot:full-cancel
+ArrowDown Delete shot:delete-key ArrowUp shot:back-new
+Enter shot:full-again ArrowDown shot:replace-selected Enter edit spell:new shot:new-name Enter scene:intro shot:replacement-intro e scene:3rdfloor pause:2400 shot:replacement-room home
+launch:en-GB Enter state:19 shot:replacement-persisted
+ArrowUp shot:full-back Enter scene:marelle_4 shot:book-exit
+ArrowDown pause:720 shot:replay-tile ArrowDown pause:680 shot:options-tile Enter pause:3800 shot:options
+Enter pause:5200 shot:voice ArrowLeft:1450 pause:800 shot:voice-down ArrowDown pause:780 shot:music ArrowLeft:1400 pause:760 shot:music-down Escape pause:1200 shot:volume-saved
+Enter pause:2200 shot:voice-reopen ArrowDown pause:660 shot:music-reopen Space pause:1000 shot:volume-reset Escape pause:1220 shot:options-return ArrowUp pause:1080 shot:controls-focus Enter pause:1450 shot:controls Escape pause:1220 Escape pause:1400 shot:main-return
+ArrowUp pause:750 shot:up-options Enter pause:2600 shot:up-confirm
+shot:replay-open
+pad:2 scene:marelle_4 pause:1200 shot:replay-ended
+ArrowDown pause:780 ArrowRight pause:790 shot:credits-focus Enter pause:5600 shot:credits
+shot:credits-moving Escape pause:2600 shot:credits-return
+done

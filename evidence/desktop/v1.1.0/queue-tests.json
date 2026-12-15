@@ -1,0 +1,563 @@
+{
+  "candidate": "Superseded frame-queue package and private clones",
+  "runtime": {
+    "files": 906,
+    "sha256": "87e7a998ebfb218e9c4694b1b8064fdd32baccfc5b0e13719604864cad9ef6a6"
+  },
+  "settings": "Auto 1x, MSAA off",
+  "runs": [
+    {
+      "test": "linux",
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "basePackage": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:09:35.922+00:00",
+        "sink": "laura_release_110_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:12:57.190+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "16702d9600713df9161e5405a00743ebf5a2d5aa31fdecdd67a3ee0a7a4a06e7"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "f18f3e7a5c70df770eb126949e17e98c24bd2bf9094bb4e8a2e4b389d30f9c06",
+          "leftChannelAllZero220SampleWindowFraction": 0.3777,
+          "peak_dBFS": -8.8,
+          "rms_dBFS": -32.24,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 60.951,
+              "normalized_envelope_correlation": 0.3556
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 3.732,
+              "normalized_envelope_correlation": 0.2989
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 43.965,
+              "normalized_envelope_correlation": 0.2837
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 38.293,
+              "normalized_envelope_correlation": 0.3415
+            }
+          ],
+          "matched": false,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 367,
+            "transitions": 68
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 2150,
+            "transitions": 386
+          }
+        }
+      ]
+    },
+    {
+      "test": "win",
+      "target": "win",
+      "profile": "de-p3",
+      "basePackage": "b43c195d50f6c72d8396f1cccd1ff08d443e08f09901041c3a0121f14cc83fc5",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:13:18.541+00:00",
+        "sink": "laura_release_110_win",
+        "screen": ":946",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:15:23.718+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "9a0f430f7d3d0058a93becd1d8b3f7fd378cb5b6e95bb7d00fe60699a579950a"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_win",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 85.92,
+          "sha256": "2a9ef6adc99f2eed9df652e4c7dcbec6dc504e9bbc8ae3399cb0a48f41879344",
+          "leftChannelAllZero220SampleWindowFraction": 0.0052,
+          "peak_dBFS": -8.73,
+          "rms_dBFS": -26.97,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 47.821,
+              "normalized_envelope_correlation": 0.944
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 42.478,
+              "normalized_envelope_correlation": 0.3336
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 66.584,
+              "normalized_envelope_correlation": 0.3611
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 42.409,
+              "normalized_envelope_correlation": 0.3424
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 47.821,
+            "endSec": 54.634,
+            "framesPerWindow": 220,
+            "windows": 682,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          }
+        }
+      ]
+    },
+    {
+      "test": "fence1200",
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "basePackage": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:15:25.040+00:00",
+        "sink": "laura_release_110_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:17:20.063+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "4fc09be93922ed280935dbf049f52a7b57e8afd331cffa8654e5c44bc6d4f663"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "4fbcc6fa8305e65ff080bbe9b9594480250dce3ad8be6d51eea7233e79d2f0d8",
+          "leftChannelAllZero220SampleWindowFraction": 0.4089,
+          "peak_dBFS": -8.68,
+          "rms_dBFS": -32.53,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 60.303,
+              "normalized_envelope_correlation": 0.4374
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 6.161,
+              "normalized_envelope_correlation": 0.33
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 44.943,
+              "normalized_envelope_correlation": 0.2533
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 14.462,
+              "normalized_envelope_correlation": 0.3552
+            }
+          ],
+          "matched": false,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 436,
+            "transitions": 63
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 2366,
+            "transitions": 370
+          }
+        }
+      ],
+      "changes": {
+        "archive": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+        "path": "resources/game/playmobil_laura/source/render/queue.js",
+        "original": "b53342b4f2201f81382ee057059454d077e35caa28cb458d3dfd07d6784adb96",
+        "experimental": "e0cfb44e2e1de8de6ed13733cf34012c3ade7888bc6ced0521b827db45afe336"
+      }
+    },
+    {
+      "test": "drop-probe",
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "basePackage": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:17:40.789+00:00",
+        "sink": "laura_release_110_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:19:30.519+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "86f6b8ee8e5527f0f7a86719ffb1fc36fa93f288913ca8d459fd350b0b8ac106"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "772f5c601b0ab065b49bd5fdba1a8d1927dd999617cf238dfab305ab490cbfc5",
+          "leftChannelAllZero220SampleWindowFraction": 0.3452,
+          "peak_dBFS": -9.34,
+          "rms_dBFS": -32.02,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 61.69,
+              "normalized_envelope_correlation": 0.4258
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 28.914,
+              "normalized_envelope_correlation": 0.3585
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 18.618,
+              "normalized_envelope_correlation": 0.2527
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 33.743,
+              "normalized_envelope_correlation": 0.3265
+            }
+          ],
+          "matched": false,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 376,
+            "transitions": 64
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 1935,
+            "transitions": 388
+          }
+        }
+      ],
+      "changes": {
+        "archive": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+        "path": "resources/game/playmobil_laura/source/render/queue.js",
+        "original": "b53342b4f2201f81382ee057059454d077e35caa28cb458d3dfd07d6784adb96",
+        "experimental": "f247f25b9d266a2d7b2af7928144f0cba24ba17635ec12040202033991d521f8",
+        "render/d3d.js": {
+          "original": "a0bdd10de563c90d2712f7b8782e4bf3b43a153a7e53170b73ba4d44dad51152",
+          "source": "0281e82c9e666f0b154b85f9476f046177949103e0ddcd6a8e17ccc7153c60be",
+          "experimental": "fa83c5efef132257ddb7f44330307e7e7aa5b8dc1dcddcaf95b8764024eea0af"
+        },
+        "host/threads.js": {
+          "original": "c987740fdfd2a2c4af3c76a15c5194266112a033fe6da3d062849bc7153552e2",
+          "source": "a6b47b3b9f14db88c557faaadaca4cd7053882d68931e1077469045c92d83750",
+          "experimental": "a6b47b3b9f14db88c557faaadaca4cd7053882d68931e1077469045c92d83750"
+        },
+        "diagnostic": {
+          "path": "resources/game/playmobil_laura/source/web/main.js",
+          "original": "f51ab5eeb23568fff4465429e24f9d1c38db9a73491200102410fbcf68da0dad",
+          "experimental": "5dcb1c226d9d197fbc3fb3466ff5aa4163df927003bd918774250f3032770401"
+        }
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "source": {
+        "intervalMilliseconds": [
+          45000,
+          105000
+        ],
+        "observations": 60,
+        "scheduledBuffers": 4004,
+        "late": 0,
+        "allZero": 0,
+        "scheduledGapsMs": 19870,
+        "longestCallbackIntervalMs": 450
+      }
+    },
+    {
+      "test": "media-probe",
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "basePackage": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:19:31.829+00:00",
+        "sink": "laura_release_110_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:21:24.600+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "7c8998f8c662c8858c4806ad354c369298d69359433f5b5035edcd1527ce1f60"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "d486f15c9f31a6cc4d2e62c047223dc916d623e63184f570be4b66a4abe66c88",
+          "leftChannelAllZero220SampleWindowFraction": 0.146,
+          "peak_dBFS": -9.35,
+          "rms_dBFS": -30.48,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 59.694,
+              "normalized_envelope_correlation": 0.2941
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 54.591,
+              "normalized_envelope_correlation": 0.588
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 51.513,
+              "normalized_envelope_correlation": 0.3276
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 59.984,
+              "normalized_envelope_correlation": 0.3094
+            }
+          ],
+          "matched": false,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 110,
+            "transitions": 6
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 556,
+            "transitions": 30
+          }
+        }
+      ],
+      "changes": {
+        "archive": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+        "path": "resources/game/playmobil_laura/source/host/audio.js",
+        "original": "cc1ed2ee9edd90c4f9a0e0f963c377e930b1728204d346e4f377d6a1259affac",
+        "experimental": "796ae491545a520d56e8b12141f68547e890a4e4c58487fe2b8266f882528b02",
+        "diagnostic": {
+          "path": "resources/game/playmobil_laura/source/web/main.js",
+          "original": "f51ab5eeb23568fff4465429e24f9d1c38db9a73491200102410fbcf68da0dad",
+          "experimental": "9aea72b5bc0e08d4b51bcfdb1a99f07444e4066ead74091e7d852db3a31637b0"
+        }
+      },
+      "source": {
+        "intervalMilliseconds": [
+          45000,
+          105000
+        ],
+        "observations": 60,
+        "scheduledBuffers": 5536,
+        "late": 0,
+        "allZero": 0,
+        "scheduledGapsMs": 4421,
+        "longestCallbackIntervalMs": 443
+      }
+    },
+    {
+      "test": "pump-probe",
+      "target": "linux",
+      "profile": "en-GB-p3",
+      "basePackage": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+      "launch": {
+        "mode": "fresh",
+        "start": "2026-12-15T23:21:26.059+00:00",
+        "sink": "laura_release_110_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          10,
+          11
+        ],
+        "nice": 10,
+        "end": "2026-12-15T23:23:19.034+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "8866143c6f6e7d363b62ee986a90e75104054b8107dd87760e02f03c932e22eb"
+      },
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_110_linux",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "b6da48e84827c72dce296675bd9f50d4ea6a8dbcaca41671574481e8329fb460",
+          "leftChannelAllZero220SampleWindowFraction": 0.0615,
+          "peak_dBFS": -8.56,
+          "rms_dBFS": -30.32,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 66.08,
+              "normalized_envelope_correlation": 0.3235
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 53.758,
+              "normalized_envelope_correlation": 0.9468
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 57.719,
+              "normalized_envelope_correlation": 0.2742
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 68.285,
+              "normalized_envelope_correlation": 0.2861
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 53.758,
+            "endSec": 60.433,
+            "framesPerWindow": 220,
+            "windows": 669,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          }
+        }
+      ],
+      "changes": {
+        "archive": "8f975dec111e89bc9bae62fe0cb919e0dd04f7b81957da41a7022b85cec134b4",
+        "path": "resources/game/playmobil_laura/source/host/audio.js",
+        "original": "cc1ed2ee9edd90c4f9a0e0f963c377e930b1728204d346e4f377d6a1259affac",
+        "experimental": "b1ccc5e0668aaaf77accb580ae3cdc6a43cc05e53d5f2d8f132dd05c58c20277",
+        "playback": "0dd1c91d1ec3dc8331023b927a5f062d351788f235e3e255192018dc8cbb985e",
+        "diagnostic": {
+          "path": "resources/game/playmobil_laura/source/web/main.js",
+          "original": "f51ab5eeb23568fff4465429e24f9d1c38db9a73491200102410fbcf68da0dad",
+          "experimental": "da2632e30301e24e7805d9d9b25e213f429c61c6c9d55130807e9999de5a40d5"
+        }
+      },
+      "source": {
+        "intervalMilliseconds": [
+          45000,
+          105000
+        ],
+        "observations": 60,
+        "scheduledBuffers": 6002,
+        "late": 0,
+        "allZero": 0,
+        "scheduledGapsMs": 0,
+        "longestCallbackIntervalMs": 471
+      }
+    }
+  ]
+}

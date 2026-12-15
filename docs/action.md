@@ -51,3 +51,9 @@ python3 tools/checks/wardrobe-audio.py work/wardrobe3/action.pcm work/wardrobe3/
 ```
 
 The test confirms a positive translated slot for each listed address, the first active Button_Paf tick, door Rule[2], the requested resource and pause/resume. Tick numbers, heading, sound serial and PCM timing may vary. Fixed-duration steering in the first two attempts ran into the diamond reminder. The final check observes heading and position between keyboard events and uses E when the reminder speaks before proceeding.
+
+## Live wardrobe interaction with render scaling
+
+In version 1.1.0, a new UK player started from the [public site](https://games.nostalgiarealm.com/playmobil_laura/). The [approach](../evidence/hosting/v1.1.0/action/approach.png) and [scaled view](../evidence/hosting/v1.1.0/action/approach-scaled.png) used the same position. Moving the slider to 1.25× gave a 1000 × 750 scene with an 800 × 600 display, MSAA Off. Pressing Space then reached [0x5151b0 at tick 1407](../evidence/hosting/v1.1.0/action/trace.json) with Button_Paf, opcode 10 and counter 1. The left wardrobe went from rule 1 through 2 to 3. See [the reach](../evidence/hosting/v1.1.0/action/reach.png), [open door](../evidence/hosting/v1.1.0/action/open.png), [pause](../evidence/hosting/v1.1.0/action/paused.png) and [return to play](../evidence/hosting/v1.1.0/action/resumed.png).
+
+The [mixed audio check](../evidence/hosting/v1.1.0/action/audio.json) found the peak in both channels at frame 16,500, 0.748299 s into the recording. Mono correlation was 0.37957 against 0.13178 outside the 100 ms neighborhood. The test recorded browser samples before speaker output. To reproduce, run the wardrobe command in [the release checks](hosting.md), then use the comparison command above with `work/site-action/action.pcm`.

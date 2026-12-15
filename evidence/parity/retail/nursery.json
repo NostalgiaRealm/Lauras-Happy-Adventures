@@ -1,0 +1,260 @@
+{
+  "source": "p3-nursery.json",
+  "browser": "../afterbaby/progress.jsonl",
+  "scope": "Seven responses after the second reward. Browser steps 92 to 123 used a different item and are excluded. Channel 2 requests after reaching the crib are compared, independently of other speech in the room.",
+  "omittedBrowserSteps": [
+    92,
+    123
+  ],
+  "responses": {
+    "empty": {
+      "start": "backbedroom",
+      "end": "again",
+      "held": null,
+      "after": null,
+      "originalMs": [
+        [
+          66149,
+          "00400069"
+        ],
+        [
+          85056,
+          "0027010a"
+        ]
+      ],
+      "browserSteps": [
+        [
+          34,
+          "0027010a"
+        ]
+      ],
+      "sequence": [
+        "0027010a"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.3349,
+        -3.3672,
+        -0.09,
+        -45.0
+      ]
+    },
+    "empty-repeat": {
+      "start": "again",
+      "end": "twice",
+      "held": null,
+      "after": null,
+      "originalMs": [
+        [
+          96555,
+          "0027010a"
+        ]
+      ],
+      "browserSteps": [
+        [
+          38,
+          "0027010a"
+        ]
+      ],
+      "sequence": [
+        "0027010a"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.3349,
+        -3.3672,
+        -0.09,
+        -45.0
+      ]
+    },
+    "bottle": {
+      "start": "ab-bottle-use",
+      "end": "ab-bottle-end",
+      "held": "iBabyBottle",
+      "after": null,
+      "originalMs": [
+        [
+          167638,
+          "0027010c"
+        ]
+      ],
+      "browserSteps": [
+        [
+          90,
+          "0027010c"
+        ]
+      ],
+      "sequence": [
+        "0027010c"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.5289,
+        -3.2361,
+        -0.09,
+        -45.0
+      ]
+    },
+    "nappy": {
+      "start": "diaper2",
+      "end": "diaperdone",
+      "held": "iDiapers",
+      "after": null,
+      "originalMs": [
+        [
+          183351,
+          "0027010c"
+        ]
+      ],
+      "browserSteps": [
+        [
+          131,
+          "0027010c"
+        ]
+      ],
+      "sequence": [
+        "0027010c"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.3981,
+        -3.3234,
+        -0.09,
+        -45.0
+      ]
+    },
+    "teddy": {
+      "start": "ab-teddy-use",
+      "end": "ab-teddy-done",
+      "held": "iTeddyBear",
+      "after": null,
+      "originalMs": [
+        [
+          236729,
+          "0027010c"
+        ]
+      ],
+      "browserSteps": [
+        [
+          162,
+          "0027010c"
+        ]
+      ],
+      "sequence": [
+        "0027010c"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.5109,
+        -3.2872,
+        -0.09,
+        -45.0
+      ]
+    },
+    "rock": {
+      "start": "ab-teddy-done",
+      "end": "ab-rocked2",
+      "held": null,
+      "after": null,
+      "originalMs": [
+        [
+          247378,
+          "0027010b"
+        ]
+      ],
+      "browserSteps": [
+        [
+          168,
+          "0027010b"
+        ]
+      ],
+      "sequence": [
+        "0027010b"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.3869,
+        -3.3436,
+        -0.09,
+        -45.0
+      ]
+    },
+    "spoon": {
+      "start": "spoon2",
+      "end": "spoondone",
+      "held": "iSpoon",
+      "after": "iSpoon",
+      "originalMs": [
+        [
+          260067,
+          "00270109"
+        ]
+      ],
+      "browserSteps": [
+        [
+          174,
+          "00270109"
+        ]
+      ],
+      "sequence": [
+        "00270109"
+      ],
+      "matched": true,
+      "playerRule": 1,
+      "baby": {
+        "r": 11,
+        "d0": 1,
+        "d1": 0,
+        "d2": 0
+      },
+      "position": [
+        3.3869,
+        -3.3436,
+        -0.09,
+        -41.75
+      ]
+    }
+  }
+}

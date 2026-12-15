@@ -13,27 +13,49 @@
   <div id="surface"></div>
   <div id="status" role="status" hidden></div>
   <nav id="toolbar" aria-label="Game controls">
+    <button id="graphics" aria-controls="settings" aria-haspopup="dialog" aria-label="Settings" title="Settings">⚙</button>
     <button id="unmute" aria-label="Enable audio" hidden>🔊</button>
     <button id="skip" hidden>Skip ↠</button>
     <button id="home" hidden title="Language" aria-label="Language">文 A</button>
-    <button id="graphics" aria-label="Settings" title="Settings">⚙</button>
     <button id="full" aria-label="Fullscreen" title="Fullscreen">⛶</button>
   </nav>
   <div id="touch" hidden>
     <div id="stick" role="group" aria-label="Move"><span></span></div>
     <div id="actions"></div>
   </div>
-  <dialog id="settings">
+  <dialog id="settings" aria-labelledby="display-heading">
     <form method="dialog"><button class="close" aria-label="Close">×</button></form>
-    <h2>Display</h2>
-    <label>Render resolution<select id="resolution"><option value="0">Auto · native</option></select></label>
-    <label>MSAA<select id="samples"><option value="0">Off</option></select></label>
-    <output id="actual"></output>
-    <label><input id="mobile" type="checkbox"> Touch controls</label>
-    <h2>Controls</h2>
-    <dl><dt>Move</dt><dd>Arrows / stick</dd><dt>Run</dt><dd>Shift / RB</dd>
-    <dt>Jump</dt><dd>Z / LB</dd><dt>Talk or use</dt><dd>Space / A</dd>
-    <dt>Bag</dt><dd>Tab / Y</dd><dt>Confirm</dt><dd>Enter / A</dd>
-    <dt>Pause or back</dt><dd>Esc / B</dd><dt>Skip</dt><dd>E / Square / tap</dd></dl>
+    <section>
+      <h2 id="display-heading">Display</h2>
+      <label class="resolution-row"><span id="resolution-label">Base resolution</span><select id="resolution"><option value="0">Auto · native</option></select></label>
+      <div id="scaling">
+        <div class="scale-row">
+          <label for="scale" id="scale-label">Render scale</label>
+          <output id="scale-value" for="scale">1×</output>
+          <button type="button" id="scale-reset">↺ 1×</button>
+        </div>
+        <div class="scale-row">
+          <span id="scale-min">0.25×</span>
+          <input type="range" id="scale" min="0.25" max="5" step="0.25" value="1" aria-describedby="scale-help">
+          <span>5×</span>
+        </div>
+        <small id="scale-help"></small>
+      </div>
+      <label>MSAA<select id="samples"><option value="0">Off</option></select></label>
+      <output id="actual" for="resolution scale samples"></output>
+      <small id="scale-limit" hidden></small>
+      <div id="display-options">
+        <label><input id="mobile" type="checkbox"> <span id="touch-label">Touch controls</span></label>
+        <label><input id="show-cog" type="checkbox" checked aria-keyshortcuts="F9"> <span id="cog-label">Show ⚙ (F9)</span></label>
+      </div>
+      <small id="settings-help"></small>
+    </section>
+    <section>
+      <h2 id="controls-heading">Controls</h2>
+      <dl><dt>Move</dt><dd id="directions">Arrows / stick</dd><dt>Run</dt><dd>Shift / RB</dd>
+      <dt>Jump</dt><dd>Z / LB</dd><dt>Talk or use</dt><dd id="use-key">Space / A</dd>
+      <dt>Bag</dt><dd>Tab / Y</dd><dt>Confirm</dt><dd>Enter / A</dd>
+      <dt>Pause or back</dt><dd>Esc / B</dd><dt>Skip</dt><dd id="skip-key">E / Square / tap</dd></dl>
+    </section>
   </dialog>
 </main></body></html>

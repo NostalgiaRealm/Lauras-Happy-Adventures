@@ -251,6 +251,24 @@ export function installDirectX(m, h) {
     };
     return s;
   }
+  // P3 GLI's dynamic texture updater (004b1780) stores its upload
+  // surface at record+4 and queries its texture interface into record+12.
+  // Some scene resets overwrite both slots without releasing either ref.
+  const uploads = new Map();
+  if (h.family === "p3") h.collectUploads = () => {
+    for (const [surface, slot] of uploads) {
+      if (getObject(surface.addr) !== surface) {
+        uploads.delete(surface);
+        continue;
+      }
+      const texture = surface.texture;
+      if (!texture || surface.refs !== 2 || texture.refs !== 1) continue;
+      if (read(slot) === surface.addr || read(slot + 8) === texture.addr) continue;
+      uploads.delete(surface);
+      release(texture);
+      release(surface);
+    }
+  };
   function createSurface(self, p, pOut) {
     const flags = read(p + 4),
       caps = read(p + 104),
@@ -292,6 +310,8 @@ export function installDirectX(m, h) {
         s.attached.push(s.back);
       }
     }
+    if (h.family === "p3" && read(m.esp) === 0x4b1912 && pOut)
+      uploads.set(s, pOut);
     return out(s, pOut);
   }
   function cpuBlit(dst, d, src, s, keyed, fill = null) {
@@ -533,7 +553,7 @@ export function installDirectX(m, h) {
         // Laura's mip upload loop overwrites its stack cursor with each
         // next level and releases only the parent. The chain already owns
         // these surfaces. Other GetAttachedSurface callers retain as usual.
-        if (caps === 0x401000 && child && child === s.mip && read(m.esp) === 0x48bf01)
+        if (caps === 0x401000 && child && child === s.mip && read(m.esp) === (h.family==="p3"?0x4abaed:0x48bf01))
           return out(child, p);
         return retained(child, p);
       },
@@ -584,7 +604,7 @@ export function installDirectX(m, h) {
       (s, r, p, flags) => {
         memory(s);
         if (s.gpu && !(flags & 0x20)) {
-          const motor = u8[0x6fac20];
+          const motor = u8[h.engine];
           const loading = motor === 1 || motor === 3 || motor === 5;
           if (!loading || r || flags !== 1 || s !== primary?.back || renderer.cpuPage !== s)
             readScene(s);
@@ -859,7 +879,7 @@ export function installDirectX(m, h) {
   }
   let viewport = null;
   // GLI rebuilds its viewport records on resume and map changes. The
-  // constructor passes the same +0xb8 slot after clearing the old pointer.
+  // constructor passes the same +0xb8 slot (+0xc0 in P3) after clearing the old pointer.
   const nativeViewports = new Map();
   function detachViewport(view) {
     if (view?.slot && nativeViewports.get(view.slot) === view)
@@ -869,7 +889,7 @@ export function installDirectX(m, h) {
   }
   function createViewport(s, p) {
     if (!p) return INVALID;
-    const slot = read(m.esp) === 0x469fd8 ? p : 0;
+    const slot = read(m.esp) === (h.family==="p3"?0x479d86:0x469fd8) ? p : 0;
     if (slot) release(nativeViewports.get(slot));
     const view = object("IDirect3DViewport3", {
       slot,
@@ -1008,11 +1028,11 @@ export function installDirectX(m, h) {
     if (deviceTarget) deviceTarget.gpu = true;
     return OK;
   }
-  renderer.currentMotor = () => m.u8[0x6fac20];
+  renderer.currentMotor = () => m.u8[h.engine];
   const updateProjection = () => {
-    const scene=m.cstr(0x6fac21).toLowerCase(), motor=renderer.currentMotor();
+    const scene=m.cstr(h.engine+1).toLowerCase(), motor=renderer.currentMotor();
     const world=scene!=="" && scene!=="marelle_4" && [9,15,16,17].includes(motor);
-    const aspect=(renderer.width||mode.width)/(renderer.height||mode.height);
+    const aspect=(renderer.pageTarget?.width||mode.width)/(renderer.pageTarget?.height||mode.height);
     const base=mode.width/mode.height;
     const scale=world?Math.max(aspect/base,base/aspect):1;
     if(renderer.world===world && renderer.worldScale===scale && renderer.motor===motor)return;
@@ -1023,9 +1043,10 @@ export function installDirectX(m, h) {
     renderer.layoutDirty=renderer.stateDirty=true;
     // GLI caches its current camera after the first AdjustCameraToViewport.
     // Rebuild projection and clipping planes on a resize during play.
-    const camera=read(h.family==='nlit'?0x5e15f4:0x5e15ec);
+    const p3=h.family==='p3';
+    const camera=read(p3?0x616ce0:h.family==='nlit'?0x5e15f4:0x5e15ec);
     if (previous!==undefined && previous!==scale && world && camera && read(camera+8)===103)
-      m.withNativeContext(()=>m.call(0x46c9a0,[0,0,camera]));
+      m.withNativeContext(()=>m.call(p3?0x47cb70:0x46c9a0,[0,0,camera]));
     if(!world && previous>1)renderer.clearMargins();
   };
   f32[0x1ff00>>>2]=1;

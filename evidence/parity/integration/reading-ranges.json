@@ -1,0 +1,140 @@
+{
+  "scope": "Static inference for normal progress. The integer generator scales by the maximum plus one. For each reward order, including a completed slot, the draw matches one of five slots. No normal route to fallback 6a/6b found.",
+  "modules": {
+    "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d": {
+      "handler": "00544cf0",
+      "integerRandom": "004db610",
+      "scaleLine": 176610,
+      "denominator": "DAT_00912094",
+      "maximum": "DAT_00912090"
+    },
+    "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a": {
+      "handler": "005183d0",
+      "integerRandom": "004b4a30",
+      "scaleLine": 161119,
+      "denominator": "DAT_007f6594",
+      "maximum": "DAT_007f6590"
+    },
+    "3789ab158b548a59dae81a2775825beef99cb4e90a881a42e53fff96cb0f5f03": {
+      "handler": "004f5d30",
+      "integerRandom": "0049b7a0",
+      "scaleLine": 140614,
+      "denominator": "DAT_00816014",
+      "maximum": "DAT_00816010"
+    },
+    "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0": {
+      "handler": "00518450",
+      "integerRandom": "004b4ab0",
+      "scaleLine": 161104,
+      "denominator": "DAT_007f6594",
+      "maximum": "DAT_007f6590"
+    },
+    "7631669d9ec1d18e58e748bcf08454946f8e39db348fc7abb40395c49b95283e": {
+      "handler": "004f5cb0",
+      "integerRandom": "0049b720",
+      "scaleLine": 140576,
+      "denominator": "DAT_00815ff4",
+      "maximum": "DAT_00815ff0"
+    },
+    "979e75c8ff1f5ff8eca94661c70513b59c6306d6d2a7eef353934f4600117e1b": {
+      "handler": "005183d0",
+      "integerRandom": "004b4a30",
+      "scaleLine": 161119,
+      "denominator": "DAT_007f6594",
+      "maximum": "DAT_007f6590"
+    },
+    "ecce46e5c5197cb3fcf220f43a4f430dd88acad25517f166339c70d5dbf33b18": {
+      "handler": "004f5cb0",
+      "integerRandom": "0049b720",
+      "scaleLine": 140576,
+      "denominator": "DAT_00815ff4",
+      "maximum": "DAT_00815ff0"
+    }
+  },
+  "scripts": {
+    "standard": {
+      "intro": [
+        "level:1101+001cdc      Global.d[55][0] = 1",
+        "level:1101+001d14      Global.d[55][1] = 2",
+        "level:1101+001d4c      Global.d[55][2] = 3",
+        "level:1101+001d84      Global.d[55][3] = 4",
+        "level:1101+001dbc      Global.d[55][4] = 5",
+        "level:1101+0029e4    Global.d[55][0] = 1",
+        "level:1101+002a1c    Global.d[55][1] = 2",
+        "level:1101+002a54    Global.d[55][2] = 3",
+        "level:1101+002a8c    Global.d[55][3] = 4",
+        "level:1101+002ac4    Global.d[55][4] = 5"
+      ],
+      "jardin": [
+        "level:1101+013cf8      If((d[3] == Global.d[55][0]))",
+        "level:1101+013e10        If((d[3] == Global.d[55][1]))",
+        "level:1101+013f28          If((d[3] == Global.d[55][2]))",
+        "level:1101+014040            If((d[3] == Global.d[55][3]))",
+        "level:1101+014158              If((d[3] == Global.d[55][4]))",
+        "level:1101+014298                  RunDialog('clairevoyante_readfuture6a', 1)",
+        "level:1101+0142f8                    RunDialog('clairevoyante_readfuture6b', 1)"
+      ],
+      "1etage": [
+        "level:1101+00b600  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+00b698  Global.d[55][(Global.d[54] - 1)] = d[13]"
+      ],
+      "2etage": [
+        "level:1101+005adc  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+005b74  Global.d[55][(Global.d[54] - 1)] = d[2]",
+        "level:1101+015b18  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+015bb0  Global.d[55][(Global.d[54] - 1)] = d[4]"
+      ],
+      "3rdfloor": [
+        "level:1101+008cc8  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+008d60  Global.d[55][(Global.d[54] - 1)] = d[1]"
+      ],
+      "grenier": [
+        "level:1101+005ed0  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+005f68  Global.d[55][(Global.d[54] - 1)] = d[0]"
+      ]
+    },
+    "p3-": {
+      "intro": [
+        "level:1101+00217c      Global.d[55][0] = 1",
+        "level:1101+0021b4      Global.d[55][1] = 2",
+        "level:1101+0021ec      Global.d[55][2] = 3",
+        "level:1101+002224      Global.d[55][3] = 4",
+        "level:1101+00225c      Global.d[55][4] = 5",
+        "level:1101+003174    Global.d[55][0] = 1",
+        "level:1101+0031ac    Global.d[55][1] = 2",
+        "level:1101+0031e4    Global.d[55][2] = 3",
+        "level:1101+00321c    Global.d[55][3] = 4",
+        "level:1101+003254    Global.d[55][4] = 5"
+      ],
+      "jardin": [
+        "level:1101+019c94      If((d[3] == Global.d[55][0]))",
+        "level:1101+019dac        If((d[3] == Global.d[55][1]))",
+        "level:1101+019ec4          If((d[3] == Global.d[55][2]))",
+        "level:1101+019fdc            If((d[3] == Global.d[55][3]))",
+        "level:1101+01a0f4              If((d[3] == Global.d[55][4]))",
+        "level:1101+01a234                  RunDialog('clairevoyante_readfuture6a', 1)",
+        "level:1101+01a294                    RunDialog('clairevoyante_readfuture6b', 1)"
+      ],
+      "1etage": [
+        "level:1101+00f558  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+00f5f0  Global.d[55][(Global.d[54] - 1)] = d[13]"
+      ],
+      "2etage": [
+        "level:1101+0090bc  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+009154  Global.d[55][(Global.d[54] - 1)] = d[2]",
+        "level:1101+019598  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+019630  Global.d[55][(Global.d[54] - 1)] = d[4]"
+      ],
+      "3rdfloor": [
+        "level:1101+00c244  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+00c2dc  Global.d[55][(Global.d[54] - 1)] = d[1]"
+      ],
+      "grenier": [
+        "level:1101+0091c0  Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+        "level:1101+009258  Global.d[55][(Global.d[54] - 1)] = d[0]"
+      ]
+    }
+  },
+  "orders": 120,
+  "drawChecks": 1920
+}

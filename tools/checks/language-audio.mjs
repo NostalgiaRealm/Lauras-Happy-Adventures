@@ -49,8 +49,10 @@ async function skip(method){
 }
 try{
  await page.goto(url+'?debug&reads'+(process.env.EXTRA||''));
- const langs=await page.locator('#languages button').evaluateAll(bs=>bs.map(x=>x.lang));
- assert.equal(langs.length,9);
+ const langs=await page.locator('#languages button').evaluateAll(bs=>bs.map(x=>x.dataset.profile));
+ assert.equal(langs.length,12);
+ assert.equal(new Set(langs).size,12);
+ for(const id of languages)assert.ok(langs.includes(id), 'Unknown profile '+id);
  let i=0;
  for(const lang of languages.length?languages:langs){
   const dir=out+'/'+lang;
@@ -60,7 +62,7 @@ try{
   await page.evaluate(()=>window.resetTest());
   const shot=id=>page.screenshot({path:dir+'/'+id+'.png'});
   try{
-   await page.locator('#languages [lang="'+lang+'"]').click();
+   await page.locator('#languages [data-profile="'+lang+'"]').click();
    await until(()=>window.frame?.scene==='marelle_4');
    await wait(1050);
    await shot('menu');

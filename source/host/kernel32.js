@@ -8,7 +8,7 @@ export const GAME_EXE = GAME_DIR + '\\Laura.exe';
 /**
  * Heap for every allocation API. Small blocks come from per-size free lists; large blocks from an
  * address-ordered free list with coalescing, so scene loads and unloads do not grow memory forever.
- * Block header (16 bytes before the pointer): [capacity, requested size, magic, 0].
+ * Block header (16 bytes before the pointer): [capacity, requested size, magic, leading padding].
  */
 export class Heap {
   constructor(m, base, limit) {
@@ -25,6 +25,12 @@ export class Heap {
   alloc(size, zero = false) {
     const m = this.m;
     const n = Math.max(16, (size + 15) & ~15);
+    // Large retail heap blocks start 32 bytes into a 64 KiB reservation.
+    // Fix.sna contains relocations on packed 16-bit mesh type fields. Its
+    // loader adds the arena delta to a whole DWORD, so the low half must
+    // survive unchanged or indexed triangles silently stop being emitted.
+    const pad = addr => n >= 0x80000 ? (0x10 - addr) & 0xffff : 0;
+    let padding = 0;
     let p = 0;
     let fresh = false;
     if (n <= 1024) {
@@ -34,27 +40,30 @@ export class Heap {
       const L = this.large;
       let best = -1;
       for (let k = 0; k < L.length; k++) {
-        if (L[k][1] >= n + 16 && (best < 0 || L[k][1] < L[best][1])) {
+        const needed = n + 16 + pad(L[k][0]);
+        if (L[k][1] >= needed && (best < 0 || L[k][1] < L[best][1])) {
           best = k;
-          if (L[k][1] === n + 16) break;
+          if (L[k][1] === needed) break;
         }
       }
       if (best >= 0) {
         const blk = L[best];
-        p = blk[0] + 16;
-        const rest = blk[1] - (n + 16);
+        padding = pad(blk[0]);
+        p = blk[0] + padding + 16;
+        const rest = blk[1] - (padding + n + 16);
         if (rest >= 1024 + 32) {
-          blk[0] += n + 16;
+          blk[0] += padding + n + 16;
           blk[1] = rest;
           m.u32[(p - 16) >> 2] = n;
         } else {
           L.splice(best, 1);
-          m.u32[(p - 16) >> 2] = blk[1] - 16;
+          m.u32[(p - 16) >> 2] = blk[1] - padding - 16;
         }
       }
     }
     if (!p) {
-      p = this.bump + 16;
+      padding = pad(this.bump);
+      p = this.bump + padding + 16;
       this.bump = p + n;
       if (this.bump >= this.pageBump) throw new Error('out of game memory (heap ' + (this.bytesInUse >> 20) + ' MB in use)');
       m.u32[(p - 16) >> 2] = n;
@@ -64,7 +73,8 @@ export class Heap {
     }
     m.u32[(p - 12) >> 2] = size;
     m.u32[(p - 8) >> 2] = 0x48454150;
-    this.bytesInUse += m.u32[(p - 16) >> 2];
+    m.u32[(p - 4) >> 2] = padding;
+    this.bytesInUse += padding + m.u32[(p - 16) >> 2];
     if (zero && !fresh) m.u8.fill(0, p, p + n);
     return p;
   }
@@ -86,7 +96,8 @@ export class Heap {
     this.onRelease?.(p);
     const n = m.u32[(p - 16) >> 2];
     m.u32[(p - 8) >> 2] = 0;
-    this.bytesInUse -= n;
+    const padding = m.u32[(p - 4) >> 2];
+    this.bytesInUse -= n + padding;
     if (n <= 1024) {
       let list = this.small.get(n);
       if (!list) this.small.set(n, list = []);
@@ -94,14 +105,14 @@ export class Heap {
       return;
     }
     const L = this.large;
-    const a = p - 16;
+    const a = p - 16 - padding;
     let lo = 0;
     let hi = L.length;
     while (lo < hi) {
       const mid = (lo + hi) >> 1;
       if (L[mid][0] < a) lo = mid + 1; else hi = mid;
     }
-    let blk = [a, n + 16];
+    let blk = [a, padding + n + 16];
     if (lo < L.length && a + blk[1] === L[lo][0]) {
       blk[1] += L[lo][1];
       L.splice(lo, 1);

@@ -1,0 +1,15 @@
+pressure Enter:160:1600 wait:600 ArrowDown:165:820 shot:stocksaved Enter:180:3100 wait:4800 shot:stockrestore
+reload pressure Enter:160:1600 wait:580 ArrowDown:165:820 Enter:180:1700 ArrowUp:2800:120 wait:2200 obs shot:restore-two
+reload pressure Enter:160:1600 wait:580 ArrowDown:165:820 Enter:180:1700 wait:1650 Escape:155:1450 shot:during-walk wait:3200 obs shot:restore-three
+reload pressure Enter:160:1600 wait:580 ArrowDown:165:820 Enter:180:1700 wait:1650 Space:165:80 Tab:155:240 shot:pack-walk wait:3200 obs shot:restore-four
+go:6.25:-3.6 go:5.7:-2.45 go:5.77:1.8 go:3.35:3.05 go:2.66:3.08 face:1.55:3.04 Space:160:3200 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 shot:tback Tab:170:2300 ArrowLeft:165:860 shot:direct-item Tab:170:1320 look:iTommy shot:direct-boy Tab:170:2300 ArrowLeft:165:860 shot:direct-held Space:165:740 Tab:170:1120 wait:1900 look:iTommy shot:direct-case
+Space:165:260 shot:direct-passive-begin wait:2250 shot:direct-passive-1 wait:2250 shot:direct-passive-2 wait:2250 shot:direct-passive-3 wait:2250 shot:direct-passive-4 wait:2250 shot:direct-passive-5 wait:2250 shot:direct-passive-6 wait:2250 shot:direct-passive-7 wait:2250 shot:direct-passive-8 wait:2250 shot:direct-passive-9 wait:2250 shot:direct-passive-10 wait:2250 shot:direct-passive-11 wait:2250 shot:direct-passive-12 wait:2250 shot:direct-passive-13 wait:2250 shot:direct-passive-14 wait:2250 shot:direct-passive-15 wait:2250 shot:direct-passive-16 wait:2250 shot:direct-passive-17
+obs shot:direct-after checkpoint:afterdirect
+obs shot:now-ended
+wait:5500 shot:direct-finale
+obs shot:direct-after-diamond
+wait:7200 shot:direct-after-diamond-two
+obs shot:direct-end-view
+obs shot:direct-end-view-two
+obs shot:now-fin
+shot:direct-fin checkpoint:afterdirectfin

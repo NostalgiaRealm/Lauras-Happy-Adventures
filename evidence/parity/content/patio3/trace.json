@@ -1,0 +1,1734 @@
+[
+ {
+  "id": "0001",
+  "command": "start",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G15": 0,
+   "G16": 0,
+   "G17": 0,
+   "G18": 0,
+   "G19": 0,
+   "G20": 0,
+   "G21": 0,
+   "G22": 0,
+   "G23": 0,
+   "G24": 0,
+   "G25": 0,
+   "G26": 0,
+   "G27": 0,
+   "G28": 0,
+   "G29": 0,
+   "G30": 0,
+   "G31": 0,
+   "G32": 0,
+   "G33": 0,
+   "G34": 0,
+   "G35": 0,
+   "G36": 0,
+   "G37": 0,
+   "G38": 0,
+   "G39": 0,
+   "G40": 0,
+   "G41": 0,
+   "G42": 0,
+   "G43": 0,
+   "G44": 0,
+   "G45": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G48": 0,
+   "G49": 0,
+   "G50": 0,
+   "G51": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "G56": 0,
+   "G57": 0,
+   "G58": 0,
+   "G59": 0
+  },
+  "token": "dialogue-4"
+ },
+ {
+  "id": "0002",
+  "command": "pressure",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-4"
+ },
+ {
+  "id": "0003",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-7"
+ },
+ {
+  "id": "0004",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-7"
+ },
+ {
+  "id": "0005",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0006",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0007",
+  "command": "Enter",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.64,
+   90
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G14": 1,
+   "G28": 1,
+   "G47": 1,
+   "G54": 4,
+   "G55": [
+    5,
+    2,
+    3,
+    4,
+    1
+   ]
+  }
+ },
+ {
+  "id": "0008",
+  "command": "wait:7100",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0009",
+  "command": "settle:11800",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0010",
+  "command": "shot:patio-start",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "patio-start.jpg"
+ },
+ {
+  "id": "0011",
+  "command": "go:-6.94:0.05",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.145,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0012",
+  "command": "face:-7.585:-0.798",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.146,
+   -2.666,
+   -38.91
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0013",
+  "command": "shot:patio",
+  "scene": "2etage",
+  "p": [
+   -6.786,
+   0.146,
+   -2.666,
+   -38.91
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "patio.jpg"
+ },
+ {
+  "id": "0014",
+  "command": "Space",
+  "scene": "2etage",
+  "p": [
+   -7.124,
+   0.148,
+   -2.666,
+   -90
+  ],
+  "mode": 9,
+  "rule": 7
+ },
+ {
+  "id": "0015",
+  "command": "skip:4200",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.51,
+   0
+  ],
+  "mode": 9,
+  "rule": 0
+ },
+ {
+  "id": "0016",
+  "command": "wait:3300",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0017",
+  "command": "shot:arrival-garden",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "arrival-garden.jpg"
+ },
+ {
+  "id": "0018",
+  "command": "obs",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0019",
+  "command": "shot:patio-now",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "patio-now.jpg"
+ },
+ {
+  "id": "0020",
+  "command": "obs",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0021",
+  "command": "shot:patio-ground",
+  "scene": "jardin",
+  "p": [
+   -15.434,
+   -4.397,
+   6.436,
+   0
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "patio-ground.jpg"
+ },
+ {
+  "id": "0022",
+  "command": "turn:-90",
+  "scene": "jardin",
+  "p": [
+   -15.213,
+   -6.244,
+   6.436,
+   16.39
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0023",
+  "command": "shot:left",
+  "scene": "jardin",
+  "p": [
+   -15.213,
+   -6.244,
+   6.436,
+   16.39
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "left.jpg"
+ },
+ {
+  "id": "0024",
+  "command": "turn:90",
+  "scene": "jardin",
+  "p": [
+   -15.213,
+   -6.244,
+   6.436,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0025",
+  "command": "shot:right",
+  "scene": "jardin",
+  "p": [
+   -15.213,
+   -6.244,
+   6.436,
+   88.63
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "right.jpg"
+ },
+ {
+  "id": "0026",
+  "command": "go:-15.15:-4.41",
+  "scene": "jardin",
+  "p": [
+   -15.113,
+   -4.592,
+   6.436,
+   -173.97
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0027",
+  "command": "face:-15.15:-3.1",
+  "scene": "jardin",
+  "p": [
+   -15.113,
+   -4.593,
+   6.436,
+   -174.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0028",
+  "command": "Space",
+  "scene": "jardin",
+  "p": [
+   -15.027,
+   -4.398,
+   6.436,
+   172.53
+  ],
+  "mode": 9,
+  "rule": 65
+ },
+ {
+  "id": "0029",
+  "command": "skip:5000",
+  "scene": "2etage",
+  "p": [
+   -6.815,
+   -0.146,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0030",
+  "command": "wait:4000",
+  "scene": "2etage",
+  "p": [
+   -6.815,
+   -0.146,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0031",
+  "command": "shot:patio-return",
+  "scene": "2etage",
+  "p": [
+   -6.815,
+   -0.146,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "patio-return.jpg"
+ },
+ {
+  "id": "0032",
+  "command": "go:-5.54:1.04",
+  "scene": "2etage",
+  "p": [
+   -5.66,
+   0.87,
+   -2.666,
+   139.83
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0033",
+  "command": "go:-5.53:2.73",
+  "scene": "2etage",
+  "p": [
+   -5.501,
+   2.533,
+   -2.666,
+   -177.59
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0034",
+  "command": "go:-4:2.79",
+  "scene": "2etage",
+  "p": [
+   -4.179,
+   2.801,
+   -2.666,
+   95.57
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0035",
+  "command": "go:-2.34:2.86",
+  "scene": "2etage",
+  "p": [
+   -2.536,
+   2.894,
+   -2.666,
+   85.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0036",
+  "command": "face:-1.47:2.86",
+  "scene": "2etage",
+  "p": [
+   -2.536,
+   2.894,
+   -2.666,
+   85.3
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0037",
+  "command": "Space",
+  "scene": "2etage",
+  "p": [
+   -2.139,
+   2.763,
+   -2.666,
+   75.28
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0038",
+  "command": "skip:2900",
+  "scene": "2etage",
+  "p": [
+   -0.543,
+   3.139,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 7
+ },
+ {
+  "id": "0039",
+  "command": "wait:1000",
+  "scene": "2etage",
+  "p": [
+   -0.22,
+   3.152,
+   -2.666,
+   90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0040",
+  "command": "go:4:2.86",
+  "scene": "2etage",
+  "p": [
+   3.816,
+   2.928,
+   -2.666,
+   76.94
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0041",
+  "command": "go:4:4.3",
+  "scene": "2etage",
+  "p": [
+   3.999,
+   3.882,
+   -2.666,
+   -179.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0042",
+  "command": "go:6.95:4.45",
+  "scene": "2etage",
+  "p": [
+   6.772,
+   4.386,
+   -2.666,
+   104.48
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0043",
+  "command": "go:6.98:1.75",
+  "scene": "3rdfloor",
+  "p": [
+   9.965,
+   -3.75,
+   -0.106,
+   38.75
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0044",
+  "command": "skip:4100",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0045",
+  "command": "wait:4000",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0046",
+  "command": "settle:7300",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0047",
+  "command": "shot:tl-return3",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-return3.jpg"
+ },
+ {
+  "id": "0048",
+  "command": "wait:4100",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-226"
+ },
+ {
+  "id": "0049",
+  "command": "settle:11800",
+  "scene": "3rdfloor",
+  "p": [
+   8.779,
+   -3.768,
+   -0.106,
+   -96.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0050",
+  "command": "go:6.25:-3.6",
+  "scene": "3rdfloor",
+  "p": [
+   8.667,
+   -3.596,
+   -0.106,
+   -93.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0051",
+  "command": "go:5.7:-2.45",
+  "scene": "3rdfloor",
+  "p": [
+   5.823,
+   -2.541,
+   -0.106,
+   -119.79
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0052",
+  "command": "go:5.77:1.8",
+  "scene": "3rdfloor",
+  "p": [
+   5.767,
+   -1.961,
+   -0.106,
+   -175.18
+  ],
+  "mode": 9,
+  "rule": 49
+ },
+ {
+  "id": "0053",
+  "command": "settle:11500",
+  "scene": "3rdfloor",
+  "p": [
+   5.767,
+   -1.961,
+   -0.106,
+   -175.18
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0054",
+  "command": "go:5.77:1.8",
+  "scene": "3rdfloor",
+  "p": [
+   5.725,
+   1.664,
+   -0.106,
+   171.6
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0055",
+  "command": "go:3.35:3.05",
+  "scene": "3rdfloor",
+  "p": [
+   3.47,
+   3.017,
+   -0.106,
+   -114.13
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0056",
+  "command": "go:2.66:3.08",
+  "scene": "3rdfloor",
+  "p": [
+   2.821,
+   3.098,
+   -0.106,
+   -92.18
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0057",
+  "command": "face:1.55:3.04",
+  "scene": "3rdfloor",
+  "p": [
+   2.821,
+   3.098,
+   -0.106,
+   -86.85
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0058",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   2.365,
+   2.934,
+   -0.106,
+   -72.18
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0059",
+  "command": "wait:2500",
+  "scene": "3rdfloor",
+  "p": [
+   0.079,
+   2.924,
+   -0.091,
+   -90
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0060",
+  "command": "go:-0.31:3.03",
+  "scene": "3rdfloor",
+  "p": [
+   -0.216,
+   2.967,
+   -0.091,
+   -103.12
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0061",
+  "command": "go:-0.6:0",
+  "scene": "3rdfloor",
+  "p": [
+   -0.627,
+   0.189,
+   -0.091,
+   0.29
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0062",
+  "command": "go:-0.55:-2.92",
+  "scene": "3rdfloor",
+  "p": [
+   -0.586,
+   -2.773,
+   -0.09,
+   4.7
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0063",
+  "command": "face:0.59:-3.8",
+  "scene": "3rdfloor",
+  "p": [
+   -0.586,
+   -2.773,
+   -0.09,
+   47.88
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0064",
+  "command": "shot:tl-back-boy",
+  "scene": "3rdfloor",
+  "p": [
+   -0.586,
+   -2.773,
+   -0.09,
+   47.88
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-back-boy.jpg"
+ },
+ {
+  "id": "0065",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   179.26
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0066",
+  "command": "skip:8500",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 9
+ },
+ {
+  "id": "0067",
+  "command": "shot:tl-offer",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 9,
+  "image": "tl-offer.jpg"
+ },
+ {
+  "id": "0068",
+  "command": "Space",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 9,
+  "flags": {
+   "G46": 3
+  },
+  "token": "dialogue-306"
+ },
+ {
+  "id": "0069",
+  "command": "settle:15000",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0070",
+  "command": "shot:tl-accept",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "tl-accept.jpg"
+ },
+ {
+  "id": "0071",
+  "command": "look:iTommy",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0072",
+  "command": "Space:155:620",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 24
+ },
+ {
+  "id": "0073",
+  "command": "shot:before-clues",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 10,
+  "image": "before-clues.jpg"
+ },
+ {
+  "id": "0074",
+  "command": "skip:8700",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0075",
+  "command": "settle:7300",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0076",
+  "command": "shot:after-question",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "after-question.jpg"
+ },
+ {
+  "id": "0077",
+  "command": "Escape",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 15,
+  "rule": 1
+ },
+ {
+  "id": "0078",
+  "command": "wait:880",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-327"
+ },
+ {
+  "id": "0079",
+  "command": "ArrowDown:125:850",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-327"
+ },
+ {
+  "id": "0080",
+  "command": "ArrowDown:125:850",
+  "scene": "3rdfloor",
+  "p": [
+   -0.652,
+   -2.425,
+   -0.09,
+   42.2
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-330"
+ },
+ {
+  "id": "0081",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G28": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "id": "0082",
+  "command": "wait:5300",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-348"
+ },
+ {
+  "id": "0083",
+  "command": "shot:menu-prequest",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-348",
+  "image": "menu-prequest.jpg"
+ },
+ {
+  "id": "0084",
+  "command": "checkpoint:afterprequest",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-348"
+ },
+ {
+  "id": "0085",
+  "command": "ArrowDown:165:820",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-354"
+ },
+ {
+  "id": "0086",
+  "command": "shot:replay-option",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-354",
+  "image": "replay-option.jpg"
+ },
+ {
+  "id": "0087",
+  "command": "Enter:160:2400",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0088",
+  "command": "wait:4000",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0089",
+  "command": "shot:replay-intro",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "replay-intro.jpg"
+ },
+ {
+  "id": "0090",
+  "command": "Escape:160:1200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0
+ },
+ {
+  "id": "0091",
+  "command": "wait:4800",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0092",
+  "command": "shot:return-menu",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "return-menu.jpg"
+ },
+ {
+  "id": "0093",
+  "command": "ArrowDown:165:820",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-416"
+ },
+ {
+  "id": "0094",
+  "command": "shot:replay-again",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-416",
+  "image": "replay-again.jpg"
+ },
+ {
+  "id": "0095",
+  "command": "Enter:160:2400",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0096",
+  "command": "wait:4000",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0097",
+  "command": "shot:passive-start",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-start.jpg"
+ },
+ {
+  "id": "0098",
+  "command": "wait:25000",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0099",
+  "command": "shot:passive-25",
+  "scene": "intro",
+  "p": [
+   107.639,
+   12.776,
+   -3.175,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-25.jpg"
+ },
+ {
+  "id": "0100",
+  "command": "wait:25000",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0101",
+  "command": "shot:passive-50",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-50.jpg"
+ },
+ {
+  "id": "0102",
+  "command": "wait:25000",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0103",
+  "command": "shot:passive-75",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-75.jpg"
+ },
+ {
+  "id": "0104",
+  "command": "wait:25000",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0105",
+  "command": "shot:passive-100",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-100.jpg"
+ },
+ {
+  "id": "0106",
+  "command": "wait:9200",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0107",
+  "command": "shot:passive-110",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-110.jpg"
+ },
+ {
+  "id": "0108",
+  "command": "wait:11200",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0109",
+  "command": "shot:passive-120",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-120.jpg"
+ },
+ {
+  "id": "0110",
+  "command": "wait:19800",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0111",
+  "command": "shot:passive-140",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-140.jpg"
+ },
+ {
+  "id": "0112",
+  "command": "wait:20500",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0113",
+  "command": "shot:passive-160",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-160.jpg"
+ },
+ {
+  "id": "0114",
+  "command": "wait:20000",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0115",
+  "command": "shot:passive-180",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-180.jpg"
+ },
+ {
+  "id": "0116",
+  "command": "wait:20100",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro"
+ },
+ {
+  "id": "0117",
+  "command": "shot:passive-200",
+  "scene": "intro",
+  "p": [
+   73.5,
+   71.5,
+   8,
+   -69.7
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "intro",
+  "image": "passive-200.jpg"
+ },
+ {
+  "id": "0118",
+  "command": "wait:20100",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0119",
+  "command": "shot:passive-220",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "passive-220.jpg"
+ },
+ {
+  "id": "0120",
+  "command": "shot:natural-menu",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "natural-menu.jpg"
+ },
+ {
+  "id": "0121",
+  "command": "checkpoint:afterintro",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ }
+]

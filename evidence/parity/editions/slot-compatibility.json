@@ -1,0 +1,186 @@
+{
+  "executable": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "media": {
+    "nlit": {
+      "fix.rtb": {
+        "size": 1337827,
+        "sha256": "7097c354dbeedce61f15d63e4172a367534d4eed4a522565309616c16a17c7be"
+      },
+      "fix.sna": {
+        "size": 4878310,
+        "sha256": "fdeacdff40b437047b7d35cf3b4bf2be3d9a98595000470d350ee311c3e1f859"
+      },
+      "1etage.sna": {
+        "size": 3009071,
+        "sha256": "4054804f6c83207701ed7f80753ad5612766fe8c5bd4771354ede350e7f984c9"
+      },
+      "3rdfloor.sna": {
+        "size": 2900171,
+        "sha256": "90d8942f67cbe1acc21627460fa8cfffca1bf0ae9aa6a008c2423f70909bb4ad"
+      }
+    },
+    "pt": {
+      "fix.sna": {
+        "size": 4937778,
+        "sha256": "287ebdc27282c06759fdac853779442f9cbad48a91fd21350349bfcf505f3cfb"
+      },
+      "fix.rtb": {
+        "size": 1352083,
+        "sha256": "84384b634ed3ab68648731ed2c12d9c85de2aba7ec59731dfa449c9a9d64f08b"
+      },
+      "1etage.sna": {
+        "size": 3009071,
+        "sha256": "b3ba3f759b79dc09da8bd69d6ddbca78a793eb397279bb736d7d2d9684d23a6c"
+      },
+      "3rdfloor.sna": {
+        "size": 2900171,
+        "sha256": "590d8571b93ae42850e08e764c9af00c757f7a7c6b66d9acd7c9cab2c2b5f705"
+      }
+    },
+    "br": {
+      "fix.sna": {
+        "size": 4937802,
+        "sha256": "3eea1566c4d6658bacce3c1d3b3934a00585a0f59f16d982aa126c64d1fee399"
+      },
+      "fix.rtb": {
+        "size": 1352011,
+        "sha256": "0511066899d3762341b386a43f46a5e94522ff2ef2379163bd8fc7186a5b39e5"
+      },
+      "1etage.sna": {
+        "size": 3009071,
+        "sha256": "134ffa4d19cda77dfb8bc1c3d341e6cb182fa458995f8d2ac19bac30116f3947"
+      },
+      "3rdfloor.sna": {
+        "size": 2900171,
+        "sha256": "cd5fef0b3fba2f6dcded62053170211312ffda140bd68e0740583f1c3834b785"
+      }
+    }
+  },
+  "transfers": {
+    "finalit": {
+      "profile": "it",
+      "disc": "nlit",
+      "slot": "nlbinoculars",
+      "build": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+      "unchangedSlotFiles": 13,
+      "restored": {
+        "scene": "3rdfloor",
+        "position": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ],
+        "story": 3,
+        "complete": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "hand": [
+        {
+          "step": "0031",
+          "tick": 2328,
+          "scene": "3rdfloor",
+          "held": "iBinocularsWithCase",
+          "address": 79447395,
+          "fixedListBase": 79434987
+        }
+      ],
+      "sample": "finalit/tl-final-item.jpg",
+      "stop": "checkpoint:completed",
+      "gameError": false
+    },
+    "finalptpt": {
+      "profile": "pt-PT",
+      "disc": "pt",
+      "slot": "nlbinoculars",
+      "build": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+      "unchangedSlotFiles": 13,
+      "restored": {
+        "scene": "3rdfloor",
+        "position": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ],
+        "story": 3,
+        "complete": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "hand": [],
+      "sample": "finalptpt/ptcase3.jpg",
+      "stop": "shot:ptresponse",
+      "gameError": false
+    },
+    "finalptbr": {
+      "profile": "pt-BR",
+      "disc": "br",
+      "slot": "nlbinoculars",
+      "build": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+      "unchangedSlotFiles": 13,
+      "restored": {
+        "scene": "3rdfloor",
+        "position": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ],
+        "story": 3,
+        "complete": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "hand": [],
+      "sample": "finalptbr/ptbr-next.jpg",
+      "stop": "shot:ptbr-empty",
+      "gameError": false
+    },
+    "tommypt": {
+      "profile": "pt-PT",
+      "disc": "pt",
+      "slot": "nlfourth",
+      "build": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+      "unchangedSlotFiles": 13,
+      "restored": {
+        "scene": "1etage",
+        "position": [
+          8.132,
+          4.552,
+          -0.128,
+          6.2
+        ],
+        "story": 4294967295,
+        "complete": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      "hand": [],
+      "sample": "tommypt/restored.jpg",
+      "stop": "go:10.16:1.75",
+      "gameError": true
+    }
+  }
+}

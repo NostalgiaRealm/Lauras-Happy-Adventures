@@ -1,0 +1,303 @@
+{
+  "scope": "UK speech requests by resource. Baby help used the browser checkpoint with two rewards. The separate food trial resumed an original UK carrot branch. Random responses need not occur in the same order. Times in milliseconds from each original session launch.",
+  "runs": {
+    "babyhelp": {
+      "original": "babyhelp.json",
+      "responses": {
+        "002700bb": {
+          "catalog": [
+            "3rdfloor/mbaby_introwithnofood#1"
+          ],
+          "stockMs": [
+            177104,
+            191719,
+            208141,
+            214920,
+            221730
+          ],
+          "browserSteps": [
+            "0057",
+            "0061",
+            "0067",
+            "0071",
+            "0075"
+          ]
+        },
+        "002700c3": {
+          "catalog": [
+            "1etage/bonne_introaidesurbebe#1"
+          ],
+          "stockMs": [
+            302986
+          ],
+          "browserSteps": [
+            "0116"
+          ]
+        },
+        "0028000b": {
+          "catalog": [
+            "1etage/bonne_aidesurbebe"
+          ],
+          "stockMs": [
+            306870
+          ],
+          "browserSteps": [
+            "0117"
+          ]
+        },
+        "002700c4": {
+          "catalog": [
+            "1etage/bonne_introaidesurbebeapprofondie#1"
+          ],
+          "stockMs": [
+            318203
+          ],
+          "browserSteps": [
+            "0122"
+          ]
+        },
+        "0028000c": {
+          "catalog": [
+            "1etage/bonne_aidesurbebeapprofondie"
+          ],
+          "stockMs": [
+            323223
+          ],
+          "browserSteps": [
+            "0123"
+          ]
+        }
+      },
+      "paired": [
+        "002700bb",
+        "002700c3",
+        "0028000b",
+        "002700c4",
+        "0028000c"
+      ],
+      "browser": "../babyhelp/progress.jsonl",
+      "maid": [
+        {
+          "label": "maid-near",
+          "ms": 291627,
+          "position": [
+            6.4536,
+            -1.6295,
+            -0.1275,
+            63.12
+          ],
+          "helpVariable": 0
+        },
+        {
+          "label": "second-done",
+          "ms": 300743,
+          "position": [
+            6.4536,
+            -1.6295,
+            -0.1275,
+            63.12
+          ],
+          "helpVariable": 0
+        },
+        {
+          "label": "maidnear2",
+          "ms": 302747,
+          "position": [
+            8.0458,
+            -2.4326,
+            -0.1277,
+            63.12
+          ],
+          "helpVariable": 0
+        },
+        {
+          "label": "hint1end",
+          "ms": 317894,
+          "position": [
+            8.0458,
+            -2.4326,
+            -0.1277,
+            60.79
+          ],
+          "helpVariable": 1
+        },
+        {
+          "label": "hint2end",
+          "ms": 354733,
+          "position": [
+            8.0458,
+            -2.4326,
+            -0.1277,
+            60.79
+          ],
+          "helpVariable": 1
+        }
+      ]
+    },
+    "babyupset": {
+      "original": "babyupset.json",
+      "responses": {
+        "00270110": {
+          "catalog": [
+            "3rdfloor/mbaby_introunhappy1#1"
+          ],
+          "stockMs": [
+            275799
+          ],
+          "browserSteps": [
+            "0109"
+          ],
+          "browserDraw": 0
+        },
+        "00270111": {
+          "catalog": [
+            "3rdfloor/mbaby_introunhappy2#1"
+          ],
+          "stockMs": [
+            248193
+          ],
+          "browserSteps": [
+            "0105",
+            "0121",
+            "0125"
+          ],
+          "browserDraw": 1
+        },
+        "00270112": {
+          "catalog": [
+            "3rdfloor/mbaby_introunhappy3#1"
+          ],
+          "stockMs": [
+            219503
+          ],
+          "browserSteps": [
+            "0113"
+          ],
+          "browserDraw": 2
+        },
+        "00270113": {
+          "catalog": [
+            "3rdfloor/mbaby_introunhappy4#1"
+          ],
+          "stockMs": [
+            205542,
+            234432,
+            262188
+          ],
+          "browserSteps": [
+            "0117"
+          ],
+          "browserDraw": 3
+        },
+        "002700c1": {
+          "catalog": [
+            "3rdfloor/mbaby_introunhappydiapers#1"
+          ],
+          "stockMs": [
+            365926
+          ],
+          "browserSteps": [
+            "0165"
+          ]
+        },
+        "002700c5": {
+          "catalog": [
+            "3rdfloor/mbaby_introdrank#1"
+          ],
+          "stockMs": [
+            393908
+          ],
+          "browserSteps": [
+            "0174"
+          ]
+        },
+        "002700c2": {
+          "catalog": [
+            "3rdfloor/mbaby_introforgotrocking#1"
+          ],
+          "stockMs": [
+            405496
+          ],
+          "browserSteps": [
+            "0180"
+          ]
+        },
+        "0027010b": {
+          "catalog": [
+            "3rdfloor/mbaby_introrockingcrib#1",
+            "3rdfloor/mcrib_introrockingcrib#1"
+          ],
+          "stockMs": [
+            181775,
+            422879
+          ],
+          "browserSteps": [
+            "0098",
+            "0187"
+          ]
+        },
+        "002700c6": {
+          "catalog": [
+            "3rdfloor/mbaby_intronospoon#1"
+          ],
+          "stockMs": [
+            445678
+          ],
+          "browserSteps": [
+            "0193"
+          ]
+        }
+      },
+      "paired": [
+        "00270110",
+        "00270111",
+        "00270112",
+        "00270113",
+        "002700c1",
+        "002700c5",
+        "002700c2",
+        "0027010b",
+        "002700c6"
+      ],
+      "browser": "../cribfood/progress.jsonl",
+      "foodBeforeMilk": [
+        {
+          "trial": 1,
+          "shot": "wrong-01-voice",
+          "voice": "00270113",
+          "draw": 3
+        },
+        {
+          "trial": 2,
+          "shot": "wrong-02-voice",
+          "voice": "00270112",
+          "draw": 2
+        },
+        {
+          "trial": 3,
+          "shot": "wrong-03-voice",
+          "voice": "00270113",
+          "draw": 3
+        },
+        {
+          "trial": 4,
+          "shot": "wrong-04-voice",
+          "voice": "00270111",
+          "draw": 1
+        },
+        {
+          "trial": 5,
+          "shot": "wrong-05-voice",
+          "voice": "00270113",
+          "draw": 3
+        },
+        {
+          "trial": 6,
+          "shot": "wrong-06-voice",
+          "voice": "00270110",
+          "draw": 0
+        }
+      ]
+    }
+  }
+}

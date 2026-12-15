@@ -43,12 +43,17 @@ export async function manifest(root) {
   for (const name of ['index.html','media/laura.ico','source/web/main.js','source/web/worker.js'])
     assert.ok(tree[name], 'Missing '+name);
   const languages = Object.keys(tree).filter(k=>k.startsWith('assets/editions/')&&k.endsWith('.json'));
-  for (const id of ['nl','en-GB','en-US','fr','de','es','it','pt-PT','pt-BR'])
-    assert.ok(languages.includes('assets/editions/'+id+'.json'), 'Missing locale '+id);
+  const families = {
+    'en-GB':'efg', fr:'efg', de:'efg', 'en-US':'esus', es:'esus',
+    nl:'nlit', it:'nlit', 'pt-PT':'nlit', 'pt-BR':'nlit',
+    'en-GB-p3':'p3', 'fr-p3':'p3', 'de-p3':'p3'
+  };
+  assert.deepEqual(languages,Object.keys(families).map(id=>'assets/editions/'+id+'.json').sort());
+  assert.match(await readFile(path.join(root,'index.html'),'utf8'), /id="languages" data-p3/);
   const referenced = new Set([...languages, 'game/engines.json']);
   const engines = JSON.parse(await readFile(path.join(root,'game/engines.json'),'utf8'));
   assert.equal(engines.version,1);
-  assert.deepEqual(Object.keys(engines.families).sort(),['efg','esus','nlit']);
+  assert.deepEqual(Object.keys(engines.families).sort(),['efg','esus','nlit','p3']);
   for (const [family,entry] of Object.entries(engines.families)) {
     for (const kind of ['shared','jspi','asyncify']) {
       const row = entry[kind];
@@ -69,7 +74,7 @@ export async function manifest(root) {
       JSON.parse(await readFile(path.join(root,file),'utf8'));
     assert.equal(version,2);
     assert.equal(file, 'assets/editions/'+locale+'.json');
-    assert.ok(Object.hasOwn(engines.families,family));
+    assert.equal(family,families[locale],file);
     for (const [digest,stored,length] of blocks) {
       const name = 'assets/packs/'+digest+'.bin';
       assert.deepEqual(tree[name],{size:stored,sha256:digest},name);

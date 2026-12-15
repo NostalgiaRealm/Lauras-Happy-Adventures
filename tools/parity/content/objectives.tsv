@@ -1,0 +1,94 @@
+quest	scene	models	action	verification
+opening	marelle_4	mMenuKim mMenuDog mMenuPigeons	Test title, name entry, continue, options, pause, replay intro and return.	Native menu handles the controls. Scene scripts cover the title actors.
+opening	intro	mIntroLaura mDummyIntroCam	Reach bedroom by natural playback and by skip.	Counter G54 becomes 5 and the G55 slots become 1 through 5.
+opening	3rdfloor	mGameIntroKim	Wait for diamond, test first hint near furniture and repeat.	Laura returns to control after introductory dialogue.
+1	2etage	mGrandPere	Approach Grandpa from the front while free and answer his story offer.	Accept sets G46 to 1. Decline and ask for help have different replies. Retry after declining.
+1	1etage	MVITRE mLeftGlassDoor mPeanut	Try the living room glass display near (0.858, −2.802) and collect the peanut behind its left door.	Check open, close and empty branches.
+1	1etage	____Model_Parakeet mplume mFeather	Try the parrot with no item, a peanut and a wrong item.	Collect its feather. Check the repeat response.
+1	jardin	mClairevoyante mRemoteGiveTapis mTapis mBracelet	Ask about the broken bracelet and try the mat before and after the feather.	When teller variable 11 is set the mat accepts the feather. Her variable 13 enables the bracelet reading.
+1	jardin	mClairevoyante mRemoteGiveTapis mBracelet	Present the bracelet on the mat and recover it.	G15 adds the fortune teller note with the bracelet, then clears.
+1	2etage	mGrandPere mportesecretaire mStatuette	Show Grandpa the bracelet and the note separately. Open the desk.	Note enables G28. The statuette grants a bronze key with G16 set. Presenting the bracelet alone does not finish the errand.
+1	cave	Mod_PorteBois mStick	Enter cellar, test wood door empty-handed and with bronze key.	Find the stick and check the door after opening.
+1	cave	Mod_PorteGrille M_WineShelf	Try the grate, use stick to retrieve gold key, check the shelf.	Test hints and both passage states. Wine shelf leads to caverne.
+1	caverne	M_MineCart mFairyDoor	Travel to the fairy door and present bracelet.	Check hint without it and after delay. Approach Lumina via collision waypoint.
+1	caverne	mLumina mStatue	Talk to Lumina and offer the statuette.	Check repeat, transformation and music box handoff.
+1	caverne	mGem mFeeBlue mFeeGreen mLumina	Collect blue, green and purple gems by proximity, two of each.	For each fairy check zero, partially filled, both of that color, and all six. Each gem adds once and the actor disappears.
+1	caverne	mLumina mPortal_Exit	Revisit Lumina with all gems and test exit.	Check wand award and portal gating, G43 and return from hollow tree.
+1	2etage	mGrandPere mMagicBoxGP	Return completed music box.	Check acceptance and mGrandPere.Rule[9], G47 becomes 1.
+2	2etage	mMere	Approach Mother while free, try help, decline, return and accept.	Acceptance sets G46 to 2. Childcare explanation has a second yes/no choice with a repeat on no.
+2	3rdfloor	mBaby mCrib	Visit baby before obtaining food and rock the cot.	G35 activates extra advice from other people. Check cries and repeat.
+2	3rdfloor	mBaby mSpoon mBabyBottle mTeddyBear mDiapers mParmoireGauche3	Collect spoon and bottle, teddy and diapers.	Test open and empty wardrobe, identify lines, revisit each item. Use the ladder for teddy.
+2	jardin	mMushrooms mMushroom2 mWorldJardin	Pick both mushrooms, one behind the low fences.	Check G19 and G20. Try before and after merchant request. Count dialogue depends on G36.
+2	village	mMushroom3 mWorldVillage	Pick the third mushroom near the northwestern corner.	G21 and mushroom combinations yield three. Any acquisition order has separate associations.
+2	village	mFruitiere mCrate2 mDummyFruits	Greet fruit merchant and present three mushrooms.	Check request, wrong item, repeat and exchange states. G36 marks advice. The three fruits are enabled for selection.
+2	village	mFruitiere mCarrots mApples mBananas	Take an offered fruit.	Check each of the three choices. Rule 10 exchanges the selected fruit for baby food. The spoon combines with food.
+2	3rdfloor	mBaby mCrib	Offer bottle, food with spoon, diapers and teddy, in that order. Rock the crib between each successful care action and after teddy.	Check wrong item, early diapers, no spoon, missing rocking and re-entry. G59 marks food eaten, G37 marks sleep.
+2	2etage	mMere	Report back when baby sleeps.	Mother gives five invitations. Check dialogue before posting and after partial delivery.
+2	jardin	mMailBox1 mMailBox2 mMailBox3	Post one invitation to each mailbox.	Check delivery markers G22 through G26, wrong object, empty hand and duplicate delivery.
+2	village	mMailBox4 mMailBox5	Post to both village mailboxes.	Check all five posted, alternate ordering, and bag stack changes.
+2	2etage	mMere	Return after G26 becomes 1.	Check mMere.Rule[12] and G48 becomes 1.
+2	cave	mtommycave	Find injured Tommy while Mother is active.	Try without and with the plaster from bathroom cabinet. G38 tracks the problem and G39 the remedy.
+3	3rdfloor	mTommy	Meet Tommy and try each reply including decline and retry.	Acceptance sets G46 to 3. Check dialogue before and after the clues.
+3	jardin	mCrimeScene mMissingItems mCheckPoint mCheckPoint2 mEmptyCase mEmptyBottle	Find the empty case at (64.276, −40.973) and inspect the scene.	G40 becomes 1. Case, first petal and bottle enter the bag. Check after returning.
+3	village	mLaitier mJester mFruitiere	Show empty bottle to milkman and question Jester.	Check first and repeat case, petal, bottle and non-story replies. G45 unlocks questioning Jester to set G41.
+3	jardin	mChien mBowl mToy mOs	Offer dog the toy, or put bone in the bowl. Test both before and after G41.	When G41 is set the dog drops iFlower2 near (−1.162, −0.950). Check automatic retrieval in rule 72, G41 reset and combination with first petal for iFlower1. G41 clears.
+3	jardin	mClairevoyante mRemoteGiveTapis mTornTissueHint	Present iFlower1 to the fortune teller and place it on the rug.	G42 enables the torn fabric at (27.621, 18.299). Check premature visit, read and reread.
+3	jardin	mTornTissue mPetal2	Collect fabric and second petal.	G44 becomes 1. Petal joins iFlower1 to make iFlower. Try incomplete and completed clues with other people.
+3	village	mJester	Find Jester after G44 at (306.11, −19.567), accuse him.	Accusation dialogue, handoff and G44 reset. Binoculars combine with empty case. Verify Jester after resolution.
+3	3rdfloor	mTommy	Return with cased binoculars.	Test dialogue and return of the item, mTommy.Rule[4] and G49 becomes 1.
+4	grenier	mPere	Meet Father in attic and try three replies.	Accept sets G46 to 4. Check decline, retry and requests before finding letter.
+4	jardin	mBalloon mLetter	Jump empty-handed near balloon.	Within one unit sets Laura variable 54. Jump apex adds letter and signals balloon via variable 55.
+4	grenier	mPere	Show letter to Father.	G27 enables pigeon delivery. Check waiting for message before and after G29.
+4	1etage	tiroir mBirdCaller	Open drawer and collect bird caller.	Check drawer movement, item activation and empty drawer.
+4	jardin	mNicePigeon mPigeon mBirdCaller	Use bird caller within 6.5 of iDummyCallingBird while G27 and before G29. Give letter to pigeon.	Test wrong place and object. Successful attachment sets G29 and clears G27.
+4	2etage	M_Porte_interieur mMere mBirdy	Meet Mother after pigeon delivery.	Check altered entry, arrival dialogue and handoff of iNote.
+4	grenier	mPere	Give Mother's note to Father.	G30 enables bouquet request. Check reminders for a carried but unoffered note.
+4	jardin	mFleuriste mWateringCan mFontaine mExoticFlower	Visit florist, fill watering can at fountain, return to florist.	Check dry, full and repeat states. Collect grown flowers.
+4	grenier	mPere mCard	Offer plain flowers to Mother twice, then deliver them to Father.	Mother variable 9 gates the repeated refusal. Father combines the flowers and card. Check follow-up before delivering to Mother.
+4	2etage	mMere Actor_Model2 mSheetMusic	Present bouquet with card and collect sheet music from the right bedside drawer.	Check portrait responses, reading the card, and repeat visit.
+4	grenier	mPere mMereGrenier mChoregrapheDanse mDanse	Present sheet music to Father.	Check dance and thanks leading to mPere.Rule[21], G50 becomes 1.
+5	1etage	DS3_Model_Maid	Ask maid and try all three responses.	Accept sets G46 to 5 and G33. Check duplicate reminders, missing nuts and wrong items.
+5	village	mFruitiere mSquirrelVillage	Get bag of nuts from fruit seller.	Check initial and repeat with or without nuts. Merchant rule 9 gives the bag.
+5	jardin	mDummyJardinTownGate mDummyJardinPillars mSquirrel mVagabond	Re-enter by each route, follow squirrel to vagabond and recover bag.	Check both theft triggers, G32 and recovery near (39.145, 8.306). Test refusal while holding nuts.
+5	1etage	DS3_Model_Maid mingredients mGateau	Offer nuts to maid.	G34 enables milk request. Verify repeat request, wrong item, and changed kitchen.
+5	village	mLaitier mDummyTruck mBottleOfMilk	Question the milkman and approach the truck.	Bottle appears for G34. Enter within two of truck to enable pickup. Check camera on retreat.
+5	jardin	mVagabond mHelpWantedAd	Offer the job notice obtained from the milkman.	G31 marks employment. Check refusal of unrelated objects and repeat.
+5	village	mVagabondEmployed mVagabondCrates mLaitier mCrates	Visit milkman before and after G31.	Check employee and crate behavior, return with and without milk.
+5	1etage	DS3_Model_Maid mGateau	Offer milk and wait for cake.	Check maid rule 7 completion and G51 becomes 1.
+shared	shared	Kim1 ModelGlobal mDummyDJ	Test movement, collision, running, jump, crouch or crawl, pickup, handoff, first-use hints and return to control.	Inspect control edges, camera, audio changes, bag, notebook, pause and save availability, interrupted or repeated interaction.
+shared	shared	Kim1 mMagicWand	Equip wand and use it in each eligible room, then outdoors.	Check Deco_IsAvail guard, item and décor selection, quit via Up and persistence after revisit.
+shared	shared	Kim1	Complete the last active story with each possible last helper.	Counter G54 reaches zero and Kim1.Rule[49] leads to rule 64 and fin. Other values resume play.
+side	3rdfloor	M_Porte3rdFloor mToiletDoorLeft mToiletDoorRight mToiletChain mBandAid	Enter bathroom, open both cabinet doors, take plaster and pull chain.	Check hint, sound and repeat, leave bathroom.
+side	3rdfloor	mParmoireGauche3 mParmoireDroite3	Open each wardrobe door before and after pickup, then step away.	Check diaper availability, empty response and resetting doors.
+side	2etage	mPorteAmoireGauche mPorteArmoireDroite mnightdrawer	Open both wardrobe doors and bedside drawer.	Check object exposure, comments and re-closing.
+side	grenier	mCoffre mArmoireAttic mArmoireAtticRight	Inspect chest and wardrobes on each side.	Check dialogue, contents and repeat.
+side	cave	M_MiceChest	Approach and interact with cellar chest.	Check mice sequence and repeat behavior.
+side	village	mHypeHead	Approach the head within six units and inside its forward cone.	Check the UK identification line and its absence under that name on P3.
+side	jardin	mClairevoyante mBouleCrystal mRemoteGiveTapis	Ask for hints between quests, try alternate items on rug.	Check random readings conditional on remaining quests, first and repeated advice and already solved items.
+ending	fin	mConclusionLaura mConclusionDance	Observe earned finale, ending animation, fireworks and return to credits.	At level 1101+004d04 ActivateCreditsMotorMode starts the credits. A test warp does not verify end-to-end progression.
+side	3rdfloor	mWorld3rdfloor mTeddyBear Kim1	Approach lower ladder at (4.121, −0.271), face west and press Space. At top face teddy and collect. Return to (3.120, −0.249) and press Space.	Each trigger has radius 0.5. Verify missed trigger, ascent and descent, item handling and upper bunk camera.
+manual	marelle_4	mMenuKim	Open Play, Options, Controls and Credits. Choose Quit then cancel and confirm.	Check gamepad and keyboard navigation. Original CD installation menu is separate.
+manual	marelle_4	mMenuKim	Select an existing profile. Enter new name. Fill the board and replace an existing name in a disposable game.	Check rejection, cancellation, progress isolation, first load and reload.
+manual	marelle_4	mMenuKim	Move voice, music and effects independently, then cycle low, medium and high graphics. Escape and reopen.	Check 3D resolution, volume effects and persistence. Replay intro and return.
+manual	shared	Kim1	Pause, continue, change options and return to main. Play for ten minutes and reload.	Check menu save and timed autosave separately against the manual's claims.
+manual	shared	Kim1	On keyboard and gamepad try forward, back, turn, run with Caps or Shift, jump Z or W.	Compare controls in both keyboard layouts. Check rapid repeated and held input, release and recovery from walls.
+manual	shared	Kim1	Talk, pick up, open drawers, select, equip, unequip, give and show with Space. Test empty bag and wrong object.	Use Tab to enter and leave. Compare selected slot after both confirming and cancelling, item previews and stack depletion.
+manual	shared	Kim1 mMagicWand	In each house room change multiple décor options with the arrows. Use Return with Up and use Quit with Up.	Verify reset against original décor and saved changes after leaving the room, changing scene and resuming.
+side	1etage	mDummyTommyCry	Listen near the cellar door during Mother's story before a plaster has been given.	Compare distance under 6.5 in free movement before and after G38 and G39.
+side	2etage	Actor_Model2 mtiroirgau	Interact with the right bedside drawer and dresser before and after bouquet delivery.	Check locked response before permission, then sheet music availability while Mother variable 10 is set and G50 unset.
+side	caverne	mDummyHumCart	Approach the minecart at the start of the cave and again after riding.	Check hint on entering the two-unit radius, repeat and animation guards.
+side	jardin	mDummyHollowTree	Approach the hollow tree at (66.395, −44.309) within 1.5 units.	Compare advice and repeat before and after G43 changes.
+side	jardin	mPigeonFontaine	Use the caller near the fountain pigeon at (−14.908, −17.361) in the back garden.	Compare initial response, behavior within three units and repeat.
+side	jardin	mPorteGypsy	Approach the fortune teller's door within two units during Grandpa's story.	Check advice before G58, after the hint and between active stories.
+side	1etage	mGoutte Kim1	At (2.499, −1.091) face the kitchen tap. Press Space, wait and press it again.	Compare motion, sound and the changing drip state with the original. Trigger radius is 0.6. Test again on returning.
+side	1etage	MVITRE mLeftGlassDoor ____Model_Cabinet mOs	Open each glass door in the living room. Step away. Open the separate kitchen cabinet at (5.980, 4.586) and take the bone.	Compare the right door's proximity and facing guard, first and repeated openings and automatic reset at distance over two.
+side	3rdfloor	mDummy_Flag mToiletDoorLeft mToiletDoorRight	Approach the bathroom cabinet from both sides with and without a free hand.	Check interaction flags on the doors and when crossing out of the trigger.
+side	village	mDummyAttente mFruitiere	During fruit selection, return to the merchant instead of choosing a fruit.	Check the enabled waiting actor near (300.814, −65.482) returns to the seller's rule 6.
+travel	1etage	Model_Door mpatio mportecave2 mportex	Test the living room door from both sides, the rear patio, cellar and kitchen exterior doors.	Check held-object recovery, position, camera and both directions across each transition.
+travel	2etage	M_Porte_exterieur M_Porte_interieur mDummyVers1Etage mDummyVers3Etage	Cross both stairways, bedroom door and balcony.	Compare entry dialogue on first visit, with no active story and during pigeon delivery.
+travel	3rdfloor	mDummyChangeMap3toAttic M_Porte3rdFloor	Enter the attic. Try the bedroom door from both directions.	Check action timing, automatic crossings and initial hint.
+travel	cave	M_DummyCellar M_ChangeMap	Use cellar stairs and the stick near the grate.	Verify forced camera, key retrieval and alternate entrance state.
+travel	caverne	mWorldCavern	Traverse the opening and the lower cavern.	Inspect arrival, region triggers, control transitions, camera and sound changes.
+travel	grenier	mChangeMapAttic	Leave the attic via the stairway.	Check the first approach, interruption and re-entry.
+travel	jardin	mFrontDoor mGardenGate_Left mGardenGate_Right mJardinChange2 mOutSidePatio mPatioDoor mVillageGate_Left mVillageGate_Right	Test outer and inner entrances, patios, opening gates and gate closure by distance.	Test EFG and Spanish/US boundary change and both routes to the village.
+travel	village	mVillageGate2_Left mVillageGate2_Right	Leave through the town gate and the northern road.	Compare spawns, map loads, camera, NPC re-entry and quest-specific events.

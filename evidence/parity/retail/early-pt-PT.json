@@ -1,0 +1,663 @@
+{
+ "session": "early-pt-PT",
+ "media": {
+  "locale": "pt-PT",
+  "disc": "pt",
+  "iso": "794c20cac7ff196ef97b1f167209a266389f2739de6deb2ae9eff82dd4550a8c",
+  "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "verifiedFiles": 370
+ },
+ "preflight": false,
+ "runs": 1,
+ "exitCodes": [
+  5
+ ],
+ "failure": "Wine read fault when changing scenes after a forced Dutch test save import.",
+ "fault": {
+  "address": "00000006",
+  "instruction": "0048B4A4"
+ },
+ "checkpoint": {
+  "source": "Dutch browser slot before Tommy in isolated Portuguese installation",
+  "sourceLocale": "nl",
+  "sourceSha256": "7b6b54ad10e6138fdb744affa1c936d830031d5800d9b0d6ed46c4b3cfd83500",
+  "sha256": {
+   "1etage.sav": "eb32a36bcfaeb8dff1526d0f4e8a1874573e4c4a6f3577604186fcab564da7f5",
+   "2etage.sav": "28a90558a7ed4bd54437d0674e6b947b0e833108de5f7ddc85bbf13eb5bbdb30",
+   "3rdfloor.sav": "5ceceab742d4619fb99226ece5ff96e40d282ba7a26400a2df777e821da8f373",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "a98521fdddc521950638d3e2eaadd8fc7604d2ef05720525228eff1ed1143196",
+   "Level000.sav": "6d0e0b0b72df2e590251ffc6de68ba60fbd010f1dc236f12e7e6a7561f9dd27a",
+   "Liv#1.UBI": "de0079377a83c95bdb6236332f668d2b68f48b1b82e7af4db29b1ea69745a4de",
+   "cave.sav": "3a7ddf0cb9d195a5d4b4aa32ad1f60a9f484abbb89a93fcff204c1a0b4ace27e",
+   "caverne.sav": "d906273afa6c3b2bee8c957bd49579553b98ed209c686a8eb5695d826e820a25",
+   "grenier.sav": "166984514b38dadf04476bfd590ad55a4ffa3b30d51199e4ec4def73003fcbc0",
+   "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+   "jardin.sav": "90221048ae6a44daaeece4f77239092d4b4c62bac1fb83286a2014feedb424a6",
+   "village.sav": "8d9ed601d11cb715e93241f98711201fcf84e74b39c8cc1a6dd25d5d22ee972b"
+  },
+  "diagnosticCrossLanguageCopy": true,
+  "targetLocale": "pt-PT"
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 2282,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 4533,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 133,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 4706,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "early-pt-PT/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 6470,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 6471,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 7073,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8060,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8178,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 142,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "early-pt-PT/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 11459,
+   "input": "Enter:180:3100",
+   "s": "1etage",
+   "k": 9,
+   "tick": 210,
+   "language": "Greek",
+   "p": [
+    8.1336,
+    4.5486,
+    -0.128,
+    -32.97
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16260,
+   "input": "wait:4800",
+   "s": "1etage",
+   "k": 9,
+   "tick": 643,
+   "language": "Greek",
+   "p": [
+    8.1336,
+    4.5486,
+    -0.128,
+    -32.97
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16261,
+   "input": "ready",
+   "s": "1etage",
+   "k": 9,
+   "tick": 643,
+   "language": "Greek",
+   "p": [
+    8.1336,
+    4.5486,
+    -0.128,
+    -32.97
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16405,
+   "input": "shot:stockrestore",
+   "s": "1etage",
+   "k": 9,
+   "tick": 655,
+   "language": "Greek",
+   "p": [
+    8.1336,
+    4.5486,
+    -0.128,
+    -32.97
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "DS3_Maid": {
+     "r": 8,
+     "d6": 0
+    },
+    "iOs": {
+     "r": 2,
+     "d0": 0
+    },
+    "iCabinet": {
+     "r": 3
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iParrot": {
+     "r": 1,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "remaining": 1
+   },
+   "view": "early-pt-PT/stockrestore.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00040012"
+    ],
+    [
+     1,
+     "00030019"
+    ],
+    [
+     2,
+     "00280000"
+    ]
+   ]
+  },
+  {
+   "ms": 19041,
+   "input": "go:7.85:4.44",
+   "s": "1etage",
+   "k": 9,
+   "tick": 894,
+   "language": "Greek",
+   "p": [
+    8.0322,
+    4.4974,
+    -0.128,
+    -63.21
+   ],
+   "r": 1
+  },
+  {
+   "ms": 21982,
+   "input": "go:10.1:4.46",
+   "s": "1etage",
+   "k": 9,
+   "tick": 1184,
+   "language": "Greek",
+   "p": [
+    9.9009,
+    4.4016,
+    -0.128,
+    103.83
+   ],
+   "r": 1
+  },
+  {
+   "ms": 26452,
+   "input": "go:10.16:1.75",
+   "s": "2etage",
+   "k": 6,
+   "tick": 1608,
+   "language": "Greek",
+   "p": [
+    10.2334,
+    2.3059,
+    1.0511,
+    -2.94
+   ],
+   "r": 10
+  },
+  {
+   "ms": 30952,
+   "input": "wait:4500",
+   "s": "2etage",
+   "k": 6,
+   "tick": 1608,
+   "language": "Greek",
+   "p": [
+    10.2334,
+    2.3059,
+    1.0511,
+    -2.94
+   ],
+   "r": 10
+  },
+  {
+   "ms": 31003,
+   "input": "shot:stairs",
+   "s": "2etage",
+   "k": 6,
+   "tick": 1608,
+   "language": "Greek",
+   "p": [
+    10.2334,
+    2.3059,
+    1.0511,
+    -2.94
+   ],
+   "r": 10,
+   "view": "early-pt-PT/stairs.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 163973,
+   "input": "shot:foreign-import",
+   "s": "2etage",
+   "k": 6,
+   "tick": 1608,
+   "language": "Greek",
+   "p": [
+    10.2334,
+    2.3059,
+    1.0511,
+    -2.94
+   ],
+   "r": 10,
+   "view": "early-pt-PT/foreign-import.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 164640,
+   "input": "Enter:165:240"
+  }
+ ],
+ "transitions": [
+  [
+   2020,
+   "marelle_4",
+   3
+  ],
+  [
+   2303,
+   "marelle_4",
+   9
+  ],
+  [
+   4769,
+   "marelle_4",
+   19
+  ],
+  [
+   8197,
+   "1etage",
+   3
+  ],
+  [
+   8845,
+   "1etage",
+   9
+  ],
+  [
+   26276,
+   "1etage",
+   6
+  ],
+  [
+   26316,
+   "2etage",
+   6
+  ]
+ ],
+ "voices": [
+  [
+   14945,
+   "00280000"
+  ],
+  [
+   20631,
+   "00280000"
+  ],
+  [
+   25830,
+   "00280000"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 6631,
+  "Liv#1/2etage.sav": 7729,
+  "Liv#1/3rdfloor.sav": 5327,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 27,
+  "Liv#1/Level000.sav": 13719,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2252,
+  "Liv#1/caverne.sav": 3915,
+  "Liv#1/grenier.sav": 5286,
+  "Liv#1/intro.sav": 1909,
+  "Liv#1/jardin.sav": 6478,
+  "Liv#1/village.sav": 6674
+ }
+}

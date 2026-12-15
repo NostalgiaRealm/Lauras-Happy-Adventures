@@ -67,26 +67,67 @@ for (const table of Object.values(tables)) {
     for (const handler of row.handlers) if (handler && parseInt(handler,16)) linked(parseInt(handler,16));
   }
 }
+const p3=meta.family==='p3';
+const audioModules = [];
+const metaActions = [];
+if(p3){
+  assert.equal(meta.registerBankBytes,8*(35+32));
+  linked(0x408740);
+  linked(0x47cb70);
+  linked(0x5015d0);
+  linked(0x423360);
+  assert.equal(machine.call(0x534c80),70);
+  for(const [id,entry]of tables.metaActionTable.entries.entries()){
+    const pointer=machine.call(0x534cb0,[id]);
+    assert.equal(pointer,0x5fedc8+id*60);
+    assert.equal(machine.cstr(pointer),entry.name);
+    if([0,1,25,58,59,69].includes(id))metaActions.push([id,entry.name]);
+  }
+}else{
 linked(0x4e1d90 + delta);
 assert.equal(machine.call(0x5096f0 + delta), 60);
-const metaActions = [0, 1, 25, 58, 59].map(id => {
+metaActions.push(...[0, 1, 25, 58, 59].map(id => {
   const pointer = machine.call(0x509720 + delta, [id]);
   assert.equal(pointer, 0x5ca200 + id * 56);
   assert.equal(machine.cstr(pointer), tables.metaActionTable.entries[id].name);
   return [id, machine.cstr(pointer)];
-});
+}));
+}
 machine.u8.fill(0xcc, scratch, scratch + 64);
-machine.call(0x4a99f0 + delta, [scratch]);
+machine.call(p3?0x4d0ec0:0x4a99f0 + delta, [scratch]);
 assert.equal(machine.u16[scratch >> 1], 0x80);
 assert.deepEqual([4, 8, 12, 16, 20, 32, 48].map(n => machine.f32[(scratch + n) >> 2]),
   [0, 0, 0, 1, 0, 1, 1]);
-machine.call(0x4eec50 + delta, [scratch]);
+machine.call(p3?0x516850:0x4eec50 + delta, [scratch]);
 const timer1 = machine.view.getBigUint64(scratch, true);
-machine.call(0x4eec50 + delta, [scratch]);
+machine.call(p3?0x516850:0x4eec50 + delta, [scratch]);
 assert(machine.view.getBigUint64(scratch, true) >= timer1 && timer1 > 0n);
 
 // Verify an x87 result survives native calls, an imported CRT helper, and RET.
 installCRT(machine, {});
+if(p3){
+  // GEO adds three components via MOVUPS, ADDPS, MOVLPS, SHUFPS and MOVSS.
+  const a=scratch+128,b=scratch+144,offset=scratch>>2;
+  machine.f32.set([1,-7,0.5,0,3,2,2.25,1],a>>2);
+  machine.call(0x462640,[scratch,a,b]);
+  assert.deepEqual([...machine.f32.slice(offset,offset+3)],[4,-5,2.75]);
+  const bank=machine.newRegisterBank();
+  // XMM0 was shuffled to hold four identical Z components by the native code.
+  const z=(bank+35*8)>>2;
+  for(let i=0;i<4;i++)assert.equal(machine.f32[z+2*i],2.75);
+  const old=machine.newRegisterBank();
+  machine.f32.fill(0,a>>2,(b+16)>>2);
+  machine.call(0x462640,[scratch,a,b]);
+  machine.saveRegisters(bank);
+  assert.equal(machine.f32[z],0);
+  machine.restoreRegisters(old);machine.saveRegisters(bank);
+  assert.equal(machine.f32[z],2.75);
+  for(const module of meta.modules.filter(m=>m.isDll)){
+    linked(module.entry);
+    audioModules.push([module.name,'native entry',module.entry]);
+  }
+  assert.equal(audioModules.length,5);
+}else{
 machine.f32.set([1,0,0,0,1,0], scratch >> 2);
 machine.call(0x51a570 + delta, [scratch, scratch + 12]);
 assert.equal(state.g_st0.value, Math.PI / 2);
@@ -100,7 +141,6 @@ assert.equal(state.g_st0.value, Math.asin(0.5));
 assert.equal(state.g_ftop.value, 7);
 assert.equal(state.g_ftag.value, 0xfffc);
 
-const audioModules = [];
 for (const module of meta.modules.filter(m => m.isDll)) {
   const getVoices = Object.entries(module.exportsByName).find(([name]) => name.startsWith('_SND_fn_lGetNbVoiceWishedSxd'));
   if (module.file === 'wavx2bvr.dll') {
@@ -140,13 +180,14 @@ for (const module of meta.modules.filter(m => m.isDll)) {
   assert.equal(state.g_ftag.value, 65535);
 }
 assert.equal(audioModules.length, 4);
+}
 for (const [locale, set] of Object.entries(meta.runtime_sets)) {
-  const { install } = JSON.parse(await readFile(join(original, 'media/runtime', locale + '.json')));
+  const { install } = JSON.parse(await readFile(join(original, p3?'media/hardware':'media/runtime', locale + '.json')));
   assert.equal(engine.sha256, install['laura.exe'].sha256);
   for (const [file, name] of Object.entries(set)) {
     assert.equal(meta.modules.find(m => m.name === name).sha256, install['dll/' + file].sha256);
   }
 }
 console.log(JSON.stringify({ family: meta.family, fallback, wasmSha256: digest, wasmBytes: wasm.length, initialPages, maximumPages, globalCount,
-  metaActions, matrix: 'identity', timer: 'monotonic', x87: { vectorAngle: Math.PI / 2, asin: Math.asin(0.5) },
-  audioModules, signedMmxMixersExercised: 1, codeMapEntries: codeMap.size, locales: Object.keys(meta.runtime_sets) }));
+  metaActions, matrix: 'identity', timer: 'monotonic', sse:p3?'vector addition and XMM context restore':undefined, x87: p3?undefined:{ vectorAngle: Math.PI / 2, asin: Math.asin(0.5) },
+  audioModules, signedMmxMixersExercised: p3?0:1, codeMapEntries: codeMap.size, locales: Object.keys(meta.runtime_sets) }));

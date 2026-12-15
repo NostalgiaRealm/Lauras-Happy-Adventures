@@ -10,7 +10,7 @@ const icons = {
   bag: 'M5 10a7 7 0 0 1 14 0v9q0 2-2 2H7q-2 0-2-2zM9 4V3a3 2 0 0 1 6 0v1M8 21v-8h8v8M9 16h6',
   typing: 'M2 5h20v14H2zM5 9h.5m3.8 0h.5m4 0h.5m4 0h.5M5 12h.5m3.8 0h.5m4 0h.5m4 0h.5M8 15h8',
 };
-const labels = {
+export const labels = {
   en: ['Move','Confirm','Back','Pause','Run','Jump','Use or talk','Bag','Keyboard'],
   de: ['Bewegen','Bestätigen','Zurück','Pause','Rennen','Springen','Benutzen oder sprechen','Rucksack','Tastatur'],
   es: ['Mover','Aceptar','Volver','Pausa','Correr','Saltar','Usar o hablar','Mochila','Teclado'],
@@ -27,6 +27,7 @@ const pages = ['1234567890QWERTYUIOPASDFGHJKL⌫ÄZXCVBNM×✓','ÈËÏÀÄÖÜ�
 const visibleActions = {
   play:['pause','bag','run','jump','use'],
   menu:['back','ok'],
+  credits:['back'],
   book:['back','typing','ok'],
   inventory:['bag','use'],
 };
@@ -35,13 +36,17 @@ function context(frame) {
   if (!frame) return '';
   const scene = frame.scene?.toLowerCase();
   if (frame.state === 19) return 'book';
-  if (frame.state === 31) return 'inventory';
+  if (frame.state === 22) return 'credits';
+  if (frame.inventory ?? (frame.state === 31)) return 'inventory';
   if (scene === 'intro') return 'intro';
+  // Fin disables the pause menu and deactivates Laura until the credits.
+  if (scene === 'fin' && frame.state === 9) return 'ending';
+  if (frame.state === 9 && frame.decorating) return 'decoration';
   if (frame.state === 9 && scene !== 'marelle_4') return 'play';
   return 'menu';
 }
 
-export function controls({key,skip,home}) {
+export function controls({key,skip,home,settings}) {
   const panel = document.querySelector('#touch');
   const stick = panel.querySelector('#stick');
   const knob = stick.querySelector('span');
@@ -122,13 +127,51 @@ export function controls({key,skip,home}) {
     if (stickPointer !== undefined) releasePointer(stickPointer);
   }
 
+  // Laura draws the notebook as a centred 640 × 480 page. Keep all eight
+  // slots and the top-right menu link clear of the host controls without
+  // changing the renderer, its aspect ratio or the resolution setting.
+  const surface = document.querySelector('#surface');
+  const stage = document.querySelector('#stage');
+  const toolbar = document.querySelector('#toolbar');
+  function fitBook() {
+    if (mode !== 'book') {
+      surface.style.removeProperty('transform');
+      return;
+    }
+    const w = stage.clientWidth, h = stage.clientHeight;
+    const natural = Math.min(w * .75,h);
+    if (!natural) return;
+    const top = toolbar.getBoundingClientRect().bottom + 6;
+    let cx = w/2, bottom = h, height = natural;
+    if (!keyboard.hidden) {
+      const keys = keyboard.getBoundingClientRect();
+      if (keys.left > w-keys.right+8) { // Landscape keyboard beside the page
+        cx = keys.left/2;
+        height = Math.min(height,(keys.left-12)*.75);
+      } else bottom = keys.top-6;
+    } else if (!panel.hidden) {
+      const left = stick.getBoundingClientRect(), right = actions.getBoundingClientRect();
+      const between = (Math.min(cx-left.right,right.left-cx)-6)*1.5;
+      const above = Math.min(left.top,right.top)-6;
+      if (between > above-top) height = Math.min(height,between);
+      else bottom = above;
+    }
+    height = Math.max(1,Math.min(height,bottom-top));
+    const cy = Math.max(top+height/2,Math.min(h/2,bottom-height/2));
+    surface.style.transform = 'translate('+(cx-w/2)+'px,'+(cy-h/2)+'px) scale('+(height/natural)+')';
+  }
+  const layout = new ResizeObserver(fitBook);
+  for (const element of [stage,toolbar,stick,actions,keyboard]) layout.observe(element);
+
   function show() {
     const typing = !keyboard.hidden;
-    panel.hidden = !mode || mode === 'intro' || (!touch && !typing);
+    panel.hidden = !mode || mode === 'intro' || mode === 'ending' || (!touch && !typing);
     panel.dataset.mode = mode;
-    stick.hidden = actions.hidden = typing;
+    stick.hidden = typing || mode === 'credits';
+    actions.hidden = typing || mode === 'decoration';
     const visible = visibleActions[mode] || [];
     for (const [id,button] of Object.entries(buttons)) button.hidden = !visible.includes(id);
+    fitBook();
   }
 
   for (const c of pages[0]) {
@@ -238,13 +281,32 @@ export function controls({key,skip,home}) {
     const x = down[14]||down[15] ? +down[15]-down[14] : pad.axes[0] || 0;
     const y = down[12]||down[13] ? +down[13]-down[12] : pad.axes[1] || 0;
     if (before[2] && !down[2]) skip(false);
-    if (document.hidden || document.querySelector('dialog[open]')) {
+    const dialog=document.querySelector('dialog[open]');
+    if (document.hidden || dialog && (!settings || dialog.id!=='settings')) {
       release('pad-');
       muted = true;
       return;
     }
     if (muted) {
       muted = down.some(Boolean) || Math.hypot(x,y) > .3;
+      return;
+    }
+    // R3 has no retail binding. Use it even at the chooser and while the
+    // cogwheel is hidden. Require a release before returning input to play.
+    if (settings && edge(11)) {
+      reset();
+      settings(dialog?'close':'open');
+      return;
+    }
+    if (dialog) {
+      const step=Math.abs(y)>.5?2*Math.sign(y):Math.abs(x)>.5?Math.sign(x):0;
+      if (edge(1)) { reset();settings('close');return; }
+      if (edge(0)) { muted=true;settings('activate'); }
+      else if (step && (step!==arrow || now>=repeatAt)) {
+        settings(step===2?'next':step===-2?'previous':step>0?'increase':'decrease');
+        repeatAt=now+(step===arrow?145:400);
+      }
+      arrow=step;
       return;
     }
     if (!chooser.hidden) {
@@ -284,7 +346,7 @@ export function controls({key,skip,home}) {
       else if (edge(0)) type(selected === 30 ? 'change-page' : pages[page][selected],'pad-0');
       return;
     }
-    if (mode === 'intro') return;
+    if (mode === 'intro' || mode === 'ending') return;
     if (mode === 'book' && edge(3)) { setTyping(true); return; }
     direction('pad-dir-',x,y,false);
     const codes = {0:'Enter',1:'Escape',9:'Enter'};

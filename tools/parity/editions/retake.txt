@@ -1,0 +1,19 @@
+launch:en-GB shot:play Enter state:19 shot:empty-book
+ArrowUp shot:back-link ArrowDown shot:empty-wrap
+Enter edit shot:empty-name Enter shot:empty-submit
+Enter edit spell:ABCDEFGHIJKL shot:limit Backspace shot:backspace Escape shot:cancel
+Enter edit spell:eve Enter scene:intro shot:first-intro e scene:3rdfloor pause:2400 shot:first-room home
+launch:en-GB Enter state:19 shot:slot-one
+Enter edit spell:eve Enter scene:intro e scene:3rdfloor pause:2400 shot:room-2 home launch:en-GB Enter state:19 shot:slot-2
+Enter edit spell:mia Enter scene:intro e scene:3rdfloor pause:2400 shot:room-3 home launch:en-GB Enter state:19 shot:slot-3
+Enter edit spell:zoe Enter scene:intro e scene:3rdfloor pause:2400 shot:room-4 home launch:en-GB Enter state:19 shot:slot-4
+Enter edit spell:bob Enter scene:intro e scene:3rdfloor pause:2400 shot:room-5 home launch:en-GB Enter state:19 shot:slot-5
+Enter edit spell:pat Enter scene:intro e scene:3rdfloor pause:2400 shot:room-6 home launch:en-GB Enter state:19 shot:slot-6
+Enter edit spell:tom Enter scene:intro e scene:3rdfloor pause:2400 shot:room-7 home launch:en-GB Enter state:19 shot:slot-7
+Enter edit spell:joy Enter scene:intro e scene:3rdfloor pause:2400 shot:room-8 home launch:en-GB Enter state:19 shot:slot-8
+Enter shot:full-enter ArrowUp shot:full-wrap-up ArrowDown shot:full-wrap-down ArrowDown shot:full-next Enter edit shot:full-replace spell:new shot:full-typed Escape shot:full-cancel
+ArrowDown Delete shot:delete-key ArrowUp shot:back-new
+Enter shot:full-again ArrowDown shot:replace-selected Enter edit spell:new shot:new-name Enter scene:intro shot:replacement-intro e scene:3rdfloor pause:2400 shot:replacement-room home
+launch:en-GB Enter state:19 shot:replacement-persisted
+ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown shot:load-new Enter scene:intro pause:1900 shot:early-reload home
+done

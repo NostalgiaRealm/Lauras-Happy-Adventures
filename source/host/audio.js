@@ -8,7 +8,7 @@ export function installAudio(m,h) {
     // At startup 0x4eec90 busy-polls for one second solely to measure
     // RDTSC frequency. Supply the two samples of our known 1 GHz counter
     // and let the original CPU-speed classifier consume their difference.
-    const caller=m.u32[m.esp>>>2]-(h.family==='nlit'?0x80:0);
+    const caller=m.u32[m.esp>>>2]-(h.family==='p3'?0x516890-0x4eec90:h.family==='nlit'?0x80:0);
     if(caller===0x4eec9d){m.calibrationTick=0;return 0;}
     if(caller===0x4eecae){m.calibrationTick=1_000_000_000;return 1000;}
     return h.nowMs()>>>0;
@@ -47,8 +47,21 @@ export function installAudio(m,h) {
     if(dev.mode===0x30000)h.runCallback(dev.callback,[id,0x3bd,dev.user,p,0]);
   }
   function schedule(id,dev,p,end,now){
-    const timer=setTimeout(()=>done(id,dev,p),Math.max(0,end-now));
-    dev.buffers.set(p,{timer,end});
+    const entry={timer:undefined,end};
+    dev.buffers.set(p,entry);
+    function complete(){
+      if(dev.buffers.get(p)!==entry)return;
+      if(dev.mode!==0x20000)return done(id,dev,p);
+      // A slow frame can leave a whole run of WOM_DONE messages due.
+      // Deliver them to the mixer in device order in the same turn.
+      const through=Math.max(performance.now(),end);
+      for(const [ptr,buffer] of dev.buffers){
+        if(buffer.end>through)break;
+        done(id,dev,ptr);
+      }
+    }
+    if(end<=now && dev.mode===0x20000)queueMicrotask(complete);
+    else entry.timer=setTimeout(complete,Math.max(0,end-now));
   }
   h.setPCMPlaybackRate=rate=>{
     if(rate===playbackRate||!Number.isFinite(rate)||rate<=0)return;
@@ -69,7 +82,12 @@ export function installAudio(m,h) {
     m.u32[flags]=(m.u32[flags]|16)&~1;
     if(playbackRate===1 && !h.cutscenes?.steppingStory)
       h.audio?.(m.u8.slice(data,data+bytes),d.rate,d.channels,d.bits);
-    const now=performance.now();d.end=Math.max(now,d.end)+1000*frames/(d.rate*playbackRate);
+    const now=performance.now(),lag=now-d.end;
+    // A delayed callback does not pause the device. Recover missed mixer
+    // time instead of pushing the remaining samples back at every frame.
+    // Rebase after scene loads or suspended tabs, without a burst on open.
+    const cursor=playbackRate===1 && d.end && lag<650 ? Math.max(d.end,now-300) : Math.max(d.end,now);
+    d.end=cursor+1000*frames/(d.rate*playbackRate);
     schedule(id,d,p,d.end,now);return 0;
   });
   api('waveOutReset',1,id=>{const d=h.handles.get(id);if(!d)return 5;for(const p of d.buffers.keys())done(id,d,p);d.end=0;h.clearAudio?.();return 0;});

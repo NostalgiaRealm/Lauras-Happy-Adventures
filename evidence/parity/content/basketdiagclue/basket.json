@@ -1,0 +1,9411 @@
+{
+ "note": "Group 2 requests by engine tick. Movement is horizontal distance after releasing controls. Targets 14, 15 and 18 refer to Laura’s actor fields.",
+ "runtime": [
+  {
+   "actor": 154392964,
+   "mind": 132414196,
+   "rules": 132417972,
+   "base": 132055072,
+   "operand": 18,
+   "oldOperand": 317,
+   "family": "p3"
+  }
+ ],
+ "diagnostic": [
+  {
+   "scene": "jardin",
+   "actor": 154392964,
+   "ref": 168098252,
+   "standard": 168102492,
+   "which": "iLBJardin",
+   "rule": 6,
+   "position": [
+    67.918,
+    26.315,
+    0.023,
+    133.78
+   ],
+   "base": 132055072,
+   "observed": 18,
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "jardin",
+   "actor": 154392964,
+   "ref": 168098252,
+   "standard": 168102492,
+   "which": "iLBJardin",
+   "rule": 6,
+   "position": [
+    68.004,
+    26.398,
+    0.023,
+    133.78
+   ],
+   "base": 132055072,
+   "observed": 18,
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "jardin",
+   "actor": 154392964,
+   "ref": 168098252,
+   "standard": 168102492,
+   "which": "iLBJardin",
+   "rule": 1,
+   "position": [
+    90.947,
+    26.524,
+    -1.836,
+    37.52
+   ],
+   "base": 132055072,
+   "observed": 18,
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "village",
+   "actor": 152871048,
+   "ref": 168338948,
+   "standard": 168343188,
+   "which": "iLBVillage",
+   "rule": 7,
+   "position": [
+    301.1,
+    -18.568,
+    0.012,
+    0
+   ],
+   "base": 132055072,
+   "observed": "lbvillage_introlait",
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "village",
+   "actor": 152871048,
+   "ref": 168338948,
+   "standard": 168343188,
+   "which": "iLBVillage",
+   "rule": 4,
+   "position": [
+    241.977,
+    -3.656,
+    3.275,
+    -10.43
+   ],
+   "base": 132055072,
+   "observed": "lbvillage_introlait",
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "village",
+   "actor": 152871048,
+   "ref": 168338948,
+   "standard": 168343188,
+   "which": "iLBVillage",
+   "rule": 7,
+   "position": [
+    301.1,
+    -18.568,
+    0.008,
+    0
+   ],
+   "base": 132055072,
+   "observed": "lbvillage_introlait",
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "village",
+   "actor": 152871048,
+   "ref": 168338948,
+   "standard": 168343188,
+   "which": "iLBVillage",
+   "rule": 7,
+   "position": [
+    301.1,
+    -18.636,
+    0.009,
+    0
+   ],
+   "base": 132055072,
+   "observed": "lbvillage_introlait",
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  },
+  {
+   "scene": "village",
+   "actor": 152871048,
+   "ref": 168338948,
+   "standard": 168343188,
+   "which": "iLBVillage",
+   "rule": 4,
+   "position": [
+    241.601,
+    -6.142,
+    3.275,
+    2.69
+   ],
+   "base": 132055072,
+   "observed": "lbvillage_introlait",
+   "activation": "0054b940 case 3",
+   "unchangedGlobalFields": 75
+  }
+ ],
+ "checks": [
+  {
+   "scene": "jardin",
+   "name": "flower",
+   "held": "iFlower1",
+   "start": "0049",
+   "task": 3,
+   "requests": [
+    "00260001"
+   ],
+   "control": "0057",
+   "moved": "0060",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.781
+  },
+  {
+   "scene": "jardin",
+   "name": "flower2",
+   "held": "iFlower1",
+   "start": "0061",
+   "task": 3,
+   "requests": [
+    "0027003c"
+   ],
+   "control": "0069",
+   "moved": "0072",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.0
+  },
+  {
+   "scene": "jardin",
+   "name": "flower3",
+   "held": "iFlower1",
+   "start": "0076",
+   "task": 3,
+   "requests": [],
+   "control": "0084",
+   "moved": "0087",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.7766
+  },
+  {
+   "scene": "jardin",
+   "name": "flower4",
+   "held": "iFlower1",
+   "start": "0103",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "00400022"
+   ],
+   "earlyPress": {
+    "step": "0114",
+    "rule": 9
+   },
+   "control": "0118",
+   "moved": "0121",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.8882
+  },
+  {
+   "scene": "jardin",
+   "name": "case",
+   "held": "iEmptyCase",
+   "start": "0139",
+   "task": 3,
+   "requests": [],
+   "control": "0147",
+   "moved": "0150",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.8385
+  },
+  {
+   "scene": "jardin",
+   "name": "case2",
+   "held": "iEmptyCase",
+   "start": "0153",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "00400021"
+   ],
+   "earlyPress": {
+    "step": "0164",
+    "rule": 9
+   },
+   "control": "0168",
+   "moved": "0171",
+   "mode": 9,
+   "rule": 1,
+   "distance": 1.1453
+  },
+  {
+   "scene": "jardin",
+   "name": "bottle",
+   "held": "iEmptyBottle",
+   "start": "0187",
+   "task": 3,
+   "requests": [
+    "00260001"
+   ],
+   "control": "0196",
+   "moved": "0199",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.81
+  },
+  {
+   "scene": "jardin",
+   "name": "bottle2",
+   "held": "iEmptyBottle",
+   "start": "0206",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "00400020"
+   ],
+   "control": "0215",
+   "moved": "0218",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.4392
+  },
+  {
+   "scene": "jardin",
+   "name": "spoon",
+   "held": "iSpoon",
+   "start": "0231",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "0040001e"
+   ],
+   "control": "0240",
+   "moved": "0243",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.7874
+  },
+  {
+   "scene": "jardin",
+   "name": "empty",
+   "held": 0,
+   "start": "0247",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "00400024"
+   ],
+   "control": "0256",
+   "moved": "0259",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.7412
+  },
+  {
+   "scene": "jardin",
+   "name": "village-bottle",
+   "held": 0,
+   "start": "0288",
+   "task": 3,
+   "requests": [],
+   "control": "0297",
+   "moved": "0300",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.7915
+  },
+  {
+   "scene": "village",
+   "name": "bottle-v2",
+   "held": 0,
+   "start": "0349",
+   "task": 3,
+   "requests": [
+    "0040005b",
+    "00400024"
+   ],
+   "control": "0358",
+   "moved": "0361",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.4362
+  },
+  {
+   "scene": "village",
+   "name": "bottle-v3",
+   "held": "iEmptyBottle",
+   "start": "0374",
+   "task": 3,
+   "requests": [
+    "00400006",
+    "00400020"
+   ],
+   "control": "0383",
+   "moved": "0386",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.4106
+  },
+  {
+   "scene": "village",
+   "name": "flower-v",
+   "held": "iFlower1",
+   "start": "0399",
+   "task": 3,
+   "requests": [],
+   "control": "0408",
+   "moved": "0411",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.6822
+  },
+  {
+   "scene": "village",
+   "name": "flower-v2",
+   "held": "iFlower1",
+   "start": "0416",
+   "task": 3,
+   "requests": [
+    "00400001",
+    "00400022",
+    "002e0001"
+   ],
+   "control": "0425",
+   "moved": "0428",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.3379
+  },
+  {
+   "scene": "village",
+   "name": "case-v",
+   "held": "iEmptyCase",
+   "start": "0447",
+   "task": 3,
+   "requests": [
+    "00400000",
+    "002e0001",
+    "00400021"
+   ],
+   "control": "0456",
+   "moved": "0459",
+   "mode": 9,
+   "rule": 1,
+   "distance": 0.8688
+  }
+ ],
+ "samples": [
+  {
+   "step": "0010",
+   "command": "shot:restored",
+   "tick": 479,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    -6.064,
+    6.204,
+    0.032,
+    89.66
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0014",
+   "command": "ArrowDown",
+   "tick": 785,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    -6.064,
+    6.204,
+    0.032,
+    89.66
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0016",
+   "command": "shot:damaged-item",
+   "tick": 785,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    -6.064,
+    6.204,
+    0.032,
+    89.66
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0017",
+   "command": "Space",
+   "tick": 785,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    -6.064,
+    6.204,
+    0.032,
+    89.66
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0024",
+   "command": "Space",
+   "tick": 1116,
+   "mode": 9,
+   "kim": 24,
+   "position": [
+    -1.91,
+    4.604,
+    0.032,
+    58.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0035",
+   "command": "shot:north-road",
+   "tick": 2647,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    48.338,
+    13.963,
+    0.034,
+    90.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0038",
+   "command": "run:63:30.54",
+   "tick": 3197,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    63.099,
+    30.339,
+    0.037,
+    -161.46
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": [
+    [
+     3102,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0040",
+   "command": "shot:wait-north",
+   "tick": 3403,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    69.657,
+    30.536,
+    0.035,
+    91.72
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7376
+   },
+   "requests": []
+  },
+  {
+   "step": "0044",
+   "command": "shot:diagnostic-start",
+   "tick": 3621,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    69.657,
+    30.536,
+    0.035,
+    91.72
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 39,
+    "2": 38,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 202
+   },
+   "requests": []
+  },
+  {
+   "step": "0048",
+   "command": "follow:iLBJardin:1.04",
+   "tick": 4669,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 650
+   },
+   "requests": [
+    [
+     4340,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0049",
+   "command": "shot:flower-near",
+   "tick": 4687,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 668
+   },
+   "requests": []
+  },
+  {
+   "step": "0050",
+   "command": "Space:170:850",
+   "tick": 4748,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 729
+   },
+   "requests": []
+  },
+  {
+   "step": "0051",
+   "command": "shot:flower-start",
+   "tick": 4792,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 773
+   },
+   "requests": []
+  },
+  {
+   "step": "0053",
+   "command": "shot:flower-reply",
+   "tick": 4959,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 940
+   },
+   "requests": []
+  },
+  {
+   "step": "0055",
+   "command": "shot:flower-later",
+   "tick": 5234,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 32,
+    "2": 33,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1215
+   },
+   "requests": []
+  },
+  {
+   "step": "0056",
+   "command": "wait:5600",
+   "tick": 5561,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 31,
+    "2": 32,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1542
+   },
+   "requests": [
+    [
+     5527,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0057",
+   "command": "shot:flower-control",
+   "tick": 5569,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -56.29
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 31,
+    "2": 32,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1550
+   },
+   "requests": []
+  },
+  {
+   "step": "0058",
+   "command": "ArrowLeft:255:290",
+   "tick": 5604,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.494,
+    24.358,
+    0.035,
+    -33.63
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 31,
+    "2": 32,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1585
+   },
+   "requests": []
+  },
+  {
+   "step": "0059",
+   "command": "ArrowUp:430:470",
+   "tick": 5669,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.061,
+    23.708,
+    0.035,
+    -33.63
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 31,
+    "2": 32,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1650
+   },
+   "requests": []
+  },
+  {
+   "step": "0060",
+   "command": "shot:flower-moved",
+   "tick": 5678,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    60.061,
+    23.708,
+    0.035,
+    -33.63
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 31,
+    "2": 32,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1659
+   },
+   "requests": []
+  },
+  {
+   "step": "0062",
+   "command": "Space:165:680",
+   "tick": 6179,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -47.31
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 49,
+    "2": 50,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2160
+   },
+   "requests": []
+  },
+  {
+   "step": "0063",
+   "command": "shot:flower2-start",
+   "tick": 6186,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -47.31
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 49,
+    "2": 50,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2167
+   },
+   "requests": []
+  },
+  {
+   "step": "0065",
+   "command": "shot:flower2-reply",
+   "tick": 6339,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -47.31
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2320
+   },
+   "requests": []
+  },
+  {
+   "step": "0067",
+   "command": "shot:flower2-later",
+   "tick": 6658,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -47.31
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2639
+   },
+   "requests": []
+  },
+  {
+   "step": "0069",
+   "command": "shot:flower2-control",
+   "tick": 6943,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -47.31
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 47,
+    "2": 48,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2924
+   },
+   "requests": []
+  },
+  {
+   "step": "0070",
+   "command": "ArrowLeft:255:290",
+   "tick": 6983,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -35.02
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 47,
+    "2": 48,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2964
+   },
+   "requests": [
+    [
+     6972,
+     "0027003c"
+    ]
+   ]
+  },
+  {
+   "step": "0071",
+   "command": "ArrowUp:430:470",
+   "tick": 7042,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -35.02
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 47,
+    "2": 48,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3023
+   },
+   "requests": []
+  },
+  {
+   "step": "0072",
+   "command": "shot:flower2-moved",
+   "tick": 7057,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.004,
+    0.017,
+    -35.02
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 47,
+    "2": 48,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3038
+   },
+   "requests": []
+  },
+  {
+   "step": "0075",
+   "command": "shot:corner",
+   "tick": 7397,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.156,
+    21.002,
+    0.017,
+    -37.03
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 46,
+    "2": 47,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3378
+   },
+   "requests": []
+  },
+  {
+   "step": "0077",
+   "command": "Space:165:680",
+   "tick": 7708,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    159.44
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3689
+   },
+   "requests": []
+  },
+  {
+   "step": "0078",
+   "command": "shot:flower3-start",
+   "tick": 7737,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    159.44
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3718
+   },
+   "requests": []
+  },
+  {
+   "step": "0080",
+   "command": "shot:flower3-reply",
+   "tick": 7896,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    159.44
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 45,
+    "2": 46,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3877
+   },
+   "requests": []
+  },
+  {
+   "step": "0082",
+   "command": "shot:flower3-later",
+   "tick": 8219,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    159.44
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 44,
+    "2": 45,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4200
+   },
+   "requests": []
+  },
+  {
+   "step": "0084",
+   "command": "shot:flower3-control",
+   "tick": 8476,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    159.44
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4457
+   },
+   "requests": []
+  },
+  {
+   "step": "0085",
+   "command": "ArrowLeft:255:290",
+   "tick": 8508,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.157,
+    21.001,
+    0.017,
+    174.43
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 34,
+    "2": 35,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4489
+   },
+   "requests": []
+  },
+  {
+   "step": "0086",
+   "command": "ArrowUp:430:470",
+   "tick": 8557,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.232,
+    21.774,
+    0.035,
+    174.43
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 34,
+    "2": 35,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4538
+   },
+   "requests": []
+  },
+  {
+   "step": "0087",
+   "command": "shot:flower3-moved",
+   "tick": 8568,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    53.232,
+    21.774,
+    0.035,
+    174.43
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 34,
+    "2": 35,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4549
+   },
+   "requests": []
+  },
+  {
+   "step": "0091",
+   "command": "shot:break-free",
+   "tick": 9088,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    56.062,
+    23.063,
+    0.035,
+    157.79
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5069
+   },
+   "requests": []
+  },
+  {
+   "step": "0095",
+   "command": "run:68:30.54",
+   "tick": 9628,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    67.639,
+    30.535,
+    0.035,
+    95.05
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5609
+   },
+   "requests": [
+    [
+     9579,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0096",
+   "command": "shot:reaquire",
+   "tick": 9652,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    67.639,
+    30.535,
+    0.035,
+    95.05
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 33,
+    "2": 34,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5633
+   },
+   "requests": []
+  },
+  {
+   "step": "0099",
+   "command": "shot:east-street",
+   "tick": 10350,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    62.622,
+    24.047,
+    0.035,
+    -7.3
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 32,
+    "2": 33,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 6331
+   },
+   "requests": []
+  },
+  {
+   "step": "0102",
+   "command": "shot:near-south",
+   "tick": 11135,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    48.681,
+    14.387,
+    0.034,
+    -14.59
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 49,
+    "2": 50,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 7116
+   },
+   "requests": []
+  },
+  {
+   "step": "0104",
+   "command": "Space:165:680",
+   "tick": 11665,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 7646
+   },
+   "requests": []
+  },
+  {
+   "step": "0105",
+   "command": "shot:flower4-start",
+   "tick": 11679,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 7660
+   },
+   "requests": []
+  },
+  {
+   "step": "0106",
+   "command": "wait:2400",
+   "tick": 11820,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 7801
+   },
+   "requests": [
+    [
+     11758,
+     "0040005b"
+    ]
+   ]
+  },
+  {
+   "step": "0107",
+   "command": "shot:flower4-reply",
+   "tick": 11829,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 7810
+   },
+   "requests": []
+  },
+  {
+   "step": "0108",
+   "command": "wait:5300",
+   "tick": 12143,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8124
+   },
+   "requests": [
+    [
+     11870,
+     "00400022"
+    ]
+   ]
+  },
+  {
+   "step": "0109",
+   "command": "shot:flower4-later",
+   "tick": 12154,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8135
+   },
+   "requests": []
+  },
+  {
+   "step": "0111",
+   "command": "shot:flower4-control",
+   "tick": 12437,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8418
+   },
+   "requests": []
+  },
+  {
+   "step": "0112",
+   "command": "ArrowLeft:255:290",
+   "tick": 12473,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8454
+   },
+   "requests": []
+  },
+  {
+   "step": "0113",
+   "command": "ArrowUp:430:470",
+   "tick": 12528,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8509
+   },
+   "requests": []
+  },
+  {
+   "step": "0114",
+   "command": "shot:flower4-moved",
+   "tick": 12542,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8523
+   },
+   "requests": []
+  },
+  {
+   "step": "0116",
+   "command": "shot:flower-complete",
+   "tick": 12853,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8834
+   },
+   "requests": []
+  },
+  {
+   "step": "0118",
+   "command": "shot:flower-idle",
+   "tick": 12902,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    -8.45
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8883
+   },
+   "requests": []
+  },
+  {
+   "step": "0119",
+   "command": "ArrowLeft:310:440",
+   "tick": 12948,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    45.372,
+    7.987,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8929
+   },
+   "requests": []
+  },
+  {
+   "step": "0120",
+   "command": "ArrowUp:610:620",
+   "tick": 13015,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 8996
+   },
+   "requests": []
+  },
+  {
+   "step": "0121",
+   "command": "shot:flower-advance",
+   "tick": 13022,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iFlower1"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9003
+   },
+   "requests": []
+  },
+  {
+   "step": "0125",
+   "command": "shot:bag0",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0126",
+   "command": "ArrowRight:135:500",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0127",
+   "command": "shot:bag1",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0128",
+   "command": "ArrowRight:135:500",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0129",
+   "command": "shot:bag2",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0130",
+   "command": "ArrowRight:135:500",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0131",
+   "command": "shot:bag3",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0132",
+   "command": "ArrowRight:135:500",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0133",
+   "command": "shot:bag4",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0134",
+   "command": "ArrowDown:135:500",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0135",
+   "command": "shot:bag9",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0136",
+   "command": "Space:165:370",
+   "tick": 13435,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    46.087,
+    7.46,
+    0.033,
+    18.91
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 48,
+    "2": 49,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9416
+   },
+   "requests": []
+  },
+  {
+   "step": "0140",
+   "command": "Space:165:680",
+   "tick": 13793,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    165.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 47,
+    "2": 48,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9774
+   },
+   "requests": []
+  },
+  {
+   "step": "0141",
+   "command": "shot:case-start",
+   "tick": 13799,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    165.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 47,
+    "2": 48,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9780
+   },
+   "requests": []
+  },
+  {
+   "step": "0143",
+   "command": "shot:case-reply",
+   "tick": 13945,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    165.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 47,
+    "2": 48,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 9926
+   },
+   "requests": []
+  },
+  {
+   "step": "0145",
+   "command": "shot:case-later",
+   "tick": 14270,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    165.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10251
+   },
+   "requests": []
+  },
+  {
+   "step": "0147",
+   "command": "shot:case-control",
+   "tick": 14573,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    165.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10554
+   },
+   "requests": []
+  },
+  {
+   "step": "0148",
+   "command": "ArrowLeft:255:290",
+   "tick": 14610,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.223,
+    11.588,
+    0.034,
+    -171.78
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10591
+   },
+   "requests": []
+  },
+  {
+   "step": "0149",
+   "command": "ArrowUp:430:470",
+   "tick": 14668,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.104,
+    12.418,
+    0.034,
+    -171.78
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10649
+   },
+   "requests": []
+  },
+  {
+   "step": "0150",
+   "command": "shot:case-moved",
+   "tick": 14684,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    47.104,
+    12.418,
+    0.034,
+    -171.78
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 46,
+    "2": 47,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10665
+   },
+   "requests": []
+  },
+  {
+   "step": "0152",
+   "command": "shot:straight",
+   "tick": 14893,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    48.602,
+    23.109,
+    0.035,
+    178.85
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 45,
+    "2": 46,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 10874
+   },
+   "requests": []
+  },
+  {
+   "step": "0153",
+   "command": "follow:iLBJardin:0.93",
+   "tick": 15461,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    139.59
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 44,
+    "2": 45,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11442
+   },
+   "requests": [
+    [
+     15095,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0154",
+   "command": "Space:165:680",
+   "tick": 15516,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11497
+   },
+   "requests": []
+  },
+  {
+   "step": "0155",
+   "command": "shot:case2-start",
+   "tick": 15526,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11507
+   },
+   "requests": []
+  },
+  {
+   "step": "0156",
+   "command": "wait:2400",
+   "tick": 15673,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11654
+   },
+   "requests": [
+    [
+     15593,
+     "0040005b"
+    ]
+   ]
+  },
+  {
+   "step": "0157",
+   "command": "shot:case2-reply",
+   "tick": 15685,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11666
+   },
+   "requests": []
+  },
+  {
+   "step": "0158",
+   "command": "wait:5300",
+   "tick": 16004,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 11985
+   },
+   "requests": [
+    [
+     15709,
+     "00400021"
+    ]
+   ]
+  },
+  {
+   "step": "0159",
+   "command": "shot:case2-later",
+   "tick": 16022,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12003
+   },
+   "requests": []
+  },
+  {
+   "step": "0161",
+   "command": "shot:case2-control",
+   "tick": 16325,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12306
+   },
+   "requests": []
+  },
+  {
+   "step": "0162",
+   "command": "ArrowLeft:255:290",
+   "tick": 16364,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12345
+   },
+   "requests": []
+  },
+  {
+   "step": "0163",
+   "command": "ArrowUp:430:470",
+   "tick": 16418,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12399
+   },
+   "requests": []
+  },
+  {
+   "step": "0164",
+   "command": "shot:case2-moved",
+   "tick": 16428,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12409
+   },
+   "requests": []
+  },
+  {
+   "step": "0165",
+   "command": "obs",
+   "tick": 16846,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12827
+   },
+   "requests": [
+    [
+     16440,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0166",
+   "command": "shot:case-complete",
+   "tick": 16867,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12848
+   },
+   "requests": []
+  },
+  {
+   "step": "0168",
+   "command": "shot:case-idle",
+   "tick": 16941,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.43,
+    29.366,
+    0.035,
+    150.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12922
+   },
+   "requests": []
+  },
+  {
+   "step": "0169",
+   "command": "ArrowLeft:310:440",
+   "tick": 16990,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.431,
+    29.366,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 12971
+   },
+   "requests": []
+  },
+  {
+   "step": "0170",
+   "command": "ArrowUp:610:620",
+   "tick": 17063,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13044
+   },
+   "requests": []
+  },
+  {
+   "step": "0171",
+   "command": "shot:case-advance",
+   "tick": 17074,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyCase"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 43,
+    "2": 44,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13055
+   },
+   "requests": []
+  },
+  {
+   "step": "0176",
+   "command": "ArrowDown",
+   "tick": 17211,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13192
+   },
+   "requests": []
+  },
+  {
+   "step": "0178",
+   "command": "ArrowRight",
+   "tick": 17211,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13192
+   },
+   "requests": []
+  },
+  {
+   "step": "0180",
+   "command": "shot:bottle-item",
+   "tick": 17211,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13192
+   },
+   "requests": []
+  },
+  {
+   "step": "0181",
+   "command": "Space",
+   "tick": 17211,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13192
+   },
+   "requests": []
+  },
+  {
+   "step": "0186",
+   "command": "shot:bottle-ready",
+   "tick": 17353,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    64.406,
+    30.511,
+    0.035,
+    -178.74
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 35,
+    "2": 43,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13334
+   },
+   "requests": []
+  },
+  {
+   "step": "0188",
+   "command": "Space:165:680",
+   "tick": 17802,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    82.13
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 37,
+    "2": 36,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13783
+   },
+   "requests": [
+    [
+     17755,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0189",
+   "command": "shot:bottle-start",
+   "tick": 17815,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    82.13
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 37,
+    "2": 36,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13796
+   },
+   "requests": []
+  },
+  {
+   "step": "0191",
+   "command": "shot:bottle-reply",
+   "tick": 17972,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    82.13
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 37,
+    "2": 36,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 13953
+   },
+   "requests": []
+  },
+  {
+   "step": "0193",
+   "command": "shot:bottle-later",
+   "tick": 18292,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    82.13
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 37,
+    "2": 36,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 14273
+   },
+   "requests": []
+  },
+  {
+   "step": "0196",
+   "command": "shot:bottle-control",
+   "tick": 18747,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    82.13
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 38,
+    "2": 37,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 14728
+   },
+   "requests": []
+  },
+  {
+   "step": "0197",
+   "command": "ArrowLeft:255:290",
+   "tick": 18787,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    66.94,
+    30.592,
+    0.035,
+    105.9
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 38,
+    "2": 37,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 14768
+   },
+   "requests": []
+  },
+  {
+   "step": "0198",
+   "command": "ArrowUp:430:470",
+   "tick": 18845,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    67.719,
+    30.814,
+    0.035,
+    105.9
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 39,
+    "2": 38,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 17
+   },
+   "requests": []
+  },
+  {
+   "step": "0199",
+   "command": "shot:bottle-moved",
+   "tick": 18854,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    67.719,
+    30.814,
+    0.035,
+    105.9
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 39,
+    "2": 38,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 26
+   },
+   "requests": []
+  },
+  {
+   "step": "0200",
+   "command": "basketActivate",
+   "tick": 19137,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    67.719,
+    30.814,
+    0.035,
+    105.9
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 39,
+    "2": 38,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 309
+   },
+   "requests": [
+    [
+     19097,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0202",
+   "command": "shot:bottle-east",
+   "tick": 19317,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    75.643,
+    30.75,
+    0.035,
+    72.42
+   ],
+   "targets": {
+    "14": 0,
+    "15": 151400120,
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 39,
+    "2": 38,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 489
+   },
+   "requests": []
+  },
+  {
+   "step": "0207",
+   "command": "Space:165:680",
+   "tick": 20720,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1892
+   },
+   "requests": []
+  },
+  {
+   "step": "0208",
+   "command": "shot:bottle2-start",
+   "tick": 20727,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 1899
+   },
+   "requests": []
+  },
+  {
+   "step": "0209",
+   "command": "wait:2400",
+   "tick": 20878,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2050
+   },
+   "requests": [
+    [
+     20756,
+     "0040005b"
+    ],
+    [
+     20875,
+     "00400020"
+    ]
+   ]
+  },
+  {
+   "step": "0210",
+   "command": "shot:bottle2-reply",
+   "tick": 20881,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2053
+   },
+   "requests": []
+  },
+  {
+   "step": "0212",
+   "command": "shot:bottle2-later",
+   "tick": 21209,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2381
+   },
+   "requests": []
+  },
+  {
+   "step": "0215",
+   "command": "shot:bottle2-control",
+   "tick": 21669,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    120.33
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2841
+   },
+   "requests": []
+  },
+  {
+   "step": "0216",
+   "command": "ArrowLeft:255:290",
+   "tick": 21705,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.198,
+    30.599,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2877
+   },
+   "requests": []
+  },
+  {
+   "step": "0217",
+   "command": "ArrowUp:430:470",
+   "tick": 21762,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.06,
+    31.016,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2934
+   },
+   "requests": []
+  },
+  {
+   "step": "0218",
+   "command": "shot:bottle2-moved",
+   "tick": 21766,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.06,
+    31.016,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iEmptyBottle"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 41,
+    "2": 40,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 2938
+   },
+   "requests": []
+  },
+  {
+   "step": "0223",
+   "command": "ArrowRight",
+   "tick": 22149,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    76.06,
+    31.016,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3321
+   },
+   "requests": []
+  },
+  {
+   "step": "0225",
+   "command": "shot:spoon-item",
+   "tick": 22149,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    76.06,
+    31.016,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3321
+   },
+   "requests": []
+  },
+  {
+   "step": "0226",
+   "command": "Space",
+   "tick": 22149,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    76.06,
+    31.016,
+    0.035,
+    145.67
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3321
+   },
+   "requests": []
+  },
+  {
+   "step": "0232",
+   "command": "Space:165:680",
+   "tick": 22512,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3684
+   },
+   "requests": []
+  },
+  {
+   "step": "0233",
+   "command": "shot:spoon-start",
+   "tick": 22515,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3687
+   },
+   "requests": []
+  },
+  {
+   "step": "0234",
+   "command": "wait:2400",
+   "tick": 22660,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3832
+   },
+   "requests": [
+    [
+     22539,
+     "0040005b"
+    ],
+    [
+     22655,
+     "0040001e"
+    ]
+   ]
+  },
+  {
+   "step": "0235",
+   "command": "shot:spoon-reply",
+   "tick": 22667,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 3839
+   },
+   "requests": []
+  },
+  {
+   "step": "0237",
+   "command": "shot:spoon-later",
+   "tick": 22980,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4152
+   },
+   "requests": []
+  },
+  {
+   "step": "0240",
+   "command": "shot:spoon-control",
+   "tick": 23421,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    90.11
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4593
+   },
+   "requests": []
+  },
+  {
+   "step": "0241",
+   "command": "ArrowLeft:255:290",
+   "tick": 23458,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.001,
+    31.348,
+    0.035,
+    114.85
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4630
+   },
+   "requests": []
+  },
+  {
+   "step": "0242",
+   "command": "ArrowUp:430:470",
+   "tick": 23517,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.772,
+    31.508,
+    0.034,
+    114.85
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4689
+   },
+   "requests": []
+  },
+  {
+   "step": "0243",
+   "command": "shot:spoon-moved",
+   "tick": 23526,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.772,
+    31.508,
+    0.034,
+    114.85
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": "iSpoon"
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4698
+   },
+   "requests": []
+  },
+  {
+   "step": "0246",
+   "command": "shot:empty",
+   "tick": 23679,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.772,
+    31.508,
+    0.034,
+    114.85
+   ],
+   "targets": {
+    "14": 0,
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 1,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 4851
+   },
+   "requests": []
+  },
+  {
+   "step": "0248",
+   "command": "Space:165:680",
+   "tick": 23912,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5084
+   },
+   "requests": []
+  },
+  {
+   "step": "0249",
+   "command": "shot:empty-start",
+   "tick": 23921,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5093
+   },
+   "requests": []
+  },
+  {
+   "step": "0250",
+   "command": "wait:2400",
+   "tick": 24061,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 42,
+    "2": 41,
+    "16": 1,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5233
+   },
+   "requests": [
+    [
+     23954,
+     "0040005b"
+    ]
+   ]
+  },
+  {
+   "step": "0251",
+   "command": "shot:empty-reply",
+   "tick": 24068,
+   "mode": 9,
+   "kim": 8,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5240
+   },
+   "requests": [
+    [
+     24068,
+     "00400024"
+    ]
+   ]
+  },
+  {
+   "step": "0253",
+   "command": "shot:empty-later",
+   "tick": 24395,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 5,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 5567
+   },
+   "requests": []
+  },
+  {
+   "step": "0256",
+   "command": "shot:empty-control",
+   "tick": 24842,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -39.72
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 6014
+   },
+   "requests": []
+  },
+  {
+   "step": "0257",
+   "command": "ArrowLeft:255:290",
+   "tick": 24881,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.825,
+    31.385,
+    0.034,
+    -14.3
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 6053
+   },
+   "requests": []
+  },
+  {
+   "step": "0258",
+   "command": "ArrowUp:430:470",
+   "tick": 24939,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.81,
+    30.644,
+    0.034,
+    -14.3
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 6111
+   },
+   "requests": []
+  },
+  {
+   "step": "0259",
+   "command": "shot:empty-moved",
+   "tick": 24947,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    76.81,
+    30.644,
+    0.034,
+    -14.3
+   ],
+   "targets": {
+    "14": "iLBJardin",
+    "15": "iLBJardin",
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 2,
+    "1": 42,
+    "2": 41,
+    "16": 6,
+    "22": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 1,
+    "74": 6119
+   },
+   "requests": []
+  },
+  {
+   "step": "0264",
+   "command": "shot:arrival",
+   "tick": 550,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 550
+   },
+   "requests": []
+  },
+  {
+   "step": "0267",
+   "command": "ArrowDown",
+   "tick": 560,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 560
+   },
+   "requests": []
+  },
+  {
+   "step": "0269",
+   "command": "ArrowRight",
+   "tick": 560,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 560
+   },
+   "requests": []
+  },
+  {
+   "step": "0271",
+   "command": "shot:village-bottle-item",
+   "tick": 560,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 560
+   },
+   "requests": []
+  },
+  {
+   "step": "0272",
+   "command": "Space",
+   "tick": 560,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 560
+   },
+   "requests": []
+  },
+  {
+   "step": "0280",
+   "command": "shot:village-active",
+   "tick": 761,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 19,
+    "4": 18,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 61
+   },
+   "requests": []
+  },
+  {
+   "step": "0282",
+   "command": "obs",
+   "tick": 1220,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    259.716,
+    -0.881,
+    1.355,
+    86.5
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 389
+   },
+   "requests": [
+    [
+     1156,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0288",
+   "command": "follow:iLBVillage:0.93",
+   "tick": 14,
+   "mode": 9,
+   "kim": 24,
+   "position": [
+    78.468,
+    30.733,
+    -0.177,
+    -92.87
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": [
+    [
+     2324,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0289",
+   "command": "Space:165:680",
+   "tick": 74,
+   "mode": 9,
+   "kim": 24,
+   "position": [
+    76.613,
+    30.826,
+    0.034,
+    -92.81
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0290",
+   "command": "shot:village-bottle-start",
+   "tick": 83,
+   "mode": 9,
+   "kim": 24,
+   "position": [
+    76.239,
+    30.844,
+    0.035,
+    -92.81
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0292",
+   "command": "shot:village-bottle-reply",
+   "tick": 232,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    75.65,
+    30.873,
+    0.035,
+    -92.64
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0294",
+   "command": "shot:village-bottle-later",
+   "tick": 537,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    75.65,
+    30.873,
+    0.035,
+    -92.64
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0297",
+   "command": "shot:village-bottle-control",
+   "tick": 963,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    75.65,
+    30.873,
+    0.035,
+    -92.64
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0298",
+   "command": "ArrowLeft:255:290",
+   "tick": 992,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    75.65,
+    30.873,
+    0.035,
+    -68.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0299",
+   "command": "ArrowUp:430:470",
+   "tick": 1048,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    74.888,
+    30.659,
+    0.035,
+    -68.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0300",
+   "command": "shot:village-bottle-moved",
+   "tick": 1055,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    74.888,
+    30.659,
+    0.035,
+    -68.34
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": []
+  },
+  {
+   "step": "0301",
+   "command": "run:80.5:30.64",
+   "tick": 1297,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    80.134,
+    30.602,
+    -0.567,
+    93.04
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "jardin",
+   "basket": {
+    "rule": 6,
+    "1": 40,
+    "2": 39,
+    "16": 0,
+    "22": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1434
+   },
+   "requests": [
+    [
+     1166,
+     "00260001"
+    ]
+   ]
+  },
+  {
+   "step": "0305",
+   "command": "shot:village-retry",
+   "tick": 575,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    259.732,
+    -0.882,
+    1.355,
+    86.62
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 575
+   },
+   "requests": []
+  },
+  {
+   "step": "0308",
+   "command": "shot:intercept",
+   "tick": 805,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.548,
+    -0.605,
+    1.357,
+    -88.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 19,
+    "4": 20,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 805
+   },
+   "requests": []
+  },
+  {
+   "step": "0313",
+   "command": "basketActivate",
+   "tick": 1543,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.548,
+    -0.605,
+    1.357,
+    -88.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 7,
+    "3": 18,
+    "4": 19,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 623
+   },
+   "requests": [
+    [
+     1386,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0341",
+   "command": "wait:850",
+   "tick": 3043,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.548,
+    -0.605,
+    1.357,
+    -88.8
+   ],
+   "targets": {
+    "14": 0,
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1374
+   },
+   "requests": [
+    [
+     3038,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0350",
+   "command": "Space:165:680",
+   "tick": 3443,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1774
+   },
+   "requests": [
+    [
+     3442,
+     "0040005b"
+    ]
+   ]
+  },
+  {
+   "step": "0351",
+   "command": "shot:bottle-v2-start",
+   "tick": 3452,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 0
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1783
+   },
+   "requests": []
+  },
+  {
+   "step": "0352",
+   "command": "wait:2400",
+   "tick": 3594,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1925
+   },
+   "requests": [
+    [
+     3551,
+     "00400024"
+    ]
+   ]
+  },
+  {
+   "step": "0353",
+   "command": "shot:bottle-v2-reply",
+   "tick": 3601,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 1932
+   },
+   "requests": []
+  },
+  {
+   "step": "0355",
+   "command": "shot:bottle-v2-later",
+   "tick": 3919,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2250
+   },
+   "requests": []
+  },
+  {
+   "step": "0358",
+   "command": "shot:bottle-v2-control",
+   "tick": 4366,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -116.36
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2697
+   },
+   "requests": []
+  },
+  {
+   "step": "0359",
+   "command": "ArrowLeft:255:290",
+   "tick": 4401,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.255,
+    -0.439,
+    1.358,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2732
+   },
+   "requests": []
+  },
+  {
+   "step": "0360",
+   "command": "ArrowUp:430:470",
+   "tick": 4459,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2790
+   },
+   "requests": []
+  },
+  {
+   "step": "0361",
+   "command": "shot:bottle-v2-moved",
+   "tick": 4465,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2796
+   },
+   "requests": []
+  },
+  {
+   "step": "0364",
+   "command": "ArrowDown",
+   "tick": 4475,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2806
+   },
+   "requests": []
+  },
+  {
+   "step": "0366",
+   "command": "ArrowRight",
+   "tick": 4475,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2806
+   },
+   "requests": []
+  },
+  {
+   "step": "0368",
+   "command": "shot:village-bottleagain-item",
+   "tick": 4475,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2806
+   },
+   "requests": []
+  },
+  {
+   "step": "0369",
+   "command": "Space",
+   "tick": 4475,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.988,
+    -0.784,
+    1.354,
+    -91.37
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 2806
+   },
+   "requests": []
+  },
+  {
+   "step": "0374",
+   "command": "follow:iLBVillage:0.93",
+   "tick": 4747,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    165.94
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": 0,
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3078
+   },
+   "requests": [
+    [
+     4674,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0375",
+   "command": "Space:165:680",
+   "tick": 4801,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 8,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3132
+   },
+   "requests": []
+  },
+  {
+   "step": "0376",
+   "command": "shot:bottle-v3-start",
+   "tick": 4807,
+   "mode": 9,
+   "kim": 10,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 8,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3138
+   },
+   "requests": []
+  },
+  {
+   "step": "0377",
+   "command": "wait:2400",
+   "tick": 4950,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3281
+   },
+   "requests": [
+    [
+     4827,
+     "00400006"
+    ]
+   ]
+  },
+  {
+   "step": "0378",
+   "command": "shot:bottle-v3-reply",
+   "tick": 4961,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3292
+   },
+   "requests": []
+  },
+  {
+   "step": "0380",
+   "command": "shot:bottle-v3-later",
+   "tick": 5263,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3594
+   },
+   "requests": []
+  },
+  {
+   "step": "0381",
+   "command": "wait:6500",
+   "tick": 5624,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 3955
+   },
+   "requests": [
+    [
+     5302,
+     "00400020"
+    ]
+   ]
+  },
+  {
+   "step": "0383",
+   "command": "shot:bottle-v3-control",
+   "tick": 5690,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.122,
+    -0.81,
+    1.356,
+    167.52
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4021
+   },
+   "requests": []
+  },
+  {
+   "step": "0384",
+   "command": "ArrowLeft:255:290",
+   "tick": 5728,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.123,
+    -0.81,
+    1.356,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4059
+   },
+   "requests": []
+  },
+  {
+   "step": "0385",
+   "command": "ArrowUp:430:470",
+   "tick": 5782,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4113
+   },
+   "requests": []
+  },
+  {
+   "step": "0386",
+   "command": "shot:bottle-v3-moved",
+   "tick": 5791,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 17,
+    "4": 18,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4122
+   },
+   "requests": []
+  },
+  {
+   "step": "0387",
+   "command": "bag:0",
+   "tick": 6464,
+   "mode": 9,
+   "kim": 51,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyBottle"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 16,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4795
+   },
+   "requests": [
+    [
+     6290,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0391",
+   "command": "ArrowDown",
+   "tick": 6556,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 16,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4887
+   },
+   "requests": []
+  },
+  {
+   "step": "0393",
+   "command": "shot:village-flower-item",
+   "tick": 6556,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 16,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4887
+   },
+   "requests": []
+  },
+  {
+   "step": "0394",
+   "command": "Space",
+   "tick": 6556,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    256.752,
+    -0.632,
+    1.403,
+    -169.69
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 16,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 4887
+   },
+   "requests": []
+  },
+  {
+   "step": "0400",
+   "command": "Space:165:680",
+   "tick": 6875,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    33.24
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5206
+   },
+   "requests": []
+  },
+  {
+   "step": "0401",
+   "command": "shot:flower-v-start",
+   "tick": 6883,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    33.24
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5214
+   },
+   "requests": []
+  },
+  {
+   "step": "0403",
+   "command": "shot:flower-v-reply",
+   "tick": 7023,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    33.24
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5354
+   },
+   "requests": []
+  },
+  {
+   "step": "0405",
+   "command": "shot:flower-v-later",
+   "tick": 7298,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    33.24
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 13,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5629
+   },
+   "requests": []
+  },
+  {
+   "step": "0408",
+   "command": "shot:flower-v-control",
+   "tick": 7645,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    33.24
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 14,
+    "4": 13,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5976
+   },
+   "requests": []
+  },
+  {
+   "step": "0409",
+   "command": "ArrowLeft:255:290",
+   "tick": 7668,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    257.682,
+    -1.551,
+    1.352,
+    58.87
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 14,
+    "4": 13,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 5999
+   },
+   "requests": []
+  },
+  {
+   "step": "0410",
+   "command": "ArrowUp:430:470",
+   "tick": 7714,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    258.364,
+    -1.567,
+    1.352,
+    58.87
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 14,
+    "4": 13,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 6045
+   },
+   "requests": []
+  },
+  {
+   "step": "0411",
+   "command": "shot:flower-v-moved",
+   "tick": 7720,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    258.364,
+    -1.567,
+    1.352,
+    58.87
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 14,
+    "4": 13,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 6051
+   },
+   "requests": []
+  },
+  {
+   "step": "0412",
+   "command": "run:262:-.64",
+   "tick": 7835,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    261.65,
+    -0.742,
+    1.356,
+    104.3
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 14,
+    "4": 13,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 6166
+   },
+   "requests": [
+    [
+     7726,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0415",
+   "command": "shot:turn-town",
+   "tick": 8273,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    267.928,
+    -19.731,
+    0.021,
+    14.41
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 6604
+   },
+   "requests": []
+  },
+  {
+   "step": "0417",
+   "command": "Space:165:680",
+   "tick": 8818,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7149
+   },
+   "requests": [
+    [
+     8817,
+     "00400001"
+    ]
+   ]
+  },
+  {
+   "step": "0418",
+   "command": "shot:flower-v2-start",
+   "tick": 8826,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7157
+   },
+   "requests": []
+  },
+  {
+   "step": "0420",
+   "command": "shot:flower-v2-reply",
+   "tick": 8898,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7229
+   },
+   "requests": []
+  },
+  {
+   "step": "0421",
+   "command": "wait:5300",
+   "tick": 9027,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7358
+   },
+   "requests": [
+    [
+     9004,
+     "00400022"
+    ],
+    [
+     9007,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0422",
+   "command": "shot:flower-v2-later",
+   "tick": 9036,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7367
+   },
+   "requests": []
+  },
+  {
+   "step": "0425",
+   "command": "shot:flower-v2-control",
+   "tick": 9147,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    111.95
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7478
+   },
+   "requests": []
+  },
+  {
+   "step": "0426",
+   "command": "ArrowLeft:255:290",
+   "tick": 9166,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    268.84,
+    -18.645,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7497
+   },
+   "requests": []
+  },
+  {
+   "step": "0427",
+   "command": "ArrowUp:430:470",
+   "tick": 9199,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7530
+   },
+   "requests": []
+  },
+  {
+   "step": "0428",
+   "command": "shot:flower-v2-moved",
+   "tick": 9204,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iFlower1"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 12,
+    "4": 15,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7535
+   },
+   "requests": []
+  },
+  {
+   "step": "0433",
+   "command": "ArrowRight",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0435",
+   "command": "ArrowRight",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0437",
+   "command": "ArrowRight",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0439",
+   "command": "ArrowRight",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0441",
+   "command": "shot:case-village-item",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0442",
+   "command": "Space",
+   "tick": 9280,
+   "mode": 37,
+   "kim": 1,
+   "position": [
+    268.763,
+    -18.316,
+    0.021,
+    135.85
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": 0
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7611
+   },
+   "requests": []
+  },
+  {
+   "step": "0448",
+   "command": "Space:165:680",
+   "tick": 9643,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7974
+   },
+   "requests": []
+  },
+  {
+   "step": "0449",
+   "command": "shot:case-v-start",
+   "tick": 9649,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 7980
+   },
+   "requests": []
+  },
+  {
+   "step": "0450",
+   "command": "wait:2400",
+   "tick": 9781,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8112
+   },
+   "requests": [
+    [
+     9690,
+     "00400000"
+    ]
+   ]
+  },
+  {
+   "step": "0451",
+   "command": "shot:case-v-reply",
+   "tick": 9789,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8120
+   },
+   "requests": []
+  },
+  {
+   "step": "0452",
+   "command": "wait:5300",
+   "tick": 9980,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8311
+   },
+   "requests": [
+    [
+     9948,
+     "002e0001"
+    ]
+   ]
+  },
+  {
+   "step": "0453",
+   "command": "shot:case-v-later",
+   "tick": 9985,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8316
+   },
+   "requests": []
+  },
+  {
+   "step": "0454",
+   "command": "wait:6500",
+   "tick": 10231,
+   "mode": 9,
+   "kim": 9,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 5,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8562
+   },
+   "requests": [
+    [
+     10140,
+     "00400021"
+    ]
+   ]
+  },
+  {
+   "step": "0456",
+   "command": "shot:case-v-control",
+   "tick": 10273,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    0.4
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8604
+   },
+   "requests": []
+  },
+  {
+   "step": "0457",
+   "command": "ArrowLeft:255:290",
+   "tick": 10291,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.092,
+    -19.959,
+    0.021,
+    25.03
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8622
+   },
+   "requests": []
+  },
+  {
+   "step": "0458",
+   "command": "ArrowUp:430:470",
+   "tick": 10312,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.46,
+    -20.746,
+    0.021,
+    25.03
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 1,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8643
+   },
+   "requests": []
+  },
+  {
+   "step": "0459",
+   "command": "shot:case-v-moved",
+   "tick": 10315,
+   "mode": 9,
+   "kim": 1,
+   "position": [
+    269.46,
+    -20.746,
+    0.021,
+    25.03
+   ],
+   "targets": {
+    "14": "iLBVillage",
+    "15": "iLBVillage",
+    "18": "iEmptyCase"
+   },
+   "scene": "village",
+   "basket": {
+    "rule": 4,
+    "3": 15,
+    "4": 12,
+    "21": 0,
+    "24": 3
+   },
+   "flags": {
+    "rule": 1,
+    "40": 1,
+    "41": 0,
+    "42": 0,
+    "44": 0,
+    "45": 1,
+    "46": 3,
+    "54": 1,
+    "73": 0,
+    "74": 8646
+   },
+   "requests": []
+  }
+ ]
+}

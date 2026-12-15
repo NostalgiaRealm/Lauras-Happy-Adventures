@@ -1,0 +1,249 @@
+{
+ "id": "en-GB-p3",
+ "build": "6a513c64bb292dda66aab66cc44a7da90ce2e6a5b97722018495fa90190b2a24",
+ "fallback": false,
+ "browser": "159.0.8154.58",
+ "states": [
+  {
+   "tag": "title",
+   "token": "dialogue-3",
+   "editing": false,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 9,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 147840,
+   "frames": 62,
+   "fallback": false,
+   "events": [
+    [
+     "marelle_4",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "book",
+   "token": "dialogue-5",
+   "editing": false,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 327360,
+   "frames": 169,
+   "fallback": false,
+   "events": [
+    [
+     "marelle_4",
+     19
+    ]
+   ]
+  },
+  {
+   "tag": "opened",
+   "token": "dialogue-7",
+   "editing": true,
+   "name": "",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 759440,
+   "frames": 445,
+   "fallback": false,
+   "events": []
+  },
+  {
+   "tag": "name",
+   "token": null,
+   "editing": true,
+   "name": "LIV",
+   "scene": "marelle_4",
+   "state": 19,
+   "position": [
+    -8.140741348266602,
+    -36.098384857177734,
+    10.864630699157715
+   ],
+   "issue": null,
+   "pcm": 1200320,
+   "frames": 745,
+   "fallback": false,
+   "events": []
+  },
+  {
+   "tag": "intro",
+   "token": "intro",
+   "editing": false,
+   "name": "",
+   "scene": "intro",
+   "state": 9,
+   "position": [
+    107.63903045654297,
+    12.776172637939453,
+    -3.177074909210205
+   ],
+   "issue": null,
+   "pcm": 1271600,
+   "frames": 838,
+   "fallback": false,
+   "events": [
+    [
+     "intro",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "room",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.7907233238220215,
+    -1.2900973558425903,
+    -0.10563546419143677
+   ],
+   "issue": null,
+   "pcm": 2920720,
+   "frames": 1920,
+   "fallback": false,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "bag",
+   "token": "dialogue-36",
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 37,
+   "position": [
+    4.7907233238220215,
+    -1.2900973558425903,
+    -0.10563546419143677
+   ],
+   "issue": null,
+   "pcm": 3043040,
+   "frames": 1997,
+   "fallback": false,
+   "events": [
+    [
+     "3rdfloor",
+     37
+    ]
+   ]
+  },
+  {
+   "tag": "pause",
+   "token": "dialogue-40",
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 15,
+   "position": [
+    4.7907233238220215,
+    -1.2900973558425903,
+    -0.10563546419143677
+   ],
+   "issue": null,
+   "pcm": 3674880,
+   "frames": 2398,
+   "fallback": false,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ],
+    [
+     "3rdfloor",
+     15
+    ]
+   ]
+  },
+  {
+   "tag": "resume",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.7907233238220215,
+    -1.2900973558425903,
+    -0.10563546419143677
+   ],
+   "issue": null,
+   "pcm": 3992560,
+   "frames": 2592,
+   "fallback": false,
+   "events": [
+    [
+     "3rdfloor",
+     9
+    ]
+   ]
+  },
+  {
+   "tag": "chooser",
+   "token": null,
+   "editing": false,
+   "name": "",
+   "scene": "3rdfloor",
+   "state": 9,
+   "position": [
+    4.7907233238220215,
+    -1.2900973558425903,
+    -0.10563546419143677
+   ],
+   "issue": null,
+   "pcm": 4018960,
+   "frames": 2610,
+   "fallback": false,
+   "events": []
+  }
+ ],
+ "errors": [],
+ "actions": [
+  "[data-profile=\"en-GB-p3\"]",
+  "pad 0",
+  "pad 2",
+  "[data-action=ok]",
+  "pad 2",
+  "[data-letter=L]",
+  "[data-letter=I]",
+  "[data-letter=V]",
+  "pad 9",
+  "#skip",
+  "pad 2",
+  "pad 3",
+  "pad 2",
+  "[data-action=bag]",
+  "[data-action=pause]",
+  "pad 2",
+  "pad 0",
+  "#home"
+ ],
+ "complete": true
+}

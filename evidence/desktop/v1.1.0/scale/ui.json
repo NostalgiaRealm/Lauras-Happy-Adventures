@@ -1,0 +1,611 @@
+{
+  "check": "Display UI with mock worker, no WebGL or game data",
+  "browser": "159.0.8154.58",
+  "viewport": [
+    960,
+    720
+  ],
+  "devicePixelRatio": 1.5,
+  "steps": [
+    {
+      "scale": 0.25,
+      "size": "360 × 270"
+    },
+    {
+      "scale": 0.5,
+      "size": "720 × 540"
+    },
+    {
+      "scale": 0.75,
+      "size": "1080 × 810"
+    },
+    {
+      "scale": 1,
+      "size": "1440 × 1080"
+    },
+    {
+      "scale": 1.25,
+      "size": "1800 × 1350"
+    },
+    {
+      "scale": 1.5,
+      "size": "2160 × 1620"
+    },
+    {
+      "scale": 1.75,
+      "size": "2520 × 1890"
+    },
+    {
+      "scale": 2,
+      "size": "2880 × 2160"
+    },
+    {
+      "scale": 2.25,
+      "size": "3240 × 2430"
+    },
+    {
+      "scale": 2.5,
+      "size": "3600 × 2700"
+    },
+    {
+      "scale": 2.75,
+      "size": "3960 × 2970"
+    },
+    {
+      "scale": 3,
+      "size": "4320 × 3240"
+    },
+    {
+      "scale": 3.25,
+      "size": "4680 × 3510"
+    },
+    {
+      "scale": 3.5,
+      "size": "5040 × 3780"
+    },
+    {
+      "scale": 3.75,
+      "size": "5400 × 4050"
+    },
+    {
+      "scale": 4,
+      "size": "5760 × 4320"
+    },
+    {
+      "scale": 4.25,
+      "size": "6120 × 4590"
+    },
+    {
+      "scale": 4.5,
+      "size": "6480 × 4860"
+    },
+    {
+      "scale": 4.75,
+      "size": "6840 × 5130"
+    },
+    {
+      "scale": 5,
+      "size": "7200 × 5400"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "nl",
+      "locale": "nl",
+      "label": "Renderschaal",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "en-GB",
+      "locale": "en-GB",
+      "label": "Render scale",
+      "value": "0.75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "en-US",
+      "locale": "en-US",
+      "label": "Render scale",
+      "value": "0.75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "fr",
+      "locale": "fr",
+      "label": "Échelle du rendu",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "de",
+      "locale": "de",
+      "label": "Skalierung",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "it",
+      "locale": "it",
+      "label": "Scala di rendering",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "es",
+      "locale": "es",
+      "label": "Escala",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "pt-BR",
+      "locale": "pt-BR",
+      "label": "Escala de imagem",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "pt-PT",
+      "locale": "pt-PT",
+      "label": "Escala de imagem",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "en-GB-p3",
+      "locale": "en-GB",
+      "label": "Render scale",
+      "value": "0.75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "fr-p3",
+      "locale": "fr",
+      "label": "Échelle du rendu",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    },
+    {
+      "id": "de-p3",
+      "locale": "de",
+      "label": "Skalierung",
+      "value": "0,75×",
+      "toolbar320": {
+        "buttons": 5,
+        "errors": []
+      },
+      "viewports": [
+        [
+          960,
+          720
+        ],
+        [
+          800,
+          360
+        ],
+        [
+          320,
+          460
+        ],
+        [
+          390,
+          590
+        ],
+        [
+          640,
+          480
+        ],
+        [
+          760,
+          270
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "saved": {
+    "height": 600,
+    "scale": 0.75,
+    "msaa": 4,
+    "touch": true,
+    "cog": true
+  },
+  "restored": true,
+  "preferenceMigration": true,
+  "touchEnd": 5,
+  "f9": {
+    "repeatEvents": 5,
+    "surfaceAtHiddenCog": "CANVAS",
+    "persisted": true,
+    "modalKeptOpen": true,
+    "scanCode": 67,
+    "retailTables": [
+      {
+        "family": "br",
+        "records": 83,
+        "matches": 0
+      },
+      {
+        "family": "efg",
+        "records": 83,
+        "matches": 0
+      },
+      {
+        "family": "esus",
+        "records": 83,
+        "matches": 0
+      },
+      {
+        "family": "nlit",
+        "records": 83,
+        "matches": 0
+      },
+      {
+        "family": "p3/English",
+        "records": 176,
+        "matches": 0
+      },
+      {
+        "family": "p3/French",
+        "records": 176,
+        "matches": 0
+      },
+      {
+        "family": "p3/German",
+        "records": 176,
+        "matches": 0
+      },
+      {
+        "family": "pt",
+        "records": 83,
+        "matches": 0
+      }
+    ]
+  },
+  "touchRestore": true,
+  "controller": {
+    "openWhileHidden": true,
+    "heldR3": true,
+    "closeViaBAndR3": true,
+    "preferences": {
+      "height": 360,
+      "scale": 1,
+      "msaa": 2,
+      "touch": false,
+      "cog": true
+    },
+    "strayInputs": 0,
+    "resumed": [
+      [
+        "Space",
+        true
+      ],
+      [
+        "Space",
+        false
+      ]
+    ]
+  },
+  "failureMessage": "Allocation failed. Previous settings kept. · 480 × 360 → 960 × 720 · MSAA 8× → 2×",
+  "pass": true
+}

@@ -10,7 +10,8 @@ def digest(file):
     with file.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
 def save(name,data):
     (OUT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2,sort_keys=True)+'\n')
-def profile(lang,volume):
+def profile(lang,volume,disc):
+    product="LAURA P3" if disc=="p3" else "LAURA"
     return f"""[SYSTEM]
 3DFX (Glide3X)=0
 Memory=255
@@ -18,9 +19,9 @@ MMX=1
 Windows colors=34
 
 [INSTALLED PRODUCTS]
-LAURA
+{product}
 
-[LAURA]
+[{product}]
 SoundStream=0
 SoundOnHD=1
 MaxRAMForAGP=AUTO
@@ -67,7 +68,7 @@ def install(disc,info,files,lang,locale):
     folder='hardware' if disc=='p3' else 'runtime'
     (OUT/folder).mkdir(exist_ok=True)
     save(folder+'/'+locale+'.json',dict(edition=disc,disc_tree=disc,language=locale,language_value=lang,install=mapping,
-        ini=profile(lang,info['label']),volumeLabel=info['label'],discBytes=info['size'],overlays=overlays))
+        ini=profile(lang,info['label'],disc),volumeLabel=info['label'],discBytes=info['size'],overlays=overlays))
     print(locale,len(mapping),'files',len(overlays),'localized')
 def build():
     (OUT/'runtime').mkdir(parents=True,exist_ok=True)

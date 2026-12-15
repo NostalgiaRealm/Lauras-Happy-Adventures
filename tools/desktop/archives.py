@@ -25,7 +25,7 @@ ARCHIVES = {
     'mac-x64': ('darwin', 'mac', f'{PRODUCT}.app/Contents/MacOS/{PRODUCT}'),
     'mac-arm64': ('darwin', 'mac-arm64', f'{PRODUCT}.app/Contents/MacOS/{PRODUCT}'),
 }
-EVIDENCE = ROOT / 'evidence/desktop'
+EVIDENCE = ROOT / 'evidence/desktop' / ('v' + VERSION)
 RELEASE = ROOT / 'release' / VERSION
 
 

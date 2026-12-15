@@ -1,8 +1,10 @@
+import {createPresentQueue} from './queue.js';
 import { paintPageMargins } from "./page-margins.js";
+import { sceneEdges } from "./edges.js";
 
 
 
-// Device3 FVF 0x1c4. The native GLI projects and clips before DrawPrimitive.
+// Device3 XYZRHW | DIFFUSE | SPECULAR | TEX1 (or TEX2 on Pentium III). The native GLI projects and clips before DrawPrimitive.
 const vertexSource = `#version 300 es
 layout(location=0) in vec4 pos;
 layout(location=1) in vec4 diffuse;
@@ -281,7 +283,7 @@ export class D3DRenderer {
     });
     canvas.addEventListener?.("webglcontextrestored", () => {
       this.lost = false;
-      this.target = null;
+      this.target = this.sceneTarget = this.pageTarget = null;
       this.readTarget = null;
       this.width = 0;
       this.textures = new WeakMap();
@@ -290,6 +292,17 @@ export class D3DRenderer {
   }
   initialize() {
     const gl = this.gl;
+    this.queue = createPresentQueue(gl);
+    this.maxRenderSize = Math.min(
+      gl.getParameter(gl.MAX_RENDERBUFFER_SIZE),
+      gl.getParameter(gl.MAX_TEXTURE_SIZE),
+    );
+    this.maxViewport = gl.getParameter(gl.MAX_VIEWPORT_DIMS);
+    // WebGL exposes axis limits but no VRAM query. Reserve at most one
+    // eighth of reported device memory for render targets (1 GiB ceiling).
+    // Use a conservative fallback on browsers without Device Memory.
+    const memory = globalThis.navigator?.deviceMemory || 4;
+    this.renderBudget ??= Math.min(memory, 8) * 128 * 1024 * 1024;
     this.triangles ??= new Uint8Array(64 * 1024);
     this.queuedBytes = 0;
     this.queuedSurface = null;
@@ -371,8 +384,13 @@ export class D3DRenderer {
   }
   dimensions() {
     return {
-      width: this.width,
-      height: this.height,
+      width: this.sceneTarget?.width ?? this.width,
+      height: this.sceneTarget?.height ?? this.height,
+      nativeWidth: this.pageTarget?.width,
+      nativeHeight: this.pageTarget?.height,
+      allocationFailed: !!this.allocationFailed,
+      requestedWidth: this.requestedWidth,
+      requestedHeight: this.requestedHeight,
       modeWidth: this.modeW,
       worldProjectionScale: this.worldScale || 1,
       modeHeight: this.modeH,
@@ -402,40 +420,121 @@ export class D3DRenderer {
   resize(width, height, requestedMsaa = this.requestedMsaa) {
     const gl = this.gl;
     this.requestedMsaa = requestedMsaa;
-    width = Math.max(1, width | 0);
-    height = Math.max(1, height | 0);
+    this.requestedWidth = width = Math.max(1, width | 0);
+    this.requestedHeight = height = Math.max(1, height | 0);
     if (!gl || this.lost) {
       this.width = width;
       this.height = height;
       return this.dimensions();
     }
-    const max = (this.maxRenderSize ??= gl.getParameter(
-      gl.MAX_RENDERBUFFER_SIZE,
-    ));
-    width = Math.min(width, max);
-    height = Math.min(height, max);
     const samples = Math.max(
       ...this.supportedSamples.filter((n) => n <= (+requestedMsaa || 0)),
     );
-    if (
-      width === this.width &&
-      height === this.height &&
-      samples === this.effectiveMsaa &&
-      this.target
-    )
-      return this.dimensions();
-    this.cpuPage = null;
-    if (this.target) {
-      this.flushTriangles();
-      for (const fb of [this.target.draw, this.target.resolve])
-        gl.deleteFramebuffer(fb);
-      for (const rb of [this.target.color, this.target.depth])
-        gl.deleteRenderbuffer(rb);
-      gl.deleteTexture(this.target.image);
+    // The canvas and 2D layers always follow the physical display. Only
+    // the perspective scene follows the player's choice of scale and MSAA.
+    const nativeW = this.host.nativeWidth || width, nativeH = this.host.nativeHeight || height;
+    const fit = (w,h) => {
+      const box = this.frameBox(w,h,true);
+      return Math.min(1,this.maxRenderSize/Math.max(w,h),
+        this.maxViewport[0]/box.width,this.maxViewport[1]/box.height);
+    };
+    const limit = Math.min(fit(nativeW,nativeH), Math.sqrt(this.renderBudget/(32*nativeW*nativeH)));
+    let outW = Math.max(1,Math.floor(nativeW*limit)), outH = Math.max(1,Math.floor(nativeH*limit));
+    const remaining = this.renderBudget - 16*outW*outH;
+    let ratio = Math.min(fit(width,height),Math.sqrt(remaining/((4+8*Math.max(1,samples))*width*height)));
+    const oldScene = this.sceneTarget, oldPage = this.pageTarget;
+    const matches = (fb,w,h,n) => fb && fb.width===w && fb.height===h && fb.samples===n;
+    this.flushTriangles();
+    this.allocationFailed = false;
+    const canvasSize = (w,h) => {
+      if (this.canvas.height>h) this.canvas.height=h;
+      if (this.canvas.width!==w) this.canvas.width=w;
+      if (this.canvas.height!==h) this.canvas.height=h;
+    };
+    for (;;) {
+      const w = Math.max(1,Math.floor(width*ratio)), h = Math.max(1,Math.floor(height*ratio));
+      const sameScene = matches(oldScene,w,h,samples), samePage = matches(oldPage,outW,outH,0);
+      if (sameScene && samePage) return this.dimensions();
+      // Keep every previous attachment until the replacement is complete.
+      const scene = sameScene ? oldScene : this.createTarget(w,h,samples);
+      const page = !scene ? null : matches(scene,outW,outH,0) ? scene :
+        samePage && oldScene!==oldPage ? oldPage : this.createTarget(outW,outH,0);
+      if (page) canvasSize(outW,outH);
+      const canvasOK = gl.drawingBufferWidth===outW && gl.drawingBufferHeight===outH;
+      if (page && canvasOK) {
+        this.sceneTarget=scene;
+        this.pageTarget=page;
+        this.cpuPage=null;
+        this.effectiveMsaa=samples;
+        this.target=null;
+        this.useLayer(this.world ? scene : page);
+        for (const fb of new Set([oldPage,oldScene])) {
+          if (fb && fb!==page && fb!==scene) this.deleteTarget(fb);
+        }
+        // Graphic changes can coincide with a paused screen or static page.
+        // Leave the displayed canvas intact until the next complete frame.
+        this.lastRender[14]=-1;
+        break;
+      }
+      if (scene && scene!==oldScene) this.deleteTarget(scene);
+      if (page && page!==scene && page!==oldPage) this.deleteTarget(page);
+      if (gl.isContextLost()) {
+        this.lost=true;
+        this.renderBudget=Math.max(1024*1024,this.renderBudget/2);
+        return this.dimensions();
+      }
+      if (oldPage) {
+        this.allocationFailed=true;
+        canvasSize(oldPage.width,oldPage.height);
+        gl.bindFramebuffer(gl.FRAMEBUFFER,this.target.draw);
+        this.layoutDirty=this.stateDirty=true;
+        break;
+      }
+      // No previous configuration on first launch. Retry more conservatively.
+      if (w===1 && h===1 && outW===1 && outH===1) throw Error("Incomplete Direct3D framebuffer");
+      if (scene || (w===1 && h===1)) {
+        outW=Math.max(1,Math.floor(outW*.75));
+        outH=Math.max(1,Math.floor(outH*.75));
+      }
+      ratio*=.75;
     }
-    this.width = this.canvas.width = width;
-    this.height = this.canvas.height = height;
-    this.effectiveMsaa = samples;
+    return this.dimensions();
+  }
+  useLayer(next, composite=false) {
+    if (!next || next===this.target) return;
+    this.flushTriangles();
+    const gl=this.gl;
+    if (composite && this.target===this.sceneTarget && next===this.pageTarget) {
+      // WebGL requires a same-size, nearest MSAA resolve first. Only the
+      // resulting single-sample color texture is resampled into the HUD.
+      this.resolve();
+      gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER,next.draw);
+      gl.blitFramebuffer(0,0,this.width,this.height,0,0,next.width,next.height,gl.COLOR_BUFFER_BIT,gl.LINEAR);
+    }
+    this.target=next;
+    this.width=next.width;
+    this.height=next.height;
+    gl.bindFramebuffer(gl.FRAMEBUFFER,next.draw);
+    this.layoutDirty=this.stateDirty=true;
+  }
+  isOverlay(vertices) {
+    // GLI emits 640×480 HUD quads after the perspective pass. Their
+    // transformed depth and reciprocal w are constant, including fades.
+    if (vertices.length<96 || vertices.byteOffset & 3) return false;
+    const v=new Float32Array(vertices.buffer,vertices.byteOffset,vertices.length/4);
+    for(let i=2;i<v.length;i+=8) if(v[i]!==.25 || v[i+1]!==1)return false;
+    return true;
+  }
+  deleteTarget({draw, resolve, image, color, depth}) {
+    const gl = this.gl;
+    gl.deleteFramebuffer(draw);
+    gl.deleteFramebuffer(resolve);
+    if (color) gl.deleteRenderbuffer(color);
+    gl.deleteRenderbuffer(depth);
+    gl.deleteTexture(image);
+  }
+  createTarget(width, height, samples) {
+    const gl = this.gl;
     const draw = gl.createFramebuffer(),
       resolve = gl.createFramebuffer(),
       image = gl.createTexture(),
@@ -450,6 +549,7 @@ export class D3DRenderer {
       image,
       0,
     );
+    const resolved = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
     gl.bindFramebuffer(gl.FRAMEBUFFER, draw);
     const rb = (buffer, format, attachment) => {
       gl.bindRenderbuffer(gl.RENDERBUFFER, buffer);
@@ -482,24 +582,17 @@ export class D3DRenderer {
         0,
       );
     rb(depth, gl.DEPTH_COMPONENT24, gl.DEPTH_ATTACHMENT);
-    if (gl.checkFramebufferStatus(gl.FRAMEBUFFER) !== gl.FRAMEBUFFER_COMPLETE)
-      throw Error("Incomplete Direct3D framebuffer");
-    this.target = { draw, resolve, image, color: colorBuffer, depth };
-    this.layoutDirty = true;
-    this.lastRender[14] = -1;
-    gl.disable(gl.SCISSOR_TEST);
-    gl.clearColor(0, 0, 0, 1);
-    gl.depthMask(true);
-    gl.clearDepth(0);
-    gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    this.stateDirty = true;
-    return this.dimensions();
+    const target = { draw, resolve, image, color: colorBuffer, depth, width, height, samples };
+    if (resolved && gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE)
+      return target;
+    this.deleteTarget(target);
+    return null;
   }
   ensureSize() {
     if (!this.gl || this.lost) return;
-    const w = this.host.width || this.width,
-      h = this.host.height || this.height;
-    if (w !== this.width || h !== this.height) this.resize(w, h);
+    const w = this.host.width || this.requestedWidth,
+      h = this.host.height || this.requestedHeight;
+    if (w !== this.requestedWidth || h !== this.requestedHeight) this.resize(w, h);
   }
   setState(k, v) {
     if (this.states[k] !== v) {
@@ -508,6 +601,7 @@ export class D3DRenderer {
     }
   }
   setStage(stage, k, v) {
+    if (stage === 1 && k === 1) this.secondColorOp = v;
     if (!stage && this.stage[k] !== v) {
       this.stage[k] = v;
       this.stateDirty = true;
@@ -817,18 +911,43 @@ export class D3DRenderer {
     gl.bufferData(gl.ARRAY_BUFFER, this.triangles, gl.STREAM_DRAW, 0, n);
     gl.drawArrays(gl.TRIANGLES, 0, n / 32);
   }
+  vertexBytes(bytes, fvf, ptr, count) {
+    if (fvf === 0x1c4) return bytes.subarray(ptr, ptr + count * 32);
+    if (fvf !== 0x2c4)
+      throw Error("Unrecognized Laura vertex format 0x" + fvf.toString(16));
+    // The purple disc submits a second pair of texture coordinates, even
+    // when stage 1 is disabled. Feed the active UV set to the same batcher.
+    if (this.secondColorOp > 1)
+      throw Error("Missing texture stage 1 operation " + this.secondColorOp);
+    const uv = this.stage[11];
+    if (uv > 1) throw Error("Unrecognized texture coordinate index " + uv);
+    if (!this.tex2Bytes || this.tex2Bytes.length < count * 32)
+      this.tex2Bytes = new Uint8Array(Math.max(4096, count * 32));
+    const dst = this.tex2Bytes.subarray(0, count * 32);
+    for (let i=0; i<count; i++,ptr+=40) {
+      dst.set(bytes.subarray(ptr,ptr+32),i*32);
+      if (uv) dst.set(bytes.subarray(ptr+32,ptr+40),i*32+24);
+    }
+    return dst;
+  }
   draw(bytes, primitive, fvf, ptr, count) {
     if (!count || this.lost || this.acceleratedFramePending()) return;
     this.cpuPage = null;
     if (!this.gl) throw Error("Direct3D draw requires a WebGL2 canvas");
-    if (fvf !== 0x1c4)
-      throw Error("Unrecognized Laura vertex format 0x" + fvf.toString(16));
     this.ensureSize();
+    let vertices = this.vertexBytes(bytes, fvf, ptr, count);
+    if (this.pageTarget !== this.sceneTarget) {
+      const overlay = !this.world || this.isOverlay(vertices);
+      this.useLayer(overlay ? this.pageTarget : this.sceneTarget,overlay);
+    }
+    if (primitive === 4 && this.world) {
+      vertices = sceneEdges(this, vertices, bytes);
+      count = vertices.length / 32;
+    }
     if (this.stateDirty || this.surface?.version !== this.boundVersion)
       this.configure(bytes);
     this.boundVersion = this.surface?.version;
     const gl = this.gl;
-    const vertices = bytes.subarray(ptr, ptr + count * 32);
     const data = this.sceneFade(vertices);
     this.vertices += count;
     this.draws++;
@@ -895,6 +1014,7 @@ export class D3DRenderer {
     this.cpuPage = null;
     this.flushTriangles();
     this.ensureSize();
+    this.useLayer(this.world ? this.sceneTarget : this.pageTarget);
     const gl = this.gl,
       box = this.frameBox(this.width, this.height, this.world && !this.painting);
     const [x, y, r, b] = rect || [0, 0, this.modeW, this.modeH];
@@ -928,7 +1048,7 @@ export class D3DRenderer {
     this.layoutDirty = true;
     const gl = this.gl;
     gl.disable(gl.SCISSOR_TEST);
-    if (this.effectiveMsaa) {
+    if (this.target.samples) {
       gl.bindFramebuffer(gl.READ_FRAMEBUFFER, this.target.draw);
       gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER, this.target.resolve);
       gl.blitFramebuffer(
@@ -962,11 +1082,12 @@ export class D3DRenderer {
       this.height,
       0,
       0,
-      this.width,
-      this.height,
+      gl.drawingBufferWidth,
+      gl.drawingBufferHeight,
       gl.COLOR_BUFFER_BIT,
-      gl.NEAREST,
+      this.target===this.pageTarget ? gl.NEAREST : gl.LINEAR,
     );
+    this.queue.submitted();
     gl.flush();
     this.frames++;
     this.host.onPresent?.(this.dimensions());
@@ -1030,6 +1151,7 @@ export class D3DRenderer {
     this.ensureSize();
     const [x, y, r, b] = rect,
       [sx, sy, sr, sb] = sourceRect;
+    this.useLayer(this.pageTarget,alpha || x!==0 || y!==0 || r!==this.modeW || b!==this.modeH);
     const data = new ArrayBuffer(6 * 32),
       f = new Float32Array(data),
       u = new Uint32Array(data);

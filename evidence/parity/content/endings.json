@@ -1,0 +1,1282 @@
+{
+ "uk": {
+  "rewards": {
+   "1": {
+    "scene": "2etage",
+    "rule": "mGrandPere.Rule[9]",
+    "start": "level:1101+0058a4@01f75f64",
+    "lastOnly": "005c94",
+    "waypoint": "level:1101+000024@01f706e4",
+    "xyz": [
+     4.27784,
+     -0.33326,
+     -2.52608
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005a84 d[2] = Global.d[55][(Global.d[46] - 1)]",
+     "005adc Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005b74 Global.d[55][(Global.d[54] - 1)] = d[2]",
+     "005bcc MinusMinusAffect(Global.d[54])",
+     "005bec Global.d[46] = -1",
+     "005c14 SetGameState(6)",
+     "005c24 Inv_NewStoryComplete",
+     "005c2c SendMusicRequest(SoundEventRef[249890416])",
+     "005c3c Global.d[47] = 1",
+     "005c64 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     "005c7c Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "005c94",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "005ccc MainActor.d[42] = WayPointRef(level:1101+000024@01f706e4)",
+       "005cf4 MainActor.d[28] = 0",
+       "005d1c ChangeComport(MainActor, Kim1.Rule[24])",
+       "005d34 Action_WaitBoolean(MainActor.d[28], 1)",
+       "005d5c MainActor.d[28] = 0",
+       "005d84 ChangeComport(MainActor, Kim1.Rule[25])",
+       "005d9c Action_WaitBoolean(MainActor.d[28], 1)",
+       "005dc4 MainActor.d[28] = 0"
+      ]
+     },
+     "005dec ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "2": {
+    "scene": "2etage",
+    "rule": "mMere.Rule[12]",
+    "start": "level:1101+015730@01f85df0",
+    "lastOnly": "015ca0",
+    "waypoint": "level:1101+000044@01f70704",
+    "xyz": [
+     -4.93518,
+     1.44332,
+     -2.57665
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "015ac0 d[4] = Global.d[55][(Global.d[46] - 1)]",
+     "015b18 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "015bb0 Global.d[55][(Global.d[54] - 1)] = d[4]",
+     "015c08 MinusMinusAffect(Global.d[54])",
+     "015c28 Global.d[48] = 1",
+     "015c50 Global.d[46] = -1",
+     "015c78 SetGameState(6)",
+     "015c88 Inv_NewStoryComplete",
+     "015c90 SendMusicRequest(SoundEventRef[249890416])",
+     {
+      "site": "015ca0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "015cd8 MainActor.d[42] = WayPointRef(level:1101+000044@01f70704)",
+       "015d00 MainActor.d[28] = 0",
+       "015d28 ChangeComport(MainActor, Kim1.Rule[24])",
+       "015d40 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015d68 MainActor.d[28] = 0",
+       "015d90 ChangeComport(MainActor, Kim1.Rule[25])",
+       "015da8 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015dd0 MainActor.d[28] = 0"
+      ]
+     },
+     "015df8 MainActor.d[28] = 0",
+     "015e20 MainActor.d[29] = 1",
+     "015e48 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "3": {
+    "scene": "3rdfloor",
+    "rule": "mTommy.Rule[4]",
+    "start": "level:1101+0086c8@01f78d88",
+    "lastOnly": "008e50",
+    "waypoint": "level:1101+000244@01f70904",
+    "xyz": [
+     -1.75586,
+     1.44511,
+     -0.05918
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "008c70 d[1] = Global.d[55][(Global.d[46] - 1)]",
+     "008cc8 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "008d60 Global.d[55][(Global.d[54] - 1)] = d[1]",
+     "008db8 MinusMinusAffect(Global.d[54])",
+     "008dd8 Global.d[46] = -1",
+     "008e00 SetGameState(6)",
+     "008e10 Inv_NewStoryComplete",
+     "008e18 SendMusicRequest(SoundEventRef[249890416])",
+     "008e28 Global.d[49] = 1",
+     {
+      "site": "008e50",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "008e88 MainActor.d[42] = WayPointRef(level:1101+000244@01f70904)",
+       "008eb0 MainActor.d[28] = 0",
+       "008ed8 ChangeComport(MainActor, Kim1.Rule[24])",
+       "008ef0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f18 ChangeComport(MainActor, Kim1.Rule[10])",
+       "008f30 MainActor.d[28] = 0",
+       "008f58 ChangeComport(MainActor, Kim1.Rule[25])",
+       "008f70 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f98 MainActor.d[28] = 0"
+      ]
+     },
+     "008fc0 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "4": {
+    "scene": "grenier",
+    "rule": "mPere.Rule[21]",
+    "start": "level:1101+005df8@01f764b8",
+    "lastOnly": "0060f8",
+    "waypoint": "level:1101+000004@01f706c4",
+    "xyz": [
+     1.57647,
+     0.7182,
+     7.78623
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005e78 d[0] = Global.d[55][(Global.d[46] - 1)]",
+     "005ed0 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005f68 Global.d[55][(Global.d[54] - 1)] = d[0]",
+     "005fc0 MinusMinusAffect(Global.d[54])",
+     "005fe0 Global.d[50] = 1",
+     "006008 Global.d[46] = -1",
+     "006030 SetGameState(6)",
+     "006040 Inv_NewStoryComplete",
+     "006048 ChangeAction(ActionRef(level:0501+05b6ec@08ddb70c))",
+     "006058 Action_GoToPosition(Vector[0](-3.701, -4.1198, 7.7338), 0.2)",
+     "006088 ChangeAction(ActionRef(level:0501+064738@08de4758))",
+     "006098 Action_IncTurnPersoAbsDirection(Me, 45, 1)",
+     "0060b8 SendMusicRequest(SoundEventRef[249890416])",
+     "0060c8 Camera_ChangeState(StdCamer, -1)",
+     "0060e0 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     {
+      "site": "0060f8",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "006130 MainActor.d[42] = WayPointRef(level:1101+000004@01f706c4)",
+       "006158 MainActor.d[28] = 0",
+       "006180 ChangeComport(MainActor, Kim1.Rule[24])",
+       "006198 Action_WaitBoolean(MainActor.d[28], 1)",
+       "0061c0 MainActor.d[28] = 0",
+       "0061e8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "006200 Action_WaitBoolean(MainActor.d[28], 1)",
+       "006228 MainActor.d[28] = 0"
+      ]
+     },
+     "006250 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "5": {
+    "scene": "1etage",
+    "rule": "DS3_Model_Maid.Rule[7]",
+    "start": "level:1101+00b380@01f7ba40",
+    "lastOnly": "00b9c0",
+    "waypoint": "level:1101+000144@01f70804",
+    "xyz": [
+     6.16106,
+     -2.87871,
+     -0.07204
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "00b5a8 d[13] = Global.d[55][(Global.d[46] - 1)]",
+     "00b600 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "00b698 Global.d[55][(Global.d[54] - 1)] = d[13]",
+     "00b6f0 MinusMinusAffect(Global.d[54])",
+     "00b710 Global.d[51] = 1",
+     "00b738 Global.d[46] = -1",
+     "00b760 SetGameState(6)",
+     "00b770 Inv_NewStoryComplete",
+     "00b778 SendMusicRequest(SoundEventRef[249890416])",
+     "00b788 Global.d[4] = 0",
+     "00b7b0 Global.d[5] = Nobody",
+     "00b7d8 Action_IncrementalTurnAbsDirection(155, 10)",
+     "00b7f0 ChangeAction(ActionRef(level:0501+091984@08e119a4))",
+     "00b800 DeactivateChannel(Module[38])",
+     {
+      "site": "00b810",
+      "guard": "If(((d[8] == 1) && (d[10] == 0)))",
+      "yes": [
+       "00b858 ActivateChannel(Module[51])"
+      ],
+      "no": [
+       "00b870 DeactivateChannel(Module[51])"
+      ]
+     },
+     {
+      "site": "00b880",
+      "guard": "If(((d[9] == 1) && (d[11] == 0)))",
+      "yes": [
+       "00b8c8 ActivateChannel(Module[52])"
+      ],
+      "no": [
+       "00b8e0 DeactivateChannel(Module[52])"
+      ]
+     },
+     "00b8f0 Action_Wait(850)",
+     "00b900 iBottleOfMilk.SetPersoAbsolutePosition(Vector[0](5.9881, 0.613, 0.9861))",
+     "00b938 ActivateObject(iBottleOfMilk)",
+     "00b948 iBottleOfMilk.ChangeOneCustomBit(1, 0)",
+     "00b970 Action_WaitEndOfAction",
+     "00b978 d[11] = 1",
+     "00b990 d[9] = 0",
+     "00b9a8 Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "00b9c0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "00b9f8 MainActor.d[42] = WayPointRef(level:1101+000144@01f70804)",
+       "00ba20 MainActor.d[28] = 0",
+       "00ba48 ChangeComport(MainActor, Kim1.Rule[24])",
+       "00ba60 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00ba88 ChangeComport(MainActor, Kim1.Rule[10])",
+       "00baa0 MainActor.d[28] = 0",
+       "00bac8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00bae0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00bb08 MainActor.d[28] = 0"
+      ]
+     },
+     "00bb30 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   }
+  },
+  "kim49": {
+   "guards": [
+    [
+     "014804",
+     "If((d[48] != -1))",
+     false
+    ],
+    [
+     "01529c",
+     "If((Global.d[54] != 0))",
+     false
+    ]
+   ],
+   "then": [
+    "015b44 ChangeMyComport(Kim1.Rule[64])"
+   ]
+  },
+  "kim64": [
+   "0184fc SND_KillVoice",
+   "018504 Action_ExecuteAction(ActionRef(fix:0500+127600@01917620))",
+   "018514 ChangeComport(iDummyDJ, mDummyDJ.Rule[7])",
+   "01852c Action_WaitBoolean(iDummyDJ.d[4], 1)",
+   "018554 iDummyDJ.d[4] = 0",
+   "01857c ChangeMap('fin')"
+  ],
+  "dj7": [
+   {
+    "site": "01d948",
+    "guard": "If((d[0] <= 0))",
+    "yes": [
+     "01d970 d[4] = 1",
+     "01d988 ChangeMyComport(mDummyDJ.Rule[3])"
+    ],
+    "no": [
+     "01d9a0 Action_WaitNextTime(100)",
+     "01d9b0 d[0] = (d[0] - 8)",
+     {
+      "site": "01d9d8",
+      "guard": "If((d[0] < 0))",
+      "yes": [
+       "01da00 d[0] = 0"
+      ]
+     },
+     "01da18 SND_ChangeVolumeMusic(d[0])"
+    ]
+   }
+  ],
+  "fin": {
+   "levelRules": 360,
+   "globalReads": [],
+   "credits": {
+    "rule": "mConclusionLaura.Rule[0]",
+    "site": "004d04"
+   }
+  }
+ },
+ "esus": {
+  "rewards": {
+   "1": {
+    "scene": "2etage",
+    "rule": "mGrandPere.Rule[9]",
+    "start": "level:1101+0058a4@01cf556c",
+    "lastOnly": "005c94",
+    "waypoint": "level:1101+000024@01cefcec",
+    "xyz": [
+     4.27784,
+     -0.33326,
+     -2.52608
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005a84 d[2] = Global.d[55][(Global.d[46] - 1)]",
+     "005adc Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005b74 Global.d[55][(Global.d[54] - 1)] = d[2]",
+     "005bcc MinusMinusAffect(Global.d[54])",
+     "005bec Global.d[46] = -1",
+     "005c14 SetGameState(6)",
+     "005c24 Inv_NewStoryComplete",
+     "005c2c SendMusicRequest(SoundEventRef[287282728])",
+     "005c3c Global.d[47] = 1",
+     "005c64 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     "005c7c Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "005c94",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "005ccc MainActor.d[42] = WayPointRef(level:1101+000024@01cefcec)",
+       "005cf4 MainActor.d[28] = 0",
+       "005d1c ChangeComport(MainActor, Kim1.Rule[24])",
+       "005d34 Action_WaitBoolean(MainActor.d[28], 1)",
+       "005d5c MainActor.d[28] = 0",
+       "005d84 ChangeComport(MainActor, Kim1.Rule[25])",
+       "005d9c Action_WaitBoolean(MainActor.d[28], 1)",
+       "005dc4 MainActor.d[28] = 0"
+      ]
+     },
+     "005dec ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "2": {
+    "scene": "2etage",
+    "rule": "mMere.Rule[12]",
+    "start": "level:1101+015730@01d053f8",
+    "lastOnly": "015ca0",
+    "waypoint": "level:1101+000044@01cefd0c",
+    "xyz": [
+     -4.93518,
+     1.44332,
+     -2.57665
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "015ac0 d[4] = Global.d[55][(Global.d[46] - 1)]",
+     "015b18 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "015bb0 Global.d[55][(Global.d[54] - 1)] = d[4]",
+     "015c08 MinusMinusAffect(Global.d[54])",
+     "015c28 Global.d[48] = 1",
+     "015c50 Global.d[46] = -1",
+     "015c78 SetGameState(6)",
+     "015c88 Inv_NewStoryComplete",
+     "015c90 SendMusicRequest(SoundEventRef[287282728])",
+     {
+      "site": "015ca0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "015cd8 MainActor.d[42] = WayPointRef(level:1101+000044@01cefd0c)",
+       "015d00 MainActor.d[28] = 0",
+       "015d28 ChangeComport(MainActor, Kim1.Rule[24])",
+       "015d40 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015d68 MainActor.d[28] = 0",
+       "015d90 ChangeComport(MainActor, Kim1.Rule[25])",
+       "015da8 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015dd0 MainActor.d[28] = 0"
+      ]
+     },
+     "015df8 MainActor.d[28] = 0",
+     "015e20 MainActor.d[29] = 1",
+     "015e48 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "3": {
+    "scene": "3rdfloor",
+    "rule": "mTommy.Rule[4]",
+    "start": "level:1101+0086c8@01cf8390",
+    "lastOnly": "008e50",
+    "waypoint": "level:1101+000244@01ceff0c",
+    "xyz": [
+     -1.75586,
+     1.44511,
+     -0.05918
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "008c70 d[1] = Global.d[55][(Global.d[46] - 1)]",
+     "008cc8 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "008d60 Global.d[55][(Global.d[54] - 1)] = d[1]",
+     "008db8 MinusMinusAffect(Global.d[54])",
+     "008dd8 Global.d[46] = -1",
+     "008e00 SetGameState(6)",
+     "008e10 Inv_NewStoryComplete",
+     "008e18 SendMusicRequest(SoundEventRef[287834960])",
+     "008e28 Global.d[49] = 1",
+     {
+      "site": "008e50",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "008e88 MainActor.d[42] = WayPointRef(level:1101+000244@01ceff0c)",
+       "008eb0 MainActor.d[28] = 0",
+       "008ed8 ChangeComport(MainActor, Kim1.Rule[24])",
+       "008ef0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f18 ChangeComport(MainActor, Kim1.Rule[10])",
+       "008f30 MainActor.d[28] = 0",
+       "008f58 ChangeComport(MainActor, Kim1.Rule[25])",
+       "008f70 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f98 MainActor.d[28] = 0"
+      ]
+     },
+     "008fc0 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "4": {
+    "scene": "grenier",
+    "rule": "mPere.Rule[21]",
+    "start": "level:1101+005df8@01cf5ac0",
+    "lastOnly": "0060f8",
+    "waypoint": "level:1101+000004@01cefccc",
+    "xyz": [
+     1.57647,
+     0.7182,
+     7.78623
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005e78 d[0] = Global.d[55][(Global.d[46] - 1)]",
+     "005ed0 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005f68 Global.d[55][(Global.d[54] - 1)] = d[0]",
+     "005fc0 MinusMinusAffect(Global.d[54])",
+     "005fe0 Global.d[50] = 1",
+     "006008 Global.d[46] = -1",
+     "006030 SetGameState(6)",
+     "006040 Inv_NewStoryComplete",
+     "006048 ChangeAction(ActionRef(level:0501+05b6ec@08b5b70c))",
+     "006058 Action_GoToPosition(Vector[0](-3.701, -4.1198, 7.7338), 0.2)",
+     "006088 ChangeAction(ActionRef(level:0501+064738@08b64758))",
+     "006098 Action_IncTurnPersoAbsDirection(Me, 45, 1)",
+     "0060b8 SendMusicRequest(SoundEventRef[287048528])",
+     "0060c8 Camera_ChangeState(StdCamer, -1)",
+     "0060e0 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     {
+      "site": "0060f8",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "006130 MainActor.d[42] = WayPointRef(level:1101+000004@01cefccc)",
+       "006158 MainActor.d[28] = 0",
+       "006180 ChangeComport(MainActor, Kim1.Rule[24])",
+       "006198 Action_WaitBoolean(MainActor.d[28], 1)",
+       "0061c0 MainActor.d[28] = 0",
+       "0061e8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "006200 Action_WaitBoolean(MainActor.d[28], 1)",
+       "006228 MainActor.d[28] = 0"
+      ]
+     },
+     "006250 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "5": {
+    "scene": "1etage",
+    "rule": "DS3_Model_Maid.Rule[7]",
+    "start": "level:1101+00b380@01cfb048",
+    "lastOnly": "00b9c0",
+    "waypoint": "level:1101+000144@01cefe0c",
+    "xyz": [
+     6.16106,
+     -2.87871,
+     -0.07204
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "00b5a8 d[13] = Global.d[55][(Global.d[46] - 1)]",
+     "00b600 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "00b698 Global.d[55][(Global.d[54] - 1)] = d[13]",
+     "00b6f0 MinusMinusAffect(Global.d[54])",
+     "00b710 Global.d[51] = 1",
+     "00b738 Global.d[46] = -1",
+     "00b760 SetGameState(6)",
+     "00b770 Inv_NewStoryComplete",
+     "00b778 SendMusicRequest(SoundEventRef[287312872])",
+     "00b788 Global.d[4] = 0",
+     "00b7b0 Global.d[5] = Nobody",
+     "00b7d8 Action_IncrementalTurnAbsDirection(155, 10)",
+     "00b7f0 ChangeAction(ActionRef(level:0501+091984@08b919a4))",
+     "00b800 DeactivateChannel(Module[38])",
+     {
+      "site": "00b810",
+      "guard": "If(((d[8] == 1) && (d[10] == 0)))",
+      "yes": [
+       "00b858 ActivateChannel(Module[51])"
+      ],
+      "no": [
+       "00b870 DeactivateChannel(Module[51])"
+      ]
+     },
+     {
+      "site": "00b880",
+      "guard": "If(((d[9] == 1) && (d[11] == 0)))",
+      "yes": [
+       "00b8c8 ActivateChannel(Module[52])"
+      ],
+      "no": [
+       "00b8e0 DeactivateChannel(Module[52])"
+      ]
+     },
+     "00b8f0 Action_Wait(850)",
+     "00b900 iBottleOfMilk.SetPersoAbsolutePosition(Vector[0](5.9881, 0.613, 0.9861))",
+     "00b938 ActivateObject(iBottleOfMilk)",
+     "00b948 iBottleOfMilk.ChangeOneCustomBit(1, 0)",
+     "00b970 Action_WaitEndOfAction",
+     "00b978 d[11] = 1",
+     "00b990 d[9] = 0",
+     "00b9a8 Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "00b9c0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "00b9f8 MainActor.d[42] = WayPointRef(level:1101+000144@01cefe0c)",
+       "00ba20 MainActor.d[28] = 0",
+       "00ba48 ChangeComport(MainActor, Kim1.Rule[24])",
+       "00ba60 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00ba88 ChangeComport(MainActor, Kim1.Rule[10])",
+       "00baa0 MainActor.d[28] = 0",
+       "00bac8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00bae0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00bb08 MainActor.d[28] = 0"
+      ]
+     },
+     "00bb30 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   }
+  },
+  "kim49": {
+   "guards": [
+    [
+     "014804",
+     "If((d[48] != -1))",
+     false
+    ],
+    [
+     "01529c",
+     "If((Global.d[54] != 0))",
+     false
+    ]
+   ],
+   "then": [
+    "015b44 ChangeMyComport(Kim1.Rule[64])"
+   ]
+  },
+  "kim64": [
+   "0184fc SND_KillVoice",
+   "018504 Action_ExecuteAction(ActionRef(fix:0500+127600@01697620))",
+   "018514 ChangeComport(iDummyDJ, mDummyDJ.Rule[7])",
+   "01852c Action_WaitBoolean(iDummyDJ.d[4], 1)",
+   "018554 iDummyDJ.d[4] = 0",
+   "01857c ChangeMap('fin')"
+  ],
+  "dj7": [
+   {
+    "site": "01d648",
+    "guard": "If((d[0] <= 0))",
+    "yes": [
+     "01d670 d[4] = 1",
+     "01d688 ChangeMyComport(mDummyDJ.Rule[3])"
+    ],
+    "no": [
+     "01d6a0 Action_WaitNextTime(100)",
+     "01d6b0 d[0] = (d[0] - 8)",
+     {
+      "site": "01d6d8",
+      "guard": "If((d[0] < 0))",
+      "yes": [
+       "01d700 d[0] = 0"
+      ]
+     },
+     "01d718 SND_ChangeVolumeMusic(d[0])"
+    ]
+   }
+  ],
+  "fin": {
+   "levelRules": 360,
+   "globalReads": [],
+   "credits": {
+    "rule": "mConclusionLaura.Rule[0]",
+    "site": "004d04"
+   }
+  }
+ },
+ "nlit": {
+  "rewards": {
+   "1": {
+    "scene": "2etage",
+    "rule": "mGrandPere.Rule[9]",
+    "start": "level:1101+0058a4@0277eef4",
+    "lastOnly": "005c94",
+    "waypoint": "level:1101+000024@02779674",
+    "xyz": [
+     4.27784,
+     -0.33326,
+     -2.52608
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005a84 d[2] = Global.d[55][(Global.d[46] - 1)]",
+     "005adc Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005b74 Global.d[55][(Global.d[54] - 1)] = d[2]",
+     "005bcc MinusMinusAffect(Global.d[54])",
+     "005bec Global.d[46] = -1",
+     "005c14 SetGameState(6)",
+     "005c24 Inv_NewStoryComplete",
+     "005c2c SendMusicRequest(SoundEventRef[242323888])",
+     "005c3c Global.d[47] = 1",
+     "005c64 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     "005c7c Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "005c94",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "005ccc MainActor.d[42] = WayPointRef(level:1101+000024@02779674)",
+       "005cf4 MainActor.d[28] = 0",
+       "005d1c ChangeComport(MainActor, Kim1.Rule[24])",
+       "005d34 Action_WaitBoolean(MainActor.d[28], 1)",
+       "005d5c MainActor.d[28] = 0",
+       "005d84 ChangeComport(MainActor, Kim1.Rule[25])",
+       "005d9c Action_WaitBoolean(MainActor.d[28], 1)",
+       "005dc4 MainActor.d[28] = 0"
+      ]
+     },
+     "005dec ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "2": {
+    "scene": "2etage",
+    "rule": "mMere.Rule[12]",
+    "start": "level:1101+015730@0278ed80",
+    "lastOnly": "015ca0",
+    "waypoint": "level:1101+000044@02779694",
+    "xyz": [
+     -4.93518,
+     1.44332,
+     -2.57665
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "015ac0 d[4] = Global.d[55][(Global.d[46] - 1)]",
+     "015b18 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "015bb0 Global.d[55][(Global.d[54] - 1)] = d[4]",
+     "015c08 MinusMinusAffect(Global.d[54])",
+     "015c28 Global.d[48] = 1",
+     "015c50 Global.d[46] = -1",
+     "015c78 SetGameState(6)",
+     "015c88 Inv_NewStoryComplete",
+     "015c90 SendMusicRequest(SoundEventRef[242323888])",
+     {
+      "site": "015ca0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "015cd8 MainActor.d[42] = WayPointRef(level:1101+000044@02779694)",
+       "015d00 MainActor.d[28] = 0",
+       "015d28 ChangeComport(MainActor, Kim1.Rule[24])",
+       "015d40 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015d68 MainActor.d[28] = 0",
+       "015d90 ChangeComport(MainActor, Kim1.Rule[25])",
+       "015da8 Action_WaitBoolean(MainActor.d[28], 1)",
+       "015dd0 MainActor.d[28] = 0"
+      ]
+     },
+     "015df8 MainActor.d[28] = 0",
+     "015e20 MainActor.d[29] = 1",
+     "015e48 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "3": {
+    "scene": "3rdfloor",
+    "rule": "mTommy.Rule[4]",
+    "start": "level:1101+0086c8@02781d18",
+    "lastOnly": "008e50",
+    "waypoint": "level:1101+000244@02779894",
+    "xyz": [
+     -1.75586,
+     1.44511,
+     -0.05918
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "008c70 d[1] = Global.d[55][(Global.d[46] - 1)]",
+     "008cc8 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "008d60 Global.d[55][(Global.d[54] - 1)] = d[1]",
+     "008db8 MinusMinusAffect(Global.d[54])",
+     "008dd8 Global.d[46] = -1",
+     "008e00 SetGameState(6)",
+     "008e10 Inv_NewStoryComplete",
+     "008e18 SendMusicRequest(SoundEventRef[242089688])",
+     "008e28 Global.d[49] = 1",
+     {
+      "site": "008e50",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "008e88 MainActor.d[42] = WayPointRef(level:1101+000244@02779894)",
+       "008eb0 MainActor.d[28] = 0",
+       "008ed8 ChangeComport(MainActor, Kim1.Rule[24])",
+       "008ef0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f18 ChangeComport(MainActor, Kim1.Rule[10])",
+       "008f30 MainActor.d[28] = 0",
+       "008f58 ChangeComport(MainActor, Kim1.Rule[25])",
+       "008f70 Action_WaitBoolean(MainActor.d[28], 1)",
+       "008f98 MainActor.d[28] = 0"
+      ]
+     },
+     "008fc0 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "4": {
+    "scene": "grenier",
+    "rule": "mPere.Rule[21]",
+    "start": "level:1101+005df8@0277f448",
+    "lastOnly": "0060f8",
+    "waypoint": "level:1101+000004@02779654",
+    "xyz": [
+     1.57647,
+     0.7182,
+     7.78623
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "005e78 d[0] = Global.d[55][(Global.d[46] - 1)]",
+     "005ed0 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "005f68 Global.d[55][(Global.d[54] - 1)] = d[0]",
+     "005fc0 MinusMinusAffect(Global.d[54])",
+     "005fe0 Global.d[50] = 1",
+     "006008 Global.d[46] = -1",
+     "006030 SetGameState(6)",
+     "006040 Inv_NewStoryComplete",
+     "006048 ChangeAction(ActionRef(level:0501+05b6ec@10a7b71b))",
+     "006058 Action_GoToPosition(Vector[0](-3.701, -4.1198, 7.7338), 0.2)",
+     "006088 ChangeAction(ActionRef(level:0501+064738@10a84767))",
+     "006098 Action_IncTurnPersoAbsDirection(Me, 45, 1)",
+     "0060b8 SendMusicRequest(SoundEventRef[242089688])",
+     "0060c8 Camera_ChangeState(StdCamer, -1)",
+     "0060e0 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     {
+      "site": "0060f8",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "006130 MainActor.d[42] = WayPointRef(level:1101+000004@02779654)",
+       "006158 MainActor.d[28] = 0",
+       "006180 ChangeComport(MainActor, Kim1.Rule[24])",
+       "006198 Action_WaitBoolean(MainActor.d[28], 1)",
+       "0061c0 MainActor.d[28] = 0",
+       "0061e8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "006200 Action_WaitBoolean(MainActor.d[28], 1)",
+       "006228 MainActor.d[28] = 0"
+      ]
+     },
+     "006250 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "5": {
+    "scene": "1etage",
+    "rule": "DS3_Model_Maid.Rule[7]",
+    "start": "level:1101+00b380@027849d0",
+    "lastOnly": "00b9c0",
+    "waypoint": "level:1101+000144@02779794",
+    "xyz": [
+     6.16106,
+     -2.87871,
+     -0.07204
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "00b5a8 d[13] = Global.d[55][(Global.d[46] - 1)]",
+     "00b600 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "00b698 Global.d[55][(Global.d[54] - 1)] = d[13]",
+     "00b6f0 MinusMinusAffect(Global.d[54])",
+     "00b710 Global.d[51] = 1",
+     "00b738 Global.d[46] = -1",
+     "00b760 SetGameState(6)",
+     "00b770 Inv_NewStoryComplete",
+     "00b778 SendMusicRequest(SoundEventRef[242354032])",
+     "00b788 Global.d[4] = 0",
+     "00b7b0 Global.d[5] = Nobody",
+     "00b7d8 Action_IncrementalTurnAbsDirection(155, 10)",
+     "00b7f0 ChangeAction(ActionRef(level:0501+091984@10ab19b3))",
+     "00b800 DeactivateChannel(Module[38])",
+     {
+      "site": "00b810",
+      "guard": "If(((d[8] == 1) && (d[10] == 0)))",
+      "yes": [
+       "00b858 ActivateChannel(Module[51])"
+      ],
+      "no": [
+       "00b870 DeactivateChannel(Module[51])"
+      ]
+     },
+     {
+      "site": "00b880",
+      "guard": "If(((d[9] == 1) && (d[11] == 0)))",
+      "yes": [
+       "00b8c8 ActivateChannel(Module[52])"
+      ],
+      "no": [
+       "00b8e0 DeactivateChannel(Module[52])"
+      ]
+     },
+     "00b8f0 Action_Wait(850)",
+     "00b900 iBottleOfMilk.SetPersoAbsolutePosition(Vector[0](5.9881, 0.613, 0.9861))",
+     "00b938 ActivateObject(iBottleOfMilk)",
+     "00b948 iBottleOfMilk.ChangeOneCustomBit(1, 0)",
+     "00b970 Action_WaitEndOfAction",
+     "00b978 d[11] = 1",
+     "00b990 d[9] = 0",
+     "00b9a8 Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "00b9c0",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "00b9f8 MainActor.d[42] = WayPointRef(level:1101+000144@02779794)",
+       "00ba20 MainActor.d[28] = 0",
+       "00ba48 ChangeComport(MainActor, Kim1.Rule[24])",
+       "00ba60 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00ba88 ChangeComport(MainActor, Kim1.Rule[10])",
+       "00baa0 MainActor.d[28] = 0",
+       "00bac8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00bae0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00bb08 MainActor.d[28] = 0"
+      ]
+     },
+     "00bb30 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   }
+  },
+  "kim49": {
+   "guards": [
+    [
+     "014804",
+     "If((d[48] != -1))",
+     false
+    ],
+    [
+     "01529c",
+     "If((Global.d[54] != 0))",
+     false
+    ]
+   ],
+   "then": [
+    "015b44 ChangeMyComport(Kim1.Rule[64])"
+   ]
+  },
+  "kim64": [
+   "0184fc SND_KillVoice",
+   "018504 Action_ExecuteAction(ActionRef(fix:0500+127600@019b762f))",
+   "018514 ChangeComport(iDummyDJ, mDummyDJ.Rule[7])",
+   "01852c Action_WaitBoolean(iDummyDJ.d[4], 1)",
+   "018554 iDummyDJ.d[4] = 0",
+   "01857c ChangeMap('fin')"
+  ],
+  "dj7": [
+   {
+    "site": "01d948",
+    "guard": "If((d[0] <= 0))",
+    "yes": [
+     "01d970 d[4] = 1",
+     "01d988 ChangeMyComport(mDummyDJ.Rule[3])"
+    ],
+    "no": [
+     "01d9a0 Action_WaitNextTime(100)",
+     "01d9b0 d[0] = (d[0] - 8)",
+     {
+      "site": "01d9d8",
+      "guard": "If((d[0] < 0))",
+      "yes": [
+       "01da00 d[0] = 0"
+      ]
+     },
+     "01da18 SND_ChangeVolumeMusic(d[0])"
+    ]
+   }
+  ],
+  "fin": {
+   "levelRules": 360,
+   "globalReads": [],
+   "credits": {
+    "rule": "mConclusionLaura.Rule[0]",
+    "site": "004d04"
+   }
+  }
+ },
+ "p3": {
+  "rewards": {
+   "1": {
+    "scene": "2etage",
+    "rule": "mGrandPere.Rule[9]",
+    "start": "level:1101+008ed4@0453fec4",
+    "lastOnly": "009274",
+    "waypoint": "level:1101+000064@04537054",
+    "xyz": [
+     3.8959,
+     -1.0225,
+     -2.52608
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "009064 d[2] = Global.d[55][(Global.d[46] - 1)]",
+     "0090bc Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "009154 Global.d[55][(Global.d[54] - 1)] = d[2]",
+     "0091ac MinusMinusAffect(Global.d[54])",
+     "0091cc Global.d[46] = -1",
+     "0091f4 SetGameState(6)",
+     "009204 Inv_NewStoryComplete",
+     "00920c SendMusicRequest(SoundEventRef[362361988])",
+     "00921c Global.d[47] = 1",
+     "009244 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     "00925c Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "009274",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "0092ac MainActor.d[42] = WayPointRef(level:1101+000064@04537054)",
+       "0092d4 MainActor.d[28] = 0",
+       "0092fc ChangeComport(MainActor, Kim1.Rule[24])",
+       "009314 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00933c MainActor.d[28] = 0",
+       "009364 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00937c Action_WaitBoolean(MainActor.d[28], 1)",
+       "0093a4 MainActor.d[28] = 0"
+      ]
+     },
+     "0093cc ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "2": {
+    "scene": "2etage",
+    "rule": "mMere.Rule[12]",
+    "start": "level:1101+018eb8@0454fea8",
+    "lastOnly": "019720",
+    "waypoint": "level:1101+000084@04537074",
+    "xyz": [
+     -4.51564,
+     2.0039,
+     -2.57665
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "019540 d[4] = Global.d[55][(Global.d[46] - 1)]",
+     "019598 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "019630 Global.d[55][(Global.d[54] - 1)] = d[4]",
+     "019688 MinusMinusAffect(Global.d[54])",
+     "0196a8 Global.d[48] = 1",
+     "0196d0 Global.d[46] = -1",
+     "0196f8 SetGameState(6)",
+     "019708 Inv_NewStoryComplete",
+     "019710 SendMusicRequest(SoundEventRef[362361988])",
+     {
+      "site": "019720",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "019758 MainActor.d[42] = WayPointRef(level:1101+000084@04537074)",
+       "019780 MainActor.d[28] = 0",
+       "0197a8 ChangeComport(MainActor, Kim1.Rule[24])",
+       "0197c0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "0197e8 MainActor.d[28] = 0",
+       "019810 ChangeComport(MainActor, Kim1.Rule[25])",
+       "019828 Action_WaitBoolean(MainActor.d[28], 1)",
+       "019850 MainActor.d[28] = 0"
+      ]
+     },
+     "019878 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "3": {
+    "scene": "3rdfloor",
+    "rule": "mTommy.Rule[4]",
+    "start": "level:1101+00bc6c@04542c5c",
+    "lastOnly": "00c3cc",
+    "waypoint": "level:1101+0002c4@045372b4",
+    "xyz": [
+     -1.75586,
+     1.44511,
+     -0.05918
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "00c1ec d[1] = Global.d[55][(Global.d[46] - 1)]",
+     "00c244 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "00c2dc Global.d[55][(Global.d[54] - 1)] = d[1]",
+     "00c334 MinusMinusAffect(Global.d[54])",
+     "00c354 Global.d[46] = -1",
+     "00c37c SetGameState(6)",
+     "00c38c Inv_NewStoryComplete",
+     "00c394 SendMusicRequest(SoundEventRef[362361988])",
+     "00c3a4 Global.d[49] = 1",
+     {
+      "site": "00c3cc",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "00c404 MainActor.d[42] = WayPointRef(level:1101+0002c4@045372b4)",
+       "00c42c MainActor.d[28] = 0",
+       "00c454 ChangeComport(MainActor, Kim1.Rule[24])",
+       "00c46c Action_WaitBoolean(MainActor.d[28], 1)",
+       "00c494 ChangeComport(MainActor, Kim1.Rule[10])",
+       "00c4ac MainActor.d[28] = 0",
+       "00c4d4 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00c4ec Action_WaitBoolean(MainActor.d[28], 1)",
+       "00c514 MainActor.d[28] = 0"
+      ]
+     },
+     "00c53c ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "4": {
+    "scene": "grenier",
+    "rule": "mPere.Rule[21]",
+    "start": "level:1101+0090e8@045400d8",
+    "lastOnly": "0093e8",
+    "waypoint": "level:1101+000024@04537014",
+    "xyz": [
+     1.57647,
+     0.7182,
+     7.78623
+    ],
+    "rules": [
+     24,
+     25,
+     49
+    ],
+    "instructions": [
+     "009168 d[0] = Global.d[55][(Global.d[46] - 1)]",
+     "0091c0 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "009258 Global.d[55][(Global.d[54] - 1)] = d[0]",
+     "0092b0 MinusMinusAffect(Global.d[54])",
+     "0092d0 Global.d[50] = 1",
+     "0092f8 Global.d[46] = -1",
+     "009320 SetGameState(6)",
+     "009330 Inv_NewStoryComplete",
+     "009338 ChangeAction(ActionRef(level:0501+06f364@0853f374))",
+     "009348 Action_GoToPosition(Vector[0](-3.701, -4.1198, 7.7338), 0.2)",
+     "009378 ChangeAction(ActionRef(level:0501+07a1c4@0854a1d4))",
+     "009388 Action_IncTurnPersoAbsDirection(Me, 45, 1)",
+     "0093a8 SendMusicRequest(SoundEventRef[362361988])",
+     "0093b8 Camera_ChangeState(StdCamer, -1)",
+     "0093d0 Camera_ChangeTargetedPerso(StdCamer, MainActor)",
+     {
+      "site": "0093e8",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "009420 MainActor.d[42] = WayPointRef(level:1101+000024@04537014)",
+       "009448 MainActor.d[28] = 0",
+       "009470 ChangeComport(MainActor, Kim1.Rule[24])",
+       "009488 Action_WaitBoolean(MainActor.d[28], 1)",
+       "0094b0 MainActor.d[28] = 0",
+       "0094d8 ChangeComport(MainActor, Kim1.Rule[25])",
+       "0094f0 Action_WaitBoolean(MainActor.d[28], 1)",
+       "009518 MainActor.d[28] = 0"
+      ]
+     },
+     "009540 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   },
+   "5": {
+    "scene": "1etage",
+    "rule": "DS3_Model_Maid.Rule[7]",
+    "start": "level:1101+00f2d8@045462c8",
+    "lastOnly": "00f8c8",
+    "waypoint": "level:1101+000584@04537574",
+    "xyz": [
+     6.16106,
+     -2.87871,
+     -0.07204
+    ],
+    "rules": [
+     24,
+     10,
+     25,
+     49
+    ],
+    "instructions": [
+     "00f500 d[13] = Global.d[55][(Global.d[46] - 1)]",
+     "00f558 Global.d[55][(Global.d[46] - 1)] = Global.d[55][(Global.d[54] - 1)]",
+     "00f5f0 Global.d[55][(Global.d[54] - 1)] = d[13]",
+     "00f648 MinusMinusAffect(Global.d[54])",
+     "00f668 Global.d[51] = 1",
+     "00f690 Global.d[46] = -1",
+     "00f6b8 SetGameState(6)",
+     "00f6c8 Inv_NewStoryComplete",
+     "00f6d0 SendMusicRequest(SoundEventRef[362361988])",
+     "00f6e0 Action_IncrementalTurnAbsDirection(155, 10)",
+     "00f6f8 ChangeAction(ActionRef(level:0501+0ae75c@0857e76c))",
+     "00f708 DeactivateChannel(Module[38])",
+     {
+      "site": "00f718",
+      "guard": "If(((d[8] == 1) && (d[10] == 0)))",
+      "yes": [
+       "00f760 ActivateChannel(Module[51])"
+      ],
+      "no": [
+       "00f778 DeactivateChannel(Module[51])"
+      ]
+     },
+     {
+      "site": "00f788",
+      "guard": "If(((d[9] == 1) && (d[11] == 0)))",
+      "yes": [
+       "00f7d0 ActivateChannel(Module[52])"
+      ],
+      "no": [
+       "00f7e8 DeactivateChannel(Module[52])"
+      ]
+     },
+     "00f7f8 Action_Wait(850)",
+     "00f808 iBottleOfMilk.SetPersoAbsolutePosition(Vector[0](5.9881, 0.613, 0.9861))",
+     "00f840 ActivateObject(iBottleOfMilk)",
+     "00f850 iBottleOfMilk.ChangeOneCustomBit(1, 0)",
+     "00f878 Action_WaitEndOfAction",
+     "00f880 d[11] = 1",
+     "00f898 d[9] = 0",
+     "00f8b0 Camera_ChangeState(StdCamer, -1)",
+     {
+      "site": "00f8c8",
+      "guard": "If((Global.d[54] == 0))",
+      "yes": [
+       "00f900 MainActor.d[42] = WayPointRef(level:1101+000584@04537574)",
+       "00f928 MainActor.d[28] = 0",
+       "00f950 ChangeComport(MainActor, Kim1.Rule[24])",
+       "00f968 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00f990 ChangeComport(MainActor, Kim1.Rule[10])",
+       "00f9a8 MainActor.d[28] = 0",
+       "00f9d0 ChangeComport(MainActor, Kim1.Rule[25])",
+       "00f9e8 Action_WaitBoolean(MainActor.d[28], 1)",
+       "00fa10 MainActor.d[28] = 0"
+      ]
+     },
+     "00fa38 ChangeComport(MainActor, Kim1.Rule[49])"
+    ]
+   }
+  },
+  "kim49": {
+   "guards": [
+    [
+     "0162b4",
+     "If((d[48] != -1))",
+     false
+    ],
+    [
+     "016dec",
+     "If((Global.d[54] != 0))",
+     false
+    ]
+   ],
+   "then": [
+    "017694 ChangeMyComport(Kim1.Rule[64])"
+   ]
+  },
+  "kim64": [
+   "019e8c SND_KillVoice",
+   "019e94 Action_ExecuteAction(ActionRef(fix:0500+169cf8@02839d08))",
+   "019ea4 ChangeComport(iDummyDJ, mDummyDJ.Rule[7])",
+   "019ebc Action_WaitBoolean(iDummyDJ.d[4], 1)",
+   "019ee4 iDummyDJ.d[4] = 0",
+   "019f0c ChangeMap('fin')"
+  ],
+  "dj7": [
+   {
+    "site": "01f91c",
+    "guard": "If((d[0] <= 0))",
+    "yes": [
+     "01f944 d[4] = 1",
+     "01f95c ChangeMyComport(mDummyDJ.Rule[3])"
+    ],
+    "no": [
+     "01f974 Action_WaitNextTime(100)",
+     "01f984 d[0] = (d[0] - 8)",
+     {
+      "site": "01f9ac",
+      "guard": "If((d[0] < 0))",
+      "yes": [
+       "01f9d4 d[0] = 0"
+      ]
+     },
+     "01f9ec SND_ChangeVolumeMusic(d[0])"
+    ]
+   }
+  ],
+  "fin": {
+   "levelRules": 360,
+   "globalReads": [],
+   "credits": {
+    "rule": "mConclusionLaura.Rule[0]",
+    "site": "005114"
+   }
+  }
+ }
+}

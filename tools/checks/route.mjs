@@ -21,7 +21,7 @@ try{
  await page.goto((process.env.LAURA_URL||'http://127.0.0.1:4209/playmobil_laura/')+'?debug'+(process.env.EXTRA||''));
  await page.waitForSelector('#languages button');
  await shot('chooser');
- await page.locator('#languages [lang="'+locale+'"]').click();
+ await page.locator('#languages [lang="'+locale.replace(/-p3$/,'-x-p3')+'"]').click();
  const wait=ms=>page.waitForTimeout(ms);
  for(const cmd of process.argv.slice(3).length?process.argv.slice(3):['wait:5500','shot:boot']){
   const [action,arg]=cmd.split(':');

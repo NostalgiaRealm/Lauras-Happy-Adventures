@@ -101,3 +101,29 @@ The [MSAA readout](../evidence/android-touch/final/fallback.png) showed the requ
 The 300 ms stick press changed Y from −1.254 to −1.953. The bag button opened state 31. The entire bag, gem and No Item text fit the frame. Returning to portrait and leaving fullscreen preserved actor 60862892 and position. At five seconds after leaving fullscreen, the actual viewport, canvas and target matched. The capture was repeated once Chrome had fully settled. Pause and Back worked at the new positions, switching modes 9 → 15 → 9. All nine [capture reports](../evidence/android-touch/final/) had matching canvas and viewport dimensions, matching DPR 2 targets, no held keys and no overlap or obstruction errors.
 
 A second [fullscreen timing trace](../evidence/android-touch/final/bars-timing.json) sampled the live page approximately every 80 ms, recording changes only. On exit, Chrome briefly reported a 360 × 752 inner viewport while the canvas had already returned to 360 × 696. The target matched the canvas on the next sample, 79 ms later. The inner viewport matched the canvas 239 ms after the first exit sample and stayed aligned through the remaining 5.8-second wait. This reproduction showed a transient browser-bar transition, with no persistent stale target.
+
+## Android scale and recovery in 1.1.0
+
+A second isolated API 36.1 emulator ran Chrome 134.0.6998.135 on the Asyncify path. It used the browser controls and the local server with the keyboard, mouse, audio output, camera and physical device inputs out of the test. The first page loaded the candidate before final edge rendering changes. The restarted browser used the 905-file stage with the edge fixes. Both checks preceded the last changes to audio and graphics scheduling in the 907-file release.
+
+Both [portrait](../evidence/parity/repairs/android/choose-portrait.json) and [landscape](../evidence/parity/repairs/android/choose-landscape.json) showed all twelve choices. In UK English Pentium III, touch confirmation opened the notebook. The [name](../evidence/parity/repairs/android/name-portrait.json) survived rotation. Confirm and an intro tap reached the bedroom. The original slot and player name here belong only to the test device.
+
+| Check | CSS box | Native buffer | Rendered scene |
+| --- | --- | --- | --- |
+| [Portrait at 1×](../evidence/parity/repairs/android/room-portrait.json) | 360 × 720 | 720 × 1440 | 720 × 1440 |
+| [Drag to 1.5×](../evidence/parity/repairs/android/scaled-portrait.json) | 360 × 720 | 720 × 1440 | 1080 × 2160 |
+| [Rotate and walk at 1.5×](../evidence/parity/repairs/android/room-walk.json) | 800 × 280 | 1600 × 560 | 2400 × 840 |
+| [Reopen at 1.5×](../evidence/parity/repairs/android/post-title.json) | 360 × 720 | 720 × 1440 | 1080 × 2160 |
+| [Reset to 1×](../evidence/parity/repairs/android/post-reset.json) | 360 × 720 | 720 × 1440 | 720 × 1440 |
+
+At 1.5× the portrait touch rectangles and Laura’s position stayed fixed. The [landscape stick input](../evidence/parity/repairs/android/room-walk.jpg) changed Y from −1.263 to −1.759 and released its keys. MSAA was Off. The emulator exposed Off, 2× and 4×. The CSS rotation sometimes preceded the next worker report. The early [landscape](../evidence/parity/repairs/android/scaled-landscape.json) and [portrait](../evidence/parity/repairs/android/scaled-back.json) records show that transient. The table uses settled dimensions. ADB screen capture and event sampling run independently. Use the worker report to identify an allocated buffer.
+
+During the first recovery check, an Android [module update forced Chrome to restart](../evidence/parity/repairs/android/restart.log). The test stopped during that action. The [reopened chooser](../evidence/parity/repairs/android/reopened.json) kept the cogwheel hidden. Holding fullscreen [opened the settings](../evidence/parity/repairs/android/recovery-panel.json) and the checkbox [restored the cogwheel](../evidence/parity/repairs/android/cog-recovered.json). The German Pentium III [settings](../evidence/parity/repairs/android/recovered-settings.jpg) showed 1.5× after the restart. The repeated test hid the button again, held fullscreen, restored the button, reset scale and closed the panel. This verifies setting persistence across restart. The interrupted bedroom session was not used to establish save persistence.
+
+Run `python3 tools/checks/android-scale.py` to audit the [captured reports](../tools/checks/android-scale.py). For a new run use the [touch driver](../tools/checks/android-touch.mjs) with the private environment in `tools/parity/android-env.sh`. Select `p3` in the start sequence above. Wait for playable control in the bedroom, then run the following with the same helper. The `settled` step waits for the worker after a resize. It assumes Auto and a supported scale.
+
+```bash
+run_touch rotate:0 settled shot:room-portrait scale:0.285 settled shot:scaled-portrait
+run_touch rotate:1 settled move:up:280 wait:1000 shot:room-walk
+run_touch rotate:0 settled restoreCog settled shot:post-reset
+```

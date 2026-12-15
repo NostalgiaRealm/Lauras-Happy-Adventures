@@ -1,0 +1,373 @@
+{
+  "tag": "egr3",
+  "hostSha256": {
+    "runtime.js": "246bea74895b125a111036a510a9f2308447335f80bc34d639a21146320a113a",
+    "actors.js": "97de8b621f0e747654680e5886225c5f31f1ae233bd3a0c8f6cbda2c77358594",
+    "errands.js": "e2e399245a21e50fc3deee7e49cb9cc70e52a575b7acaf2a53941d956cb07f53"
+  },
+  "inspected": [
+    {
+      "actor": "iGardenGate_Right",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "36",
+        "0"
+      ],
+      "pointer": "0x3d290"
+    },
+    {
+      "actor": "iGardenGate_Left",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24",
+        "0"
+      ],
+      "pointer": "0x3d390"
+    },
+    {
+      "actor": "iVagabond",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "112",
+        "0"
+      ],
+      "pointer": "0x3d490"
+    },
+    {
+      "actor": "iGardenGate_Right",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "36",
+        "0"
+      ],
+      "pointer": "0x3d290"
+    },
+    {
+      "actor": "iGardenGate_Left",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "24",
+        "0"
+      ],
+      "pointer": "0x3d390"
+    },
+    {
+      "actor": "iVagabond",
+      "path": [
+        "4",
+        "16",
+        "0",
+        "0",
+        "0",
+        "0",
+        "112",
+        "0"
+      ],
+      "pointer": "0x3d490"
+    }
+  ],
+  "checkpoint": "424e2577e6efd1eaab7930e8e88156dd2945f4aff4bde882f6c7e7e4a7274bd4  work/parity/usstory/completed.json",
+  "language": {
+    "family": "esus",
+    "locale": "en-US",
+    "requested": "US",
+    "address": "7356a0",
+    "actual": "US"
+  },
+  "observerFrames": 2840,
+  "sha256Frames": "12e4b25587cc445e8cee356b97f5a2fb84348815ad898eb36332bde678116e7a",
+  "stress": [],
+  "shots": {
+    "restored": {
+      "tick": 344,
+      "s": "1etage",
+      "k": 9,
+      "p": [
+        8.195,
+        4.546,
+        -0.128,
+        -34.07
+      ],
+      "r": 1,
+      "t": null
+    },
+    "entry": {
+      "tick": 329,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        -5.999,
+        6.196,
+        0.032,
+        93.15
+      ],
+      "r": 1,
+      "t": null
+    },
+    "gout6": {
+      "tick": 680,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        0.213,
+        5.645,
+        0.035,
+        90
+      ],
+      "r": 1,
+      "t": null
+    },
+    "outside6": {
+      "tick": 763,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        5.039,
+        4.896,
+        0.042,
+        81.2
+      ],
+      "r": 1,
+      "t": null
+    },
+    "outside-pt": {
+      "tick": 1291,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        0.568,
+        4.428,
+        0.036,
+        -89.37
+      ],
+      "r": 1,
+      "t": null
+    },
+    "turn1": {
+      "tick": 1537,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        -2.243,
+        4.277,
+        0.032,
+        -90
+      ],
+      "r": 1,
+      "t": null
+    },
+    "inside1": {
+      "tick": 1669,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        -6.5,
+        4.761,
+        0.032,
+        -102.35
+      ],
+      "r": 1,
+      "t": null
+    },
+    "exit": {
+      "tick": 303,
+      "s": "marelle_4",
+      "k": 9,
+      "p": [
+        -8.141,
+        -36.098,
+        10.865,
+        -23.77
+      ],
+      "r": 1,
+      "t": null
+    },
+    "restored-again": {
+      "tick": 456,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        -6.065,
+        6.204,
+        0.032,
+        89.6
+      ],
+      "r": 1,
+      "t": null
+    },
+    "goutbench": {
+      "tick": 1053,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        0.432,
+        4.451,
+        0.036,
+        90
+      ],
+      "r": 1,
+      "t": null
+    },
+    "againoutside": {
+      "tick": 1148,
+      "s": "jardin",
+      "k": 9,
+      "p": [
+        5.154,
+        4.873,
+        0.042,
+        90
+      ],
+      "r": 1,
+      "t": null
+    }
+  },
+  "gateTransitions": [
+    {
+      "tick": 85,
+      "kim": 24,
+      "xy": [
+        -7.989,
+        6.079
+      ],
+      "leaf": "right",
+      "rule": 1,
+      "degrees": -90,
+      "outside": 0
+    },
+    {
+      "tick": 85,
+      "kim": 24,
+      "xy": [
+        -7.989,
+        6.079
+      ],
+      "leaf": "left",
+      "rule": 1,
+      "degrees": 90,
+      "outside": 0
+    },
+    {
+      "tick": 535,
+      "kim": 7,
+      "xy": [
+        -1.759,
+        5.625
+      ],
+      "leaf": "left",
+      "rule": 2,
+      "degrees": 90,
+      "outside": 0
+    },
+    {
+      "tick": 630,
+      "kim": 7,
+      "xy": [
+        -1.394,
+        5.388
+      ],
+      "leaf": "left",
+      "rule": 3,
+      "degrees": 27.97,
+      "outside": 0
+    },
+    {
+      "tick": 786,
+      "kim": 1,
+      "xy": [
+        5.039,
+        4.896
+      ],
+      "leaf": "left",
+      "rule": 1,
+      "degrees": 90,
+      "outside": 0
+    },
+    {
+      "tick": 1322,
+      "kim": 7,
+      "xy": [
+        -0.271,
+        4.297
+      ],
+      "leaf": "right",
+      "rule": 3,
+      "degrees": -90,
+      "outside": 1
+    },
+    {
+      "tick": 1433,
+      "kim": 7,
+      "xy": [
+        -0.425,
+        4.603
+      ],
+      "leaf": "right",
+      "rule": 2,
+      "degrees": -152.03,
+      "outside": 1
+    },
+    {
+      "tick": 95,
+      "kim": 24,
+      "xy": [
+        -7.992,
+        6.216
+      ],
+      "leaf": "right",
+      "rule": 1,
+      "degrees": -90,
+      "outside": 0
+    },
+    {
+      "tick": 939,
+      "kim": 44,
+      "xy": [
+        -1.718,
+        4.451
+      ],
+      "leaf": "right",
+      "rule": 3,
+      "degrees": -90,
+      "outside": 0
+    },
+    {
+      "tick": 1001,
+      "kim": 1,
+      "xy": [
+        0.432,
+        4.451
+      ],
+      "leaf": "right",
+      "rule": 2,
+      "degrees": -152.03,
+      "outside": 0
+    }
+  ],
+  "benchTransitions": []
+}

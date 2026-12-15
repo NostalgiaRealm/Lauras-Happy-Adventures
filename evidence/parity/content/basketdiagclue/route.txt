@@ -1,0 +1,55 @@
+pressure Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:restored basket
+Tab wait:750 ArrowDown wait:460 shot:damaged-item Space wait:350 Tab wait:750 settle:5000 go:-2.36:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 run:16:5:0.6 run:18.1:17.65:0.6 run:29:17.65:0.6 run:37.5:17.65:0.65 run:40:17.65:0.6 run:39.7:14 run:41:13 run:48.6:14:0.6 shot:north-road run:48.6:23.5 run:62:23.5 run:63:30.54 run:70:30.5 shot:wait-north basketActivate wait:3100 obs shot:diagnostic-start
+basketActivate wait:1350 obs
+follow:iLBJardin:1.04 shot:flower-near Space:170:850 shot:flower-start wait:2800 shot:flower-reply wait:4600 shot:flower-later wait:5600 shot:flower-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower-moved
+follow:iLBJardin:0.93 Space:165:680 shot:flower2-start wait:2400 shot:flower2-reply wait:5300 shot:flower2-later wait:4800 shot:flower2-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower2-moved
+run:49:23.5 run:48.6:14 shot:corner follow:iLBJardin:0.93 Space:165:680 shot:flower3-start wait:2400 shot:flower3-reply wait:5300 shot:flower3-later wait:4800 shot:flower3-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower3-moved
+go:53.4:20 run:55.5:21.3 run:56.2:23.4 shot:break-free
+run:59.3:23.5 run:62.1:23.5 run:63:30.54 run:68:30.54 shot:reaquire
+run:63.2:30.3 run:62.6:23.67 shot:east-street
+run:49:23.5 run:48.6:14 shot:near-south
+follow:iLBJardin:0.93 Space:165:680 shot:flower4-start wait:2400 shot:flower4-reply wait:5300 shot:flower4-later wait:4800 shot:flower4-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower4-moved
+obs shot:flower-complete settle:18600 shot:flower-idle ArrowLeft:310:440 ArrowUp:610:620 shot:flower-advance
+bag:0 settle:4300  Tab:155:740 shot:bag0 ArrowRight:135:500 shot:bag1 ArrowRight:135:500 shot:bag2 ArrowRight:135:500 shot:bag3 ArrowRight:135:500 shot:bag4 ArrowDown:135:500 shot:bag9
+Space:165:370 Tab:165:830 settle:6200 follow:iLBJardin:0.93 Space:165:680 shot:case-start wait:2400 shot:case-reply wait:5300 shot:case-later wait:4800 shot:case-control ArrowLeft:255:290 ArrowUp:430:470 shot:case-moved
+run:48.6:23.5 shot:straight follow:iLBJardin:0.93 Space:165:680 shot:case2-start wait:2400 shot:case2-reply wait:5300 shot:case2-later wait:4800 shot:case2-control ArrowLeft:255:290 ArrowUp:430:470 shot:case2-moved
+obs shot:case-complete settle:18600 shot:case-idle ArrowLeft:310:440 ArrowUp:610:620 shot:case-advance bag:0 settle:4300 Tab wait:750 ArrowDown wait:460 ArrowRight wait:360 shot:bottle-item Space wait:350 Tab wait:750 settle:5000 shot:bottle-ready
+follow:iLBJardin:0.93 Space:165:680 shot:bottle-start wait:2400 shot:bottle-reply wait:5300 shot:bottle-later wait:6500 settle:18500 shot:bottle-control ArrowLeft:255:290 ArrowUp:430:470 shot:bottle-moved
+basketActivate run:76:30.54 shot:bottle-east
+obs
+obs
+wait:4200 follow:iLBJardin:0.93 Space:165:680 shot:bottle2-start wait:2400 shot:bottle2-reply wait:5300 shot:bottle2-later wait:6500 settle:18500 shot:bottle2-control ArrowLeft:255:290 ArrowUp:430:470 shot:bottle2-moved
+bag:0 settle:4300 Tab wait:750 ArrowRight wait:360 shot:spoon-item Space wait:350 Tab wait:750 settle:5000 follow:iLBJardin:0.93 Space:165:680 shot:spoon-start wait:2400 shot:spoon-reply wait:5300 shot:spoon-later wait:6500 settle:18500 shot:spoon-control ArrowLeft:255:290 ArrowUp:430:470 shot:spoon-moved
+bag:0 settle:4300 shot:empty follow:iLBJardin:0.93 Space:165:680 shot:empty-start wait:2400 shot:empty-reply wait:5300 shot:empty-later wait:6500 settle:18500 shot:empty-control ArrowLeft:255:290 ArrowUp:430:470 shot:empty-moved
+run:80.5:30.64 run:84:30.64 wait:4900 settle:7500 shot:arrival
+Tab wait:750 ArrowDown wait:460 ArrowRight wait:360 shot:village-bottle-item Space wait:350 Tab wait:750 settle:5000 basketActivate wait:2300 obs shot:village-active
+obs
+obs
+basketActivate wait:2300 obs
+obs
+wait:3200 follow:iLBVillage:0.93 Space:165:680 shot:village-bottle-start wait:2400 shot:village-bottle-reply wait:5300 shot:village-bottle-later wait:6500 settle:18500 shot:village-bottle-control ArrowLeft:255:290 ArrowUp:430:470 shot:village-bottle-moved
+run:80.5:30.64 run:84:30.64 wait:4900 settle:7500 shot:village-retry go:257.4:-0.6 turn:-90 shot:intercept basketActivate wait:2300 obs
+obs
+basketActivate wait:2300 obs
+basketActivate wait:2300 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+wait:850 obs
+follow:iLBVillage:0.93 Space:165:680 shot:bottle-v2-start wait:2400 shot:bottle-v2-reply wait:5300 shot:bottle-v2-later wait:6500 settle:18500 shot:bottle-v2-control ArrowLeft:255:290 ArrowUp:430:470 shot:bottle-v2-moved
+Tab wait:750 ArrowDown wait:460 ArrowRight wait:360 shot:village-bottleagain-item Space wait:350 Tab wait:750 settle:5000 follow:iLBVillage:0.93 Space:165:680 shot:bottle-v3-start wait:2400 shot:bottle-v3-reply wait:5300 shot:bottle-v3-later wait:6500 settle:18500 shot:bottle-v3-control ArrowLeft:255:290 ArrowUp:430:470 shot:bottle-v3-moved
+bag:0 settle:4300 Tab wait:750 ArrowDown wait:460 shot:village-flower-item Space wait:350 Tab wait:750 settle:5000 follow:iLBVillage:0.93 Space:165:680 shot:flower-v-start wait:2400 shot:flower-v-reply wait:5300 shot:flower-v-later wait:6500 settle:18500 shot:flower-v-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower-v-moved
+run:262:-.64 run:265:-8 run:268:-20 shot:turn-town
+follow:iLBVillage:0.93 Space:165:680 shot:flower-v2-start wait:2400 shot:flower-v2-reply wait:5300 shot:flower-v2-later wait:6500 settle:18500 shot:flower-v2-control ArrowLeft:255:290 ArrowUp:430:470 shot:flower-v2-moved
+bag:0 settle:4300 Tab wait:750 ArrowRight wait:360 ArrowRight wait:360 ArrowRight wait:360 ArrowRight wait:360 shot:case-village-item Space wait:350 Tab wait:750 settle:5000 follow:iLBVillage:0.93 Space:165:680 shot:case-v-start wait:2400 shot:case-v-reply wait:5300 shot:case-v-later wait:6500 settle:18500 shot:case-v-control ArrowLeft:255:290 ArrowUp:430:470 shot:case-v-moved

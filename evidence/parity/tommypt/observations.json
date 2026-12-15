@@ -1,0 +1,462 @@
+{
+  "profile": "pt-PT",
+  "browser": "159.0.8154.58",
+  "localBuild": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+  "fromFreshNotebook": false,
+  "start": "2026-12-15T19:17:18.378Z",
+  "end": "2026-12-15T19:17:44.241Z",
+  "progressFileSHA256": "15b742223c622c76ed7ca846a88261c6c9838a5c88268882f205328a67cc5eb7",
+  "steps": 13,
+  "inputCommands": 33,
+  "blockedMoves": 1,
+  "pressureIntervals": 12,
+  "highestFrameBytes": 96369184,
+  "lowestFrameGap": 116669440,
+  "peak": {
+    "step": "0007",
+    "live": 96616896
+  },
+  "minimum": {
+    "step": "0007",
+    "freeContiguous": 116669440,
+    "safeGapAtSample": 116669440
+  },
+  "issues": [
+    {
+      "time": "2026-12-15T19:17:44.149Z",
+      "kind": "error",
+      "message": "RuntimeError: unreachable\n    at BAD_INDIRECT_CALL (wasm://wasm/02d8e706:wasm-function[28]:0xb794)\n    at LAURA_FUN_0048b490_0048b490 (wasm://wasm/02d8e706:wasm-function[6778]:0x297ebd)\n    at LAURA_FUN_0048c5c0_0048c5c0 (wasm://wasm/02d8e706:wasm-function[6784]:0x29bd64)\n    at LAURA_GLI_vUnloadTexture_00474380 (wasm://wasm/02d8e706:wasm-function[6479]:0x236864)\n    at LAURA_GLI_TEX_vKillMemoryChannel_00472440 (wasm://wasm/02d8e706:wasm-function[6439]:0x22d427)\n    at LAURA_GLI_vKillMemoryChannel_0046c550 (wasm://wasm/02d8e706:wasm-function[6356]:0x21583f)\n    at LAURA_GEO_xFreeMemoryChannel_00456f60 (wasm://wasm/02d8e706:wasm-function[6051]:0x1bb4e8)\n    at LAURA_FUN_0040ac30_0040ac30 (wasm://wasm/02d8e706:wasm-function[4329]:0x5c261)\n    at LAURA_FUN_00404550_00404550 (wasm://wasm/02d8e706:wasm-function[4211]:0x3c903)\n    at LAURA_FUN_004052e0_004052e0 (wasm://wasm/02d8e706:wasm-function[4222]:0x40d12)",
+      "lastFile": "D:\\GameData\\World\\Levels\\2etage\\2etage.lan",
+      "recent": [
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ],
+        [
+          "IDirect3DTexture2::Release",
+          "48b4aa"
+        ],
+        [
+          "IDirectDrawSurface4::Release",
+          "48b4d2"
+        ]
+      ],
+      "frame": {
+        "decorating": false,
+        "inventory": false,
+        "editing": false,
+        "name": "",
+        "scene": "1etage",
+        "state": 9,
+        "actor": 79305963,
+        "position": [
+          10.271036148071289,
+          2.334679365158081,
+          1.0219721794128418
+        ]
+      },
+      "address": 0
+    },
+    {
+      "time": "2026-12-15T19:17:44.241Z",
+      "issue": "RuntimeError: unreachable\n    at BAD_INDIRECT_CALL (wasm://wasm/02d8e706:wasm-function[28]:0xb794)\n    at LAURA_FUN_0048b490_0048b490 (wasm://wasm/02d8e706:wasm-function[6778]:0x297ebd)\n    at LAURA_FUN_0048c5c0_0048c5c0 (wasm://wasm/02d8e706:wasm-function[6784]:0x29bd64)\n    at LAURA_GLI_vUnloadTexture_00474380 (wasm://wasm/02d8e706:wasm-function[6479]:0x236864)\n    at LAURA_GLI_TEX_vKillMemoryChannel_00472440 (wasm://wasm/02d8e706:wasm-function[6439]:0x22d427)\n    at LAURA_GLI_vKillMemoryChannel_0046c550 (wasm://wasm/02d8e706:wasm-function[6356]:0x21583f)\n    at LAURA_GEO_xFreeMemoryChannel_00456f60 (wasm://wasm/02d8e706:wasm-function[6051]:0x1bb4e8)\n    at LAURA_FUN_0040ac30_0040ac30 (wasm://wasm/02d8e706:wasm-function[4329]:0x5c261)\n    at LAURA_FUN_00404550_00404550 (wasm://wasm/02d8e706:wasm-function[4211]:0x3c903)\n    at LAURA_FUN_004052e0_004052e0 (wasm://wasm/02d8e706:wasm-function[4222]:0x40d12)"
+    }
+  ],
+  "gemCollectedFlagSet": {},
+  "observedSoundsByGroup": {
+    "3": 2,
+    "1": 42,
+    "2": 2,
+    "5": 1,
+    "4": 3
+  },
+  "stateEvents": [
+    [
+      "2026-12-15T19:17:17.401Z",
+      "marelle_4",
+      9
+    ],
+    [
+      "2026-12-15T19:17:18.420Z",
+      "marelle_4",
+      19
+    ],
+    [
+      "2026-12-15T19:17:23.519Z",
+      "marelle_4",
+      9
+    ],
+    [
+      "2026-12-15T19:17:26.379Z",
+      "1etage",
+      9
+    ]
+  ],
+  "checkpoints": {},
+  "heldChangesRecorded": [],
+  "visits": [
+    [
+      "0001",
+      "marelle_4"
+    ],
+    [
+      "0007",
+      "1etage"
+    ]
+  ],
+  "milestones": [
+    {
+      "step": "0001",
+      "command": "start",
+      "scene": "marelle_4",
+      "story": 4294967295,
+      "complete": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 5
+    },
+    {
+      "step": "0007",
+      "command": "Enter",
+      "scene": "1etage",
+      "story": 4294967295,
+      "complete": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 1
+    }
+  ],
+  "startedFrom": {
+    "path": "work/parity/xlang/nlfourth-pt-pt.json",
+    "sha256": "0284f64c961a754b06d6164e505b89cdc36f24f8dc567beeb0991e09b5e7d511"
+  },
+  "globalChanges": [
+    [
+      "0001",
+      "marelle_4",
+      {
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0,
+        "23": 0,
+        "24": 0,
+        "25": 0,
+        "26": 0,
+        "27": 0,
+        "28": 0,
+        "29": 0,
+        "30": 0,
+        "31": 0,
+        "32": 0,
+        "33": 0,
+        "34": 0,
+        "35": 0,
+        "36": 0,
+        "37": 0,
+        "38": 0,
+        "39": 0,
+        "40": 0,
+        "41": 0,
+        "42": 0,
+        "43": 0,
+        "44": 0,
+        "45": 0,
+        "46": 4294967295,
+        "47": 0,
+        "48": 0,
+        "49": 0,
+        "50": 0,
+        "51": 0,
+        "52": 335,
+        "53": 25,
+        "54": 5,
+        "59": 0
+      }
+    ],
+    [
+      "0007",
+      "1etage",
+      {
+        "6": 1,
+        "7": 1,
+        "8": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "12": 1,
+        "13": 1,
+        "14": 1,
+        "22": 1,
+        "23": 1,
+        "24": 1,
+        "25": 1,
+        "26": 1,
+        "28": 1,
+        "29": 1,
+        "33": 1,
+        "34": 1,
+        "35": 1,
+        "36": 1,
+        "37": 1,
+        "39": 1,
+        "47": 1,
+        "48": 1,
+        "50": 1,
+        "51": 1,
+        "54": 1,
+        "59": 1
+      }
+    ]
+  ],
+  "frontGate": []
+}

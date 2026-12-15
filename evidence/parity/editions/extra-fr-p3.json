@@ -1,0 +1,990 @@
+{
+ "profile": "fr-p3",
+ "browser": "159.0.8154.58",
+ "build": {
+  "base": "http://127.0.0.1:18954/playmobil_laura/",
+  "runtimeCount": 875,
+  "sortedPathsAndDigestsSha256": "d7af3e2c6f511efb0750e74cb07c59ee816a431abe819822f5290d89ffe58b90",
+  "servedChecks": {
+   "assets/editions/de-p3.json": "8e4eff046c46b6e208affeb2745c2f810c5c194f3f9761833e19b3bc350d1c68",
+   "assets/editions/de.json": "a3a04dfda332c08c27cb5c7609892b8c761f7a770740ff89bfb9d392ddf229c1",
+   "assets/editions/en-GB-p3.json": "9b823ceccfc0af3e537ad2f5f735b23dfd56d201208cc6cf7f3e7ef392b58668",
+   "assets/editions/en-GB.json": "604c602a048139f148b04cff7bbe70a3d9bb0d0f0d003208766022c1966dad82",
+   "assets/editions/en-US.json": "2f64417f651ef6e2bf488d86e5115614bf98ee530f007c205e347f48e084f485",
+   "assets/editions/es.json": "f85e85c8fecfed34677acbeea28edc12c66e76d40f9d909618c37967b8f706a0",
+   "assets/editions/fr-p3.json": "12b35796fe4c9a11d6fdbaa1d995a89f6d5bad94c8a976e7851c034d64742cb3",
+   "assets/editions/fr.json": "b60fe9cdb97c00a15bc40465ccfafb511d1792c968ae46416a52f4dfc19b4432",
+   "assets/editions/it.json": "73ce17097f625ce6be1c1d7d892a9b1de4a9e049e97fc0ebd63d21a95954a239",
+   "assets/editions/nl.json": "193e5da99bf4a3515c101f9b3e7ab2017fb1ac9154e6ddc541e9c988928220ef",
+   "assets/editions/pt-BR.json": "11c92ab20da65d89087cc310f5b7459ccd4b6dd2eab7a8a6d4ec120ea2c660be",
+   "assets/editions/pt-PT.json": "6d84a0a4dd53529522213bc353bcbd2145dee2f1feb4049e4a0c2ecd7642fb23",
+   "game/engines.json": "6a513c64bb292dda66aab66cc44a7da90ce2e6a5b97722018495fa90190b2a24",
+   "index.html": "10046074882b61e511724fbacbcc314cd761931a6980f0442867662fff7d86fe",
+   "source/host/asyncify.js": "376f3182d7a49923614619afad0a4a0a47be052fe70650192ceb2440ae795315",
+   "source/host/audio.js": "cc1ed2ee9edd90c4f9a0e0f963c377e930b1728204d346e4f377d6a1259affac",
+   "source/host/crt.js": "b79633bb7b5820544325b9ded731e78e6407a530ef116998def12d6830950816",
+   "source/host/cutscenes.js": "88591fa5ea494b9e5b0523b3e455ca464fba6ea034db816adcb4b6f27ffb2ab9",
+   "source/host/dialogue.js": "06ab4945ffc60bf2be1a024d6a147f8160e9acdb19fe9c8e2358d45b526c4ce8",
+   "source/host/directx.js": "4d268b7b5ebfdf5f05bbe0e92247bca0dccbf526ee5f75b5fe1ba376d941659d",
+   "source/host/fflate-LICENSE.txt": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+   "source/host/files.js": "5329382ebe50f81ee46ba5856d53162f30e9128faca871d82e5fb3976d8eb8a9",
+   "source/host/inflate.js": "8cc1f687e0159e977addb6b85e274dbd11e622cf151f4fcb7b85d49622ea43e7",
+   "source/host/kernel32.js": "474f2344a1bd0049b1f707decf0ff79fec62fd8503058652378936136c5bc756",
+   "source/host/machine.js": "40ac1f972405b75110739360402e8d9ac35aa6696c0bc560b63b27b9a961c077",
+   "source/host/runtime.js": "40283cf3b452b878adabeb6ddf04032640e73da00a024e4503217f27d2fdc00f",
+   "source/host/threads.js": "1a5d2b185c44846f7ef3416814ca1586c6a181a05a1be97472304a00c304df66",
+   "source/host/vfs.js": "89b00be809a92f2aa686e8187c33a453773a3183b9a1fdd6b89913b1fc0e01b9",
+   "source/host/window.js": "1563178bcbcf8671cb94f90b78cd5c92ac5ab0be79a0b1a221a2a3c97c52e60d",
+   "source/render/d3d.js": "8061c589dbb2d89bd71ca5044ce6a70a371e69b83917c76cac2f35fc279d0b28",
+   "source/render/page-margins.js": "5ebb44565eecf53ea3eb70a31c9dd35d502c6c304c30588e42391ff2e6edea88",
+   "source/web/controls.js": "5521274889407d04385f3cf5d384110e7deeed56e87f52bb43383f56abf3f24c",
+   "source/web/engines.js": "d43958d1cf4831e9654444433803e5bbc09c987e616b6c4ec23abb6a6bfbae55",
+   "source/web/game.css": "bc7a8384950e2b63f7bb823705f05622c825b50cfa3d469ac6bd9e08707a4cf0",
+   "source/web/main.js": "5fde5387224fc2a2225ccfa610ea17206bb2ce7148389ac08e0e3f7eeb39f99a",
+   "source/web/skip-input.js": "34b324f8a97ecc0488fd0fd4d63ddef2bd88a8721dceb4f2c6ba06c196dca93f",
+   "source/web/touch.css": "47476e83d362f85031deda8943da4ac7b55fe9069268cf985d878432b8797572",
+   "source/web/worker.js": "f42060b65147cce5baab7ac6fcbb83994546a93ffb7851228c9aa16d9d1ce71b"
+  }
+ },
+ "entry": "Real opening, then explicit diagnostic level requests and ordinary input.",
+ "diagnosticEntries": [
+  {
+   "scene": "grenier",
+   "afterStep": "0002",
+   "result": [
+    6,
+    "grenier"
+   ]
+  },
+  {
+   "scene": "caverne",
+   "afterStep": "0032",
+   "result": [
+    6,
+    "caverne"
+   ]
+  }
+ ],
+ "sceneChanges": [
+  [
+   "0001",
+   "3rdfloor",
+   "start"
+  ],
+  [
+   "0003",
+   "grenier",
+   "map:grenier"
+  ],
+  [
+   "0033",
+   "caverne",
+   "map:caverne"
+  ]
+ ],
+ "states": [
+  [
+   "0001",
+   "3rdfloor",
+   -1,
+   "start"
+  ],
+  [
+   "0029",
+   "grenier",
+   4,
+   "Space:195:1400"
+  ]
+ ],
+ "speech": [
+  {
+   "step": "0007",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.55:-3.13",
+   "serial": 38,
+   "tick": 521,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  },
+  {
+   "step": "0015",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.1:-2.2",
+   "serial": 39,
+   "tick": 908,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  },
+  {
+   "step": "0015",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.1:-2.2",
+   "serial": 40,
+   "tick": 1426,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  },
+  {
+   "step": "0015",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.1:-2.2",
+   "serial": 43,
+   "tick": 2019,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  },
+  {
+   "step": "0015",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.1:-2.2",
+   "serial": 44,
+   "tick": 2687,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  },
+  {
+   "step": "0015",
+   "scene": "grenier",
+   "task": -1,
+   "command": "run:1.1:-2.2",
+   "serial": 45,
+   "tick": 3430,
+   "resource": "400008",
+   "candidateExtraTargets": [
+    "grenier/mtelescope_identify#1"
+   ]
+  }
+ ],
+ "sharedSpeech": [
+  {
+   "step": "0025",
+   "scene": "grenier",
+   "task": -1,
+   "command": "Space:185:1500",
+   "serial": 65,
+   "tick": 5235,
+   "resource": "240021",
+   "candidateTargets": [
+    "grenier/mpere_introhistoire"
+   ]
+  },
+  {
+   "step": "0060",
+   "scene": "caverne",
+   "task": 4,
+   "command": "near:iMineCart:1.55",
+   "serial": 160,
+   "tick": 2656,
+   "resource": "270078",
+   "candidateTargets": [
+    "caverne/mdummy_minecart_intro#1",
+    "caverne/minecart_hint#1"
+   ]
+  },
+  {
+   "step": "0106",
+   "scene": "caverne",
+   "task": 4,
+   "command": "near:iFairyDoor:1.75",
+   "serial": 279,
+   "tick": 10064,
+   "resource": "270071",
+   "candidateTargets": [
+    "caverne/fairydoor_hint#1"
+   ]
+  }
+ ],
+ "observations": [
+  {
+   "shot": "attic",
+   "step": "0005",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    4.893,
+    -3.966,
+    7.752,
+    -90
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "telescope",
+   "step": "0009",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    1.909,
+    -3.329,
+    7.752,
+    -71.33
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iDummyTelescope",
+   "model": "mDummyTelescope",
+   "sampled": {
+    "r": 2,
+    "p": [
+     0.512,
+     -3.832,
+     8.4,
+     0
+    ],
+    "ids": "4,73,76"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "telescope-use",
+   "step": "0011",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    1.909,
+    -3.329,
+    7.752,
+    -71.33
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iDummyTelescope",
+   "model": "mDummyTelescope",
+   "sampled": {
+    "r": 2,
+    "p": [
+     0.512,
+     -3.832,
+     8.4,
+     0
+    ],
+    "ids": "4,73,76"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "telescope-reply",
+   "step": "0014",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    1.909,
+    -3.329,
+    7.752,
+    -71.33
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iDummyTelescope",
+   "model": "mDummyTelescope",
+   "sampled": {
+    "r": 2,
+    "p": [
+     0.512,
+     -3.832,
+     8.4,
+     0
+    ],
+    "ids": "4,73,76"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "father-side",
+   "step": "0024",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    -2.099,
+    -3.757,
+    7.752,
+    -56.91
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "father-dialogue",
+   "step": "0026",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    -2.099,
+    -3.757,
+    7.752,
+    -59.74
+   ],
+   "lauraRule": 9,
+   "gameState": 9,
+   "dialogueActive": true
+  },
+  {
+   "shot": "father-choice",
+   "step": "0028",
+   "task": -1,
+   "scene": "grenier",
+   "playerPosition": [
+    -2.099,
+    -3.757,
+    7.752,
+    -59.74
+   ],
+   "lauraRule": 9,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "accepted",
+   "step": "0032",
+   "task": 4,
+   "scene": "grenier",
+   "playerPosition": [
+    -2.099,
+    -3.757,
+    7.752,
+    -59.74
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "mine",
+   "step": "0034",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    0.886,
+    0.867,
+    -0.34,
+    115.03
+   ],
+   "lauraRule": 32,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "mine-idle",
+   "step": "0036",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    0.782,
+    0.807,
+    -0.335,
+    115.03
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iSourisMine",
+   "model": "mSourisMine",
+   "sampled": {
+    "r": 2,
+    "p": [
+     6.215,
+     -1.661,
+     0.178,
+     -96.09
+    ],
+    "ids": "16,83,101"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "mouse1",
+   "step": "0039",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    2.371,
+    0.13,
+    -0.03,
+    18.05
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iSourisMine",
+   "model": "mSourisMine",
+   "sampled": {
+    "r": 3,
+    "p": [
+     3.69,
+     -4.738,
+     0.513,
+     104.66
+    ],
+    "ids": "16,83,101"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "mouse3",
+   "step": "0044",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.284,
+    -0.073,
+    0.261,
+    -5.51
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iSourisMine",
+   "model": "mSourisMine",
+   "sampled": {
+    "r": 3,
+    "p": [
+     3.58,
+     -6.365,
+     0.598,
+     -94.7
+    ],
+    "ids": "16,83,101"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-start",
+   "step": "0048",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.285,
+    -0.073,
+    0.261,
+    -7.3
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 6,
+    "p": [
+     3.221,
+     -5.563,
+     3.743,
+     -15.37
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-near",
+   "step": "0050",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    3.416,
+    -3.885,
+    0.459,
+    -13.23
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 6,
+    "p": [
+     3.221,
+     -5.563,
+     3.743,
+     -15.37
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-fly",
+   "step": "0052",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    3.416,
+    -3.885,
+    0.459,
+    -13.23
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 7,
+    "p": [
+     4.361,
+     -1.828,
+     2.995,
+     162.67
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-return",
+   "step": "0054",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    3.417,
+    -3.886,
+    0.46,
+    179.48
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 7,
+    "p": [
+     4.362,
+     -0.149,
+     2.819,
+     -16.37
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-aisle",
+   "step": "0057",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    3.719,
+    -1.409,
+    0.326,
+    178.51
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 8,
+    "p": [
+     8.453,
+     4.69,
+     2.924,
+     126.38
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "bat-far",
+   "step": "0059",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    5.467,
+    2.816,
+    -0.477,
+    152.23
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false,
+   "target": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "sampled": {
+    "r": 9,
+    "p": [
+     8.873,
+     5.191,
+     3.144,
+     105.25
+    ],
+    "ids": "15,82,99"
+   },
+   "inactiveByStoryGuard": null
+  },
+  {
+   "shot": "cart",
+   "step": "0061",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.715,
+    4.92,
+    -1.027,
+    -171.43
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "jump",
+   "step": "0071",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.507,
+    6.628,
+    0.32,
+    179.77
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "cart-in",
+   "step": "0075",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.491,
+    7.415,
+    -0.445,
+    179.77
+   ],
+   "lauraRule": 25,
+   "gameState": 9,
+   "dialogueActive": true
+  },
+  {
+   "shot": "cart-ride",
+   "step": "0079",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.394,
+    7.619,
+    -0.445,
+    -180
+   ],
+   "lauraRule": 52,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "cart-end",
+   "step": "0083",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.394,
+    7.619,
+    -0.445,
+    -180
+   ],
+   "lauraRule": 52,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "cart-exit",
+   "step": "0085",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.394,
+    7.619,
+    -0.445,
+    -180
+   ],
+   "lauraRule": 52,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "ride-late",
+   "step": "0087",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    4.394,
+    7.619,
+    -0.445,
+    -180
+   ],
+   "lauraRule": 52,
+   "gameState": 9,
+   "dialogueActive": true
+  },
+  {
+   "shot": "cart-finish",
+   "step": "0093",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    96.473,
+    -41.896,
+    -34.381,
+    0
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "ladder-try",
+   "step": "0102",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.812,
+    -43.182,
+    -33.934,
+    0
+   ],
+   "lauraRule": 42,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "ladder-exit",
+   "step": "0104",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.742,
+    -48.331,
+    -29.12,
+    -23.26
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "fairygate",
+   "step": "0107",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.236,
+    -56.692,
+    -27.256,
+    7.24
+   ],
+   "lauraRule": 9,
+   "gameState": 9,
+   "dialogueActive": true
+  },
+  {
+   "shot": "locked-rest",
+   "step": "0111",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.236,
+    -56.692,
+    -27.256,
+    7.24
+   ],
+   "lauraRule": 1,
+   "gameState": 9,
+   "dialogueActive": false
+  },
+  {
+   "shot": "bag",
+   "step": "0113",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.236,
+    -56.692,
+    -27.256,
+    7.24
+   ],
+   "lauraRule": 1,
+   "gameState": 37,
+   "dialogueActive": true
+  },
+  {
+   "shot": "returned",
+   "step": "0116",
+   "task": 4,
+   "scene": "caverne",
+   "playerPosition": [
+    95.236,
+    -56.692,
+    -27.256,
+    7.24
+   ],
+   "lauraRule": 1,
+   "gameState": 37,
+   "dialogueActive": false
+  }
+ ],
+ "errors": [],
+ "testDriverIssues": [],
+ "observedMotion": [
+  {
+   "scene": "caverne",
+   "actor": "iBatPlafond",
+   "model": "mBatPlafond",
+   "firstStepAndPosition": [
+    "0033",
+    [
+     7.059,
+     6.928,
+     3.24
+    ]
+   ],
+   "farthestStepAndPosition": [
+    "0064",
+    [
+     6.863,
+     -4.52,
+     3.999
+    ]
+   ],
+   "rules": [
+    2,
+    3,
+    9
+   ],
+   "distinctPositions": 5
+  },
+  {
+   "scene": "caverne",
+   "actor": "iBatPlafond1",
+   "model": "mBatPlafond",
+   "firstStepAndPosition": [
+    "0033",
+    [
+     8.161,
+     5.087,
+     2.977
+    ]
+   ],
+   "farthestStepAndPosition": [
+    "0064",
+    [
+     6.871,
+     -4.5,
+     4.009
+    ]
+   ],
+   "rules": [
+    2,
+    9
+   ],
+   "distinctPositions": 6
+  },
+  {
+   "scene": "caverne",
+   "actor": "iBatPlafond2",
+   "model": "mBatPlafond",
+   "firstStepAndPosition": [
+    "0033",
+    [
+     3.221,
+     -5.563,
+     3.743
+    ]
+   ],
+   "farthestStepAndPosition": [
+    "0066",
+    [
+     8.9,
+     5.379,
+     3.103
+    ]
+   ],
+   "rules": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "distinctPositions": 17
+  },
+  {
+   "scene": "caverne",
+   "actor": "iBatPlafond3",
+   "model": "mBatPlafond",
+   "firstStepAndPosition": [
+    "0033",
+    [
+     2.221,
+     -5.629,
+     3.498
+    ]
+   ],
+   "farthestStepAndPosition": [
+    "0058",
+    [
+     9.259,
+     5.292,
+     3.088
+    ]
+   ],
+   "rules": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "distinctPositions": 17
+  },
+  {
+   "scene": "caverne",
+   "actor": "iSourisMine",
+   "model": "mSourisMine",
+   "firstStepAndPosition": [
+    "0033",
+    [
+     5.411,
+     -0.303,
+     0.133
+    ]
+   ],
+   "farthestStepAndPosition": [
+    "0046",
+    [
+     3.496,
+     -6.423,
+     0.608
+    ]
+   ],
+   "rules": [
+    1,
+    2,
+    3
+   ],
+   "distinctPositions": 46
+  }
+ ]
+}

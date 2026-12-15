@@ -32,6 +32,12 @@
   aspect-ratio:1;
   background:radial-gradient(circle,#49357459 0 54%,#46356099 55% 100%);
 }
+/* The original room editor uses four directions. Its bottom third contains
+   the complete material selector, including Return at left and Exit at right. */
+#touch[data-mode="decoration"] #stick {
+  bottom: 48%;
+  width: min(32vw, 31vh, 166px);
+}
 #stick::before {
   content:'';
   position:absolute;
@@ -122,4 +128,11 @@
 }
 @media (orientation:portrait) {
   #touch {--bottom:max(7dvh,env(safe-area-inset-bottom))}
+}
+@media (min-aspect-ratio:4/3) and (max-height:600px) {
+  #touch[data-mode="book"] #name-keys {
+    left:auto;
+    right:max(4px,env(safe-area-inset-right));
+    width:min(570px,52vw);
+  }
 }

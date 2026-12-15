@@ -31,7 +31,7 @@ export function installFiles(m, h) {
   api('GetVolumeInformationA', 8, (p,label,n,serial,max,flags,fs,fsLen) => {
     const d = drive(p);
     if (!['C','D'].includes(d)) return fail(3,0);
-    if (label && n) m.writeCStr(label, d === 'D' ? (vfs.iniGet('C:\\Windows\\UbiSoft\\ubi.ini','LAURA','VolumeName') || 'LAURA') : 'WINDOWS', n);
+    if (label && n) m.writeCStr(label, d === 'D' ? (vfs.iniGet('C:\\Windows\\UbiSoft\\ubi.ini',h.family==='p3'?'LAURA P3':'LAURA','VolumeName') || 'LAURA') : 'WINDOWS', n);
     if (fs && fsLen) m.writeCStr(fs, d === 'D' ? 'CDFS' : 'FAT32', fsLen);
     out(serial,d === 'D' ? 0xa1e0 : 1); out(max,255); out(flags,d === 'D' ? 0x80001 : 0x6);
     return 1;

@@ -21,6 +21,7 @@ function resize(d){
   size=d;
   if(!game)return;
   const {h}=game;
+  h.nativeWidth=d.nativeWidth;h.nativeHeight=d.nativeHeight;
   h.width=d.width;h.height=d.height;h.graphics.resize(d.width,d.height,d.msaa);
   send('graphics',{info:h.graphics.dimensions()});
 }
@@ -58,7 +59,7 @@ async function launch(d){
         const intro=warm('intro');
         loading={intro,room:intro.then(()=>warm('room'))};
       }
-      const now=performance.now(),key=f.scene+'/'+f.state+'/'+f.editing+'/'+f.name;
+      const now=performance.now(),key=f.scene+'/'+f.state+'/'+f.decorating+'/'+f.editing+'/'+f.name;
       if(changed!==key || d.debug && now-lastMsg>300){
         changed=key;lastMsg=now;
         const {h,m}=game;
@@ -85,7 +86,8 @@ async function launch(d){
       if(path!==lastPath){send('read',{path,offset,length});lastPath=path;}
     };
   };
-  game=await makeGame({...d,vfs,meta,wasm,map,events,traceCalls:d.debug});
+  // Use any resize received during asset loading for the first framebuffer, too.
+  game=await makeGame({...d,...size,vfs,meta,wasm,map,events,traceCalls:d.debug});
   if(d.debug)self.laura=game;
   game.h.touchKeyEdges=new Map();
   game.h.loadBarrier=(stage)=>{

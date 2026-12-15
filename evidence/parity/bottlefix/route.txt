@@ -1,0 +1,35 @@
+go:5.72:0.29 go:6.25:0.4 look:iBabyBottle shot:see Space settle:6400 shot:stand Tab wait:1350 shot:bag draws:bottle tree:game shot:bottlewait
+Tab wait:850 go:6.42:-.94 look:iSpoon settle:4300 Space settle:7600 Tab wait:750 shot:spoonbag ArrowRight shot:spoonpreview draws:spoon
+Tab wait:850 go:5.7:-1.6 go:5.77:1.8 go:3.35:3.05 go:2.66:3.08 face:1.55:3.04 Space wait:2500 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8 Space skip:8600 shot:choosing Space settle:12000 shot:tommy
+go:-0.55:-2.92 face:0.59:-3.8 Space skip:9200 shot:choosing2 Space settle:13000 shot:tommy2
+go:-.68:0 go:.5:3.05 face:1.6:3.06 Space skip:2700 go:3.56:2.89 go:5.76:1.75 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:4000 settle:5500 shot:stair go:4.84:2.73 go:4.59:-2.93 go:6.78:-3.24 go:6.9:-0.57 wait:3700 settle:5400 shot:bonelevel go:7.91:3.34 go:6.11:3.87 look:iCabinet Space settle:4000 look:iOs Space settle:5100 Tab wait:750 shot:bone0 ArrowRight ArrowRight wait:650 shot:bone2 draws:bone
+Tab wait:840 go:7.84:3.26 go:7.84:-1.6 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:75:-39.25 run:68:-38 go:64.46:-39.13 face:64:-40.1 shot:fixedclues Space settle:14000 Tab wait:750 shot:fixedbag ArrowRight ArrowRight ArrowRight ArrowRight shot:fixedpetal
+ArrowRight shot:wraprow ArrowDown shot:bottomrow ArrowUp shot:uprow
+Tab wait:660 Escape wait:650 shot:menuq ArrowDown ArrowDown Enter wait:1400 shot:qreturn
+reload wait:1300 Enter wait:900 skip:1400 shot:loadsaved Enter wait:6100 settle:9300 shot:resumed Tab wait:750 shot:resumedbag
+Escape wait:900 shot:escmenu
+Escape wait:950 shot:afteresc
+Enter wait:1400 shot:games ArrowLeft wait:430 shot:prev ArrowRight wait:430 shot:next ArrowUp wait:430 shot:up
+ArrowDown wait:630 shot:selectliv Enter wait:1400 shot:activity
+Escape wait:800 shot:restoredmenu ArrowDown:125:860 shot:firstfile Enter:95:900 shot:options
+settle:4400 shot:loaded Tab wait:830 shot:loadedbag
+Tab wait:700 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 go:7.85:-1.7 go:7.91:3.34 go:1.76:3.06 turn:-90 Space skip:2600 wait:830 run:-3:3.1 run:-8.5:3.1 go:-9.54:1.55 go:-10.46:-.32 turn:-90 Space skip:4100 wait:4100 settle:7200 shot:againyard run:-19.7:-13 run:-19.7:-18.5 near:iToy:1.05 Space settle:6500 Tab wait:720 ArrowDown ArrowRight shot:toy
+Space Tab settle:5200 near:iChien:1.55 shot:toydog Space skip:2600 shot:dogplays settle:16500 shot:threwtoy
+near:iToy:1.04 Space settle:7700 shot:toyreturned Tab wait:730 ArrowDown ArrowRight shot:playagain
+ArrowUp ArrowLeft ArrowLeft shot:unearnedbone
+ArrowLeft ArrowLeft shot:snack Space Tab settle:5300 near:iChien:1.55 Space skip:2600 shot:feddog settle:18000 shot:notclued
+near:iChien:1.04 wait:340 look:iChien shot:bydog Space skip:3400 shot:dogfood settle:15100 shot:dogafter Tab wait:750 ArrowRight ArrowRight shot:afterfeed
+Tab wait:830 run:-19.7:-13 run:-19.6:-10 wait:1100 run:-19.7:-18.5 near:iChien:1.55 wait:850 look:iChien Space skip:3200 shot:dogfed2 settle:16600 shot:dogafter2
+run:-12:-20 near:iBowl:1.04 wait:340 look:iBowl shot:bowlbefore Space skip:4200 shot:dogbiscuit settle:18500 shot:dogbiscuitdone Tab wait:750 ArrowRight ArrowRight ArrowRight shot:stillpetal
+Tab wait:670 run:-12.85:-15 run:-15.58:-12.3 go:-15.72:-9.29 turn:180 Space skip:3200 wait:4000 settle:5300 go:-9.59:1.55 run:-8.5:3.26 run:-3:3.09 go:.99:3.1 turn:90 Space skip:2600 wait:800 run:7.84:3.1 go:7.84:-1.6 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:front2 run:16:17.75 run:27.5:18 run:39.6:18 run:39.7:17.81 run:41:13 run:48.6:14 run:48.6:23.5 run:62:23.5 run:63:30.54 run:76:30.62 run:84:30.64 wait:4900 settle:7500 run:262:-.64 run:265:-8 run:268:-20 run:280:-20 run:296:-21 run:304.5:-22 near:iJester:1.55 shot:noMilkJester Space skip:2600 shot:jesterfirst settle:17400 shot:noMilkAnswer
+follow:iJester:1.55 Space skip:3300 shot:earlyjest settle:13000 shot:earlyreply
+Tab wait:750 ArrowRight ArrowRight shot:caseearly Space Tab settle:5200 follow:iJester:1.55 Space skip:3200 shot:earlycase settle:14300 shot:earlycaseanswer
+Tab wait:720 Space ArrowRight shot:petalearly Space Tab settle:3800 follow:iJester:1.55 Space skip:2600 shot:nocluereaction settle:10000 Tab wait:750 Space ArrowRight shot:emptymilk Space Tab settle:4400 follow:iJester:1.55 Space settle:11400 shot:earlybottle
+Tab wait:750 Space Tab settle:3800 run:294:-24 run:308:-26 run:317:-28.5 run:323:-34 run:323:-48 run:319:-59 run:315:-60 run:310:-60 run:300:-60 run:297.7:-56 run:296.8:-46.8 run:280:-46.8 go:275.55:-43.15 look:iLaitier bag:4 settle:4100 Space settle:15900 shot:milkadvice
+Tab wait:770 Space Tab settle:3800 run:280:-46 run:295:-46 run:297:-56 run:300:-60 run:310:-57 run:314:-58 run:319:-44 run:324:-46 run:324:-29 run:306:-27 follow:iJester:1.55 Space skip:3300 shot:latejest settle:15200 shot:latejest2
+run:290:-20 run:280:-20 run:268:-20 run:265:-8 run:260:-.55 turn:-90 run:251:-.55 wait:5000 settle:7300 run:68:30 run:62:23.5 run:49:23.5 run:48.6:14 run:41:13 run:40:17.65 run:29:17.65 run:18.1:17.65 run:16:5 run:.3:4.92 turn:-90 Space settle:5300 run:-7.9:4.9 go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:homefordog
+go:7.85:-1.7 go:7.91:3.34 go:1.76:3.06 turn:-90 Space skip:2600 wait:830 run:-3:3.1 run:-8.5:3.1 go:-9.54:1.55 go:-10.46:-.32 turn:-90 Space skip:4100 wait:4100 settle:7200 shot:yardclue run:-19.7:-13 run:-19.7:-18.5 Tab wait:750 ArrowDown shot:toyclue Space Tab settle:5200 follow:iChien:1.55 Space skip:4200 shot:dogfinally settle:19500 shot:dogfinally2
+Tab wait:750 ArrowRight ArrowRight shot:aftertoycase ArrowRight shot:aftertoyflower ArrowRight shot:aftertoybottle ArrowDown shot:aftertoylast Tab wait:750 run:-12.85:-15 run:-15.58:-12.3 go:-15.72:-9.29 turn:180 Space skip:3200 wait:4000 settle:5300 go:-9.59:1.55 run:-8.5:3.26 run:-3:3.09 go:.99:3.1 turn:90 Space skip:2600 wait:800 run:7.84:3.1 go:7.84:-1.6 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 run:16:17.75 run:27.5:18 run:39.6:18 run:39.9:9 run:47:6.7 run:56.2:6.5 run:56.6:-2.1 run:67.5:-2.1 run:67.5:2.9 run:68:6.4 settle:18500 shot:gypsyalt
+go:-15.64:-10.44 go:-15.72:-9.29 turn:180 shot:backporch Space skip:3200 wait:4000 settle:5300 shot:patioreturn
+go:-9.59:1.55 run:-8.5:3.26 run:-3:3.09 go:.99:3.1 turn:90 Space skip:2600 wait:800 run:7.84:3.1 go:7.84:-1.6 go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 run:-2.92:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:outside3 run:16:17.75 run:27.5:18 run:39.6:18 run:39.9:9 run:47:6.7 run:56.2:6.5 run:56.6:-2.1 run:67.5:-2.1 run:67.5:2.9 run:68:6.4 settle:18500 shot:gypsy3
+look:iTapis bag:3 settle:4400 look:iTapis Space skip:3700 shot:matfirst settle:14900 shot:matfirstend look:iTapis Space skip:4100 shot:matsecond settle:16500 shot:matsecondend

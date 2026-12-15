@@ -1,0 +1,395 @@
+{
+ "browser": "159.0.8154.58",
+ "url": "http://127.0.0.1:18946/playmobil_laura/",
+ "checks": [
+  {
+   "label": "title",
+   "actions": [
+    "launch:nl",
+    "shot:title"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 9,
+   "token": "dialogue-3",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 127,
+   "issue": null
+  },
+  {
+   "label": "options",
+   "actions": [
+    "ArrowDown:175",
+    "pause:1800",
+    "Enter",
+    "pause:5600",
+    "shot:options"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 25,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 649,
+   "issue": null
+  },
+  {
+   "label": "voice",
+   "actions": [
+    "Enter",
+    "state:34",
+    "pause:12500",
+    "shot:voice"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 1491,
+   "issue": null,
+   "volumes": {
+    "row": 1,
+    "motion": 0,
+    "value": 111,
+    "voice": 111,
+    "music": 112,
+    "preview": 19,
+    "position": 0.937401533126831
+   }
+  },
+  {
+   "label": "voice-lower",
+   "actions": [
+    "ArrowLeft:1850",
+    "pause:1150",
+    "shot:voice-lower"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 1717,
+   "issue": null,
+   "volumes": {
+    "row": 1,
+    "motion": 0,
+    "value": 111,
+    "voice": 111,
+    "music": 112,
+    "preview": 19,
+    "position": 0.937401533126831
+   }
+  },
+  {
+   "label": "voice-lower-again",
+   "actions": [
+    "ArrowLeft:1450",
+    "pause:900",
+    "shot:voice-lower-again"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 1924,
+   "issue": null,
+   "volumes": {
+    "row": 1,
+    "motion": 0,
+    "value": 97,
+    "voice": 97,
+    "music": 112,
+    "preview": -2,
+    "position": 0.7374017238616943
+   }
+  },
+  {
+   "label": "music",
+   "actions": [
+    "ArrowDown:180",
+    "pause:2200",
+    "shot:music"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 2109,
+   "issue": null,
+   "volumes": {
+    "row": 2,
+    "motion": 0,
+    "value": 111,
+    "voice": 97,
+    "music": 111,
+    "preview": -2,
+    "position": 0.8110235929489136
+   }
+  },
+  {
+   "label": "music-lower",
+   "actions": [
+    "ArrowLeft:1650",
+    "pause:1100",
+    "shot:music-lower"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 2318,
+   "issue": null,
+   "volumes": {
+    "row": 2,
+    "motion": 0,
+    "value": 85,
+    "voice": 97,
+    "music": 85,
+    "preview": -2,
+    "position": 0.47352391481399536
+   }
+  },
+  {
+   "label": "music-lower-again",
+   "actions": [
+    "ArrowLeft:1450",
+    "pause:1150",
+    "shot:music-lower-again"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 2525,
+   "issue": null,
+   "volumes": {
+    "row": 2,
+    "motion": 0,
+    "value": 60,
+    "voice": 97,
+    "music": 60,
+    "preview": -2,
+    "position": 0.1610240936279297
+   }
+  },
+  {
+   "label": "back",
+   "actions": [
+    "Escape",
+    "pause:2600",
+    "shot:back"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 25,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 2749,
+   "issue": null
+  },
+  {
+   "label": "voice-reopen",
+   "actions": [
+    "Enter",
+    "state:34",
+    "pause:4500",
+    "shot:voice-reopen"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 3095,
+   "issue": null,
+   "volumes": {
+    "row": 1,
+    "motion": 0,
+    "value": 97,
+    "voice": 97,
+    "music": 60,
+    "preview": -2,
+    "position": 0.7248031497001648
+   }
+  },
+  {
+   "label": "music-reopen",
+   "actions": [
+    "ArrowDown:180",
+    "pause:2200",
+    "shot:music-reopen"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 3283,
+   "issue": null,
+   "volumes": {
+    "row": 2,
+    "motion": 0,
+    "value": 60,
+    "voice": 97,
+    "music": 60,
+    "preview": -2,
+    "position": 0.15590550005435944
+   }
+  },
+  {
+   "label": "reset",
+   "actions": [
+    "Space:155",
+    "pause:2500",
+    "shot:reset"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 3511,
+   "issue": null,
+   "volumes": {
+    "row": 2,
+    "motion": 0,
+    "value": 111,
+    "voice": 112,
+    "music": 111,
+    "preview": -2,
+    "position": 0.8110235929489136
+   }
+  },
+  {
+   "label": "voice-reset",
+   "actions": [
+    "ArrowUp:180",
+    "pause:2300",
+    "shot:voice-reset"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 34,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 3700,
+   "issue": null,
+   "volumes": {
+    "row": 1,
+    "motion": 0,
+    "value": 111,
+    "voice": 111,
+    "music": 111,
+    "preview": -2,
+    "position": 0.937401533126831
+   }
+  },
+  {
+   "label": "options-return",
+   "actions": [
+    "Escape",
+    "pause:1100",
+    "shot:options-return"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 25,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "actual": "640 × 480 · MSAA Off",
+   "home": false,
+   "transform": "",
+   "frames": 3824,
+   "issue": null
+  }
+ ],
+ "layout": [],
+ "errors": []
+}

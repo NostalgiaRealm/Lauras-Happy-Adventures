@@ -1,0 +1,657 @@
+{
+  "scope": "Separate P3 UK keyboard runs from the same two-reward checkpoint. Times include the stock dialogue, controls and idle waits. Mean absolute RGB changes are computed in a central disk of radius 82 px in the retained 640 by 480 captures. The timings and angles can differ.",
+  "original": "p3-scope.json",
+  "browser": "../telescope/progress.jsonl",
+  "lens": {
+    "opened": {
+      "tick": 5254,
+      "width": 800,
+      "height": 670,
+      "rx": 90,
+      "ry": 90,
+      "x": 400,
+      "y": 335
+    },
+    "limits": {
+      "ArrowRight": {
+        "start": 400,
+        "end": 708,
+        "elapsedMs": 1752,
+        "samples": [
+          662,
+          708,
+          708,
+          708,
+          708,
+          708,
+          708
+        ]
+      },
+      "ArrowUp": {
+        "start": 335,
+        "end": 91,
+        "elapsedMs": 1502,
+        "samples": [
+          91,
+          91,
+          91,
+          91,
+          91,
+          91
+        ]
+      },
+      "ArrowLeft": {
+        "start": 708,
+        "end": 90,
+        "elapsedMs": 2002,
+        "samples": [
+          458,
+          196,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ]
+      },
+      "ArrowDown": {
+        "start": 91,
+        "end": 579,
+        "elapsedMs": 1752,
+        "samples": [
+          347,
+          579,
+          579,
+          579,
+          579,
+          579,
+          579
+        ]
+      }
+    },
+    "browserReference": "../telescope/scope.json",
+    "allLimitsEqual": true
+  },
+  "samples": [
+    {
+      "label": "seat",
+      "retailMs": 301726,
+      "mode": 9,
+      "position": [
+        2.946,
+        -2.8087,
+        7.7517,
+        -91.35
+      ],
+      "retailImage": "p3-scope/seat.webp",
+      "browserStep": "0043",
+      "browserMode": 9,
+      "browserPosition": [
+        3.152,
+        -2.838,
+        7.752,
+        -87.82
+      ],
+      "browserImage": "../telescope/seat.jpg",
+      "channel4": []
+    },
+    {
+      "label": "jumpseat",
+      "retailMs": 304086,
+      "mode": 9,
+      "position": [
+        1.6498,
+        -2.779,
+        8.4308,
+        -91.35
+      ],
+      "retailImage": "p3-scope/jumpseat.webp",
+      "browserStep": "0047",
+      "browserMode": 9,
+      "browserPosition": [
+        1.825,
+        -2.924,
+        8.353,
+        -87.82
+      ],
+      "browserImage": "../telescope/jumpseat.jpg",
+      "channel4": []
+    },
+    {
+      "label": "scopeface",
+      "retailMs": 304842,
+      "mode": 9,
+      "position": [
+        1.6491,
+        -2.7785,
+        8.4308,
+        -48.0
+      ],
+      "retailImage": "p3-scope/scopeface.webp",
+      "browserStep": "0049",
+      "browserMode": 9,
+      "browserPosition": [
+        1.825,
+        -2.924,
+        8.353,
+        -53.54
+      ],
+      "browserImage": "../telescope/scopeface.jpg",
+      "channel4": []
+    },
+    {
+      "label": "scope",
+      "retailMs": 308716,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/scope.webp",
+      "browserStep": "0052",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/scope.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "opening",
+      "retailMs": 317667,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/opening.webp",
+      "browserStep": "0053",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/opening.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 4.661
+    },
+    {
+      "label": "east",
+      "retailMs": 319383,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/east.webp",
+      "browserStep": "0056",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/east.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 51.885
+    },
+    {
+      "label": "north",
+      "retailMs": 320797,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/north.webp",
+      "browserStep": "0059",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/north.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 70.732
+    },
+    {
+      "label": "west",
+      "retailMs": 322535,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/west.webp",
+      "browserStep": "0062",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/west.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 55.289
+    },
+    {
+      "label": "south",
+      "retailMs": 324139,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/south.webp",
+      "browserStep": "0065",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/south.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 52.993
+    },
+    {
+      "label": "home",
+      "retailMs": 324206,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/home.webp",
+      "browserStep": "0066",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/home.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "confirm",
+      "retailMs": 325503,
+      "mode": 9,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/confirm.webp",
+      "browserStep": "0069",
+      "browserMode": 9,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/confirm.jpg",
+      "channel4": []
+    },
+    {
+      "label": "view2",
+      "retailMs": 335239,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/view2.webp",
+      "browserStep": "0073",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/view2.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "use",
+      "retailMs": 336909,
+      "mode": 9,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/use.webp",
+      "browserStep": "0076",
+      "browserMode": 9,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/use.jpg",
+      "channel4": []
+    },
+    {
+      "label": "view3",
+      "retailMs": 340380,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/view3.webp",
+      "browserStep": "0080",
+      "browserMode": 25,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/view3.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "escape",
+      "retailMs": 341996,
+      "mode": 9,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/escape.webp",
+      "browserStep": "0083",
+      "browserMode": 9,
+      "browserPosition": [
+        1.302,
+        -2.664,
+        8.431,
+        -34.07
+      ],
+      "browserImage": "../telescope/escape.jpg",
+      "channel4": []
+    },
+    {
+      "label": "again-scope",
+      "retailMs": 366349,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/again-scope.webp",
+      "browserStep": "0148",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/again-scope.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "scope-skipped",
+      "retailMs": 367535,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/scope-skipped.webp",
+      "browserStep": "0152",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/scope-skipped.jpg",
+      "channel4": [
+        "00400009"
+      ]
+    },
+    {
+      "label": "rightedge",
+      "retailMs": 384679,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/rightedge.webp",
+      "browserStep": "0154",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/rightedge.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 5.584
+    },
+    {
+      "label": "topedge",
+      "retailMs": 386531,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/topedge.webp",
+      "browserStep": "0156",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/topedge.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 5.291
+    },
+    {
+      "label": "leftedge",
+      "retailMs": 388880,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/leftedge.webp",
+      "browserStep": "0158",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/leftedge.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 6.162
+    },
+    {
+      "label": "bottomedge",
+      "retailMs": 390985,
+      "mode": 25,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/bottomedge.webp",
+      "browserStep": "0160",
+      "browserMode": 25,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/bottomedge.jpg",
+      "channel4": [
+        "00400009"
+      ],
+      "betweenCaptures": 5.921
+    },
+    {
+      "label": "edge-exit",
+      "retailMs": 392603,
+      "mode": 9,
+      "position": [
+        1.312,
+        -2.6493,
+        8.4313,
+        -34.08
+      ],
+      "retailImage": "p3-scope/edge-exit.webp",
+      "browserStep": "0162",
+      "browserMode": 9,
+      "browserPosition": [
+        1.244,
+        -2.701,
+        8.431,
+        -32.96
+      ],
+      "browserImage": "../telescope/edge-exit.jpg",
+      "channel4": []
+    }
+  ],
+  "motion": [
+    {
+      "direction": "east",
+      "meanChannelChange": {
+        "retail": 63.301,
+        "browser": 46.562
+      }
+    },
+    {
+      "direction": "north",
+      "meanChannelChange": {
+        "retail": 61.808,
+        "browser": 61.228
+      }
+    },
+    {
+      "direction": "west",
+      "meanChannelChange": {
+        "retail": 62.017,
+        "browser": 61.632
+      }
+    },
+    {
+      "direction": "south",
+      "meanChannelChange": {
+        "retail": 61.153,
+        "browser": 50.332
+      }
+    }
+  ],
+  "channel2AfterSeatMs": [
+    [
+      43144,
+      "00240000"
+    ],
+    [
+      61022,
+      "00240000"
+    ],
+    [
+      100329,
+      "00400008"
+    ],
+    [
+      103147,
+      "00240000"
+    ],
+    [
+      105361,
+      "00400008"
+    ],
+    [
+      111319,
+      "00400008"
+    ]
+  ]
+}

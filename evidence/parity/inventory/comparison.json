@@ -1,0 +1,48 @@
+{
+  "source_commit": "7563ad3c6f83262179b7e4da064c45497d2a8ccf",
+  "kernel32_sha256": "474f2344a1bd0049b1f707decf0ff79fec62fd8503058652378936136c5bc756",
+  "profile": "en-GB",
+  "before_and_after": {
+    "retail": {
+      "triangles": 46,
+      "vertices": 25,
+      "local_xyz": [
+        -0.0,
+        -0.0,
+        -0.048571
+      ],
+      "render_element_type": 1,
+      "word_after_relocation": "0x18a0001",
+      "block_base": "0x17f0020",
+      "offset_in_reservation": "0x20"
+    },
+    "before": {
+      "triangles": 46,
+      "vertices": 25,
+      "local_xyz": [
+        0,
+        0,
+        -0.048571
+      ],
+      "render_element_type": 25969,
+      "word_after_relocation": "0x28b6571",
+      "block_base": "0x2806590",
+      "offset_in_reservation": "0x6590",
+      "native_item_batch_vertices": 0
+    },
+    "after": {
+      "triangles": 46,
+      "vertices": 25,
+      "local_xyz": [
+        0,
+        0,
+        -0.048571
+      ],
+      "render_element_type": 1,
+      "word_after_relocation": "0x28c0001",
+      "block_base": "0x2810020",
+      "offset_in_reservation": "0x20",
+      "native_item_batch_vertices": 144
+    }
+  }
+}

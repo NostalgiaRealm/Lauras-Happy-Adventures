@@ -1,0 +1,3550 @@
+{
+  "scope": "One occurrence per canonical file per locale. A shared primary range may be a base for another locale or require a container key. Regional differences are counted separately. Windows paths without data are excluded.",
+  "programs": {
+    "efg": [
+      "de",
+      "en-GB",
+      "fr"
+    ],
+    "p3": [
+      "de-p3",
+      "en-GB-p3",
+      "fr-p3"
+    ],
+    "esus": [
+      "en-US",
+      "es"
+    ],
+    "nlit": [
+      "it",
+      "nl",
+      "pt-BR",
+      "pt-PT"
+    ]
+  },
+  "paths": 7549,
+  "logicalBytes": 3955001125,
+  "uniqueFileBytes": 2101440550,
+  "packedBytesByUse": {
+    "standard only": 400332374,
+    "both": 217654690,
+    "purple only": 119491254
+  },
+  "files": {
+    "1etage/1etage.rtb": {
+      "de": {
+        "size": 621469,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 621469,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 450563,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 450563,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 621469,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 621469,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 450563,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 450563,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 621469,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 621469,
+        "regionalDeltaBytes": 621469
+      },
+      "es": {
+        "size": 621469,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 621469,
+        "regionalDeltaBytes": 621469
+      },
+      "fr": {
+        "size": 621469,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 621469,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 450563,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 450563,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 620569,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 620569,
+        "regionalDeltaBytes": 524288
+      },
+      "nl": {
+        "size": 620569,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 620569,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-BR": {
+        "size": 620569,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 393216,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-PT": {
+        "size": 620575,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 524288
+      }
+    },
+    "1etage/1etage.sna": {
+      "de": {
+        "size": 3009071,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1462425,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1462425,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3009071,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1462425,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1462425,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 3009071,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 2484783
+      },
+      "es": {
+        "size": 3009071,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 2484783
+      },
+      "fr": {
+        "size": 3009071,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1462425,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1462425,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3009071,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 2746927
+      },
+      "nl": {
+        "size": 3009071,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3009071,
+        "regionalDeltaBytes": 2746927
+      },
+      "pt-BR": {
+        "size": 3009071,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 524288,
+        "regionalDeltaBytes": 2746927
+      },
+      "pt-PT": {
+        "size": 3009071,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 524288,
+        "regionalDeltaBytes": 2746927
+      }
+    },
+    "1etage/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "2etage/2etage.rtb": {
+      "de": {
+        "size": 989509,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 989509,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 598241,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 598241,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 989509,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 989509,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 598241,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 598241,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 989509,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 989509,
+        "regionalDeltaBytes": 989509
+      },
+      "es": {
+        "size": 989509,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 989509,
+        "regionalDeltaBytes": 989509
+      },
+      "fr": {
+        "size": 989509,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 989509,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 598241,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 598241,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 988609,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 988609,
+        "regionalDeltaBytes": 917504
+      },
+      "nl": {
+        "size": 988609,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 988609,
+        "regionalDeltaBytes": 917504
+      },
+      "pt-BR": {
+        "size": 988609,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 917504
+      },
+      "pt-PT": {
+        "size": 988615,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 917504
+      }
+    },
+    "2etage/2etage.sna": {
+      "de": {
+        "size": 4171495,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1863913,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1863913,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 4171495,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1863913,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1863913,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 4171495,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 3253991
+      },
+      "es": {
+        "size": 4171495,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 3253991
+      },
+      "fr": {
+        "size": 4171495,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1863913,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1863913,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 4171495,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 3909351
+      },
+      "nl": {
+        "size": 4171495,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 4171495,
+        "regionalDeltaBytes": 3909351
+      },
+      "pt-BR": {
+        "size": 4171495,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 917504,
+        "regionalDeltaBytes": 3909351
+      },
+      "pt-PT": {
+        "size": 4171495,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 917504,
+        "regionalDeltaBytes": 3909351
+      }
+    },
+    "2etage/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "3rdfloor/3rdfloor.rtb": {
+      "de": {
+        "size": 603385,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 603385,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 383397,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 383397,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 603385,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 603385,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 383397,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 383397,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 603229,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 603229,
+        "regionalDeltaBytes": 262144
+      },
+      "es": {
+        "size": 603229,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 603229,
+        "regionalDeltaBytes": 262144
+      },
+      "fr": {
+        "size": 603385,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 603385,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 383397,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 383397,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 602683,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 602683,
+        "regionalDeltaBytes": 524288
+      },
+      "nl": {
+        "size": 602683,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 602683,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-BR": {
+        "size": 602683,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 393216,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-PT": {
+        "size": 602689,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 524288
+      }
+    },
+    "3rdfloor/3rdfloor.sna": {
+      "de": {
+        "size": 2900171,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1257657,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1257657,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 2900171,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1257657,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1257657,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 2900171,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 2244811
+      },
+      "es": {
+        "size": 2900171,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 2244811
+      },
+      "fr": {
+        "size": 2900171,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1257657,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1257657,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 2900171,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 2638027
+      },
+      "nl": {
+        "size": 2900171,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 2900171,
+        "regionalDeltaBytes": 2638027
+      },
+      "pt-BR": {
+        "size": 2900171,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 655360,
+        "regionalDeltaBytes": 2638027
+      },
+      "pt-PT": {
+        "size": 2900171,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 655360,
+        "regionalDeltaBytes": 2638027
+      }
+    },
+    "3rdfloor/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "cave/cave.rtb": {
+      "de": {
+        "size": 571099,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 571099,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 666494,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 666494,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 571099,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 571099,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 666494,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 666494,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 571099,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 571099,
+        "regionalDeltaBytes": 571099
+      },
+      "es": {
+        "size": 571099,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 571099,
+        "regionalDeltaBytes": 571099
+      },
+      "fr": {
+        "size": 571099,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 571099,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 666494,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 666494,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 570517,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 570517,
+        "regionalDeltaBytes": 524288
+      },
+      "nl": {
+        "size": 570517,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 570517,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-BR": {
+        "size": 570517,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 393216,
+        "regionalDeltaBytes": 524288
+      },
+      "pt-PT": {
+        "size": 570523,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 524288
+      }
+    },
+    "cave/cave.sna": {
+      "de": {
+        "size": 2745671,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 2119617,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2119617,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 2745671,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 2119617,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2119617,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 2745671,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 2352455
+      },
+      "es": {
+        "size": 2745671,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 2352455
+      },
+      "fr": {
+        "size": 2745671,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 2119617,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2119617,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 2745671,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 2483527
+      },
+      "nl": {
+        "size": 2745671,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 2745671,
+        "regionalDeltaBytes": 2483527
+      },
+      "pt-BR": {
+        "size": 2745671,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 393216,
+        "regionalDeltaBytes": 2483527
+      },
+      "pt-PT": {
+        "size": 2745671,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 393216,
+        "regionalDeltaBytes": 2483527
+      }
+    },
+    "cave/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "caverne/caverne.rtb": {
+      "de": {
+        "size": 1421941,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1421941,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 898337,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 898337,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 1421941,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1421941,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 898337,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 898337,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1421941,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1421941,
+        "regionalDeltaBytes": 1421941
+      },
+      "es": {
+        "size": 1421941,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1421941,
+        "regionalDeltaBytes": 1421941
+      },
+      "fr": {
+        "size": 1421941,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 1421941,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 898337,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 898337,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 1420921,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 1420921,
+        "regionalDeltaBytes": 917504
+      },
+      "nl": {
+        "size": 1420921,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 1420921,
+        "regionalDeltaBytes": 917504
+      },
+      "pt-BR": {
+        "size": 1420921,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 917504
+      },
+      "pt-PT": {
+        "size": 1420927,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 917504
+      }
+    },
+    "caverne/caverne.sna": {
+      "de": {
+        "size": 7709087,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 3576342,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 3576342,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 7709087,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 3576342,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 3576342,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 7709087,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 6529439
+      },
+      "es": {
+        "size": 7709087,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 6529439
+      },
+      "fr": {
+        "size": 7709087,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 3576342,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 3576342,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 7709087,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 6660511
+      },
+      "nl": {
+        "size": 7709087,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 7709087,
+        "regionalDeltaBytes": 6660511
+      },
+      "pt-BR": {
+        "size": 7709087,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1179648,
+        "regionalDeltaBytes": 6660511
+      },
+      "pt-PT": {
+        "size": 7709087,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1179648,
+        "regionalDeltaBytes": 6660511
+      }
+    },
+    "caverne/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "fin/fin.rtb": {
+      "de": {
+        "size": 3973705,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3973705,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 2277798,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2277798,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3973705,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3973705,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 2277798,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2277798,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 3972877,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 3972877,
+        "regionalDeltaBytes": 3710733
+      },
+      "es": {
+        "size": 3972877,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 3972877,
+        "regionalDeltaBytes": 3710733
+      },
+      "fr": {
+        "size": 3973705,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3973705,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 2277798,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 2277798,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3969979,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3969979,
+        "regionalDeltaBytes": 3670016
+      },
+      "nl": {
+        "size": 3969979,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3969979,
+        "regionalDeltaBytes": 3670016
+      },
+      "pt-BR": {
+        "size": 3969979,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 3538944,
+        "regionalDeltaBytes": 3670016
+      },
+      "pt-PT": {
+        "size": 3969985,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3670016
+      }
+    },
+    "fin/fin.sna": {
+      "de": {
+        "size": 15024759,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 15024759,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 6102224,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6102224,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 15024759,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 15024759,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 6102224,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6102224,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 15024691,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 15024691,
+        "regionalDeltaBytes": 4849664
+      },
+      "es": {
+        "size": 15024691,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 15024691,
+        "regionalDeltaBytes": 4849664
+      },
+      "fr": {
+        "size": 15024759,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 15024759,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 6102224,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6102224,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 15024759,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 15024759,
+        "regionalDeltaBytes": 14500471
+      },
+      "nl": {
+        "size": 15024759,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 15024759,
+        "regionalDeltaBytes": 14500471
+      },
+      "pt-BR": {
+        "size": 15024759,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 5505024,
+        "regionalDeltaBytes": 14500471
+      },
+      "pt-PT": {
+        "size": 15024759,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 5505024,
+        "regionalDeltaBytes": 14500471
+      }
+    },
+    "fin/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "fix.cnt": {
+      "de-p3": {
+        "size": 555555,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 555555,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 555555,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 555555,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 555555,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 555555,
+        "regionalDeltaBytes": 0
+      }
+    },
+    "fix.rtb": {
+      "de": {
+        "size": 1344283,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1344283,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 859091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 1344283,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1344283,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 859092,
+        "identicalFile": [
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 859092,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1344127,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1344127,
+        "regionalDeltaBytes": 1344127
+      },
+      "es": {
+        "size": 1344127,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1344127,
+        "regionalDeltaBytes": 1344127
+      },
+      "fr": {
+        "size": 1344283,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 1344283,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 859092,
+        "identicalFile": [
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 859092,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 1337827,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 1337827,
+        "regionalDeltaBytes": 1179648
+      },
+      "nl": {
+        "size": 1337827,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 1337827,
+        "regionalDeltaBytes": 1179648
+      },
+      "pt-BR": {
+        "size": 1352011,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 1179648
+      },
+      "pt-PT": {
+        "size": 1352083,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 1179648
+      }
+    },
+    "fix.sna": {
+      "de": {
+        "size": 4877590,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 4877590,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 2120395,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1703936,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 4877590,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 4877590,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 2120386,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 4876426,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 4876426,
+        "regionalDeltaBytes": 3014656
+      },
+      "es": {
+        "size": 4876426,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 4876426,
+        "regionalDeltaBytes": 3014656
+      },
+      "fr": {
+        "size": 4877590,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 4877590,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 2120387,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1703936,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 4878310,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 4878310,
+        "regionalDeltaBytes": 2359296
+      },
+      "nl": {
+        "size": 4878310,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 4878310,
+        "regionalDeltaBytes": 2359296
+      },
+      "pt-BR": {
+        "size": 4937802,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1572864,
+        "regionalDeltaBytes": 2228224
+      },
+      "pt-PT": {
+        "size": 4937778,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1572864,
+        "regionalDeltaBytes": 2228224
+      }
+    },
+    "grenier/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "grenier/grenier.rtb": {
+      "de": {
+        "size": 838903,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 838903,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 487376,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 487376,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 838903,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 838903,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 487376,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 487376,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 838903,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 838903,
+        "regionalDeltaBytes": 838903
+      },
+      "es": {
+        "size": 838903,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 838903,
+        "regionalDeltaBytes": 838903
+      },
+      "fr": {
+        "size": 838903,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 838903,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 487376,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 487376,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 838177,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 838177,
+        "regionalDeltaBytes": 786432
+      },
+      "nl": {
+        "size": 838177,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 838177,
+        "regionalDeltaBytes": 786432
+      },
+      "pt-BR": {
+        "size": 838177,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 655360,
+        "regionalDeltaBytes": 786432
+      },
+      "pt-PT": {
+        "size": 838183,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 786432
+      }
+    },
+    "grenier/grenier.sna": {
+      "de": {
+        "size": 3520151,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1597662,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1597662,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3520151,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1597662,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1597662,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 3520151,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 2733719
+      },
+      "es": {
+        "size": 3520151,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 2733719
+      },
+      "fr": {
+        "size": 3520151,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1597662,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1597662,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3520151,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 3258007
+      },
+      "nl": {
+        "size": 3520151,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3520151,
+        "regionalDeltaBytes": 3258007
+      },
+      "pt-BR": {
+        "size": 3520151,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 3258007
+      },
+      "pt-PT": {
+        "size": 3520151,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 3258007
+      }
+    },
+    "intro/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "intro/intro.rtb": {
+      "de": {
+        "size": 3189409,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3189409,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1929163,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929163,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3189409,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3189409,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1929163,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929163,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 3189223,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 3189223,
+        "regionalDeltaBytes": 3058151
+      },
+      "es": {
+        "size": 3189223,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 3189223,
+        "regionalDeltaBytes": 3058151
+      },
+      "fr": {
+        "size": 3189409,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3189409,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1929163,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929163,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3188131,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3188131,
+        "regionalDeltaBytes": 3014656
+      },
+      "nl": {
+        "size": 3188131,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3188131,
+        "regionalDeltaBytes": 3014656
+      },
+      "pt-BR": {
+        "size": 3188131,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 2752512,
+        "regionalDeltaBytes": 3014656
+      },
+      "pt-PT": {
+        "size": 3188137,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3014656
+      }
+    },
+    "intro/intro.sna": {
+      "de": {
+        "size": 12566899,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 12566899,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 6002994,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6002994,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 12566899,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 12566899,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 6002994,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6002994,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 12566831,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 12566831,
+        "regionalDeltaBytes": 1179648
+      },
+      "es": {
+        "size": 12566831,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 12566831,
+        "regionalDeltaBytes": 1179648
+      },
+      "fr": {
+        "size": 12566899,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 12566899,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 6002994,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6002994,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 12566899,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 12566899,
+        "regionalDeltaBytes": 11911539
+      },
+      "nl": {
+        "size": 12566899,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 12566899,
+        "regionalDeltaBytes": 11911539
+      },
+      "pt-BR": {
+        "size": 12566899,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 4849664,
+        "regionalDeltaBytes": 11911539
+      },
+      "pt-PT": {
+        "size": 12566899,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 4849664,
+        "regionalDeltaBytes": 11911539
+      }
+    },
+    "jardin/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "jardin/jardin.rtb": {
+      "de": {
+        "size": 2027185,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2027185,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1929977,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929977,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 2027185,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2027185,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1929977,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929977,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 2026993,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 2026993,
+        "regionalDeltaBytes": 1441792
+      },
+      "es": {
+        "size": 2026993,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 2026993,
+        "regionalDeltaBytes": 1441792
+      },
+      "fr": {
+        "size": 2027185,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 2027185,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1929977,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1929977,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 2025415,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 2025415,
+        "regionalDeltaBytes": 1572864
+      },
+      "nl": {
+        "size": 2025415,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 2025415,
+        "regionalDeltaBytes": 1572864
+      },
+      "pt-BR": {
+        "size": 2025415,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1310720,
+        "regionalDeltaBytes": 1572864
+      },
+      "pt-PT": {
+        "size": 2025421,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 1572864
+      }
+    },
+    "jardin/jardin.sna": {
+      "de": {
+        "size": 8549439,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 8549439,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 6284586,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6284586,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 8549439,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 8549439,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 6284586,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6284586,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 8548851,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 8548851,
+        "regionalDeltaBytes": 1966080
+      },
+      "es": {
+        "size": 8548851,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 8548851,
+        "regionalDeltaBytes": 1966080
+      },
+      "fr": {
+        "size": 8549439,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 8549439,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 6284586,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 6284586,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 8549439,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 8549439,
+        "regionalDeltaBytes": 8287295
+      },
+      "nl": {
+        "size": 8549439,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 8549439,
+        "regionalDeltaBytes": 8287295
+      },
+      "pt-BR": {
+        "size": 8549439,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1441792,
+        "regionalDeltaBytes": 8287295
+      },
+      "pt-PT": {
+        "size": 8549439,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1441792,
+        "regionalDeltaBytes": 8287295
+      }
+    },
+    "marelle_4/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 2977,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 2977,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 2977,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 2977,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "marelle_4/marelle_4.rtb": {
+      "de": {
+        "size": 682855,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 682855,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 347609,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 347609,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 682855,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 682855,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 347609,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 347609,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 682855,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 682855,
+        "regionalDeltaBytes": 682855
+      },
+      "es": {
+        "size": 682855,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 682855,
+        "regionalDeltaBytes": 682855
+      },
+      "fr": {
+        "size": 682855,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 682855,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 347609,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 347609,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 682399,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 682399,
+        "regionalDeltaBytes": 655360
+      },
+      "nl": {
+        "size": 682399,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 682399,
+        "regionalDeltaBytes": 655360
+      },
+      "pt-BR": {
+        "size": 682399,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 524288,
+        "regionalDeltaBytes": 655360
+      },
+      "pt-PT": {
+        "size": 682399,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 655360
+      }
+    },
+    "marelle_4/marelle_4.sna": {
+      "de": {
+        "size": 2787727,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 881309,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 881309,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 2787727,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 881309,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 881309,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 2787727,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 2001295
+      },
+      "es": {
+        "size": 2787727,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 2001295
+      },
+      "fr": {
+        "size": 2787727,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 881309,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 881309,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 2787727,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 2525583
+      },
+      "nl": {
+        "size": 2787727,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 2787727,
+        "regionalDeltaBytes": 2525583
+      },
+      "pt-BR": {
+        "size": 2787727,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 2525583
+      },
+      "pt-PT": {
+        "size": 2787727,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 786432,
+        "regionalDeltaBytes": 2525583
+      }
+    },
+    "village/fixlvl.rtb": {
+      "de": {
+        "size": 3175,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1615,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "es": {
+        "size": 1615,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1615,
+        "regionalDeltaBytes": 0
+      },
+      "fr": {
+        "size": 3175,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 3175,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1846,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1846,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 3091,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "nl": {
+        "size": 3091,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 3091,
+        "regionalDeltaBytes": 0
+      },
+      "pt-BR": {
+        "size": 3091,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 0
+      },
+      "pt-PT": {
+        "size": 3163,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 3163
+      }
+    },
+    "village/village.rtb": {
+      "de": {
+        "size": 1418395,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1418395,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 1839931,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1839931,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 1418395,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 1418395,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 1839931,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1839931,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 1418311,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 1418311,
+        "regionalDeltaBytes": 1179648
+      },
+      "es": {
+        "size": 1418311,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 1418311,
+        "regionalDeltaBytes": 1179648
+      },
+      "fr": {
+        "size": 1418395,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 1418395,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 1839931,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 1839931,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 1416799,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 1416799,
+        "regionalDeltaBytes": 1179648
+      },
+      "nl": {
+        "size": 1416799,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 1416799,
+        "regionalDeltaBytes": 1179648
+      },
+      "pt-BR": {
+        "size": 1416799,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 1048576,
+        "regionalDeltaBytes": 1179648
+      },
+      "pt-PT": {
+        "size": 1416805,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 0,
+        "regionalDeltaBytes": 1179648
+      }
+    },
+    "village/village.sna": {
+      "de": {
+        "size": 5721795,
+        "identicalFile": [
+          "en-GB",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 5721795,
+        "regionalDeltaBytes": 0
+      },
+      "de-p3": {
+        "size": 5209495,
+        "identicalFile": [
+          "en-GB-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 5209495,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB": {
+        "size": 5721795,
+        "identicalFile": [
+          "de",
+          "fr"
+        ],
+        "sharedPrimaryPieceBytes": 5721795,
+        "regionalDeltaBytes": 0
+      },
+      "en-GB-p3": {
+        "size": 5209495,
+        "identicalFile": [
+          "de-p3",
+          "fr-p3"
+        ],
+        "sharedPrimaryPieceBytes": 5209495,
+        "regionalDeltaBytes": 0
+      },
+      "en-US": {
+        "size": 5721679,
+        "identicalFile": [
+          "es"
+        ],
+        "sharedPrimaryPieceBytes": 5721679,
+        "regionalDeltaBytes": 1441792
+      },
+      "es": {
+        "size": 5721679,
+        "identicalFile": [
+          "en-US"
+        ],
+        "sharedPrimaryPieceBytes": 5721679,
+        "regionalDeltaBytes": 1441792
+      },
+      "fr": {
+        "size": 5721795,
+        "identicalFile": [
+          "de",
+          "en-GB"
+        ],
+        "sharedPrimaryPieceBytes": 5721795,
+        "regionalDeltaBytes": 0
+      },
+      "fr-p3": {
+        "size": 5209495,
+        "identicalFile": [
+          "de-p3",
+          "en-GB-p3"
+        ],
+        "sharedPrimaryPieceBytes": 5209495,
+        "regionalDeltaBytes": 0
+      },
+      "it": {
+        "size": 5721795,
+        "identicalFile": [
+          "nl"
+        ],
+        "sharedPrimaryPieceBytes": 5721795,
+        "regionalDeltaBytes": 5459651
+      },
+      "nl": {
+        "size": 5721795,
+        "identicalFile": [
+          "it"
+        ],
+        "sharedPrimaryPieceBytes": 5721795,
+        "regionalDeltaBytes": 5459651
+      },
+      "pt-BR": {
+        "size": 5721795,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 917504,
+        "regionalDeltaBytes": 5459651
+      },
+      "pt-PT": {
+        "size": 5721795,
+        "identicalFile": [],
+        "sharedPrimaryPieceBytes": 917504,
+        "regionalDeltaBytes": 5459651
+      }
+    }
+  }
+}

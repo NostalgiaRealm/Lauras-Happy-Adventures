@@ -1,0 +1,148 @@
+{
+ "languagewin": {
+  "locale": "de-p3",
+  "candidate": "6bbf9c9a8bb87fb8b6851d3611a0c4724a1a978928672b14323d0ec1dc50107b",
+  "checks": [
+   {
+    "label": "chooser",
+    "sha256": "db9b90161a47efa6b23e75751fccbc5f6bf49604e7e84e8889ad147fde02f081"
+   },
+   {
+    "label": "menu",
+    "sha256": "46962c8c781e81fb0522c5a1b74e0b1074a78b90c91e001593c55a7a57e276f0"
+   },
+   {
+    "label": "notebook",
+    "sha256": "80af74d77ade40d6b253323566363691cf3f001d764596e785a93a7a5e3744c0"
+   },
+   {
+    "label": "typed",
+    "sha256": "c53181d3aa4b482932973692396c28aa908a216dc8a11c5bf463f6dea43374a8"
+   },
+   {
+    "label": "intro",
+    "sha256": "c9960eb5938d78ae2e07e0651e7f7a54bcd69a28627cb700f05ab273f586b44d"
+   },
+   {
+    "label": "idle",
+    "sha256": "8968516446a632380af3a5e4d15962d5381151f0da6d7cbd3850602201e55fac"
+   },
+   {
+    "label": "walk",
+    "sha256": "be7b96bd42348b3a03efa2bf3cd86c33f51c0ee4c1f4d0ebb2e7ce06c47d055c"
+   },
+   {
+    "label": "pause",
+    "sha256": "4d5ec4221f676222c00d825c581a2930b0ce5ab09513ec1319197aa5713bb11d"
+   },
+   {
+    "label": "return",
+    "sha256": "9b9c8c8bd942ea7c98123d33bed2ff5f570d6775bff8a1c1aea240bb978ac4f8"
+   },
+   {
+    "label": "saved",
+    "sha256": "124e16c38deeee4bf943726b803e11e47c50771539421a73394783e8f2e19e24"
+   },
+   {
+    "label": "confirm",
+    "sha256": "23287b577dcfcb412f1eb456fb16e11810786d59e404ff2852fa00e150aa073b"
+   },
+   {
+    "label": "closed",
+    "sha256": "119bafc9fb6bab20b801e8115b08476d837f19d9ba9f92120a27f42e376a211a"
+   }
+  ],
+  "route": [
+   [
+    "2026-12-15T19:00:29Z",
+    "chooser",
+    "Down:260 wait:350 Up:260 wait:900"
+   ],
+   [
+    "2026-12-15T19:00:48Z",
+    "menu",
+    "Return:550 wait:13900"
+   ],
+   [
+    "2026-12-15T19:00:58Z",
+    "notebook",
+    "Return:950 wait:4900"
+   ],
+   [
+    "2026-12-15T19:01:12Z",
+    "typed",
+    "Return:800 wait:2650 l:650 wait:460 i:650 wait:460 v:650 wait:2000"
+   ],
+   [
+    "2026-12-15T19:01:37Z",
+    "intro",
+    "Return:820 wait:17900"
+   ],
+   [
+    "2026-12-15T19:02:08Z",
+    "idle",
+    "e:850 wait:24900"
+   ],
+   [
+    "2026-12-15T19:02:16Z",
+    "walk",
+    "Down:1250 wait:3200"
+   ],
+   [
+    "2026-12-15T19:02:22Z",
+    "pause",
+    "Escape:760 wait:3600"
+   ],
+   [
+    "2026-12-15T19:02:34Z",
+    "mainmenu",
+    "Down:560 wait:1950 Down:560 wait:2300"
+   ],
+   [
+    "2026-12-15T19:02:50Z",
+    "return",
+    "Return:730 wait:14300"
+   ],
+   [
+    "2026-12-15T19:02:56Z",
+    "saved",
+    "Return:730 wait:3800"
+   ],
+   [
+    "2026-12-15T19:03:13Z",
+    "exit",
+    "Escape:500 wait:2800 Down:480 wait:1680 Down:480 wait:1680 Right:480 wait:1750"
+   ],
+   [
+    "2026-12-15T19:03:25Z",
+    "confirm",
+    "Return:730 wait:4700"
+   ],
+   [
+    "2026-12-15T19:03:34Z",
+    "yes",
+    "Left:630 wait:2500"
+   ],
+   [
+    "2026-12-15T19:03:42Z",
+    "closed",
+    "Return:730 wait:6500"
+   ],
+   [
+    "2026-12-15T19:03:50Z",
+    "alt-f4",
+    "Alt_L+F4:510 wait:2200"
+   ]
+  ],
+  "sessions": {
+   "fresh": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "cba85b1ef59f955734aaacdfc60a95f37b78ef13ae17438b0605823842d92427"
+   }
+  },
+  "wine": "wine-11.23 (Staging)"
+ }
+}

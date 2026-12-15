@@ -1,0 +1,1056 @@
+{
+ "session": "pt-cart",
+ "media": {
+  "locale": "pt-PT",
+  "disc": "pt",
+  "iso": "794c20cac7ff196ef97b1f167209a266389f2739de6deb2ae9eff82dd4550a8c",
+  "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "verifiedFiles": 370
+ },
+ "preflight": false,
+ "runs": 1,
+ "exitCodes": [
+  0
+ ],
+ "checkpoint": {
+  "source": "pt-PT browser test save cart.json",
+  "sourceLocale": "pt-PT",
+  "sourceSha256": "921ffc4a7fb128067957ad864df0cf0d7b0b138fe937b8b596257a641b7dc7ee",
+  "sha256": {
+   "1etage.sav": "847693b8d7120e2d6302617f547cfa1167e05ef3af4d71fc84bd4bafa99dfb9e",
+   "2etage.sav": "babdf6649d305f7d1c8c41b711a51a42ca413851e07beec6a17dd3b4bba6e5f8",
+   "3rdfloor.sav": "0bce4ab068e13493b44384588a5682343fa5d0ff1dd9b55444e8f2f0c0a0a110",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "c818c6476f87921fc302ba9f6b545d4ee41296eddcf5a05c5e162733f2d67e14",
+   "Level000.sav": "09150ca98f24b42f056eb5ba1de0501af10feebccc0604091877e457e3a386c5",
+   "Liv#1.UBI": "2f87f5a519fc5150c560abf8befc1870e33f0f40d5b1b62f57dd57178e9b0497",
+   "cave.sav": "b4c9dad3551d5f396775dd93f705d572d6c55bd4fc446ca8e25e7d3a02a72581",
+   "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+   "jardin.sav": "1b860a2fdbc25c86783b84902ffe8478701d291b3883fad6450f592b908dadb6"
+  }
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 3574,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 2,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 5825,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 122,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 6035,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "pt-cart/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 7800,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 7800,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8401,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 9389,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 9495,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 132,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "pt-cart/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 12776,
+   "input": "Enter:180:3100",
+   "s": "caverne",
+   "k": 9,
+   "tick": 329,
+   "language": "Greek",
+   "p": [
+    0.3897,
+    0.4521,
+    -0.3318,
+    115.0
+   ],
+   "r": 32
+  },
+  {
+   "ms": 17578,
+   "input": "wait:4800",
+   "s": "caverne",
+   "k": 9,
+   "tick": 831,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 17579,
+   "input": "ready",
+   "s": "caverne",
+   "k": 9,
+   "tick": 831,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 17731,
+   "input": "shot:stockrestore",
+   "s": "caverne",
+   "k": 9,
+   "tick": 848,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatue": {
+     "r": 1
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iFairyDoor": {
+     "r": 1,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iLumina": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iFeeBlue": {
+     "r": 2,
+     "d0": 0
+    },
+    "iFeeGreen": {
+     "r": 1,
+     "d0": 0
+    },
+    "iGemPurple": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemPurple2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemBlue": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemGreen": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemBlue2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGemGreen2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWorldCavern": {
+     "r": 2,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iPortal_Exit": {
+     "r": 3,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iMineCart": {
+     "r": 2,
+     "d0": 0,
+     "d1": 1
+    },
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     28
+    ],
+    "task": 1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "pt-cart/stockrestore.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ]
+   ]
+  },
+  {
+   "ms": 19394,
+   "input": "shot:f1caverne",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1024,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1,
+   "view": "pt-cart/f1caverne.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ]
+   ]
+  },
+  {
+   "ms": 21967,
+   "input": "Tab:165:2400",
+   "s": "caverne",
+   "k": 31,
+   "tick": 1026,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 22099,
+   "input": "shot:items",
+   "s": "caverne",
+   "k": 31,
+   "tick": 1026,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1,
+   "view": "pt-cart/items.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ]
+   ]
+  },
+  {
+   "ms": 23015,
+   "input": "Right:165:750",
+   "s": "caverne",
+   "k": 31,
+   "tick": 1026,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 23140,
+   "input": "shot:items2",
+   "s": "caverne",
+   "k": 31,
+   "tick": 1026,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1,
+   "view": "pt-cart/items2.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     4,
+     "00170000"
+    ]
+   ]
+  },
+  {
+   "ms": 25918,
+   "input": "Tab:175:2600",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1316,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 25919,
+   "input": "closebag",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1316,
+   "language": "Greek",
+   "p": [
+    0.3858,
+    0.4502,
+    -0.3324,
+    115.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 29631,
+   "input": "go:4.7:1.55",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1800,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 29717,
+   "input": "shot:shortwalk",
+   "s": "caverne",
+   "k": 9,
+   "tick": 1809,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1,
+   "view": "pt-cart/shortwalk.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ]
+   ]
+  },
+  {
+   "ms": 30021,
+   "input": "Escape",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1840,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 30022,
+   "input": "mode:15",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1840,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 30872,
+   "input": "wait:850",
+   "s": "caverne",
+   "k": 15,
+   "tick": 1924,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 31860,
+   "input": "Down:145:840",
+   "s": "caverne",
+   "k": 15,
+   "tick": 2020,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 32847,
+   "input": "Down:145:840",
+   "s": "caverne",
+   "k": 15,
+   "tick": 2108,
+   "language": "Greek",
+   "p": [
+    4.4999,
+    1.5009,
+    -0.0672,
+    103.46
+   ],
+   "r": 1
+  },
+  {
+   "ms": 37494,
+   "input": "Enter:145:4500",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 323,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 37495,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 324,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 38695,
+   "input": "wait:1200",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 412,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 38841,
+   "input": "shot:restored-return",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 423,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "pt-cart/restored-return.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005002e"
+    ]
+   ]
+  },
+  {
+   "ms": 40439,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 539,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 42035,
+   "input": "Down:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 641,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 43631,
+   "input": "Right:145:1450",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 746,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 50287,
+   "input": "Enter:155:6500",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 977,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 50455,
+   "input": "shot:close-menu",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 986,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-cart/close-menu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 51557,
+   "input": "Left:165:920",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1042,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 51720,
+   "input": "shot:close-menu-yes",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1049,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "view": "pt-cart/close-menu-yes.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 52143,
+   "input": "Enter:165:240",
+   "s": "marelle_4",
+   "k": 15,
+   "tick": 1050,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  }
+ ],
+ "transitions": [
+  [
+   3076,
+   "marelle_4",
+   3
+  ],
+  [
+   3563,
+   "marelle_4",
+   9
+  ],
+  [
+   6118,
+   "marelle_4",
+   19
+  ],
+  [
+   9530,
+   "caverne",
+   3
+  ],
+  [
+   9895,
+   "caverne",
+   9
+  ],
+  [
+   19414,
+   "caverne",
+   30
+  ],
+  [
+   19455,
+   "caverne",
+   31
+  ],
+  [
+   23181,
+   "caverne",
+   9
+  ],
+  [
+   29768,
+   "caverne",
+   15
+  ],
+  [
+   32894,
+   "marelle_4",
+   3
+  ],
+  [
+   33135,
+   "marelle_4",
+   9
+  ],
+  [
+   46013,
+   "marelle_4",
+   15
+  ],
+  [
+   55011,
+   "marelle_4",
+   2
+  ]
+ ],
+ "voices": [
+  [
+   35638,
+   "0027003c"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 6529,
+  "Liv#1/2etage.sav": 7639,
+  "Liv#1/3rdfloor.sav": 5292,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 32,
+  "Liv#1/Level000.sav": 9336,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2126,
+  "Liv#1/intro.sav": 1909,
+  "Liv#1/jardin.sav": 6371
+ }
+}

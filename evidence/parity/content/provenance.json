@@ -1,0 +1,893 @@
+{
+ "note": "Build identities follow the recorded QA staging history. The saved files belong to isolated QA origins. Digests refer to the final file at each path. Reload and allocation-observer labels are commands in the archived trace.",
+ "sessions": {
+  "alternate": {
+   "build": {
+    "tag": "v1.0.0",
+    "commit": "7563ad3c6f83262179b7e4da064c45497d2a8ccf"
+   },
+   "start": "2026-12-15T13:51:21.129Z",
+   "end": "2026-12-15T16:46:36.778Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18931/playmobil_laura/",
+   "rawLog": "deb6ea56ced74bf7a1c184a14ce87e269c394b9e7c8122509473a1cde104a587",
+   "route": "0b3ca97fabaf66606075c295895d3f72e46633597e405937e7e2cd5567167789",
+   "resume": null,
+   "pressure": [
+    "4079"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/alternate/aftergrandpa.json": [
+     "3065"
+    ],
+    "work/parity/alternate/aftertommy.json": [
+     "3902"
+    ],
+    "work/parity/alternate/beforemaid.json": [
+     "4504"
+    ],
+    "work/parity/alternate/completed.json": [
+     "4578"
+    ],
+    "work/parity/alternate/afterreentry.json": [
+     "4630"
+    ],
+    "work/parity/alternate/afternewgame.json": [
+     "4659"
+    ],
+    "work/parity/alternate/afterboth.json": [
+     "4677"
+    ]
+   }
+  },
+  "tommy-last": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-decor.sha256",
+    "sha256": "6c5ceea2b3c8addd5c331884d6fd85841834c8413119fbac6f6d69b361facfc8"
+   },
+   "start": "2026-12-15T16:10:40.078Z",
+   "end": "2026-12-15T16:49:30.820Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "918464b030bea1e71c96744147f50a6b83fa4b12cdf03466318a521d712ccc2f",
+   "route": "411c185cfa57e0f3ebc788a49f969b0c08e0368fdcf4081e7518359f441b3757",
+   "resume": "work/parity/alternate/aftergrandpa.json",
+   "pressure": [
+    "0288"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/tommy-last/aftermaid.json": [
+     "0404"
+    ],
+    "work/parity/tommy-last/beforetommy.json": [
+     "0865"
+    ],
+    "work/parity/tommy-last/completed.json": [
+     "0942"
+    ],
+    "work/parity/tommy-last/afterfinished.json": [
+     "0980"
+    ]
+   }
+  },
+  "mailreview": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T17:51:27.322Z",
+   "end": "2026-12-15T18:38:21.651Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "034d57f551f47d26018d148c9d8f81d14f348616f90ab5a55cc5065515af0dd0",
+   "route": "7b9fd808793bf78320dfa31fdb6a6c170733c3c091a890929a537b923910a080",
+   "resume": "work/parity/motherlast/afterdad.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/mailreview/afterukmail.json": [
+     "1131"
+    ]
+   }
+  },
+  "witnesses": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T16:48:12.440Z",
+   "end": "2026-12-15T17:51:13.698Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "556eabab9e24f310f251b9b3d5e7690d6e8fa4e565edcc5d255454bdc9493b41",
+   "route": "bd65fad7beae843616b23b0e89f1141d32cf18d11606d2aebbb81940862cd589",
+   "resume": "work/parity/tommy-last/aftermaid.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/witnesses/employed.json": [
+     "0258"
+    ],
+    "work/parity/witnesses/beforecellar.json": [
+     "1015"
+    ],
+    "work/parity/witnesses/afterfairyclues.json": [
+     "2541"
+    ]
+   }
+  },
+  "preclue": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T18:45:54.780Z",
+   "end": "2026-12-15T18:50:24.836Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "87242379bebbda44cdb481e6dfc6a3ef91c6e1f451f61b640e5c9eda5c493969",
+   "route": "df0f81f9a6b53d83748845ca868466bc2f0a063d547bbeef03167e508f65fcf1",
+   "resume": "work/parity/witnesses/employed.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/preclue/afterpreclue.json": [
+     "0185"
+    ]
+   }
+  },
+  "carmen": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T18:52:01.076Z",
+   "end": "2026-12-15T18:53:04.500Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "2839062518d4fb4de626cf016cd340c1021e52f68b22e95b4cba48cc4b6356fd",
+   "route": "5154ca08065f5cae9e0904701e773c24c11e7420357009b9481152e7f612d03b",
+   "resume": "work/parity/preclue/afterpreclue.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/carmen/aftercarmen.json": [
+     "0048"
+    ]
+   }
+  },
+  "birdwait": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T18:53:11.617Z",
+   "end": "2026-12-15T19:00:18.548Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "efbeb8d0f4fee41de4ef3a8a07e2332b072feadba0200a09ec2ecea6416a77c5",
+   "route": "73acef1299343844eae4500e0c239a8f5c3dc3bd7fa066063aa2e9907323803f",
+   "resume": "work/parity/xlang/stock-ukk-174041-9bb5534c-en-gb.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/birdwait/afterbirdwait.json": [
+     "0076"
+    ],
+    "work/parity/birdwait/afterbirdcare.json": [
+     "0266"
+    ]
+   }
+  },
+  "stickcheck": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T19:06:02.679Z",
+   "end": "2026-12-15T19:08:04.154Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "84974eaaccf4d1090821480393aafff44a2b69be2f49ae01fdef5d4d7aaeb6ec",
+   "route": "fec2ab16a8e7ac30892448e6a21988caf4fcfd609cf43d197206990000e475bf",
+   "resume": "work/parity/p3history/571.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/stickcheck/afterstick.json": [
+     "0088"
+    ]
+   }
+  },
+  "admother": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T19:23:24.754Z",
+   "end": "2026-12-15T19:25:03.899Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "adf4b39f654835f9ea884fe87314e5b9e0538957582cfe99946727967669fa00",
+   "route": "04e3556addbb4d543f8e0567cd5654b1bffcaa86cd7fcbf899883bec224f2fc2",
+   "resume": "work/parity/tommy-last/aftermaid.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/admother/afteradreply.json": [
+     "0046"
+    ]
+   }
+  },
+  "stickuk": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T19:26:11.512Z",
+   "end": "2026-12-15T19:27:57.829Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "048c614555578b0d82e8bcd9caad4e1de7013d793202a1978a7fd5f013aa8d7a",
+   "route": "f23a39c1a6a5d682751db4c702743b5ec1f09c9a3da879b02862c7a12b8a8d41",
+   "interruption": "Staging interruption. See stickfresh for the replay.",
+   "resume": "work/parity/ukhistory/7183.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/stickuk/afterstick.json": [
+     "0065"
+    ]
+   }
+  },
+  "stickfresh": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:28:26.591Z",
+   "end": "2026-12-15T19:29:55.308Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "2f9ab42965a15bdc137afb6232422f7ed3d3324ba33902a244d5664a94d58c04",
+   "route": "5354a84003741624b1b4151af1309eaa6ee7b56d4d32f903b4f543c16518685e",
+   "resume": "work/parity/ukhistory/7183.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/stickfresh/afterstick.json": [
+     "0065"
+    ]
+   }
+  },
+  "genericus": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:27:46.920Z",
+   "end": "2026-12-15T19:29:47.184Z",
+   "locale": "en-US",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "d491301ec31f7d8087d41c565521e2ecfb44adb2df1f3c6d355c0ec57391346f",
+   "route": "5ffcb49b7336bc051e6920e0b527cefecf6dfd3df33c0df7a9abdc6a487166e2",
+   "resume": "work/parity/usstory/afterusprescore.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/genericus/aftergeneric.json": [
+     "0057"
+    ]
+   }
+  },
+  "village3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:32:34.513Z",
+   "end": "2026-12-15T19:41:50.210Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "7d9d2a38f5da3d5469772ed4ed6b2fb4dd04bb7f7bb81c725a794a8d693c740e",
+   "route": "283653fd9606bfe6e2d6e2cf8d49cb95019be9e365b303b0b59d86559d5e8347",
+   "resume": "work/parity/p3history/9112.json",
+   "pressure": [
+    "0002",
+    "0353"
+   ],
+   "reload": [
+    "0351"
+   ],
+   "writes": {
+    "work/parity/village3/aftervillage.json": [
+     "0398"
+    ]
+   }
+  },
+  "garden3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:32:33.437Z",
+   "end": "2026-12-15T19:43:30.479Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "911e0f904432641b9893f38251595b6eb4f1ca83adcc9e90f248c73c0b1b4d77",
+   "route": "ccade359da479cebdf81382139ff92cef4eb1b66fb01077a226bb6dbfffed073",
+   "resume": "work/parity/p3history/8989.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/garden3/afterdisplayed.json": [
+     "0384"
+    ]
+   }
+  },
+  "tommy3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:38:45.663Z",
+   "end": "2026-12-15T19:44:13.336Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "dc8bc8b31b23b41e85087650de73cead49c0c8838e3624d59f1fb874255fc5ae",
+   "route": "bbf3e8752f1071932a70e20c772661477ef9437f45cb5ec01242c7779a475939",
+   "resume": "work/parity/purpleplay/aftergrandpa.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/tommy3/aftergreeted.json": [
+     "0157"
+    ]
+   }
+  },
+  "tommy3clues": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:41:55.661Z",
+   "end": "2026-12-15T19:51:28.929Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "c7e22c8d5a6d4e92d2149853f44c23ff91015653324e7cbb42be28b55cf8c7d1",
+   "route": "c571bf8829d86a1fbe3e61a3f3020a111fdfda00f93bef213460564d3a0cfaec",
+   "resume": "work/parity/purpleplay/aftergrandpa.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/tommy3clues/aftersearched.json": [
+     "0312"
+    ]
+   }
+  },
+  "child3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:44:20.876Z",
+   "end": "2026-12-15T19:49:30.901Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "29c2cff4ee705450659addd97777196bddd5a2b7779d09312a693f7b3a190170",
+   "route": "b1c65969cb622b256b37e78d1e4231a51c30cfdfc5449fdc5583b24b62825c19",
+   "resume": "work/parity/p3history/5236.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/child3/afterwest.json": [
+     "0151"
+    ]
+   }
+  },
+  "childgarden": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:46:42.813Z",
+   "end": "2026-12-15T19:58:59.339Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "bd50447fe7244964f341212ad3dfd349d5ef836e68af6c9fa69ded6854433d60",
+   "route": "d9c883b8a6042369637f5c40e0ca325d38dc43ea0d75104bc54363f4fb753213",
+   "resume": "work/parity/p3history/5113.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/childgarden/afterbothchildren.json": [
+     "0426"
+    ]
+   }
+  },
+  "childclues": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T19:50:07.385Z",
+   "end": "2026-12-15T20:05:40.875Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "b17baa6aa2b1bf90b895e4809903f1f005a7df76e5791979cda56b6c2da23d41",
+   "route": "0b307f1e7e3bfa54075777c610718ccee18756797b06dde5570cae10444bce02",
+   "resume": "work/parity/purpleplay/aftergrandpa.json",
+   "pressure": [
+    "0002",
+    "0362"
+   ],
+   "reload": [
+    "0360"
+   ],
+   "writes": {
+    "work/parity/childclues/afterbeforegarden.json": [
+     "0082"
+    ],
+    "work/parity/childclues/stalled.json": [
+     "0348"
+    ],
+    "work/parity/childclues/stillstuck.json": [
+     "0359"
+    ],
+    "work/parity/childclues/afterthreeclues.json": [
+     "0443"
+    ]
+   }
+  },
+  "childcase": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:02:17.422Z",
+   "end": "2026-12-15T20:16:18.020Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "428b71d914e3bd61e7ae84c92212ce76b0fc03150f340d9aff9b9bc9f9a7e9ab",
+   "route": "cfa91fac3c01f765c78df23e75de8bccb2450639123804ba1ceaa350e0645357",
+   "resume": "work/parity/childclues/afterbeforegarden.json",
+   "pressure": [
+    "0002",
+    "0174"
+   ],
+   "reload": [
+    "0172"
+   ],
+   "writes": {
+    "work/parity/childcase/afterstall.json": [
+     "0168"
+    ],
+    "work/parity/childcase/afterrecovered.json": [
+     "0198"
+    ]
+   }
+  },
+  "childpetal": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:05:59.274Z",
+   "end": "2026-12-15T20:19:49.232Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "231307b1270e89607dd7e2414ce70d40268e305f7685e58d937b125f291661bb",
+   "route": "01bd8bca65dfc0c62b504565c41ef0f9323727d0c746f818b91c0d92952c608a",
+   "resume": "work/parity/childclues/afterthreeclues.json",
+   "pressure": [
+    "0002",
+    "0153"
+   ],
+   "reload": [
+    "0151"
+   ],
+   "writes": {
+    "work/parity/childpetal/afterstall.json": [
+     "0146"
+    ],
+    "work/parity/childpetal/afternorth-two.json": [
+     "0231"
+    ]
+   }
+  },
+  "nltommy": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:20:34.956Z",
+   "end": "2026-12-15T20:25:39.987Z",
+   "locale": "nl",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "693e33469f48d4c005981fd356580168a288ae05a3858beea0ba9caa2b127d55",
+   "route": "736b1eee56263483513aaa758661c08cd4ec76621bab475965b217780974b00d",
+   "resume": "work/parity/nlstory/nlbinoculars.json",
+   "pressure": [
+    "0002",
+    "0011",
+    "0021",
+    "0033"
+   ],
+   "reload": [
+    "0010",
+    "0020",
+    "0032"
+   ],
+   "writes": {
+    "work/parity/nltommy/afterdirect.json": [
+     "0109"
+    ],
+    "work/parity/nltommy/afterdirectfin.json": [
+     "0125"
+    ]
+   }
+  },
+  "nlreturn": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:25:48.371Z",
+   "end": "2026-12-15T20:29:09.529Z",
+   "locale": "nl",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "f2f37449d58e7c50d9f00c1f6c7598f6b4546f05bfbd6a96faad3d35b60e432e",
+   "route": "fd52f639e51ff4ec617f1f6cd1671e79b2895e407489251faf01609f40644799",
+   "resume": "work/parity/nlstory/nlbinoculars.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/nlreturn/afterstairs.json": [
+     "0094"
+    ]
+   }
+  },
+  "patio3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:34:05.791Z",
+   "end": "2026-12-15T20:40:50.699Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "d9a0d50fd00e86476bfe5bdfb125f99c666337f5618bda7d9882ff78ff0d4075",
+   "route": "6a5fa2a4f6ec4732b68cd0d2a31ebd48df83cf683fb0a7500589dc60fbb3bf72",
+   "resume": "work/parity/purpleplay/aftergrandpa.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/patio3/afterprequest.json": [
+     "0084"
+    ],
+    "work/parity/patio3/afterintro.json": [
+     "0121"
+    ]
+   }
+  },
+  "cellar3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:41:01.156Z",
+   "end": "2026-12-15T20:42:18.547Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "d93235996315b4b30c174ffdb86b2ab15eb82b359c275cb26a90c4cfddac89ec",
+   "route": "350938e4e6b8a23123fab5cfe24e4b572860f8bba4679cbee222c4b0b1538928",
+   "resume": "work/parity/p3history/1849.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/cellar3/afterplaster.json": [
+     "0057"
+    ]
+   }
+  },
+  "done3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:42:22.316Z",
+   "end": "2026-12-15T20:43:22.258Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "a38fa6338353fc89da62637543024eb84ce67003a7384d8a8dc440fb0c06516c",
+   "route": "f4105def795781a4cbf42049b5ef18568d1353e0bb2d4bb86d9a01edd33b25f9",
+   "resume": "work/parity/purpleplay/p3done.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/done3/afterposttommy.json": [
+     "0040"
+    ]
+   }
+  },
+  "second3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T20:43:24.780Z",
+   "end": "2026-12-15T21:07:49.246Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "e33ae175fa6b0f45e2948df95438353b6dc564a5397e1bf01325b7a04091d858",
+   "route": "76e2b64ab8842b201282fa1a9482a06198b43ae18e8c8453cd6c0fd3cc34fb96",
+   "resume": "work/parity/patio3/afterprequest.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/second3/afterthanks.json": [
+     "0557"
+    ]
+   }
+  },
+  "fruit3": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-stream.sha256",
+    "sha256": "0b6363351b251524437eddee4ebd330c2f62ee7e213cb8ab90628e60d611e4df"
+   },
+   "start": "2026-12-15T21:08:02.365Z",
+   "end": "2026-12-15T21:18:16.286Z",
+   "locale": "en-GB-p3",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18958/playmobil_laura/",
+   "rawLog": "2164155758254ae893ac9ba6118835d2ac84558f889f38853c668164bce097f6",
+   "route": "accd93c6d058d99af7ae5dce1d7671bb7316ab55085fb062c638e1957a37c811",
+   "resume": "work/parity/p3history/1336.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/fruit3/afterbananas.json": [
+     "0246"
+    ]
+   }
+  },
+  "mushrooms": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T19:08:22.200Z",
+   "end": "2026-12-15T19:27:40.406Z",
+   "locale": "en-GB",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "c263d714cd498c4088553b813ff03a01d1d066d7a55f3933441fc78af5d59f9b",
+   "route": "2a4b1dd3eb17748b7f365d8a88e3cfb63100d64a4b08e4a0e425ffe7650067bd",
+   "resume": "work/parity/motherlast/afterdad.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/mushrooms/afterfirstfour.json": [
+     "0471"
+    ]
+   }
+  },
+  "usstory": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T16:53:55.018Z",
+   "end": "2026-12-15T19:26:09.766Z",
+   "locale": "en-US",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "d1b82c588363720d75268619d28372937b1ba782680aed4c45a20c604ad6a904",
+   "route": "fe007daed882ddfb350b45e9b97fb7b30c7019139a317b8d89a3092b64e791e6",
+   "resume": null,
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/usstory/aftermother.json": [
+     "0843"
+    ],
+    "work/parity/usstory/afterusprescore.json": [
+     "1643"
+    ],
+    "work/parity/usstory/afterusfather.json": [
+     "1708"
+    ],
+    "work/parity/usstory/afterusgrandpa.json": [
+     "2437"
+    ],
+    "work/parity/usstory/afterustommy.json": [
+     "3230"
+    ],
+    "work/parity/usstory/afterusfinal.json": [
+     "3802"
+    ],
+    "work/parity/usstory/completed.json": [
+     "3832"
+    ],
+    "work/parity/usstory/afterusreplay.json": [
+     "3863"
+    ]
+   }
+  },
+  "esending": {
+   "build": {
+    "manifest": "evidence/parity/integration/verified/stage-credits.sha256",
+    "sha256": "3a851f6b0acfe35d2ac698ec6df224d1fdf877a740ae0bd5d96d11f323fb4e19"
+   },
+   "start": "2026-12-15T19:17:19.296Z",
+   "end": "2026-12-15T19:26:10.314Z",
+   "locale": "es",
+   "browser": "159.0.8154.58",
+   "origin": "http://127.0.0.1:18954/playmobil_laura/",
+   "rawLog": "6cd046a7ee212e1bdf0504b3b07474c61cf2a8bf90ea2cbd7259afae6f205d14",
+   "route": "cd5e24a802d9c140c81e90ff6c343f2b0bd15f4ade52770c70f4405f409a0fdb",
+   "resume": "work/parity/xlang/afterusfinal-es.json",
+   "pressure": [
+    "0002"
+   ],
+   "reload": [],
+   "writes": {
+    "work/parity/esending/completed.json": [
+     "0032"
+    ],
+    "work/parity/esending/afteresreplay.json": [
+     "0063"
+    ]
+   }
+  }
+ },
+ "saved": {
+  "work/parity/alternate/aftergrandpa.json": "3125abd3179708c587ffe09e4fbc95c9628e52ff1b3de29893585afd0c4075c4",
+  "work/parity/alternate/aftertommy.json": "7ad68e92d502d17864cee1187cb3cec771ea2be8ca846ea946896a5683eab697",
+  "work/parity/alternate/beforemaid.json": "17ffef4c7847a979a431c066abc6ee55a5835f6715ac1d41871f0d338cbd58a8",
+  "work/parity/alternate/completed.json": "13c95502c3f2ff68262357870c76cf1d84f8be12be0f9bed3aafeb60b07aee3b",
+  "work/parity/alternate/afterreentry.json": "a70a7a0688b2d773c91a092a516d614c76dffdf38b247d9f7a3f29bb91b748c5",
+  "work/parity/alternate/afternewgame.json": "d9f035cbb2566226fae0fe0010060f7977ad67f333b7639f8fa76f66c8bd0386",
+  "work/parity/alternate/afterboth.json": "9939c4402cf5a77314bb8e6590fbcda708a76180504948c166a4bfc6fb0dbf1f",
+  "work/parity/tommy-last/aftermaid.json": "7439fab7e76470ec6b74a48d82f766a4c7d104f9048a2fc2661fc6edafc9e0ae",
+  "work/parity/tommy-last/beforetommy.json": "b1e6684927afcba169bc7a650dd2e289791669dda152c5be7564e6806ac30577",
+  "work/parity/tommy-last/completed.json": "914102437be9820d30833d5c9f074315b526b0d61a23f659198c1ea66a14fd0f",
+  "work/parity/tommy-last/afterfinished.json": "b8e185d265203a73407a524a0813adb81a92870fb5fa9ca6f35c71f2312b5a4f",
+  "work/parity/motherlast/afterdad.json": "b14be96249aadbba1c42b2d6629a7335a52ed0bc10022afd948e816814517e6e",
+  "work/parity/mailreview/afterukmail.json": "ebe873017768d076d5a57fb333d099404212b0a9662f461107fb86cf77024135",
+  "work/parity/witnesses/employed.json": "7c97da5db9096c90961964d1db1faf587412b43ea523bb5fdafe298f3521b418",
+  "work/parity/witnesses/beforecellar.json": "317ffed349285e743e1dedaf7b76ed6f0c3066dfd5fb983403fc43e65e4481e3",
+  "work/parity/witnesses/afterfairyclues.json": "fbfea315da8625a1f35dc9ebd7e7625c05b52668e9f813447a75273e0f738e17",
+  "work/parity/preclue/afterpreclue.json": "3685c4414edba7434f9bb52c191f9bde24f92103399a4ef7c188ed0ed7bc7729",
+  "work/parity/carmen/aftercarmen.json": "f71553f7439da89612bad46c05a89131cab5d26b8cf372743a604b28087dfa07",
+  "work/parity/xlang/stock-ukk-174041-9bb5534c-en-gb.json": "a19ce9f5f8295d32ce280188d476ee65f3e06064c2f6fe48bff8d439864a621c",
+  "work/parity/birdwait/afterbirdwait.json": "ab50bbe9db9b6801cb5346b67ab51d493042db9c2b867b33f89cefca3a3d7785",
+  "work/parity/birdwait/afterbirdcare.json": "41d08194ce75d08d8684f6c019ab237b0e363358ea03031b02d2388dfc70b3f2",
+  "work/parity/p3history/571.json": "13780479a82f550855117f430b1391c6178a5663b709ec5d14c61ac1436d6d5c",
+  "work/parity/stickcheck/afterstick.json": "29e34fe488543b7b1c260badac48dbab15d0a2c0d0cf4e6a348d4aff528f4a01",
+  "work/parity/admother/afteradreply.json": "ea814f649b8ea5347aaf438951082c931ff2a6d63c21691c1240389c0bc66a9a",
+  "work/parity/ukhistory/7183.json": "e4553454756e9f48264d8934cb240f0d1ba9340c334e922644300a8b86067be7",
+  "work/parity/stickuk/afterstick.json": "1770681568a6d25a9578b848a8d2e4d979f5ebb2a352a360f0427c797d30cf1f",
+  "work/parity/stickfresh/afterstick.json": "9c2812af2672c1298c045207bcbe3024e06537701bb3433266584c0a5e1748cc",
+  "work/parity/usstory/afterusprescore.json": "9782df3b671607985bc056373e6675483cc2dfe4b6e446a1959bb85fc8c51ede",
+  "work/parity/genericus/aftergeneric.json": "6262224e89cdde6911d863e8a33c6c16bb3721ec9f32451f74e393500d5dc5b9",
+  "work/parity/p3history/9112.json": "9657104761a1ab3d26937c57cf66bb7a33e280d84ad3df942b170ecff04459c2",
+  "work/parity/village3/aftervillage.json": "8423e0a5ae2b9bd6118ab941680efdf51ac13f187451d6a8f760edbab963a1ea",
+  "work/parity/p3history/8989.json": "23f66b2f6ef906e36bc0635c1e3aa30e8c6aa6991305d0aae8b05d65bcaa9e10",
+  "work/parity/garden3/afterdisplayed.json": "4b3dcc3e478302d1085d59d871d726bf551920c7ae396d54a93492cfe80fbee0",
+  "work/parity/purpleplay/aftergrandpa.json": "162fef5426307abcedf1d7db7383170c147e3432829a065ce3cb78161b7790e7",
+  "work/parity/tommy3/aftergreeted.json": "341df8fb652b692e7723a7c340b98f40eb04aa34853487026622a18e837cf094",
+  "work/parity/tommy3clues/aftersearched.json": "c049c262a99d992f6fff08309c410b1005a03200564a7523864995f18121c8ff",
+  "work/parity/p3history/5236.json": "617a793c5649a8f94c3d963f863459997c799a48ee52c1e39d3b6043ebd067fc",
+  "work/parity/child3/afterwest.json": "1e0011aa605db758e23ff222404ecb4af7bbf95f0f71a7cf2c2e49a14f75452f",
+  "work/parity/p3history/5113.json": "41da959b92277380622c67f1989abca98635a1985828074abdda0f8697227e1c",
+  "work/parity/childgarden/afterbothchildren.json": "eb88968b2bde81cded2f8b7d7d9ae3de2799a812766adac50697e9f7008ee4aa",
+  "work/parity/childclues/afterbeforegarden.json": "96d1a7f636fd4ac14a8bf03e8db5dc740149d245258b1d7f17f1fb25d6efa81f",
+  "work/parity/childclues/stalled.json": "4d96bb2f2e9747e9ae351c6141fff066e73801c50ffcae8fd9380c9b64a65890",
+  "work/parity/childclues/stillstuck.json": "4d96bb2f2e9747e9ae351c6141fff066e73801c50ffcae8fd9380c9b64a65890",
+  "work/parity/childclues/afterthreeclues.json": "9c0c0e6b4fe15288be3a1947adafe1c8cb6bed14686f59142d1a013a32df71b5",
+  "work/parity/childcase/afterstall.json": "57ee5a60cfb1a3ff093c80d585c3e15d60f73ca0320dbf75f16a94b38f1f4c2f",
+  "work/parity/childcase/afterrecovered.json": "4f49e586d729f715290b043a074519db502ee0180cb27d213362155efd622588",
+  "work/parity/childpetal/afterstall.json": "1c032c55d1853050dde312b8620610340445d92f7c95268763b0359256a9d46f",
+  "work/parity/childpetal/afternorth-two.json": "8ccbf2052b4efbb7109dc60897a8cd2b72ed11dd0a17da34159c7207a5887111",
+  "work/parity/nlstory/nlbinoculars.json": "cfb83cdaebefd9b1fdb285ddeff9bd5c6e329b5337ecd8715ddae7ede008360d",
+  "work/parity/nltommy/afterdirect.json": "adedf0145faabae058e187ac0b7335a91ad8610811b038619e20d0dd51b801bf",
+  "work/parity/nltommy/afterdirectfin.json": "9138ae1df4603af90f4411e0215b65209ce95cd353ad1fdd26c2174acb455521",
+  "work/parity/nlreturn/afterstairs.json": "df7ee631f5cdf922202bd1420255f7650900eb9f328ff2d0604a6ff45675bb23",
+  "work/parity/patio3/afterprequest.json": "ad293e517c8cf80579695f240baff4ba9a4be3ebb81dd5a59e4ed55e1cc89b19",
+  "work/parity/patio3/afterintro.json": "ad293e517c8cf80579695f240baff4ba9a4be3ebb81dd5a59e4ed55e1cc89b19",
+  "work/parity/p3history/1849.json": "62fa4a78dcd4b81e159c2e786253fd077340edac8d6dae27a603ada8e5a619d2",
+  "work/parity/cellar3/afterplaster.json": "873cbfc3926dfa71d2be2a2c31dcdec77eba32e21cb2760b947d03848e117923",
+  "work/parity/purpleplay/p3done.json": "cb4d0f6ffdb2e8363114d061af12b28867418052e766c57bd54af2cdc14667cc",
+  "work/parity/done3/afterposttommy.json": "11ce5297c480d08e205a118e72d9bd91670ecc498a588c099f47e718e89dd79a",
+  "work/parity/second3/afterthanks.json": "4dd3739c6b42fe6106a0e43f59e121f89063b8d0c3f8b5f1ab766c7d4c165b83",
+  "work/parity/p3history/1336.json": "f451b5f7bea33ce8581be128bfc395e4ea166e4043fc8e45dcdab996d5dfbd71",
+  "work/parity/fruit3/afterbananas.json": "29f264c511ff41531231f61eae128b031ec7d9f60b999f9faaa4a2603201e6e3",
+  "work/parity/mushrooms/afterfirstfour.json": "44c16d1e83f08365043bd4bec15fc31e8e98f7e6fff90eaf18b58806d2515f6c",
+  "work/parity/usstory/aftermother.json": "0355228d81ed9522568bfd3ec96ed90ea17c43ece27ba584df939a37efaf0eab",
+  "work/parity/usstory/afterusfather.json": "2d07ba7cffa670874536cf184d0ab58a1e11ac02e512314c300f1c792eef4674",
+  "work/parity/usstory/afterusgrandpa.json": "9ceafbc83d1fad009e22e00664ca336cfe40d9fc3491174e14d3193c2cae1923",
+  "work/parity/usstory/afterustommy.json": "9364602ce87d09cb29649c8b615251a2b9d5c036064b81ca856ca4dd5e37c957",
+  "work/parity/usstory/afterusfinal.json": "b8c12f36de0a1ccb8792ef3ccf3c6ba3002691e24f6da929625fcdb192e39868",
+  "work/parity/usstory/completed.json": "424e2577e6efd1eaab7930e8e88156dd2945f4aff4bde882f6c7e7e4a7274bd4",
+  "work/parity/usstory/afterusreplay.json": "01b5f3791c91eef2dcb2427c7fddb7b3d4710c51cb050c2cae0cb881512b1899",
+  "work/parity/xlang/afterusfinal-es.json": "b7750b4474390117a8a44e489182e8540c23a1365b32b3e3e72e0e271d850fc6",
+  "work/parity/esending/completed.json": "19280c63fd4b5b109611e90eb7809603c42501d2e5f59e4b1cde953e6ac71227",
+  "work/parity/esending/afteresreplay.json": "42bfa898541d6b2cc230805549487e3f5e44d98c73529f85e9883779519000e1"
+ }
+}

@@ -1,0 +1,1549 @@
+{
+ "session": "tommy-pt-PT",
+ "media": {
+  "locale": "pt-PT",
+  "disc": "pt",
+  "iso": "794c20cac7ff196ef97b1f167209a266389f2739de6deb2ae9eff82dd4550a8c",
+  "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "verifiedFiles": 370
+ },
+ "preflight": false,
+ "runs": 1,
+ "exitCodes": [
+  5
+ ],
+ "failure": "Wine read fault when changing scenes after a forced Dutch test save import.",
+ "fault": {
+  "address": "00000006",
+  "instruction": "0048B4A4"
+ },
+ "checkpoint": {
+  "source": "Dutch browser slot nlbinoculars.json in isolated pt-PT installation",
+  "sourceLocale": "nl",
+  "sourceSha256": "cfb83cdaebefd9b1fdb285ddeff9bd5c6e329b5337ecd8715ddae7ede008360d",
+  "sha256": {
+   "1etage.sav": "7f3f788a23fb9ab7eb12ac3e45dcd30727d8acb5fbfc7cfb744db69466877a96",
+   "2etage.sav": "0944adfd1d7b2e65e92b11697e1c74b320796262b9482b5db9db43936265e1fb",
+   "3rdfloor.sav": "fd978c4d97079f31fc92251d7c21437f7eddf2ffec08ce5da6ea585820bca7d4",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "1e43b5ac429187c3ff0b4a9355988a57a7aa19953819074f748d05176e9786d1",
+   "Level000.sav": "b963ac0fc79caadcd318406cac5e1437b41f3f74575c3b2bb431a20c6723967a",
+   "Liv#1.UBI": "8432c1c218c54ed6f9ed81cb503e9af3e734191be20e3781b40e031c42e0da83",
+   "cave.sav": "3a7ddf0cb9d195a5d4b4aa32ad1f60a9f484abbb89a93fcff204c1a0b4ace27e",
+   "caverne.sav": "d906273afa6c3b2bee8c957bd49579553b98ed209c686a8eb5695d826e820a25",
+   "grenier.sav": "166984514b38dadf04476bfd590ad55a4ffa3b30d51199e4ec4def73003fcbc0",
+   "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+   "jardin.sav": "4d7093c407557510af52f1f68eeb65a8810d0e48ac0acda243b125f4b4c9bcc1",
+   "village.sav": "ebb4cf113e93ba08d388c3340d18d77e4e975462a210882473b89ba3001fe35c"
+  },
+  "diagnosticCrossLanguageCopy": true,
+  "targetLocale": "pt-PT"
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 2738,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 2,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 4990,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 164,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 5126,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5
+   },
+   "view": "tommy-pt-PT/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     1,
+     "0005002e"
+    ],
+    [
+     2,
+     "0027003c"
+    ]
+   ]
+  },
+  {
+   "ms": 6889,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 6890,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 7490,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8476,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 8575,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 174,
+   "language": "Greek",
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "tommy-pt-PT/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 11857,
+   "input": "Enter:180:3100",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 303,
+   "language": "Greek",
+   "p": [
+    4.9907,
+    -1.786,
+    -0.088,
+    19.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16658,
+   "input": "wait:4800",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 988,
+   "language": "Greek",
+   "p": [
+    5.6528,
+    -3.6991,
+    -0.1006,
+    19.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16658,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 988,
+   "language": "Greek",
+   "p": [
+    5.6528,
+    -3.6991,
+    -0.1006,
+    19.1
+   ],
+   "r": 1
+  },
+  {
+   "ms": 16784,
+   "input": "shot:stockrestore",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1004,
+   "language": "Greek",
+   "p": [
+    5.6528,
+    -3.6991,
+    -0.1006,
+    19.1
+   ],
+   "r": 1,
+   "actorChanges": {
+    "a_ParmoireGauche3": {
+     "r": 1
+    },
+    "iTommy": {
+     "r": 1,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    },
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0,
+     "d3": 0,
+     "d4": 1,
+     "d5": 1,
+     "d6": 1,
+     "d7": 1,
+     "d8": 0,
+     "d9": 1,
+     "d10": 0
+    },
+    "iCrib": {
+     "r": 1,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 2,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iGameIntroKim": {
+     "r": 1
+    },
+    "iBinoculars": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBinocularsWithCase": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "playerObjects": {},
+    "tommyWalk": {
+     "14": false,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     29,
+     33,
+     34,
+     35,
+     36,
+     37,
+     39,
+     40,
+     45
+    ],
+    "task": 3,
+    "facets": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "remaining": 1
+   },
+   "view": "tommy-pt-PT/stockrestore.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 19642,
+   "input": "go:6.25:-3.6",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1364,
+   "language": "Greek",
+   "p": [
+    6.0569,
+    -3.6409,
+    -0.1,
+    98.21
+   ],
+   "r": 1
+  },
+  {
+   "ms": 21800,
+   "input": "go:5.7:-2.45",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1621,
+   "language": "Greek",
+   "p": [
+    5.7311,
+    -2.6109,
+    -0.088,
+    -162.43
+   ],
+   "r": 1
+  },
+  {
+   "ms": 27500,
+   "input": "go:5.77:1.8",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2252,
+   "language": "Greek",
+   "p": [
+    5.777,
+    1.6031,
+    -0.088,
+    -177.58
+   ],
+   "r": 1
+  },
+  {
+   "ms": 29563,
+   "input": "go:3.35:3.05",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2541,
+   "language": "Greek",
+   "p": [
+    3.5026,
+    2.9919,
+    -0.0918,
+    -121.42
+   ],
+   "r": 1
+  },
+  {
+   "ms": 30501,
+   "input": "go:2.66:3.08",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2669,
+   "language": "Greek",
+   "p": [
+    2.8447,
+    3.025,
+    -0.1014,
+    -92.87
+   ],
+   "r": 1
+  },
+  {
+   "ms": 30507,
+   "input": "face:1.55:3.04",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2670,
+   "language": "Greek",
+   "p": [
+    2.8447,
+    3.025,
+    -0.1014,
+    -92.87
+   ],
+   "r": 1
+  },
+  {
+   "ms": 33882,
+   "input": "Space:160:3200",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2981,
+   "language": "Greek",
+   "p": [
+    0.1677,
+    2.9077,
+    -0.0905,
+    -90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 34635,
+   "input": "go:-0.31:3.03",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3048,
+   "language": "Greek",
+   "p": [
+    -0.1484,
+    2.972,
+    -0.0905,
+    -101.52
+   ],
+   "r": 1
+  },
+  {
+   "ms": 37514,
+   "input": "go:-0.6:0",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3288,
+   "language": "Greek",
+   "p": [
+    -0.6142,
+    0.1381,
+    -0.0905,
+    -7.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 39926,
+   "input": "go:-0.55:-2.92",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3553,
+   "language": "Greek",
+   "p": [
+    -0.5143,
+    -2.7349,
+    -0.091,
+    -10.24
+   ],
+   "r": 1
+  },
+  {
+   "ms": 40356,
+   "input": "face:0.59:-3.8",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3604,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 40363,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3605,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 40474,
+   "input": "shot:tback",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3618,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/tback.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 42950,
+   "input": "Tab:170:2300",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3620,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 43979,
+   "input": "Left:165:860",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3620,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 44116,
+   "input": "shot:final-item",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3620,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/final-item.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 46892,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3875,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 46892,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3875,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 46893,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3875,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 46897,
+   "input": "look:iTommy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3875,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 47011,
+   "input": "shot:final-boy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 3887,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/final-boy.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 49486,
+   "input": "Tab:165:2300",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 49607,
+   "input": "shot:pt1",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/pt1.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 50483,
+   "input": "Right:145:730",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 50593,
+   "input": "shot:pt2",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/pt2.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 51469,
+   "input": "Down:145:730",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 51581,
+   "input": "shot:pt3",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/pt3.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 52457,
+   "input": "Left:145:730",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 52572,
+   "input": "shot:pt4",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/pt4.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 53989,
+   "input": "Space:165:1250",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 54108,
+   "input": "shot:ptselect",
+   "s": "3rdfloor",
+   "k": 31,
+   "tick": 3889,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/ptselect.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 56885,
+   "input": "Tab:175:2600",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4139,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 56886,
+   "input": "closebag",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4139,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 56886,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4139,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 56998,
+   "input": "shot:ptout",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 4150,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/ptout.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ]
+   ]
+  },
+  {
+   "ms": 69606,
+   "input": "look:iTommy",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5396,
+   "language": "Greek",
+   "p": [
+    -0.5145,
+    -2.7349,
+    -0.091,
+    45.92
+   ],
+   "r": 1
+  },
+  {
+   "ms": 70638,
+   "input": "Space:165:860",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5502,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 10,
+   "actorChanges": {
+    "playerObjects": {
+     "14": "iTommy"
+    },
+    "tommyWalk": {
+     "14": true,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 70776,
+   "input": "shot:empty-response",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5515,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 9,
+   "actorChanges": {
+    "iTommy": {
+     "r": 2,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   },
+   "view": "tommy-pt-PT/empty-response.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     2,
+     "002700b0"
+    ]
+   ]
+  },
+  {
+   "ms": 72785,
+   "input": "wait:2000",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5717,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 9
+  },
+  {
+   "ms": 72899,
+   "input": "shot:empty-second",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 5729,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 9,
+   "view": "tommy-pt-PT/empty-second.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     2,
+     "002700b0"
+    ]
+   ]
+  },
+  {
+   "ms": 82813,
+   "input": "settle",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6549,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTommy": {
+     "r": 1,
+     "d0": 1,
+     "d1": 0,
+     "d2": 0
+    }
+   }
+  },
+  {
+   "ms": 82941,
+   "input": "shot:empty-reply",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 6559,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/empty-reply.webp",
+   "sounds": [
+    [
+     3,
+     "00370000"
+    ],
+    [
+     1,
+     "0002000c"
+    ],
+    [
+     1,
+     "00290001"
+    ]
+   ]
+  },
+  {
+   "ms": 90285,
+   "input": "Escape",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 7133,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 90286,
+   "input": "mode:15",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 7133,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 91136,
+   "input": "wait:850",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 7208,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 92123,
+   "input": "Down:145:840",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 7286,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 93109,
+   "input": "Down:145:840",
+   "s": "3rdfloor",
+   "k": 15,
+   "tick": 7365,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 97756,
+   "input": "Enter:145:4500",
+   "s": "3rdfloor",
+   "k": 4,
+   "tick": 7365,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1
+  },
+  {
+   "ms": 112920,
+   "input": "shot:foreign-import",
+   "s": "3rdfloor",
+   "k": 4,
+   "tick": 7365,
+   "language": "Greek",
+   "p": [
+    -0.6271,
+    -2.4588,
+    -0.091,
+    42.34
+   ],
+   "r": 1,
+   "view": "tommy-pt-PT/foreign-import.webp",
+   "sounds": []
+  },
+  {
+   "ms": 122008,
+   "input": "Enter:165:240"
+  }
+ ],
+ "transitions": [
+  [
+   2481,
+   "marelle_4",
+   3
+  ],
+  [
+   2728,
+   "marelle_4",
+   9
+  ],
+  [
+   5192,
+   "marelle_4",
+   19
+  ],
+  [
+   8583,
+   "3rdfloor",
+   3
+  ],
+  [
+   8945,
+   "3rdfloor",
+   9
+  ],
+  [
+   40511,
+   "3rdfloor",
+   31
+  ],
+  [
+   44163,
+   "3rdfloor",
+   9
+  ],
+  [
+   47038,
+   "3rdfloor",
+   30
+  ],
+  [
+   47078,
+   "3rdfloor",
+   31
+  ],
+  [
+   54138,
+   "3rdfloor",
+   9
+  ],
+  [
+   90022,
+   "3rdfloor",
+   15
+  ],
+  [
+   93156,
+   "3rdfloor",
+   4
+  ]
+ ],
+ "voices": [
+  [
+   4788,
+   "0027003c"
+  ],
+  [
+   22097,
+   "0027001c"
+  ],
+  [
+   70706,
+   "002700b0"
+  ],
+  [
+   79408,
+   "00290008"
+  ],
+  [
+   86415,
+   "0027003c"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 6536,
+  "Liv#1/2etage.sav": 7729,
+  "Liv#1/3rdfloor.sav": 5327,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 34,
+  "Liv#1/Level000.sav": 12552,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2252,
+  "Liv#1/caverne.sav": 3915,
+  "Liv#1/grenier.sav": 5286,
+  "Liv#1/intro.sav": 1909,
+  "Liv#1/jardin.sav": 6473,
+  "Liv#1/village.sav": 6672
+ }
+}

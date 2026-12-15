@@ -1,7 +1,7 @@
 """Fetch the two public releases without cookies or credentials and verify the downloads."""
 from concurrent.futures import ThreadPoolExecutor,as_completed
 from pathlib import Path
-import datetime,hashlib,json,os,requests,subprocess,sys,time
+import datetime,hashlib,json,os,requests,subprocess,sys,time,zipfile
 root=Path(__file__).resolve().parents[2]
 version=json.loads((root/'package.json').read_text())['version']
 tag='v'+version
@@ -9,7 +9,8 @@ github='https://github.com/NostalgiaRealm/Lauras-Happy-Adventures'
 gitlab='https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures'
 labapi='https://gitlab.com/api/v4/projects/90343255'
 hubapi='https://api.github.com/repos/NostalgiaRealm/Lauras-Happy-Adventures'
-registry=f'{labapi}/packages/generic/laura/{version}/'
+runtime=hashlib.sha256((root/f'evidence/desktop/{tag}/runtime.json').read_bytes()).hexdigest()[:12]
+registry=f'{labapi}/packages/generic/laura-{runtime}/{version}/'
 build=root/'release'/version
 notes=(root/f'docs/release-{version}.md').read_text()
 names=sorted(p.name for p in build.iterdir() if p.is_file())
@@ -50,13 +51,43 @@ def artifact(key,url,expected):
     print('Verified',url,flush=True)
     return row
 
+def verify_tagged_files(path,revision):
+    # The research manifest separately verifies all reconstructed code and
+    # source data. Compare the remaining ZIP members to the tagged Git blobs
+    # so that an archive missing the compiler, test tools or guide fails too.
+    expected={}
+    for line in git('ls-tree','-r','-z',revision).split('\0'):
+        if not line:continue
+        info,name=line.split('\t',1)
+        mode,kind,digest=info.split()
+        assert kind=='blob'
+        if not name.startswith('original-game-decompiled/'):
+            expected[name]=digest
+    count=len(expected)
+    total=0
+    with zipfile.ZipFile(path) as z:
+        for member in z.infolist():
+            if member.is_dir():continue
+            name=member.filename.partition('/')[2]
+            if name.startswith('original-game-decompiled/'):continue
+            oid=expected.pop(name)
+            h=hashlib.new('sha1' if len(oid)==40 else 'sha256')
+            h.update(f'blob {member.file_size}\0'.encode())
+            with z.open(member) as f:
+                while data:=f.read(1024*1024):h.update(data)
+            assert h.hexdigest()==oid,name
+            total+=member.file_size
+    assert not expected,sorted(expected)[:10]
+    return dict(files=count,bytes=total,verified=True)
+
 def archive(which,url):
-    # zip64 is required for some future editions.
+    # Fetch each provider’s own source ZIP without a session cookie.
     path=root/'work'/f'{which}-{tag}.zip'
     path.parent.mkdir(parents=True,exist_ok=True)
     row=fetch(url,path)
     row['decompilation']=json.loads(subprocess.check_output([sys.executable,'tools/research-manifest.py','--archive',path],cwd=root))
-    print('Verified',url,row['decompilation'],flush=True)
+    row['other_tagged_files']=verify_tagged_files(path,tag)
+    print('Verified',url,row['decompilation'],row['other_tagged_files'],flush=True)
     return row
 
 def verify():
@@ -91,8 +122,8 @@ def verify():
         assert sorted(urls)==names
         hosts[key]=dict(release=page,refs=refs,source=src,downloads=urls)
     print('Anonymous release pages, tags and asset inventories verified',flush=True)
-    record=dict(tag=tag,commit=commit,tag_object=oid,hosts=hosts,website=json.loads((root/'evidence/hosting/deployment.json').read_text()),
-                integrity=json.loads((root/'evidence/hosting/public-integrity.json').read_text()),checks=['docs/desktop.md','docs/action.md','docs/android-touch.md','docs/loading.md','docs/mobile-performance.md','docs/heap.md','evidence/hosting'])
+    record=dict(tag=tag,commit=commit,tag_object=oid,hosts=hosts,website=json.loads((root/f'evidence/hosting/{tag}/deployment.json').read_text()),
+                integrity=json.loads((root/f'evidence/hosting/{tag}/public-integrity.json').read_text()),checks=['docs/desktop.md','docs/action.md','docs/android-touch.md','docs/loading.md','docs/mobile-performance.md','docs/heap.md','docs/functional-parity.md',f'evidence/desktop/{tag}',f'evidence/hosting/{tag}'])
     result=root/'release'/f'verification-{tag}.json'
     with ThreadPoolExecutor(max_workers=6) as pool:
         tasks={pool.submit(archive,k,h['source']):(k,'source') for k,h in hosts.items()}

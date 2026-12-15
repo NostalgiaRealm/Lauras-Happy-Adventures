@@ -1,0 +1,3546 @@
+{
+  "scope": "Supplemental English from the Brazil disc, using a private copy of each Portuguese browser test save. Portuguese comparisons use the same save bytes. The English audio check hashes media for the observed requests. It does not compare the final output waveform. Timing samples around Space include capture intervals. The separate clocks use mode transitions.",
+  "browser": "../brstory/progress.jsonl",
+  "englishMode9Scenes": {
+    "tour-en-BR": [
+      "1etage",
+      "2etage",
+      "3rdfloor",
+      "cave",
+      "grenier",
+      "intro",
+      "jardin",
+      "marelle_4",
+      "village"
+    ],
+    "enbr-cart": [
+      "caverne",
+      "marelle_4"
+    ],
+    "enbr-handoff": [
+      "3rdfloor",
+      "fin",
+      "marelle_4"
+    ]
+  },
+  "cavern": {
+    "observations": "enbr-cart.json",
+    "source": "pt-BR",
+    "tested": "en-BR",
+    "language": "English",
+    "crossLanguage": true,
+    "sha256": {
+      "1etage.sav": "847693b8d7120e2d6302617f547cfa1167e05ef3af4d71fc84bd4bafa99dfb9e",
+      "2etage.sav": "babdf6649d305f7d1c8c41b711a51a42ca413851e07beec6a17dd3b4bba6e5f8",
+      "3rdfloor.sav": "0bce4ab068e13493b44384588a5682343fa5d0ff1dd9b55444e8f2f0c0a0a110",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "c818c6476f87921fc302ba9f6b545d4ee41296eddcf5a05c5e162733f2d67e14",
+      "Level000.sav": "9ba0e006347dfd2b385f132985f021f41e3b326bcf40945f6c250f3c8c755233",
+      "Liv#1.UBI": "8d18ab892ab69c1514b3ce7ed3b6be5eb5f90b1e686f17a2efff37f2ca89413e",
+      "cave.sav": "bb892018a7cb8560915fc92c9b114f72b05d1e77e131aac574abfb55b8242062",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "1b860a2fdbc25c86783b84902ffe8478701d291b3883fad6450f592b908dadb6"
+    },
+    "first": [
+      0.2305,
+      0.3969,
+      -0.3551,
+      115.0
+    ],
+    "afterWalk": [
+      4.5189,
+      1.5821,
+      -0.0946,
+      92.93
+    ],
+    "story": {
+      "set": [
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        28
+      ],
+      "task": 1,
+      "facets": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remaining": 5
+    },
+    "actors": 93,
+    "actorIds": {
+      "Global": [
+        3,
+        52,
+        52
+      ],
+      "Kim": [
+        1,
+        50,
+        50
+      ],
+      "StdCamer": [
+        2,
+        51,
+        51
+      ],
+      "Wworlddefaut": [
+        5,
+        54,
+        54
+      ],
+      "i2Mushrooms": [
+        0,
+        37,
+        37
+      ],
+      "i3Mushrooms": [
+        0,
+        36,
+        36
+      ],
+      "iAngleCrawlFabia1": [
+        4,
+        61,
+        86
+      ],
+      "iAngleCrawlFabia2": [
+        4,
+        61,
+        85
+      ],
+      "iAngleCrawl_Inside": [
+        4,
+        61,
+        79
+      ],
+      "iAngleCrawl_Outside": [
+        4,
+        61,
+        78
+      ],
+      "iApples": [
+        0,
+        59,
+        59
+      ],
+      "iBabyAndSpoon": [
+        0,
+        40,
+        40
+      ],
+      "iBabyBottle": [
+        0,
+        29,
+        29
+      ],
+      "iBabyFood": [
+        0,
+        8,
+        8
+      ],
+      "iBagOfNuts": [
+        0,
+        11,
+        11
+      ],
+      "iBananas": [
+        0,
+        57,
+        57
+      ],
+      "iBandAid": [
+        0,
+        27,
+        27
+      ],
+      "iBinoculars": [
+        0,
+        1,
+        1
+      ],
+      "iBinocularsWithCase": [
+        0,
+        46,
+        46
+      ],
+      "iBirdCaller": [
+        0,
+        23,
+        23
+      ],
+      "iBottleOfMilk": [
+        0,
+        12,
+        12
+      ],
+      "iBouquetWithCard": [
+        0,
+        49,
+        49
+      ],
+      "iBracelet": [
+        0,
+        14,
+        14
+      ],
+      "iBronzeKey": [
+        0,
+        10,
+        10
+      ],
+      "iCAMfromCellar": [
+        4,
+        61,
+        61
+      ],
+      "iCard": [
+        0,
+        25,
+        25
+      ],
+      "iCarrots": [
+        0,
+        58,
+        58
+      ],
+      "iCaverneDollyCamera": [
+        4,
+        78,
+        89
+      ],
+      "iClairevoyanteNote": [
+        0,
+        6,
+        6
+      ],
+      "iDiapers": [
+        0,
+        31,
+        31
+      ],
+      "iDummyCameraBridge": [
+        4,
+        75,
+        84
+      ],
+      "iDummyCaverne_Echelle": [
+        4,
+        72,
+        80
+      ],
+      "iDummyCrawlFabia": [
+        4,
+        76,
+        87
+      ],
+      "iDummyCrawl_In": [
+        4,
+        70,
+        76
+      ],
+      "iDummyDJ": [
+        4,
+        53,
+        53
+      ],
+      "iDummyHumCart": [
+        4,
+        79,
+        90
+      ],
+      "iDummySonAmbiantChute": [
+        4,
+        80,
+        92
+      ],
+      "iDummy_CrawlOut": [
+        4,
+        71,
+        77
+      ],
+      "iDummy_FadeCorail": [
+        4,
+        67,
+        73
+      ],
+      "iDummy_FadeEtoiles": [
+        4,
+        68,
+        74
+      ],
+      "iDummy_PortalExit": [
+        4,
+        61,
+        83
+      ],
+      "iEmptyBottle": [
+        0,
+        20,
+        20
+      ],
+      "iEmptyCase": [
+        0,
+        17,
+        17
+      ],
+      "iEnvelope1": [
+        0,
+        43,
+        43
+      ],
+      "iEnvelope2": [
+        0,
+        41,
+        41
+      ],
+      "iEnvelope3": [
+        0,
+        44,
+        44
+      ],
+      "iEnvelope4": [
+        0,
+        42,
+        42
+      ],
+      "iEnvelope5": [
+        0,
+        45,
+        45
+      ],
+      "iExoticFlower": [
+        0,
+        0,
+        0
+      ],
+      "iFairyDoor": [
+        7,
+        60,
+        60
+      ],
+      "iFeather": [
+        0,
+        4,
+        4
+      ],
+      "iFeeBlue": [
+        10,
+        64,
+        65
+      ],
+      "iFeeGreen": [
+        11,
+        65,
+        66
+      ],
+      "iFlower": [
+        0,
+        2,
+        2
+      ],
+      "iFlower1": [
+        0,
+        48,
+        48
+      ],
+      "iFlower2": [
+        0,
+        47,
+        47
+      ],
+      "iFromCellar": [
+        4,
+        61,
+        62
+      ],
+      "iGemBlue": [
+        0,
+        66,
+        69
+      ],
+      "iGemBlue2": [
+        0,
+        66,
+        71
+      ],
+      "iGemGreen": [
+        0,
+        66,
+        70
+      ],
+      "iGemGreen2": [
+        0,
+        66,
+        72
+      ],
+      "iGemPurple": [
+        0,
+        66,
+        67
+      ],
+      "iGemPurple2": [
+        0,
+        66,
+        68
+      ],
+      "iGoldKey": [
+        0,
+        7,
+        7
+      ],
+      "iHelpWantedAd": [
+        0,
+        13,
+        13
+      ],
+      "iLetter": [
+        0,
+        22,
+        22
+      ],
+      "iLumina": [
+        8,
+        62,
+        63
+      ],
+      "iMagicWand": [
+        0,
+        16,
+        16
+      ],
+      "iMineCart": [
+        13,
+        74,
+        82
+      ],
+      "iMushroom2": [
+        0,
+        38,
+        38
+      ],
+      "iMushroom3": [
+        0,
+        39,
+        39
+      ],
+      "iMushrooms": [
+        0,
+        9,
+        9
+      ],
+      "iMusicBox": [
+        0,
+        15,
+        15
+      ],
+      "iNote": [
+        0,
+        24,
+        24
+      ],
+      "iOs": [
+        0,
+        3,
+        3
+      ],
+      "iPeanut": [
+        0,
+        32,
+        32
+      ],
+      "iPetal1": [
+        0,
+        19,
+        19
+      ],
+      "iPetal2": [
+        0,
+        18,
+        18
+      ],
+      "iPortal_Exit": [
+        12,
+        73,
+        81
+      ],
+      "iSheetMusic": [
+        0,
+        26,
+        26
+      ],
+      "iSpoon": [
+        0,
+        34,
+        34
+      ],
+      "iStatue": [
+        9,
+        63,
+        64
+      ],
+      "iStatuette": [
+        0,
+        5,
+        5
+      ],
+      "iStick": [
+        0,
+        28,
+        28
+      ],
+      "iTeddyBear": [
+        0,
+        30,
+        30
+      ],
+      "iTornTissue": [
+        0,
+        21,
+        21
+      ],
+      "iToy": [
+        0,
+        35,
+        35
+      ],
+      "iVolumeParrot": [
+        6,
+        56,
+        56
+      ],
+      "iWaterEffect": [
+        14,
+        77,
+        88
+      ],
+      "iWateringCan": [
+        0,
+        33,
+        33
+      ],
+      "iWorldCavern": [
+        5,
+        69,
+        75
+      ],
+      "iWorldCheatCode": [
+        5,
+        55,
+        55
+      ],
+      "idummysonfontainecaverne": [
+        4,
+        80,
+        91
+      ]
+    },
+    "gemVariableZero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "portalRule": 3,
+    "lumina": {
+      "r": 0,
+      "d0": 0,
+      "d1": 0,
+      "d2": 0,
+      "d3": 0
+    },
+    "items": [
+      "enbr-cart/items.webp",
+      "enbr-cart/items2.webp"
+    ],
+    "exitCodes": [
+      0
+    ],
+    "controls": {
+      "control": "br-cart.json",
+      "supplement": "enbr-cart.json",
+      "sourceDigest": "88c0764f32b4f1c7daf815cbcf2b9f27d2a218b08b0f9c07912abc21b2ecd55b",
+      "matchingGameFiles": 10,
+      "settings": "no_display,fps_limit=60,fps_limit_method=late",
+      "mangoHud": "v0.8.2"
+    },
+    "sameAsPortuguese": [
+      "story",
+      "gemVariableZero",
+      "actorIds",
+      "portalRule",
+      "lumina"
+    ],
+    "positions": [
+      {
+        "label": "stockrestore",
+        "browserStep": "0380",
+        "scene": "caverne",
+        "mode": 9,
+        "enBR": [
+          0.2305,
+          0.3969,
+          -0.3551,
+          115.0
+        ],
+        "ptBR": [
+          0.6862,
+          0.8031,
+          -0.3461,
+          115.0
+        ],
+        "browser": [
+          0.65,
+          0.797,
+          -0.349,
+          115.03
+        ],
+        "distanceToBrowser": 0.5797
+      },
+      {
+        "label": "shortwalk",
+        "browserStep": "0381",
+        "scene": "caverne",
+        "mode": 9,
+        "enBR": [
+          4.5189,
+          1.5821,
+          -0.0946,
+          92.93
+        ],
+        "ptBR": [
+          4.5128,
+          1.5869,
+          -0.0998,
+          98.77
+        ],
+        "browser": [
+          4.448,
+          1.575,
+          -0.126,
+          92.58
+        ],
+        "distanceToBrowser": 0.0779
+      }
+    ]
+  },
+  "ending": {
+    "source": "enbr-handoff.json",
+    "sourceLocale": "pt-BR",
+    "targetLocale": "en-BR",
+    "exitCodes": [
+      0
+    ],
+    "handoverCheck": {
+      "control": "br-handoff",
+      "controlShot": "late-handover",
+      "roleIds": {
+        "Kim": [
+          1,
+          50,
+          50
+        ],
+        "Global": [
+          3,
+          52,
+          52
+        ],
+        "iTommy": [
+          9,
+          64,
+          65
+        ],
+        "iBinoculars": [
+          0,
+          1,
+          1
+        ],
+        "iBinocularsWithCase": [
+          0,
+          46,
+          46
+        ]
+      },
+      "actorCount": 87,
+      "controlCount": 87,
+      "missing": [],
+      "extra": [],
+      "sameSaveAsControl": true
+    },
+    "sceneOnLoad": "3rdfloor",
+    "firstHeld": "late-reward",
+    "before": {
+      "set": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        22,
+        23,
+        24,
+        25,
+        26,
+        28,
+        29,
+        33,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        45
+      ],
+      "task": 3,
+      "facets": [
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "remaining": 1
+    },
+    "partyChannel2ElapsedMs": [
+      [
+        35304,
+        "002c0005"
+      ],
+      [
+        46913,
+        "002a000b"
+      ],
+      [
+        62341,
+        "00250006"
+      ],
+      [
+        68546,
+        "002d0003"
+      ],
+      [
+        78452,
+        "00280005"
+      ],
+      [
+        89240,
+        "00350003"
+      ],
+      [
+        103057,
+        "0027004a"
+      ]
+    ],
+    "automaticCase": {
+      "before": {},
+      "beforeFlags": {
+        "14": 0,
+        "18": 0,
+        "28": 0
+      },
+      "firstHeldMs": 535,
+      "introOnReload": 0,
+      "introAtSpace": 0,
+      "whenHeld": {
+        "14": "iTommy",
+        "18": "iBinocularsWithCase"
+      },
+      "voices": [
+        "002700af",
+        "00290009",
+        "00290004"
+      ]
+    },
+    "comparison": {
+      "retailSource": "enbr-handoff.json",
+      "browserSource": "../brstory/brtommy/frames.json",
+      "retail": {
+        "samples": 89,
+        "phases": [
+          {
+            "label": "late-reward",
+            "elapsed": 535,
+            "state": [
+              "3rdfloor",
+              9
+            ],
+            "flags": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "remaining": 1
+          },
+          {
+            "label": "late-fin",
+            "elapsed": 90220,
+            "state": [
+              "fin",
+              9
+            ],
+            "flags": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "remaining": 0
+          },
+          {
+            "label": "late-credits",
+            "elapsed": 308948,
+            "state": [
+              "fin",
+              22
+            ],
+            "flags": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "remaining": 0
+          },
+          {
+            "label": "late-title",
+            "elapsed": 439233,
+            "state": [
+              "marelle_4",
+              9
+            ],
+            "flags": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remaining": 5
+          }
+        ],
+        "firstComplete": {
+          "elapsed": 39907,
+          "label": "late-reward-040"
+        },
+        "partyMs": 218728,
+        "creditsMs": 130285,
+        "rulesSeen": {
+          "iConclusionDance": [
+            0,
+            1
+          ],
+          "iConclusionGateLeft": [
+            0
+          ],
+          "iConclusionGateRight": [
+            0
+          ],
+          "iConclusionHype": [
+            0
+          ],
+          "iConclusionLaura": [
+            0
+          ],
+          "iDummyDJ": [
+            2,
+            3,
+            5
+          ],
+          "iFireworks": [
+            1,
+            4,
+            6,
+            7,
+            8,
+            10
+          ],
+          "iFireworks10": [
+            1,
+            2,
+            6,
+            7,
+            8
+          ],
+          "iFireworks11": [
+            1,
+            3,
+            6,
+            7,
+            9
+          ],
+          "iFireworks12": [
+            1,
+            3,
+            4
+          ],
+          "iFireworks13": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12
+          ],
+          "iFireworks15": [
+            1,
+            2,
+            6,
+            7
+          ],
+          "iFireworks16": [
+            0,
+            2,
+            6,
+            7,
+            9,
+            10,
+            12
+          ],
+          "iFireworks2a": [
+            0,
+            1,
+            2,
+            5,
+            7,
+            8,
+            10,
+            11,
+            13
+          ],
+          "iFireworks3": [
+            1,
+            4,
+            5
+          ],
+          "iFireworks4a": [
+            0,
+            2,
+            3,
+            7,
+            8,
+            9,
+            10
+          ],
+          "iFireworks5": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            9,
+            11,
+            14
+          ],
+          "iFireworks6": [
+            1,
+            2,
+            4,
+            8,
+            9,
+            10,
+            13
+          ],
+          "iFireworks7": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            9,
+            10
+          ],
+          "iFireworks8": [
+            1,
+            5,
+            7,
+            11,
+            12,
+            13,
+            15
+          ],
+          "iFireworks9": [
+            1,
+            2,
+            3,
+            6,
+            8,
+            9,
+            10,
+            11,
+            13
+          ]
+        }
+      },
+      "browser": {
+        "samples": 214,
+        "phases": [
+          {
+            "label": "brtommy-000",
+            "elapsed": 0,
+            "state": [
+              "3rdfloor",
+              9
+            ],
+            "flags": [
+              1,
+              1,
+              0,
+              1,
+              1
+            ],
+            "remaining": 1
+          },
+          {
+            "label": "brtommy-044",
+            "elapsed": 90210,
+            "state": [
+              "fin",
+              9
+            ],
+            "flags": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "remaining": 0
+          },
+          {
+            "label": "brtommy-152",
+            "elapsed": 315250,
+            "state": [
+              "fin",
+              22
+            ],
+            "flags": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "remaining": 0
+          },
+          {
+            "label": "brtommy-213",
+            "elapsed": 440323,
+            "state": [
+              "marelle_4",
+              9
+            ],
+            "flags": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "remaining": 5
+          }
+        ],
+        "firstComplete": {
+          "elapsed": 38957,
+          "label": "brtommy-019"
+        },
+        "partyMs": 225040,
+        "creditsMs": 125073,
+        "rulesSeen": {
+          "iConclusionDance": [
+            0,
+            1
+          ],
+          "iConclusionGateLeft": [
+            0
+          ],
+          "iConclusionGateRight": [
+            0
+          ],
+          "iConclusionHype": [
+            0
+          ],
+          "iConclusionLaura": [
+            0
+          ],
+          "iDummyDJ": [
+            0,
+            1,
+            3,
+            5
+          ],
+          "iFireworks": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "iFireworks10": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8
+          ],
+          "iFireworks11": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9
+          ],
+          "iFireworks12": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "iFireworks13": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "iFireworks15": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "iFireworks16": [
+            0,
+            2,
+            4,
+            6,
+            7,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "iFireworks2a": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13
+          ],
+          "iFireworks3": [
+            0,
+            1,
+            3,
+            4,
+            5
+          ],
+          "iFireworks4a": [
+            0,
+            2,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12
+          ],
+          "iFireworks5": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "iFireworks6": [
+            0,
+            1,
+            2,
+            4,
+            7,
+            8,
+            9,
+            10,
+            12,
+            13
+          ],
+          "iFireworks7": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            8,
+            9,
+            11
+          ],
+          "iFireworks8": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            12,
+            13,
+            14,
+            16
+          ],
+          "iFireworks9": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            10,
+            12,
+            13,
+            14
+          ]
+        }
+      },
+      "partySound": {
+        "browserSource": "../brstory/progress.jsonl",
+        "step": "2721",
+        "browserBetweenMusicCues": [
+          "002c0005",
+          "002a000b",
+          "00250006",
+          "002d0003",
+          "00280005",
+          "00350003",
+          "0027004a"
+        ],
+        "retailChannel2Ms": [
+          [
+            35304,
+            "002c0005"
+          ],
+          [
+            46913,
+            "002a000b"
+          ],
+          [
+            62341,
+            "00250006"
+          ],
+          [
+            68546,
+            "002d0003"
+          ],
+          [
+            78452,
+            "00280005"
+          ],
+          [
+            89240,
+            "00350003"
+          ],
+          [
+            103057,
+            "0027004a"
+          ]
+        ],
+        "match": true
+      },
+      "sameStatesAndRewards": true,
+      "sameActorNames": true,
+      "medianCameraDistance": 2.6357,
+      "medianHeadingDifference": 27.27,
+      "pairedCameras": [
+        {
+          "retail": "late-fin",
+          "browser": "brtommy-044",
+          "partyMs": 0,
+          "browserOffsetMs": 0,
+          "cameraDistance": 7.3626,
+          "headingDifference": 55.15
+        },
+        {
+          "retail": "late-fin-096",
+          "browser": "brtommy-045",
+          "partyMs": 6190,
+          "browserOffsetMs": -537,
+          "cameraDistance": 5.0154,
+          "headingDifference": 131.89
+        },
+        {
+          "retail": "late-fin-102",
+          "browser": "brtommy-048",
+          "partyMs": 12407,
+          "browserOffsetMs": -604,
+          "cameraDistance": 12.9905,
+          "headingDifference": 21.46
+        },
+        {
+          "retail": "late-fin-109",
+          "browser": "brtommy-051",
+          "partyMs": 18589,
+          "browserOffsetMs": -636,
+          "cameraDistance": 13.5196,
+          "headingDifference": 28.22
+        },
+        {
+          "retail": "late-fin-115",
+          "browser": "brtommy-054",
+          "partyMs": 24791,
+          "browserOffsetMs": -688,
+          "cameraDistance": 27.1093,
+          "headingDifference": 64.93
+        },
+        {
+          "retail": "late-fin-121",
+          "browser": "brtommy-057",
+          "partyMs": 31003,
+          "browserOffsetMs": -749,
+          "cameraDistance": 37.9341,
+          "headingDifference": 63.47
+        },
+        {
+          "retail": "late-fin-127",
+          "browser": "brtommy-060",
+          "partyMs": 37200,
+          "browserOffsetMs": -793,
+          "cameraDistance": 41.4448,
+          "headingDifference": 22.6
+        },
+        {
+          "retail": "late-fin-133",
+          "browser": "brtommy-063",
+          "partyMs": 43379,
+          "browserOffsetMs": -822,
+          "cameraDistance": 4.6687,
+          "headingDifference": 8.45
+        },
+        {
+          "retail": "late-fin-140",
+          "browser": "brtommy-066",
+          "partyMs": 49567,
+          "browserOffsetMs": -859,
+          "cameraDistance": 5.8083,
+          "headingDifference": 78.42
+        },
+        {
+          "retail": "late-fin-146",
+          "browser": "brtommy-069",
+          "partyMs": 55759,
+          "browserOffsetMs": -901,
+          "cameraDistance": 2.6467,
+          "headingDifference": 22.38
+        },
+        {
+          "retail": "late-fin-152",
+          "browser": "brtommy-072",
+          "partyMs": 61952,
+          "browserOffsetMs": -942,
+          "cameraDistance": 1.5327,
+          "headingDifference": 78.68
+        },
+        {
+          "retail": "late-fin-158",
+          "browser": "brtommy-075",
+          "partyMs": 68127,
+          "browserOffsetMs": -969,
+          "cameraDistance": 1.0263,
+          "headingDifference": 64.1
+        },
+        {
+          "retail": "late-fin-164",
+          "browser": "brtommy-078",
+          "partyMs": 74324,
+          "browserOffsetMs": -1015,
+          "cameraDistance": 2.4179,
+          "headingDifference": 42.3
+        },
+        {
+          "retail": "late-fin-171",
+          "browser": "brtommy-082",
+          "partyMs": 80513,
+          "browserOffsetMs": 997,
+          "cameraDistance": 1.4595,
+          "headingDifference": 122.79
+        },
+        {
+          "retail": "late-fin-177",
+          "browser": "brtommy-085",
+          "partyMs": 86696,
+          "browserOffsetMs": 965,
+          "cameraDistance": 2.6248,
+          "headingDifference": 112.78
+        },
+        {
+          "retail": "late-fin-183",
+          "browser": "brtommy-088",
+          "partyMs": 92883,
+          "browserOffsetMs": 929,
+          "cameraDistance": 2.5522,
+          "headingDifference": 47.28
+        },
+        {
+          "retail": "late-fin-189",
+          "browser": "brtommy-091",
+          "partyMs": 99093,
+          "browserOffsetMs": 870,
+          "cameraDistance": 0.9102,
+          "headingDifference": 117.94
+        },
+        {
+          "retail": "late-fin-195",
+          "browser": "brtommy-094",
+          "partyMs": 105291,
+          "browserOffsetMs": 824,
+          "cameraDistance": 1.1816,
+          "headingDifference": 13.44
+        },
+        {
+          "retail": "late-fin-202",
+          "browser": "brtommy-097",
+          "partyMs": 111490,
+          "browserOffsetMs": 777,
+          "cameraDistance": 1.0819,
+          "headingDifference": 4.49
+        },
+        {
+          "retail": "late-fin-208",
+          "browser": "brtommy-100",
+          "partyMs": 117682,
+          "browserOffsetMs": 735,
+          "cameraDistance": 4.7402,
+          "headingDifference": 167.71
+        },
+        {
+          "retail": "late-fin-214",
+          "browser": "brtommy-103",
+          "partyMs": 123873,
+          "browserOffsetMs": 696,
+          "cameraDistance": 0.0006,
+          "headingDifference": 0.0
+        },
+        {
+          "retail": "late-fin-220",
+          "browser": "brtommy-106",
+          "partyMs": 130070,
+          "browserOffsetMs": 652,
+          "cameraDistance": 12.3626,
+          "headingDifference": 177.79
+        },
+        {
+          "retail": "late-fin-226",
+          "browser": "brtommy-109",
+          "partyMs": 136263,
+          "browserOffsetMs": 609,
+          "cameraDistance": 12.3624,
+          "headingDifference": 177.79
+        },
+        {
+          "retail": "late-fin-233",
+          "browser": "brtommy-112",
+          "partyMs": 142458,
+          "browserOffsetMs": 565,
+          "cameraDistance": 0.0005,
+          "headingDifference": 0.0
+        },
+        {
+          "retail": "late-fin-239",
+          "browser": "brtommy-115",
+          "partyMs": 148655,
+          "browserOffsetMs": 518,
+          "cameraDistance": 4.7898,
+          "headingDifference": 174.18
+        },
+        {
+          "retail": "late-fin-245",
+          "browser": "brtommy-118",
+          "partyMs": 154815,
+          "browserOffsetMs": 509,
+          "cameraDistance": 5.0441,
+          "headingDifference": 1.32
+        },
+        {
+          "retail": "late-fin-251",
+          "browser": "brtommy-121",
+          "partyMs": 161011,
+          "browserOffsetMs": 463,
+          "cameraDistance": 6.4515,
+          "headingDifference": 46.84
+        },
+        {
+          "retail": "late-fin-257",
+          "browser": "brtommy-124",
+          "partyMs": 167176,
+          "browserOffsetMs": 449,
+          "cameraDistance": 8.0094,
+          "headingDifference": 26.32
+        },
+        {
+          "retail": "late-fin-263",
+          "browser": "brtommy-127",
+          "partyMs": 173319,
+          "browserOffsetMs": 460,
+          "cameraDistance": 4.5363,
+          "headingDifference": 1.1
+        },
+        {
+          "retail": "late-fin-270",
+          "browser": "brtommy-130",
+          "partyMs": 179456,
+          "browserOffsetMs": 476,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-276",
+          "browser": "brtommy-133",
+          "partyMs": 185594,
+          "browserOffsetMs": 489,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-282",
+          "browser": "brtommy-136",
+          "partyMs": 191736,
+          "browserOffsetMs": 496,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-288",
+          "browser": "brtommy-139",
+          "partyMs": 197884,
+          "browserOffsetMs": 500,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-294",
+          "browser": "brtommy-142",
+          "partyMs": 204039,
+          "browserOffsetMs": 495,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-300",
+          "browser": "brtommy-145",
+          "partyMs": 210182,
+          "browserOffsetMs": 503,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        },
+        {
+          "retail": "late-fin-306",
+          "browser": "brtommy-148",
+          "partyMs": 216339,
+          "browserOffsetMs": 499,
+          "cameraDistance": 0.0004,
+          "headingDifference": 0.03
+        }
+      ]
+    },
+    "controls": {
+      "control": "br-handoff.json",
+      "supplement": "enbr-handoff.json",
+      "sourceDigest": "c1fabf15f2402b6e8534ec1eb529e35dd00931bc08a816d9643ce406da093894",
+      "matchingGameFiles": 13,
+      "settings": "no_display,fps_limit=60,fps_limit_method=late",
+      "mangoHud": "v0.8.2"
+    },
+    "actorComparison": {
+      "stockrestore": {
+        "namedIds": 87,
+        "matchingIds": {
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "IBaby": [
+            8,
+            63,
+            64
+          ],
+          "I_DummyDoor3rd": [
+            4,
+            60,
+            60
+          ],
+          "I_Porte3rdFloor": [
+            7,
+            61,
+            61
+          ],
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "StdCamer": [
+            2,
+            51,
+            51
+          ],
+          "Wworlddefaut": [
+            5,
+            54,
+            54
+          ],
+          "a_ParmoireGauche3": [
+            10,
+            65,
+            66
+          ],
+          "i2Mushrooms": [
+            0,
+            37,
+            37
+          ],
+          "i3Mushrooms": [
+            0,
+            36,
+            36
+          ],
+          "i3etageDollyCamera": [
+            4,
+            77,
+            82
+          ],
+          "iApples": [
+            0,
+            59,
+            59
+          ],
+          "iBabyAndSpoon": [
+            0,
+            40,
+            40
+          ],
+          "iBabyBottle": [
+            0,
+            29,
+            29
+          ],
+          "iBabyBottleOnTheSide": [
+            0,
+            80,
+            86
+          ],
+          "iBabyFood": [
+            0,
+            8,
+            8
+          ],
+          "iBagOfNuts": [
+            0,
+            11,
+            11
+          ],
+          "iBananas": [
+            0,
+            57,
+            57
+          ],
+          "iBandAid": [
+            0,
+            27,
+            27
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ],
+          "iBirdCaller": [
+            0,
+            23,
+            23
+          ],
+          "iBottleOfMilk": [
+            0,
+            12,
+            12
+          ],
+          "iBouquetWithCard": [
+            0,
+            49,
+            49
+          ],
+          "iBracelet": [
+            0,
+            14,
+            14
+          ],
+          "iBronzeKey": [
+            0,
+            10,
+            10
+          ],
+          "iCAM3from2etage": [
+            4,
+            62,
+            62
+          ],
+          "iCAMfromAttic": [
+            4,
+            62,
+            63
+          ],
+          "iCameraLook_3rdFloor": [
+            4,
+            62,
+            81
+          ],
+          "iCard": [
+            0,
+            25,
+            25
+          ],
+          "iCarrots": [
+            0,
+            58,
+            58
+          ],
+          "iCase": [
+            9,
+            73,
+            77
+          ],
+          "iClairevoyanteNote": [
+            0,
+            6,
+            6
+          ],
+          "iCrib": [
+            13,
+            70,
+            73
+          ],
+          "iDiapers": [
+            0,
+            31,
+            31
+          ],
+          "iDummyBaby2etage": [
+            4,
+            75,
+            79
+          ],
+          "iDummyBabyGrenier": [
+            4,
+            76,
+            80
+          ],
+          "iDummyChangeMap3to2": [
+            4,
+            72,
+            75
+          ],
+          "iDummyChangeMap3toAttic": [
+            4,
+            71,
+            74
+          ],
+          "iDummyDJ": [
+            4,
+            53,
+            53
+          ],
+          "iDummyToiletChain": [
+            4,
+            62,
+            71
+          ],
+          "iDummyToiletChainBack": [
+            4,
+            62,
+            72
+          ],
+          "iDummyToiletDoor": [
+            4,
+            79,
+            85
+          ],
+          "iDummy_NoAi_CamBaby": [
+            4,
+            62,
+            76
+          ],
+          "iEmptyBottle": [
+            0,
+            20,
+            20
+          ],
+          "iEmptyCase": [
+            0,
+            17,
+            17
+          ],
+          "iEnvelope1": [
+            0,
+            43,
+            43
+          ],
+          "iEnvelope2": [
+            0,
+            41,
+            41
+          ],
+          "iEnvelope3": [
+            0,
+            44,
+            44
+          ],
+          "iEnvelope4": [
+            0,
+            42,
+            42
+          ],
+          "iEnvelope5": [
+            0,
+            45,
+            45
+          ],
+          "iExoticFlower": [
+            0,
+            0,
+            0
+          ],
+          "iFeather": [
+            0,
+            4,
+            4
+          ],
+          "iFlower": [
+            0,
+            2,
+            2
+          ],
+          "iFlower1": [
+            0,
+            48,
+            48
+          ],
+          "iFlower2": [
+            0,
+            47,
+            47
+          ],
+          "iGameIntroCAM": [
+            4,
+            62,
+            83
+          ],
+          "iGameIntroKim": [
+            4,
+            78,
+            84
+          ],
+          "iGoldKey": [
+            0,
+            7,
+            7
+          ],
+          "iHelpWantedAd": [
+            0,
+            13,
+            13
+          ],
+          "iLetter": [
+            0,
+            22,
+            22
+          ],
+          "iMagicWand": [
+            0,
+            16,
+            16
+          ],
+          "iMushroom2": [
+            0,
+            38,
+            38
+          ],
+          "iMushroom3": [
+            0,
+            39,
+            39
+          ],
+          "iMushrooms": [
+            0,
+            9,
+            9
+          ],
+          "iMusicBox": [
+            0,
+            15,
+            15
+          ],
+          "iNote": [
+            0,
+            24,
+            24
+          ],
+          "iOs": [
+            0,
+            3,
+            3
+          ],
+          "iParmoireDroite3": [
+            10,
+            66,
+            67
+          ],
+          "iPeanut": [
+            0,
+            32,
+            32
+          ],
+          "iPetal1": [
+            0,
+            19,
+            19
+          ],
+          "iPetal2": [
+            0,
+            18,
+            18
+          ],
+          "iSheetMusic": [
+            0,
+            26,
+            26
+          ],
+          "iSpoon": [
+            0,
+            34,
+            34
+          ],
+          "iStatuette": [
+            0,
+            5,
+            5
+          ],
+          "iStick": [
+            0,
+            28,
+            28
+          ],
+          "iTeddyBear": [
+            0,
+            30,
+            30
+          ],
+          "iToiletChain": [
+            12,
+            69,
+            70
+          ],
+          "iToiletDoorLeft": [
+            11,
+            67,
+            68
+          ],
+          "iToiletDoorRight": [
+            11,
+            68,
+            69
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iTornTissue": [
+            0,
+            21,
+            21
+          ],
+          "iToy": [
+            0,
+            35,
+            35
+          ],
+          "iVolumeParrot": [
+            6,
+            56,
+            56
+          ],
+          "iWateringCan": [
+            0,
+            33,
+            33
+          ],
+          "iWorld3rdfloor": [
+            5,
+            74,
+            78
+          ],
+          "iWorldCheatCode": [
+            5,
+            55,
+            55
+          ]
+        }
+      },
+      "late-handover": {
+        "namedIds": 87,
+        "matchingIds": {
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "IBaby": [
+            8,
+            63,
+            64
+          ],
+          "I_DummyDoor3rd": [
+            4,
+            60,
+            60
+          ],
+          "I_Porte3rdFloor": [
+            7,
+            61,
+            61
+          ],
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "StdCamer": [
+            2,
+            51,
+            51
+          ],
+          "Wworlddefaut": [
+            5,
+            54,
+            54
+          ],
+          "a_ParmoireGauche3": [
+            10,
+            65,
+            66
+          ],
+          "i2Mushrooms": [
+            0,
+            37,
+            37
+          ],
+          "i3Mushrooms": [
+            0,
+            36,
+            36
+          ],
+          "i3etageDollyCamera": [
+            4,
+            77,
+            82
+          ],
+          "iApples": [
+            0,
+            59,
+            59
+          ],
+          "iBabyAndSpoon": [
+            0,
+            40,
+            40
+          ],
+          "iBabyBottle": [
+            0,
+            29,
+            29
+          ],
+          "iBabyBottleOnTheSide": [
+            0,
+            80,
+            86
+          ],
+          "iBabyFood": [
+            0,
+            8,
+            8
+          ],
+          "iBagOfNuts": [
+            0,
+            11,
+            11
+          ],
+          "iBananas": [
+            0,
+            57,
+            57
+          ],
+          "iBandAid": [
+            0,
+            27,
+            27
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ],
+          "iBirdCaller": [
+            0,
+            23,
+            23
+          ],
+          "iBottleOfMilk": [
+            0,
+            12,
+            12
+          ],
+          "iBouquetWithCard": [
+            0,
+            49,
+            49
+          ],
+          "iBracelet": [
+            0,
+            14,
+            14
+          ],
+          "iBronzeKey": [
+            0,
+            10,
+            10
+          ],
+          "iCAM3from2etage": [
+            4,
+            62,
+            62
+          ],
+          "iCAMfromAttic": [
+            4,
+            62,
+            63
+          ],
+          "iCameraLook_3rdFloor": [
+            4,
+            62,
+            81
+          ],
+          "iCard": [
+            0,
+            25,
+            25
+          ],
+          "iCarrots": [
+            0,
+            58,
+            58
+          ],
+          "iCase": [
+            9,
+            73,
+            77
+          ],
+          "iClairevoyanteNote": [
+            0,
+            6,
+            6
+          ],
+          "iCrib": [
+            13,
+            70,
+            73
+          ],
+          "iDiapers": [
+            0,
+            31,
+            31
+          ],
+          "iDummyBaby2etage": [
+            4,
+            75,
+            79
+          ],
+          "iDummyBabyGrenier": [
+            4,
+            76,
+            80
+          ],
+          "iDummyChangeMap3to2": [
+            4,
+            72,
+            75
+          ],
+          "iDummyChangeMap3toAttic": [
+            4,
+            71,
+            74
+          ],
+          "iDummyDJ": [
+            4,
+            53,
+            53
+          ],
+          "iDummyToiletChain": [
+            4,
+            62,
+            71
+          ],
+          "iDummyToiletChainBack": [
+            4,
+            62,
+            72
+          ],
+          "iDummyToiletDoor": [
+            4,
+            79,
+            85
+          ],
+          "iDummy_NoAi_CamBaby": [
+            4,
+            62,
+            76
+          ],
+          "iEmptyBottle": [
+            0,
+            20,
+            20
+          ],
+          "iEmptyCase": [
+            0,
+            17,
+            17
+          ],
+          "iEnvelope1": [
+            0,
+            43,
+            43
+          ],
+          "iEnvelope2": [
+            0,
+            41,
+            41
+          ],
+          "iEnvelope3": [
+            0,
+            44,
+            44
+          ],
+          "iEnvelope4": [
+            0,
+            42,
+            42
+          ],
+          "iEnvelope5": [
+            0,
+            45,
+            45
+          ],
+          "iExoticFlower": [
+            0,
+            0,
+            0
+          ],
+          "iFeather": [
+            0,
+            4,
+            4
+          ],
+          "iFlower": [
+            0,
+            2,
+            2
+          ],
+          "iFlower1": [
+            0,
+            48,
+            48
+          ],
+          "iFlower2": [
+            0,
+            47,
+            47
+          ],
+          "iGameIntroCAM": [
+            4,
+            62,
+            83
+          ],
+          "iGameIntroKim": [
+            4,
+            78,
+            84
+          ],
+          "iGoldKey": [
+            0,
+            7,
+            7
+          ],
+          "iHelpWantedAd": [
+            0,
+            13,
+            13
+          ],
+          "iLetter": [
+            0,
+            22,
+            22
+          ],
+          "iMagicWand": [
+            0,
+            16,
+            16
+          ],
+          "iMushroom2": [
+            0,
+            38,
+            38
+          ],
+          "iMushroom3": [
+            0,
+            39,
+            39
+          ],
+          "iMushrooms": [
+            0,
+            9,
+            9
+          ],
+          "iMusicBox": [
+            0,
+            15,
+            15
+          ],
+          "iNote": [
+            0,
+            24,
+            24
+          ],
+          "iOs": [
+            0,
+            3,
+            3
+          ],
+          "iParmoireDroite3": [
+            10,
+            66,
+            67
+          ],
+          "iPeanut": [
+            0,
+            32,
+            32
+          ],
+          "iPetal1": [
+            0,
+            19,
+            19
+          ],
+          "iPetal2": [
+            0,
+            18,
+            18
+          ],
+          "iSheetMusic": [
+            0,
+            26,
+            26
+          ],
+          "iSpoon": [
+            0,
+            34,
+            34
+          ],
+          "iStatuette": [
+            0,
+            5,
+            5
+          ],
+          "iStick": [
+            0,
+            28,
+            28
+          ],
+          "iTeddyBear": [
+            0,
+            30,
+            30
+          ],
+          "iToiletChain": [
+            12,
+            69,
+            70
+          ],
+          "iToiletDoorLeft": [
+            11,
+            67,
+            68
+          ],
+          "iToiletDoorRight": [
+            11,
+            68,
+            69
+          ],
+          "iTommy": [
+            9,
+            64,
+            65
+          ],
+          "iTornTissue": [
+            0,
+            21,
+            21
+          ],
+          "iToy": [
+            0,
+            35,
+            35
+          ],
+          "iVolumeParrot": [
+            6,
+            56,
+            56
+          ],
+          "iWateringCan": [
+            0,
+            33,
+            33
+          ],
+          "iWorld3rdfloor": [
+            5,
+            74,
+            78
+          ],
+          "iWorldCheatCode": [
+            5,
+            55,
+            55
+          ]
+        }
+      },
+      "late-fin": {
+        "namedIds": 98,
+        "matchingIds": {
+          "Global": [
+            3,
+            52,
+            52
+          ],
+          "Kim": [
+            1,
+            50,
+            50
+          ],
+          "StdCamer": [
+            2,
+            51,
+            51
+          ],
+          "Wworlddefaut": [
+            5,
+            54,
+            54
+          ],
+          "i2Mushrooms": [
+            0,
+            37,
+            37
+          ],
+          "i3Mushrooms": [
+            0,
+            36,
+            36
+          ],
+          "iApples": [
+            0,
+            58,
+            58
+          ],
+          "iBabyAndSpoon": [
+            0,
+            40,
+            40
+          ],
+          "iBabyBottle": [
+            0,
+            29,
+            29
+          ],
+          "iBabyFood": [
+            0,
+            8,
+            8
+          ],
+          "iBagOfNuts": [
+            0,
+            11,
+            11
+          ],
+          "iBananas": [
+            0,
+            56,
+            56
+          ],
+          "iBandAid": [
+            0,
+            27,
+            27
+          ],
+          "iBinoculars": [
+            0,
+            1,
+            1
+          ],
+          "iBinocularsWithCase": [
+            0,
+            46,
+            46
+          ],
+          "iBirdCaller": [
+            0,
+            23,
+            23
+          ],
+          "iBottleOfMilk": [
+            0,
+            12,
+            12
+          ],
+          "iBouquetWithCard": [
+            0,
+            49,
+            49
+          ],
+          "iBracelet": [
+            0,
+            14,
+            14
+          ],
+          "iBronzeKey": [
+            0,
+            10,
+            10
+          ],
+          "iCard": [
+            0,
+            25,
+            25
+          ],
+          "iCarrots": [
+            0,
+            57,
+            57
+          ],
+          "iClairevoyanteNote": [
+            0,
+            6,
+            6
+          ],
+          "iConclusionDance": [
+            13,
+            65,
+            65
+          ],
+          "iConclusionGateLeft": [
+            20,
+            72,
+            73
+          ],
+          "iConclusionGateRight": [
+            20,
+            72,
+            72
+          ],
+          "iConclusionHype": [
+            14,
+            66,
+            66
+          ],
+          "iConclusionLaura": [
+            12,
+            64,
+            64
+          ],
+          "iDiapers": [
+            0,
+            31,
+            31
+          ],
+          "iDummyDJ": [
+            4,
+            53,
+            53
+          ],
+          "iDummySound": [
+            4,
+            92,
+            93
+          ],
+          "iDummySound2": [
+            4,
+            90,
+            91
+          ],
+          "iDummySound3": [
+            4,
+            88,
+            89
+          ],
+          "iDummySound4": [
+            4,
+            89,
+            90
+          ],
+          "iDummySound5": [
+            4,
+            95,
+            96
+          ],
+          "iDummySound6": [
+            4,
+            93,
+            94
+          ],
+          "iDummySound7": [
+            4,
+            91,
+            92
+          ],
+          "iDummySound8": [
+            4,
+            94,
+            95
+          ],
+          "iDummySound9": [
+            4,
+            96,
+            97
+          ],
+          "iEmptyBottle": [
+            0,
+            20,
+            20
+          ],
+          "iEmptyCase": [
+            0,
+            17,
+            17
+          ],
+          "iEnvelope1": [
+            0,
+            43,
+            43
+          ],
+          "iEnvelope2": [
+            0,
+            41,
+            41
+          ],
+          "iEnvelope3": [
+            0,
+            44,
+            44
+          ],
+          "iEnvelope4": [
+            0,
+            42,
+            42
+          ],
+          "iEnvelope5": [
+            0,
+            45,
+            45
+          ],
+          "iExoticFlower": [
+            0,
+            0,
+            0
+          ],
+          "iFeather": [
+            0,
+            4,
+            4
+          ],
+          "iFireworks": [
+            21,
+            73,
+            74
+          ],
+          "iFireworks10": [
+            21,
+            86,
+            87
+          ],
+          "iFireworks11": [
+            21,
+            82,
+            83
+          ],
+          "iFireworks12": [
+            21,
+            80,
+            81
+          ],
+          "iFireworks13": [
+            21,
+            85,
+            86
+          ],
+          "iFireworks15": [
+            21,
+            87,
+            88
+          ],
+          "iFireworks16": [
+            21,
+            84,
+            85
+          ],
+          "iFireworks2a": [
+            21,
+            74,
+            75
+          ],
+          "iFireworks3": [
+            21,
+            75,
+            76
+          ],
+          "iFireworks4a": [
+            21,
+            76,
+            77
+          ],
+          "iFireworks5": [
+            21,
+            77,
+            78
+          ],
+          "iFireworks6": [
+            21,
+            81,
+            82
+          ],
+          "iFireworks7": [
+            21,
+            79,
+            80
+          ],
+          "iFireworks8": [
+            21,
+            78,
+            79
+          ],
+          "iFireworks9": [
+            21,
+            83,
+            84
+          ],
+          "iFlower": [
+            0,
+            2,
+            2
+          ],
+          "iFlower1": [
+            0,
+            48,
+            48
+          ],
+          "iFlower2": [
+            0,
+            47,
+            47
+          ],
+          "iGoldKey": [
+            0,
+            7,
+            7
+          ],
+          "iGroupe1": [
+            7,
+            59,
+            59
+          ],
+          "iGroupe1opt": [
+            15,
+            67,
+            67
+          ],
+          "iGroupe2": [
+            8,
+            60,
+            60
+          ],
+          "iGroupe2opt": [
+            16,
+            68,
+            68
+          ],
+          "iGroupe3": [
+            9,
+            61,
+            61
+          ],
+          "iGroupe3opt": [
+            17,
+            69,
+            69
+          ],
+          "iGroupe4": [
+            11,
+            63,
+            63
+          ],
+          "iGroupe4opt": [
+            18,
+            70,
+            70
+          ],
+          "iGroupe5opt": [
+            19,
+            71,
+            71
+          ],
+          "iGroupes5": [
+            10,
+            62,
+            62
+          ],
+          "iHelpWantedAd": [
+            0,
+            13,
+            13
+          ],
+          "iLetter": [
+            0,
+            22,
+            22
+          ],
+          "iMagicWand": [
+            0,
+            16,
+            16
+          ],
+          "iMushroom2": [
+            0,
+            38,
+            38
+          ],
+          "iMushroom3": [
+            0,
+            39,
+            39
+          ],
+          "iMushrooms": [
+            0,
+            9,
+            9
+          ],
+          "iMusicBox": [
+            0,
+            15,
+            15
+          ],
+          "iNote": [
+            0,
+            24,
+            24
+          ],
+          "iOs": [
+            0,
+            3,
+            3
+          ],
+          "iPeanut": [
+            0,
+            32,
+            32
+          ],
+          "iPetal1": [
+            0,
+            19,
+            19
+          ],
+          "iPetal2": [
+            0,
+            18,
+            18
+          ],
+          "iSheetMusic": [
+            0,
+            26,
+            26
+          ],
+          "iSpoon": [
+            0,
+            34,
+            34
+          ],
+          "iStatuette": [
+            0,
+            5,
+            5
+          ],
+          "iStick": [
+            0,
+            28,
+            28
+          ],
+          "iTeddyBear": [
+            0,
+            30,
+            30
+          ],
+          "iTornTissue": [
+            0,
+            21,
+            21
+          ],
+          "iToy": [
+            0,
+            35,
+            35
+          ],
+          "iVolumeParrot": [
+            6,
+            55,
+            55
+          ],
+          "iWateringCan": [
+            0,
+            33,
+            33
+          ]
+        }
+      }
+    },
+    "positions": [
+      {
+        "label": "stockrestore",
+        "browserStep": "2696",
+        "scene": "3rdfloor",
+        "mode": 9,
+        "enBR": [
+          4.8173,
+          -1.2852,
+          -0.088,
+          0.0
+        ],
+        "ptBR": [
+          5.7591,
+          -4.0063,
+          -0.1049,
+          19.1
+        ],
+        "browser": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ],
+        "distanceToBrowser": 0.0382
+      },
+      {
+        "label": "final-item",
+        "browserStep": "2715",
+        "scene": "3rdfloor",
+        "mode": 31,
+        "enBR": [
+          -0.6186,
+          -2.7948,
+          -0.091,
+          48.11
+        ],
+        "ptBR": [
+          -0.599,
+          -2.7418,
+          -0.091,
+          49.47
+        ],
+        "browser": [
+          -0.584,
+          -2.67,
+          -0.091,
+          44.64
+        ],
+        "distanceToBrowser": 0.1295
+      },
+      {
+        "label": "late-handover",
+        "browserStep": "2719",
+        "scene": "3rdfloor",
+        "mode": 9,
+        "enBR": [
+          -0.6186,
+          -2.7948,
+          -0.091,
+          53.61
+        ],
+        "ptBR": [
+          -0.599,
+          -2.7419,
+          -0.091,
+          53.79
+        ],
+        "browser": [
+          -0.584,
+          -2.67,
+          -0.091,
+          49.99
+        ],
+        "distanceToBrowser": 0.1295
+      }
+    ],
+    "samplesOriginalPortuguese": [
+      {
+        "label": "late-reward",
+        "elapsed": 541,
+        "state": [
+          "3rdfloor",
+          9
+        ],
+        "flags": [
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "remaining": 1
+      },
+      {
+        "label": "late-fin",
+        "elapsed": 89230,
+        "state": [
+          "fin",
+          9
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": 0
+      },
+      {
+        "label": "late-credits",
+        "elapsed": 307696,
+        "state": [
+          "fin",
+          22
+        ],
+        "flags": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "remaining": 0
+      },
+      {
+        "label": "late-title",
+        "elapsed": 420722,
+        "state": [
+          "marelle_4",
+          9
+        ],
+        "flags": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "remaining": 5
+      }
+    ]
+  },
+  "clocks": {
+    "source": "../integration/phase-events.json",
+    "originalEnglish": {
+      "firstModeMs": [
+        142049,
+        360818,
+        488986
+      ],
+      "partyMs": 218769,
+      "creditsToTitleMs": 128168
+    },
+    "originalPortuguese": {
+      "firstModeMs": [
+        178357,
+        396862,
+        507785
+      ],
+      "partyMs": 218505,
+      "creditsToTitleMs": 110923
+    },
+    "browserPortuguese": {
+      "partyMs": 218783,
+      "creditsToTitleMs": 125975
+    }
+  },
+  "scrolling": {
+    "data": "supplement-en-BR-scroll.json",
+    "columns": [
+      "relative ms",
+      "last timer read",
+      "scroll position within line"
+    ],
+    "source": "../integration/scroll.json",
+    "englishLimit": 60,
+    "thresholdMs": 40,
+    "pollCount": 3162,
+    "wraps": 254,
+    "enBRAverageMsPerStep": 49.9885,
+    "completeObservedLines": 253,
+    "ptBRAverageMsPerStep": 43.413,
+    "browserAverageMsPerStep": 48.8196
+  },
+  "resourceOrder": [
+    "002700af",
+    "00290009",
+    "00290004",
+    "002c0005",
+    "002a000b",
+    "00250006",
+    "002d0003",
+    "00280005",
+    "00350003",
+    "0027004a"
+  ],
+  "languageBanks": {
+    "en-BR": {
+      "discLanguage": "br/English",
+      "fixSha256": "7c4b63c9d887650739129fcd8dca23c31d54d76362435074857bc755600e9828",
+      "labels": [
+        {
+          "name": "A Bracelet",
+          "offset": 102
+        },
+        {
+          "name": "A Statuette",
+          "offset": 86
+        },
+        {
+          "name": "The Binoculars #In The Case",
+          "offset": 1026
+        }
+      ],
+      "requests": {
+        "002700af": {
+          "event": "00070018",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 24,
+          "filename": "Lawwhl50.MPU",
+          "codec": 2,
+          "offset": 1483984,
+          "bytes": 129471,
+          "sha256": "1bd4dc1cbf68332bacda58507c2b8b8d5f477bf1ddc0dd84aad24481d01eb5f0"
+        },
+        "00290009": {
+          "event": "00070024",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 36,
+          "filename": "Luwwhl04.MPU",
+          "codec": 2,
+          "offset": 2396536,
+          "bytes": 190432,
+          "sha256": "78c9167d14eb099644e9928e8b5e58dc7033273f409c1a49caf4d1fa0f8dad0c"
+        },
+        "00290004": {
+          "event": "0007001c",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 28,
+          "filename": "Luoptt05.apm",
+          "codec": 4,
+          "offset": 2792664,
+          "bytes": 59468,
+          "sha256": "b5d9cacb674d6c6e3069ebd6ca466e471106df1144c684e67e78cb2ff16546b6"
+        },
+        "002c0005": {
+          "event": "001b0004",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 4,
+          "filename": "Bawwcn01.mpu",
+          "codec": 2,
+          "offset": 381464,
+          "bytes": 111495,
+          "sha256": "fa76e790caa17d695aae24a346bc85fe1cc7b6b4d649493ab82a037d293a39e2"
+        },
+        "002a000b": {
+          "event": "001b0003",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 3,
+          "filename": "Gawwcn01.mpu",
+          "codec": 2,
+          "offset": 256352,
+          "bytes": 125105,
+          "sha256": "ec7bcd09b7f2f44621cb3a109d1122067ed0547f5412af6ff81ec17eba5920c1"
+        },
+        "00250006": {
+          "event": "001b0000",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 0,
+          "filename": "Miwwcn01.mpu",
+          "codec": 2,
+          "offset": 912,
+          "bytes": 59985,
+          "sha256": "30db49222b8e1527cb498ccef9553c8daec131d15000243b66b8ab98ed44310a"
+        },
+        "002d0003": {
+          "event": "001b0005",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 5,
+          "filename": "Thwwcn01.mpu",
+          "codec": 2,
+          "offset": 492960,
+          "bytes": 73088,
+          "sha256": "30f729df7301bbe540a5861058df9a331a7eaf05e72909c19292a395f73b33b9"
+        },
+        "00280005": {
+          "event": "001b0002",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 2,
+          "filename": "Rowwcn01.mpu",
+          "codec": 2,
+          "offset": 176696,
+          "bytes": 79650,
+          "sha256": "d226cc1cdb139d8165f81f55d474df08c9d0a297fa62896619ed1c2a59b9e1bc"
+        },
+        "00350003": {
+          "event": "001b0006",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 6,
+          "filename": "Clwwcn01.mpu",
+          "codec": 2,
+          "offset": 566056,
+          "bytes": 72081,
+          "sha256": "568eda3e9ee2cbd6885c76c29b8dd1bd7a5165beb3ff565e90f7c8134b5cff39"
+        },
+        "0027004a": {
+          "event": "001f0000",
+          "bank": "LangData/English/World/SOUND_MEMORY/Bnk_31.bnm",
+          "index": 0,
+          "filename": "Lawwcn01.MPU",
+          "codec": 2,
+          "offset": 1408,
+          "bytes": 421898,
+          "sha256": "a05e6619fae8108cc5da210649295c03e6965010ab3126d0cec08a6e71d254f7"
+        }
+      }
+    },
+    "pt-BR": {
+      "discLanguage": "br/Portuguese",
+      "fixSha256": "91e862514a229fb3eb1a34266533e6c6680fee7a7b808c0d7ff358993265a0d4",
+      "labels": [
+        {
+          "name": "Uma #Pulseira",
+          "offset": 134
+        },
+        {
+          "name": "Uma #Estatueta",
+          "offset": 114
+        },
+        {
+          "name": "Os Binóculos #no Estojo",
+          "offset": 1170
+        }
+      ],
+      "requests": {
+        "002700af": {
+          "event": "00070018",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 24,
+          "filename": "Lawwhl50.MPU",
+          "codec": 2,
+          "offset": 1556264,
+          "bytes": 134521,
+          "sha256": "cf5355ec405fd18eec8ae9a96d701f4654f2fe3022b5519e078154232c540468"
+        },
+        "00290009": {
+          "event": "00070024",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 36,
+          "filename": "Luwwhl04.MPU",
+          "codec": 2,
+          "offset": 2487856,
+          "bytes": 176326,
+          "sha256": "5761c69f8ee7853194a178e9f95ad7f853d631acb3135aa1b8c19a7a926998cf"
+        },
+        "00290004": {
+          "event": "0007001c",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_7.bnm",
+          "index": 28,
+          "filename": "Luoptt05.apm",
+          "codec": 4,
+          "offset": 2874960,
+          "bytes": 108977,
+          "sha256": "554a6e56ca7039bf6f8da0f9cdd42f55392513479f2bc1c3bb2ea37693f34688"
+        },
+        "002c0005": {
+          "event": "001b0004",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 4,
+          "filename": "Bawwcn01.mpu",
+          "codec": 2,
+          "offset": 357696,
+          "bytes": 115434,
+          "sha256": "4aa79989c014a512e0acdc8bb278cbcffafa10be2cb5a7a59e730520db99184d"
+        },
+        "002a000b": {
+          "event": "001b0003",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 3,
+          "filename": "Gawwcn01.mpu",
+          "codec": 2,
+          "offset": 214856,
+          "bytes": 142837,
+          "sha256": "5e27de70d84a6a587850369b86371a2551a7fb340b0287a4dae176e579e0272b"
+        },
+        "00250006": {
+          "event": "001b0000",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 0,
+          "filename": "Miwwcn01.mpu",
+          "codec": 2,
+          "offset": 912,
+          "bytes": 59822,
+          "sha256": "32ef57cdd89f0b9314c1d9943bb6efe3da7b7986a6c70ebf02f04270877cd54a"
+        },
+        "002d0003": {
+          "event": "001b0005",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 5,
+          "filename": "Thwwcn01.mpu",
+          "codec": 2,
+          "offset": 473136,
+          "bytes": 83355,
+          "sha256": "f6629f865f44bd361a3fe2e811bbb417284aa1c4b675e61edd680855473b7dc2"
+        },
+        "00280005": {
+          "event": "001b0002",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 2,
+          "filename": "Rowwcn01.mpu",
+          "codec": 2,
+          "offset": 129856,
+          "bytes": 84999,
+          "sha256": "58801f00556585d68d18adff050ae9eeb51632ae22e58e53ea2675e648c9f747"
+        },
+        "00350003": {
+          "event": "001b0006",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_27.bnm",
+          "index": 6,
+          "filename": "Clwwcn01.mpu",
+          "codec": 2,
+          "offset": 556496,
+          "bytes": 74372,
+          "sha256": "279b79a66000e04a0b9bec7423c50d01847249e53b2ea3928147e27a5a5a633d"
+        },
+        "0027004a": {
+          "event": "001f0000",
+          "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_31.bnm",
+          "index": 0,
+          "filename": "Lawwcn01.MPU",
+          "codec": 2,
+          "offset": 1408,
+          "bytes": 429812,
+          "sha256": "40e3c7296160b50de94e93d6badbc6f674a9c24964d15a36b499d4d9e684554a"
+        }
+      }
+    },
+    "en-GB": {
+      "discLanguage": "efg/English",
+      "fixSha256": "109cf55191a118a3c62b1f60e29d205cd722a8b24df7e54ca2b8b62c32ff5756",
+      "labels": [
+        {
+          "name": "A Bracelet",
+          "offset": 102
+        },
+        {
+          "name": "A Statuette",
+          "offset": 86
+        },
+        {
+          "name": "The Binoculars #In The Case",
+          "offset": 1026
+        }
+      ],
+      "requests": {
+        "002700af": {
+          "event": "00280018",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_40.bnm",
+          "index": 24,
+          "filename": "Lawwhl50.MPU",
+          "codec": 2,
+          "offset": 1483984,
+          "bytes": 129471,
+          "sha256": "1bd4dc1cbf68332bacda58507c2b8b8d5f477bf1ddc0dd84aad24481d01eb5f0"
+        },
+        "00290009": {
+          "event": "00280024",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_40.bnm",
+          "index": 36,
+          "filename": "Luwwhl04.MPU",
+          "codec": 2,
+          "offset": 2396536,
+          "bytes": 190432,
+          "sha256": "78c9167d14eb099644e9928e8b5e58dc7033273f409c1a49caf4d1fa0f8dad0c"
+        },
+        "00290004": {
+          "event": "0028001c",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_40.bnm",
+          "index": 28,
+          "filename": "Luoptt05.apm",
+          "codec": 4,
+          "offset": 2792664,
+          "bytes": 59468,
+          "sha256": "b5d9cacb674d6c6e3069ebd6ca466e471106df1144c684e67e78cb2ff16546b6"
+        },
+        "002c0005": {
+          "event": "00220004",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 4,
+          "filename": "Bawwcn01.mpu",
+          "codec": 2,
+          "offset": 381464,
+          "bytes": 111495,
+          "sha256": "fa76e790caa17d695aae24a346bc85fe1cc7b6b4d649493ab82a037d293a39e2"
+        },
+        "002a000b": {
+          "event": "00220003",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 3,
+          "filename": "Gawwcn01.mpu",
+          "codec": 2,
+          "offset": 256352,
+          "bytes": 125105,
+          "sha256": "ec7bcd09b7f2f44621cb3a109d1122067ed0547f5412af6ff81ec17eba5920c1"
+        },
+        "00250006": {
+          "event": "00220000",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 0,
+          "filename": "Miwwcn01.mpu",
+          "codec": 2,
+          "offset": 912,
+          "bytes": 59985,
+          "sha256": "30db49222b8e1527cb498ccef9553c8daec131d15000243b66b8ab98ed44310a"
+        },
+        "002d0003": {
+          "event": "00220005",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 5,
+          "filename": "Thwwcn01.mpu",
+          "codec": 2,
+          "offset": 492960,
+          "bytes": 73088,
+          "sha256": "30f729df7301bbe540a5861058df9a331a7eaf05e72909c19292a395f73b33b9"
+        },
+        "00280005": {
+          "event": "00220002",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 2,
+          "filename": "Rowwcn01.mpu",
+          "codec": 2,
+          "offset": 176696,
+          "bytes": 79650,
+          "sha256": "d226cc1cdb139d8165f81f55d474df08c9d0a297fa62896619ed1c2a59b9e1bc"
+        },
+        "00350003": {
+          "event": "00220006",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_34.bnm",
+          "index": 6,
+          "filename": "Clwwcn01.mpu",
+          "codec": 2,
+          "offset": 566056,
+          "bytes": 72081,
+          "sha256": "568eda3e9ee2cbd6885c76c29b8dd1bd7a5165beb3ff565e90f7c8134b5cff39"
+        },
+        "0027004a": {
+          "event": "002b0000",
+          "bank": "LangData/English/World/Sound_Memory/Bnk_43.bnm",
+          "index": 0,
+          "filename": "Lawwcn01.mpu",
+          "codec": 2,
+          "offset": 1408,
+          "bytes": 421898,
+          "sha256": "a05e6619fae8108cc5da210649295c03e6965010ab3126d0cec08a6e71d254f7"
+        }
+      }
+    }
+  },
+  "allEnglishPayloadsMatchUK": true
+}

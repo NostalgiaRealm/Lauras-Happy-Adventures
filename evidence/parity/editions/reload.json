@@ -1,0 +1,196 @@
+{
+ "source": {
+  "host/crt.js": "492f81ac8a3974e76fbe9ec35a9c1d93b680134b91500e9132d10058bb21d916",
+  "host/threads.js": "e5fe6bd5caefbdb83dd6485463570e8cfa0c07cda211b5e862b189e14228903a",
+  "host/runtime.js": "99b85fc87d3072b0f3a439fb23a619448a3a7a36465554ab564200baec768767"
+ },
+ "checks": [
+  {
+   "label": "fresh",
+   "actions": [
+    "launch:en-GB",
+    "Enter",
+    "state:19",
+    "shot:fresh"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 19,
+   "token": "dialogue-5",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "translate(0px, 27px) scale(0.8875)",
+   "frames": 180,
+   "cursor": -1,
+   "limit": 8,
+   "overwrite": 0,
+   "slots": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "label": "bedroom",
+   "actions": [
+    "Enter",
+    "edit",
+    "spell:liv",
+    "Enter",
+    "scene:intro",
+    "e",
+    "scene:3rdfloor",
+    "pause:19600",
+    "shot:bedroom"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "3rdfloor",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 1762
+  },
+  {
+   "label": "pause",
+   "actions": [
+    "Escape",
+    "state:15",
+    "pause:920",
+    "shot:pause"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "3rdfloor",
+   "state": 15,
+   "token": "dialogue-37",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 1880
+  },
+  {
+   "label": "title",
+   "actions": [
+    "ArrowDown",
+    "pause:980",
+    "ArrowDown",
+    "pause:980",
+    "Enter",
+    "scene:marelle_4",
+    "pause:1800",
+    "shot:title"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2273
+  },
+  {
+   "label": "saved",
+   "actions": [
+    "home",
+    "launch:en-GB",
+    "Enter",
+    "state:19",
+    "shot:saved"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 19,
+   "token": "dialogue-5",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "translate(0px, 27px) scale(0.8875)",
+   "frames": 188,
+   "cursor": -1,
+   "limit": 8,
+   "overwrite": 0,
+   "slots": [
+    "Liv#1",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "label": "load",
+   "actions": [
+    "ArrowDown",
+    "shot:load"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "marelle_4",
+   "state": 19,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "translate(0px, 27px) scale(0.8875)",
+   "frames": 244,
+   "cursor": 0,
+   "limit": 8,
+   "overwrite": 0,
+   "slots": [
+    "Liv#1",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "label": "loaded",
+   "actions": [
+    "Enter",
+    "scene:3rdfloor",
+    "pause:6100",
+    "shot:loaded"
+   ],
+   "trace": [],
+   "fallback": false,
+   "scene": "3rdfloor",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 722
+  }
+ ]
+}

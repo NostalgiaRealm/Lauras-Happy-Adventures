@@ -3,6 +3,7 @@ from capstone.x86 import X86_OP_IMM, X86_OP_MEM, X86_OP_REG, X86_REG_ECX, X86_RE
 
 from wasmgen import *  # noqa: F403
 import laura_display
+import native_sse
 from recompile import (
     REG, L_ESP, L_EAX, L_ECX, L_EDX, L_EBX, L_EBP, L_ESI, L_EDI, L_TA, L_TB, L_TR, L_TEA, L_FA, L_FB, L_FR,
     L_ZF, L_SF, L_CF, L_OF, L_PF, L_FSW, L_T2, L_T3, L_F0, L_FT, L_FT2, L_IA, L_IB, L_IC,
@@ -692,7 +693,8 @@ class FnLifter:
             c.get(L_EAX);c.op(I32_EQZ);c.if_()
             for li,v in [(L_EAX,1),(L_EBX,0x756e6547),(L_EDX,0x49656e69),(L_ECX,0x6c65746e)]:c.i32(v);c.set(li)
             c.else_();c.get(L_EAX);c.i32(1);c.op(I32_EQ);c.if_()
-            for li,v in [(L_EAX,0x543),(L_EBX,0),(L_ECX,0),(L_EDX,0x800001)]:c.i32(v);c.set(li)
+            model,features=(0x673,0x3800011) if self.rec.img.p3 else (0x543,0x800001)
+            for li,v in [(L_EAX,model),(L_EBX,0),(L_ECX,0),(L_EDX,features)]:c.i32(v);c.set(li)
             c.else_()
             for li in (L_EAX,L_EBX,L_ECX,L_EDX):c.i32(0);c.set(li)
             c.end();c.end()
@@ -1568,11 +1570,14 @@ class FnLifter:
     # --- dispatcher ------------------------------------------------------------
     def insn(self, i, live, block, index):
         c = self.c
-        if i.addr in laura_display.SITES:
+        if i.addr in (laura_display.P3_SITES if self.rec.img.p3 else laura_display.SITES):
             laura_display.emit_display_adjustment(self, i.addr)
         mn = i.mn
         ops = i.ops
         from native_simd import is_mmx, emit_mmx
+        if self.rec.img.p3 and mn=='prefetchnta':return  # CPU cache hint
+        if self.rec.img.p3 and native_sse.is_sse(i):
+            native_sse.emit_sse(self,i);return
         if is_mmx(i):
             emit_mmx(self,i);return
         # The browser presents frames, so expose one entering and one leaving
@@ -1986,7 +1991,7 @@ class FnLifter:
                 r, w, _ = flag_effect(i)
                 live = (live & ~w) | r
         from x87_groups import groups
-        spans = groups(b.insns, self.rec.trace_insn_set | laura_display.SITES) if self.rec.fold_x87 else {}
+        spans = groups(b.insns, self.rec.trace_insn_set | (laura_display.P3_SITES if self.rec.img.p3 else laura_display.SITES)) if self.rec.fold_x87 else {}
         self.fp_tags = None
         self.fp_offset = 0
         fp_end = -1

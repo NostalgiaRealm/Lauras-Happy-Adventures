@@ -1,0 +1,618 @@
+{
+ "scope": "Diagnostic UK test saves copied unchanged into new isolated Wine profiles. Excluded from the fresh runs.",
+ "runs": {
+  "en-GB": {
+   "media": {
+    "locale": "en-GB",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "versions": {
+    "1etage": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "1etage",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "b9862a6e65a721cade648695bff410d1e09cf44360f880eaeda9b6e9da308fba",
+      "2etage.sav": "0cc4d3c45756c4c238d67c6d8cf69cef7d7e16da30bf50e42c23c77c23620462",
+      "3rdfloor.sav": "016af7698b21c1b74fd1b9c652bba01e4358c850658c5dfe2ba1962476fa96d4",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "a98521fdddc521950638d3e2eaadd8fc7604d2ef05720525228eff1ed1143196",
+      "Level000.sav": "a983bdf354ed3adaa2dd6ecec53cce7b5a00970983aa6a58bfd383ac5c747c17",
+      "Liv#1.UBI": "6bb575e62ff1c2fc50b3acdc1163e879dd409a8685e54066f6c9b27d1645e7b3",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    },
+    "2etage": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "2etage",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "0cc4d3c45756c4c238d67c6d8cf69cef7d7e16da30bf50e42c23c77c23620462",
+      "3rdfloor.sav": "016af7698b21c1b74fd1b9c652bba01e4358c850658c5dfe2ba1962476fa96d4",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+      "Level000.sav": "7445982f14d66bf3c99296aeb89156dfd3aac92de0af06ead953074b9160593b",
+      "Liv#1.UBI": "c438d5ae916e7b01f4b3af8bf76df37cfe698707652bea5117870877d617544c",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    },
+    "3rdfloor": {
+     "source": "autosave",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "3rdfloor",
+     "run": 1,
+     "sha256": {
+      "3rdfloor.sav": "cf90206dc556097ec3d0cbcf27fa33b83b8df6275c342dad539835e234974be7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "1e43b5ac429187c3ff0b4a9355988a57a7aa19953819074f748d05176e9786d1",
+      "Level000.sav": "d1f78e0ad7fd912345479fba6a5d97f9074707a47ac4cac0bd0b6af1b9058c0f",
+      "Liv#1.UBI": "078923ea85d77ac9929df611a6063f6cb4f152d8db116698930bdf491c8b544d",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc"
+     }
+    },
+    "grenier": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "grenier",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "bb71ca719fa32a60861e0126e6223c94abb824d81aaf54d373d0988c7d3fef97",
+      "3rdfloor.sav": "563f449b97a0c8b022fa05b3861d93fc4f71173d41ad617540f8903e0dfec3a7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "e2f5b7def13ec20243ee63c03b1b14b0b4bc40e4f7b623174641f63ef7baf027",
+      "Level000.sav": "5fee89008694f8d366d74b9ad1e6019c91237c98ea772c873e4b259941d25740",
+      "Liv#1.UBI": "a2fda2e00a137accaa0c52f2220809bcfe19517570e9371274441c43e27ea85f",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    },
+    "grenier-relaunch": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "grenier",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "bb71ca719fa32a60861e0126e6223c94abb824d81aaf54d373d0988c7d3fef97",
+      "3rdfloor.sav": "563f449b97a0c8b022fa05b3861d93fc4f71173d41ad617540f8903e0dfec3a7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "e2f5b7def13ec20243ee63c03b1b14b0b4bc40e4f7b623174641f63ef7baf027",
+      "Level000.sav": "5fee89008694f8d366d74b9ad1e6019c91237c98ea772c873e4b259941d25740",
+      "Liv#1.UBI": "a2fda2e00a137accaa0c52f2220809bcfe19517570e9371274441c43e27ea85f",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    },
+    "jardin": {
+     "source": "milkside",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "jardin",
+     "run": 2,
+     "sha256": {
+      "1etage.sav": "3134f634732a7faab5e42cb1ba2a3e31ff2f5aa3bb30eb828a45efd073d8c380",
+      "2etage.sav": "263de3c046067bf48b82083b486c96ee13dea46d0b666da452c98793885a5d76",
+      "3rdfloor.sav": "0bce4ab068e13493b44384588a5682343fa5d0ff1dd9b55444e8f2f0c0a0a110",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "b97eaa5f3e06192ea5b8a242f8937022efae26d7a9b1d1a87fb2669c0fe60afe",
+      "Level000.sav": "1afa6299dc4b4dfb45fd0402e1fe1e739eb1a14427d0d69dcc286e7448fa9f4c",
+      "Liv#1.UBI": "8a4027e08a7ae5768a95a14317fbb01b9dba716be445a0c39c1db43f27406b41",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "09871e7a41c49de2277aec3b02b397503bc58c91d6665b429fdd110a199c73b9",
+      "village.sav": "241a577d073a2ede813dd10246df3fc52d3c545e545e1fefd20244d90dbaf9e3"
+     }
+    },
+    "village": {
+     "source": "apple",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "village",
+     "run": 1,
+     "sha256": {
+      "1etage.sav": "879739e8a8ca1db0c8b20a5158b6231519e29444a894e78c58d76e3f08019b5b",
+      "2etage.sav": "127bc77d44fb9c385fcd9e6156b2623e1f874b6cf412b18c152e827f47465efb",
+      "3rdfloor.sav": "fd4c86cbc06e0bdb0728197363334f210ac538ca166bc310d23bc086517e026a",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "94b67a17032d9106f65410183f17f3666c4f74b38320d4dae7dd12a03379a172",
+      "Level000.sav": "2d44c1e5217def3691d20f26815ef2165fed68d8a503a8cecc4861f3abb03e33",
+      "Liv#1.UBI": "434a4b3d8d08fee86265cff2b6820a6fc07bb9bc3828b7783d4e7c8e2980900a",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "7c3d37be851f20e2a2164f6c08b4e3890ddbd98ba3693ed9e17ccb1eadb0260b",
+      "village.sav": "e0f2cf5f25d5b99ba88bf95daab2c82caebb8799bb491fe47a786ff62ed039ba"
+     }
+    }
+   },
+   "snapshots": [
+    {
+     "scene": "grenier",
+     "position": [
+      1.4013,
+      -4.0707,
+      7.7572,
+      -82.65
+     ],
+     "activeActorCount": 76,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       22,
+       23,
+       24,
+       25,
+       26,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       39,
+       40,
+       45
+      ],
+      "task": 4,
+      "facets": [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "remaining": 2
+     },
+     "view": "copies/resume-en-GB-grenier.webp"
+    },
+    {
+     "scene": "village",
+     "position": [
+      266.5197,
+      -58.7037,
+      3.2034,
+      90.2
+     ],
+     "activeActorCount": 97,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       31,
+       33,
+       34,
+       36,
+       39,
+       40,
+       45
+      ],
+      "task": 2,
+      "facets": [
+       0,
+       0,
+       1,
+       0,
+       1
+      ],
+      "remaining": 3
+     },
+     "view": "copies/resume-en-GB-village.webp"
+    },
+    {
+     "scene": "jardin",
+     "position": [
+      -6.0654,
+      6.2036,
+      0.0322,
+      89.61
+     ],
+     "activeActorCount": 140,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       31,
+       33,
+       34
+      ],
+      "task": -1,
+      "facets": [
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "remaining": 4
+     },
+     "view": "copies/resume-en-GB-jardin.webp"
+    },
+    {
+     "scene": "2etage",
+     "position": [
+      -6.7864,
+      0.1446,
+      -2.6277,
+      90.0
+     ],
+     "activeActorCount": 90,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       22,
+       23,
+       24,
+       25,
+       26,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       39,
+       40,
+       45
+      ],
+      "task": 4,
+      "facets": [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "remaining": 2
+     },
+     "view": "copies/resume-en-GB-2etage.webp"
+    },
+    {
+     "scene": "3rdfloor",
+     "position": [
+      4.8048,
+      -1.2492,
+      -0.088,
+      0.0
+     ],
+     "activeActorCount": 87,
+     "global": {
+      "set": [],
+      "task": -1,
+      "facets": [
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "remaining": 5
+     },
+     "view": "copies/resume-en-GB-3rdfloor.webp"
+    },
+    {
+     "scene": "1etage",
+     "position": [
+      8.133,
+      4.5477,
+      -0.128,
+      -33.37
+     ],
+     "activeActorCount": 97,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       22,
+       23,
+       24,
+       25,
+       26,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       39,
+       40,
+       45
+      ],
+      "task": 4,
+      "facets": [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "remaining": 2
+     },
+     "view": "copies/resume-en-GB-1etage.webp"
+    }
+   ],
+   "exits": [
+    0,
+    0
+   ],
+   "atticComparedWithUK": {
+    "distinctIds": 76,
+    "extraIds": [],
+    "missingIds": [],
+    "sameGlobal46to54": true
+   },
+   "preflight": "The notebook did not display a newly introduced profile before restarting the executable."
+  },
+  "nl": {
+   "media": {
+    "locale": "nl",
+    "disc": "nlit",
+    "iso": "15c8ca2571a8036bb79e9bcbbe9abcab0aaeeff67c588a721e1afaaefc5d4d31",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 388
+   },
+   "versions": {
+    "grenier": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "grenier",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "bb71ca719fa32a60861e0126e6223c94abb824d81aaf54d373d0988c7d3fef97",
+      "3rdfloor.sav": "563f449b97a0c8b022fa05b3861d93fc4f71173d41ad617540f8903e0dfec3a7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "e2f5b7def13ec20243ee63c03b1b14b0b4bc40e4f7b623174641f63ef7baf027",
+      "Level000.sav": "5fee89008694f8d366d74b9ad1e6019c91237c98ea772c873e4b259941d25740",
+      "Liv#1.UBI": "a2fda2e00a137accaa0c52f2220809bcfe19517570e9371274441c43e27ea85f",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    }
+   },
+   "snapshots": [],
+   "exits": [
+    5
+   ],
+   "failure": {
+    "scene": "grenier",
+    "mode": 3,
+    "tick": 0,
+    "event": "Wine unhandled page fault on loading the foreign attic save. Closed debugger via Enter."
+   }
+  },
+  "fr": {
+   "media": {
+    "locale": "fr",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "versions": {
+    "grenier": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "grenier",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "bb71ca719fa32a60861e0126e6223c94abb824d81aaf54d373d0988c7d3fef97",
+      "3rdfloor.sav": "563f449b97a0c8b022fa05b3861d93fc4f71173d41ad617540f8903e0dfec3a7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "e2f5b7def13ec20243ee63c03b1b14b0b4bc40e4f7b623174641f63ef7baf027",
+      "Level000.sav": "5fee89008694f8d366d74b9ad1e6019c91237c98ea772c873e4b259941d25740",
+      "Liv#1.UBI": "a2fda2e00a137accaa0c52f2220809bcfe19517570e9371274441c43e27ea85f",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    }
+   },
+   "snapshots": [
+    {
+     "scene": "grenier",
+     "position": [
+      1.4932,
+      -4.071,
+      7.7572,
+      -82.6
+     ],
+     "activeActorCount": 76,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       22,
+       23,
+       24,
+       25,
+       26,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       39,
+       40,
+       45
+      ],
+      "task": 4,
+      "facets": [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "remaining": 2
+     },
+     "view": "copies/resume-b-fr-grenier.webp"
+    }
+   ],
+   "exits": [
+    0
+   ],
+   "atticComparedWithUK": {
+    "distinctIds": 76,
+    "extraIds": [],
+    "missingIds": [],
+    "sameGlobal46to54": true
+   }
+  },
+  "de": {
+   "media": {
+    "locale": "de",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "versions": {
+    "grenier": {
+     "source": "probe",
+     "sourceLocale": "en-GB",
+     "sceneCandidate": "grenier",
+     "run": 4,
+     "sha256": {
+      "1etage.sav": "9bce3d26739c12d51d171d7faa876a4eaca05b941c56ee83c3971adbfe27cec4",
+      "2etage.sav": "bb71ca719fa32a60861e0126e6223c94abb824d81aaf54d373d0988c7d3fef97",
+      "3rdfloor.sav": "563f449b97a0c8b022fa05b3861d93fc4f71173d41ad617540f8903e0dfec3a7",
+      "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "General000.sav": "e2f5b7def13ec20243ee63c03b1b14b0b4bc40e4f7b623174641f63ef7baf027",
+      "Level000.sav": "5fee89008694f8d366d74b9ad1e6019c91237c98ea772c873e4b259941d25740",
+      "Liv#1.UBI": "a2fda2e00a137accaa0c52f2220809bcfe19517570e9371274441c43e27ea85f",
+      "cave.sav": "92d5dd6ec9caa62978fd5da625882254763a5e2b93efbe27499e133d35c4283e",
+      "grenier.sav": "48cb41ebcaaa5fcc4d03f9c0addf9e6fa57b77bfecbe163a2486f5b85be8dd46",
+      "intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "jardin.sav": "a4c7e2f9bd9b0724069fd031f1dee77783386b052a9f6d715033d778c88e7b8a",
+      "village.sav": "a6a332a0cc66b0835f3d30771c23e513d94c7bc74c2162fd006d07c88642a2f4"
+     }
+    }
+   },
+   "snapshots": [
+    {
+     "scene": "grenier",
+     "position": [
+      2.695,
+      -3.9526,
+      7.7572,
+      -90.0
+     ],
+     "activeActorCount": 76,
+     "global": {
+      "set": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       22,
+       23,
+       24,
+       25,
+       26,
+       31,
+       33,
+       34,
+       35,
+       36,
+       37,
+       39,
+       40,
+       45
+      ],
+      "task": 4,
+      "facets": [
+       0,
+       1,
+       1,
+       0,
+       1
+      ],
+      "remaining": 2
+     },
+     "view": "copies/resume-b-de-grenier.webp"
+    }
+   ],
+   "exits": [
+    0
+   ],
+   "atticComparedWithUK": {
+    "distinctIds": 76,
+    "extraIds": [],
+    "missingIds": [],
+    "sameGlobal46to54": true
+   },
+   "timing": "Up during the initial attic walk-in, then Space while the pause menu was open, followed by Tab. The inventory opened. Closed it and repeated pause and return to menu."
+  }
+ }
+}

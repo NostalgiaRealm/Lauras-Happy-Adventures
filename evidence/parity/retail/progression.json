@@ -1,0 +1,10350 @@
+{
+ "scope": "UK Global fields 14 to 51 and 54, sampled after input and wait commands for the first player only. The UK original trace stops before the separate new-player test. Non-title comparison applies deltas to reconstruct values before removing title samples. Retail observation numbers start at zero. Browser labels come from the earned route.",
+ "sameInitialValues": true,
+ "initialRetail": {
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "25": 0,
+  "26": 0,
+  "27": 0,
+  "28": 0,
+  "29": 0,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 0,
+  "34": 0,
+  "35": 0,
+  "36": 0,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0,
+  "41": 0,
+  "42": 0,
+  "43": 0,
+  "44": 0,
+  "45": 0,
+  "46": -1,
+  "47": 0,
+  "48": 0,
+  "49": 0,
+  "50": 0,
+  "51": 0,
+  "54": 5
+ },
+ "initialBrowser": {
+  "14": 0,
+  "15": 0,
+  "16": 0,
+  "17": 0,
+  "18": 0,
+  "19": 0,
+  "20": 0,
+  "21": 0,
+  "22": 0,
+  "23": 0,
+  "24": 0,
+  "25": 0,
+  "26": 0,
+  "27": 0,
+  "28": 0,
+  "29": 0,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 0,
+  "34": 0,
+  "35": 0,
+  "36": 0,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0,
+  "41": 0,
+  "42": 0,
+  "43": 0,
+  "44": 0,
+  "45": 0,
+  "46": -1,
+  "47": 0,
+  "48": 0,
+  "49": 0,
+  "50": 0,
+  "51": 0,
+  "54": 5
+ },
+ "events": {
+  "14": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1061,
+     "action": "shot:ladderhint",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0458",
+     "action": "run:-4:-4",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "16": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 3530,
+     "action": "shot:gp-reading-note",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3553,
+     "action": "shot:gp-statue-collected",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "3538",
+     "action": "settle:22200",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3554",
+     "action": "settle:8700",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "17": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 168,
+     "action": "run:70:-19",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 181,
+     "action": "shot:collected",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0234",
+     "action": "run:70:-19",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "0246",
+     "action": "skip:2500",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "18": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 536,
+     "action": "run:40.3:6.3",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 544,
+     "action": "settle:18000",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0695",
+     "action": "run:40.3:6.3",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "0701",
+     "action": "settle:8600",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "19": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1312,
+     "action": "settle:9200",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1531,
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1506",
+     "action": "settle:9200",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1689",
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "20": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1347,
+     "action": "settle:7500",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1531,
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1535",
+     "action": "settle:7500",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1689",
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "21": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1423,
+     "action": "settle:9300",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1531,
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1603",
+     "action": "settle:9300",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1689",
+     "action": "settle:15800",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "22": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1889,
+     "action": "settle:13800",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2025",
+     "action": "settle:13800",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "23": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1935,
+     "action": "settle:12000",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2057",
+     "action": "settle:12000",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "24": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1961,
+     "action": "settle:12000",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2080",
+     "action": "settle:12000",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "25": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1988,
+     "action": "settle:12000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2104",
+     "action": "settle:12000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "26": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 2022,
+     "action": "settle:14000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2132",
+     "action": "settle:14000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "27": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 2447,
+     "action": "Space:165:2250",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2544,
+     "action": "Space:165:2250",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2563",
+     "action": "Space",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2644",
+     "action": "Space",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "28": {
+   "sequence": "retail prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 3530,
+     "action": "shot:gp-reading-note",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "3538",
+     "action": "settle:22200",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "29": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 2544,
+     "action": "Space:165:2250",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2644",
+     "action": "Space",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "30": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 2632,
+     "action": "Space:165:2250",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2760,
+     "action": "settle:24600",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2785",
+     "action": "settle:19100",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2907",
+     "action": "settle:24600",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "31": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 953,
+     "action": "Space:165:3300",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1154",
+     "action": "skip:3300",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "32": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 805,
+     "action": "settle:18500",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 819,
+     "action": "Space:165:3000",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0978",
+     "action": "settle:18500",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1000",
+     "action": "skip:2100",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "33": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 727,
+     "action": "Space:165:3200",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0873",
+     "action": "Space",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "34": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 867,
+     "action": "settle:16500",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1040",
+     "action": "settle:16500",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "35": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1600,
+     "action": "settle:8800",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1756",
+     "action": "settle:8800",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "36": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1375,
+     "action": "Space:165:1650",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1563",
+     "action": "settle:12000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "37": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1810,
+     "action": "settle:15300",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1946",
+     "action": "settle:15300",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "38": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1209,
+     "action": "Space:165:2350",
+     "scene": "cave",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1419",
+     "action": "settle:9600",
+     "scene": "cave",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "39": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1235,
+     "action": "Space:165:3200",
+     "scene": "cave",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1438",
+     "action": "skip:3200",
+     "scene": "cave",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "40": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 181,
+     "action": "shot:collected",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0246",
+     "action": "skip:2500",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "41": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 259,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 431,
+     "action": "settle:21000",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0392",
+     "action": "settle:10000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "0570",
+     "action": "settle:8500",
+     "scene": "jardin",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "42": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 517,
+     "action": "Space:165:2400",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0650",
+     "action": "skip:2300",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "44": {
+   "sequence": "same",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 542,
+     "action": "Space:165:2400",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 582,
+     "action": "settle:25000",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0700",
+     "action": "Space",
+     "scene": "jardin",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "0736",
+     "action": "settle:25000",
+     "scene": "village",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1,
+     0
+    ],
+    "browser": [
+     1,
+     0
+    ],
+    "same": true
+   }
+  },
+  "45": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 229,
+     "action": "Space:160:3200",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0299",
+     "action": "skip:6000",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "46": {
+   "sequence": "different",
+   "retail": [
+    {
+     "value": 3,
+     "observation": 83,
+     "action": "Space:160:2300",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 667,
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 727,
+     "action": "Space:165:3200",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 1086,
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "observation": 1173,
+     "action": "quiet",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 2090,
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 4,
+     "observation": 2241,
+     "action": "Space:165:2250",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 4,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 3054,
+     "action": "shot:rewardfour",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3135,
+     "action": "shot:gpstory",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "observation": 4317,
+     "action": "shot:earned-reward-025",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 3,
+     "label": "0074",
+     "action": "Space",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "0814",
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "0873",
+     "action": "Space",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "1310",
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "label": "1379",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "2212",
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 4,
+     "label": "2349",
+     "action": "Space",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "3101",
+     "action": "wait:7800",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3166",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": -1,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     3,
+     -1,
+     5,
+     -1,
+     2,
+     -1,
+     4,
+     -1,
+     1,
+     -1
+    ],
+    "browser": [
+     3,
+     -1,
+     5,
+     -1,
+     2,
+     -1,
+     4,
+     -1,
+     1,
+     -1
+    ],
+    "same": true
+   }
+  },
+  "47": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 4317,
+     "action": "shot:earned-reward-025",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "48": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 2090,
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "2212",
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "49": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 667,
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "0814",
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "50": {
+   "sequence": "retail prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 3054,
+     "action": "shot:rewardfour",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "3101",
+     "action": "wait:7800",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "51": {
+   "sequence": "browser prefix",
+   "retail": [
+    {
+     "value": 1,
+     "observation": 1086,
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 1,
+     "label": "1310",
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     1
+    ],
+    "browser": [
+     1
+    ],
+    "same": true
+   }
+  },
+  "54": {
+   "sequence": "different",
+   "retail": [
+    {
+     "value": 4,
+     "observation": 667,
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "observation": 1086,
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 1107,
+     "action": "shot:returnmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "observation": 1126,
+     "action": "settle",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 1459,
+     "action": "shot:fruitmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "observation": 1477,
+     "action": "settle",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "observation": 2090,
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 2110,
+     "action": "shot:thirdmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "observation": 2128,
+     "action": "settle",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 2985,
+     "action": "shot:danceretryrestart",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "observation": 2994,
+     "action": "shot:entrymusic",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3054,
+     "action": "shot:rewardfour",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 3068,
+     "action": "shot:fourmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 3088,
+     "action": "shot:afterfourup",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 4264,
+     "action": "shot:grandmenu",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "observation": 4276,
+     "action": "shot:grandrestore",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4317,
+     "action": "shot:earned-reward-025",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 4386,
+     "action": "shot:earned-title",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4398,
+     "action": "shot:finishedhome",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 4435,
+     "action": "shot:repeattitle1",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4447,
+     "action": "shot:repeat1",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 4457,
+     "action": "shot:repeattitle2",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4469,
+     "action": "shot:repeat2",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "observation": 4479,
+     "action": "shot:repeattitle3",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "observation": 4491,
+     "action": "shot:repeat3",
+     "scene": "2etage",
+     "mode": 9
+    }
+   ],
+   "browser": [
+    {
+     "value": 4,
+     "label": "0814",
+     "action": "settle:18500",
+     "scene": "3rdfloor",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "label": "1310",
+     "action": "settle:20000",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "1321",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "label": "1331",
+     "action": "Enter",
+     "scene": "1etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "1633",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 3,
+     "label": "1644",
+     "action": "Enter",
+     "scene": "village",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "label": "2212",
+     "action": "settle:23100",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "2226",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 2,
+     "label": "2236",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3101",
+     "action": "wait:7800",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "3111",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "3121",
+     "action": "Enter",
+     "scene": "grenier",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4183",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 1,
+     "label": "4193",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4218",
+     "action": "ending:grandpa:525000:2300",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4226",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4263",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4270",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4278",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4285",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4293",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    },
+    {
+     "value": 0,
+     "label": "4300",
+     "action": "Enter",
+     "scene": "2etage",
+     "mode": 9
+    },
+    {
+     "value": 5,
+     "label": "4308",
+     "action": "Enter",
+     "scene": "marelle_4",
+     "mode": 9
+    }
+   ],
+   "ignoringTitleResets": {
+    "retail": [
+     4,
+     3,
+     2,
+     1,
+     0
+    ],
+    "browser": [
+     4,
+     3,
+     2,
+     1,
+     0
+    ],
+    "same": true
+   }
+  }
+ },
+ "pairedShots": {
+  "total": 524,
+  "sameSceneAndMode": 519,
+  "pairs": [
+   {
+    "shot": "door",
+    "retailObservation": 47,
+    "browserLabel": "0047",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "declined",
+    "retailObservation": 75,
+    "browserLabel": "0070",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeat",
+    "retailObservation": 78,
+    "browserLabel": "0073",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "accepted",
+    "retailObservation": 84,
+    "browserLabel": "0076",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "toilet",
+    "retailObservation": 92,
+    "browserLabel": "0084",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cabinet",
+    "retailObservation": 98,
+    "browserLabel": "0090",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "closer",
+    "retailObservation": 101,
+    "browserLabel": "0119",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "taken",
+    "retailObservation": 103,
+    "browserLabel": "0122",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "selected",
+    "retailObservation": 107,
+    "browserLabel": "0114",
+    "sameSceneAndMode": false,
+    "retail": [
+     "3rdfloor",
+     31
+    ],
+    "browser": [
+     "3rdfloor",
+     9
+    ],
+    "retailCommands": [
+     "Tab:160:2500",
+     "shot:bag-1",
+     "Space:160:3150",
+     "shot:selected",
+     "Tab:160:2650",
+     "mode:9",
+     "shot:plaster",
+     "go:-0.89:2.55"
+    ],
+    "browserCommands": [
+     "skip:700",
+     "Tab",
+     "skip:1700",
+     "shot:selected",
+     "obs",
+     "obs",
+     "go:-1.8:3.88",
+     "face:-1.76:4.65"
+    ]
+   },
+   {
+    "shot": "plaster",
+    "retailObservation": 110,
+    "browserLabel": "0134",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "chain",
+    "retailObservation": 115,
+    "browserLabel": "0140",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "doorback",
+    "retailObservation": 119,
+    "browserLabel": "0145",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "arrival2",
+    "retailObservation": 128,
+    "browserLabel": "0170",
+    "sameSceneAndMode": false,
+    "retail": [
+     "2etage",
+     9
+    ],
+    "browser": [
+     "3rdfloor",
+     9
+    ],
+    "retailCommands": [
+     "shot:stairs",
+     "go:10.1:0.65",
+     "wait:7500",
+     "shot:arrival2",
+     "scene:2etage",
+     "wait:1500",
+     "shot:arrival2a",
+     "go:4.84:2.73"
+    ],
+    "browserCommands": [
+     "go:10.15:0.68",
+     "wait:3200",
+     "skip:2200",
+     "shot:arrival2",
+     "obs",
+     "obs",
+     "go:9.94:-3.67",
+     "go:10.15:0.72"
+    ]
+   },
+   {
+    "shot": "arrival2a",
+    "retailObservation": 131,
+    "browserLabel": "0176",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "steps21",
+    "retailObservation": 134,
+    "browserLabel": "0180",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "arrival1",
+    "retailObservation": 139,
+    "browserLabel": "0184",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hall1",
+    "retailObservation": 142,
+    "browserLabel": "0188",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "frontdoor",
+    "retailObservation": 145,
+    "browserLabel": "0191",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "garden",
+    "retailObservation": 148,
+    "browserLabel": "0195",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gate",
+    "retailObservation": 154,
+    "browserLabel": "0200",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "out",
+    "retailObservation": 157,
+    "browserLabel": "0204",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fork",
+    "retailObservation": 160,
+    "browserLabel": "0206",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "street",
+    "retailObservation": 164,
+    "browserLabel": "0221",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "crimesite",
+    "retailObservation": 172,
+    "browserLabel": "0238",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "clues",
+    "retailObservation": 176,
+    "browserLabel": "0242",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "found",
+    "retailObservation": 178,
+    "browserLabel": "0245",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "collected",
+    "retailObservation": 181,
+    "browserLabel": "0247",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bag3",
+    "retailObservation": 185,
+    "browserLabel": "0250",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "case",
+    "retailObservation": 187,
+    "browserLabel": "0253",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "petal",
+    "retailObservation": 189,
+    "browserLabel": "0255",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottleslot",
+    "retailObservation": 191,
+    "browserLabel": "0257",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "villagegate",
+    "retailObservation": 198,
+    "browserLabel": "0264",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "village",
+    "retailObservation": 202,
+    "browserLabel": "0270",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkman",
+    "retailObservation": 208,
+    "browserLabel": "0274",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkfirst",
+    "retailObservation": 210,
+    "browserLabel": "0277",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkbag",
+    "retailObservation": 215,
+    "browserLabel": "0280",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "emptyselect",
+    "retailObservation": 219,
+    "browserLabel": "0284",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkother",
+    "retailObservation": 228,
+    "browserLabel": "0297",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkresult",
+    "retailObservation": 230,
+    "browserLabel": "0300",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkrespond",
+    "retailObservation": 233,
+    "browserLabel": "0302",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "avenue",
+    "retailObservation": 236,
+    "browserLabel": "0332",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottleseller",
+    "retailObservation": 240,
+    "browserLabel": "0344",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "carmenhint",
+    "retailObservation": 245,
+    "browserLabel": "0347",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "arches",
+    "retailObservation": 249,
+    "browserLabel": "0372",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "clownroad",
+    "retailObservation": 253,
+    "browserLabel": "0387",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jesternear",
+    "retailObservation": 256,
+    "browserLabel": "0390",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jesteract",
+    "retailObservation": 262,
+    "browserLabel": "0393",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jesterrepeat",
+    "retailObservation": 266,
+    "browserLabel": "0397",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "returngate",
+    "retailObservation": 273,
+    "browserLabel": "0408",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "newgate",
+    "retailObservation": 278,
+    "browserLabel": "0412",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "path2",
+    "retailObservation": 284,
+    "browserLabel": "0420",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlyfabric",
+    "retailObservation": 293,
+    "browserLabel": "0430",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlyact",
+    "retailObservation": 296,
+    "browserLabel": "0433",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "housegate",
+    "retailObservation": 301,
+    "browserLabel": "0438",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gardenreturn",
+    "retailObservation": 626,
+    "browserLabel": "0446",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "doornear",
+    "retailObservation": 629,
+    "browserLabel": "0495",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "doorresult",
+    "retailObservation": 634,
+    "browserLabel": "0499",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bonecloset",
+    "retailObservation": 327,
+    "browserLabel": "0505",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogcloset",
+    "retailObservation": 330,
+    "browserLabel": "0508",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogcloset2",
+    "retailObservation": 335,
+    "browserLabel": "0513",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogcloset3",
+    "retailObservation": 338,
+    "browserLabel": "0516",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogtake",
+    "retailObservation": 342,
+    "browserLabel": "0520",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogbag",
+    "retailObservation": 345,
+    "browserLabel": "0523",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogslot",
+    "retailObservation": 350,
+    "browserLabel": "0528",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "saloon",
+    "retailObservation": 358,
+    "browserLabel": "0534",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "opensalon",
+    "retailObservation": 361,
+    "browserLabel": "0545",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "patio",
+    "retailObservation": 367,
+    "browserLabel": "0551",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogentrance",
+    "retailObservation": 370,
+    "browserLabel": "0555",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bowlfirst",
+    "retailObservation": 375,
+    "browserLabel": "0560",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bowlwarn",
+    "retailObservation": 385,
+    "browserLabel": "0563",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogfeed",
+    "retailObservation": 397,
+    "browserLabel": "0566",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogfed",
+    "retailObservation": 400,
+    "browserLabel": "0569",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dogafter",
+    "retailObservation": 402,
+    "browserLabel": "0571",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flower",
+    "retailObservation": 436,
+    "browserLabel": "0573",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flowerpicked",
+    "retailObservation": 440,
+    "browserLabel": "0576",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flowerbag",
+    "retailObservation": 443,
+    "browserLabel": "0579",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fslot1",
+    "retailObservation": 445,
+    "browserLabel": "0581",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fslot2",
+    "retailObservation": 447,
+    "browserLabel": "0583",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fslot3",
+    "retailObservation": 449,
+    "browserLabel": "0585",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "patioOutside",
+    "retailObservation": 457,
+    "browserLabel": "0592",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "patioInside",
+    "retailObservation": 462,
+    "browserLabel": "0596",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "salonreturn",
+    "retailObservation": 470,
+    "browserLabel": "0606",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "headingout",
+    "retailObservation": 475,
+    "browserLabel": "0615",
+    "sameSceneAndMode": false,
+    "retail": [
+     "1etage",
+     9
+    ],
+    "browser": [
+     "jardin",
+     9
+    ],
+    "retailCommands": [
+     "go:7.84:-1.6",
+     "go:6.5:-4.21",
+     "turn:0",
+     "shot:headingout",
+     "Space:165:4100",
+     "scene:jardin",
+     "wait:4500",
+     "settle"
+    ],
+    "browserCommands": [
+     "skip:4700",
+     "wait:3900",
+     "settle:5500",
+     "shot:headingout",
+     "run:-2.92:4.89",
+     "face:-1.16:4.95",
+     "Space",
+     "settle:5700"
+    ]
+   },
+   {
+    "shot": "fortunelane",
+    "retailObservation": 494,
+    "browserLabel": "0629",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fortunegate",
+    "retailObservation": 496,
+    "browserLabel": "0632",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "doorfortune",
+    "retailObservation": 498,
+    "browserLabel": "0634",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bookfirst",
+    "retailObservation": 500,
+    "browserLabel": "0636",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tellerdialog",
+    "retailObservation": 502,
+    "browserLabel": "0638",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "showpetal",
+    "retailObservation": 511,
+    "browserLabel": "0642",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "showpetal2",
+    "retailObservation": 513,
+    "browserLabel": "0645",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "showpetal3",
+    "retailObservation": 515,
+    "browserLabel": "0647",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "matpresent",
+    "retailObservation": 518,
+    "browserLabel": "0651",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "matanswer",
+    "retailObservation": 520,
+    "browserLabel": "0653",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "matreturn",
+    "retailObservation": 522,
+    "browserLabel": "0655",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bagafterfortune",
+    "retailObservation": 524,
+    "browserLabel": "0658",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tissue",
+    "retailObservation": 541,
+    "browserLabel": "0699",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fabriccollect",
+    "retailObservation": 543,
+    "browserLabel": "0702",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fabricbag",
+    "retailObservation": 549,
+    "browserLabel": "0705",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "slotfullflower",
+    "retailObservation": 553,
+    "browserLabel": "0709",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "slottorn",
+    "retailObservation": 555,
+    "browserLabel": "0711",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jesterentry",
+    "retailObservation": 570,
+    "browserLabel": "0724",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "accuse",
+    "retailObservation": 579,
+    "browserLabel": "0732",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "accusation",
+    "retailObservation": 581,
+    "browserLabel": "0735",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "returnbinoculars",
+    "retailObservation": 583,
+    "browserLabel": "0737",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "binobag",
+    "retailObservation": 588,
+    "browserLabel": "0740",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "binoslot",
+    "retailObservation": 590,
+    "browserLabel": "0742",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "binoslot2",
+    "retailObservation": 592,
+    "browserLabel": "0744",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "binoslot3",
+    "retailObservation": 594,
+    "browserLabel": "0746",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "backnorth",
+    "retailObservation": 609,
+    "browserLabel": "0759",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "return2",
+    "retailObservation": 642,
+    "browserLabel": "0789",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "return3",
+    "retailObservation": 651,
+    "browserLabel": "0797",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tback",
+    "retailObservation": 663,
+    "browserLabel": "0810",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tcomplete",
+    "retailObservation": 665,
+    "browserLabel": "0813",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tommygiven",
+    "retailObservation": 668,
+    "browserLabel": "0815",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earned1",
+    "retailObservation": 672,
+    "browserLabel": "0818",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tommyafter",
+    "retailObservation": 678,
+    "browserLabel": "0824",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "nextfloor",
+    "retailObservation": 692,
+    "browserLabel": "0839",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidlevel",
+    "retailObservation": 700,
+    "browserLabel": "0846",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidspeak",
+    "retailObservation": 705,
+    "browserLabel": "0851",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidchoice",
+    "retailObservation": 708,
+    "browserLabel": "0854",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidhelp",
+    "retailObservation": 711,
+    "browserLabel": "0857",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidhelpend",
+    "retailObservation": 715,
+    "browserLabel": "0860",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidno",
+    "retailObservation": 717,
+    "browserLabel": "0862",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maiddecline",
+    "retailObservation": 721,
+    "browserLabel": "0865",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidagain",
+    "retailObservation": 726,
+    "browserLabel": "0869",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidaccepted",
+    "retailObservation": 728,
+    "browserLabel": "0875",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidtask",
+    "retailObservation": 730,
+    "browserLabel": "0877",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "outmaid",
+    "retailObservation": 743,
+    "browserLabel": "0912",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "vmaid",
+    "retailObservation": 771,
+    "browserLabel": "0929",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "sellnuts2",
+    "retailObservation": 780,
+    "browserLabel": "0953",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "asknuts2",
+    "retailObservation": 782,
+    "browserLabel": "0956",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "firstnuts2",
+    "retailObservation": 784,
+    "browserLabel": "0958",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "nutbag2",
+    "retailObservation": 788,
+    "browserLabel": "0961",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "sack",
+    "retailObservation": 791,
+    "browserLabel": "0964",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "tease",
+    "retailObservation": 804,
+    "browserLabel": "0977",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "stole",
+    "retailObservation": 806,
+    "browserLabel": "0979",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "theft",
+    "retailObservation": 808,
+    "browserLabel": "0981",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "homeless",
+    "retailObservation": 816,
+    "browserLabel": "0989",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "findnuts",
+    "retailObservation": 818,
+    "browserLabel": "0991",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "vagrant",
+    "retailObservation": 820,
+    "browserLabel": "0994",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "getnuts",
+    "retailObservation": 822,
+    "browserLabel": "0996",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "recovernuts",
+    "retailObservation": 826,
+    "browserLabel": "1006",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bagagain",
+    "retailObservation": 830,
+    "browserLabel": "1009",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "recoveredbag",
+    "retailObservation": 833,
+    "browserLabel": "1012",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "homewithnuts",
+    "retailObservation": 854,
+    "browserLabel": "1031",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "givebag",
+    "retailObservation": 864,
+    "browserLabel": "1036",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "sackhanded",
+    "retailObservation": 866,
+    "browserLabel": "1039",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milktask",
+    "retailObservation": 868,
+    "browserLabel": "1041",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "trymilk",
+    "retailObservation": 880,
+    "browserLabel": "1053",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottleseek",
+    "retailObservation": 897,
+    "browserLabel": "1070",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "truckagain",
+    "retailObservation": 903,
+    "browserLabel": "1076",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "helprequest",
+    "retailObservation": 905,
+    "browserLabel": "1079",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkad",
+    "retailObservation": 907,
+    "browserLabel": "1081",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "adbag",
+    "retailObservation": 911,
+    "browserLabel": "1084",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "helpad",
+    "retailObservation": 914,
+    "browserLabel": "1109",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkattempt2",
+    "retailObservation": 922,
+    "browserLabel": "1127",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "milkbefore",
+    "retailObservation": 925,
+    "browserLabel": "1130",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "adbench",
+    "retailObservation": 943,
+    "browserLabel": "1148",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "withad",
+    "retailObservation": 952,
+    "browserLabel": "1152",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "employed",
+    "retailObservation": 954,
+    "browserLabel": "1155",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gavead",
+    "retailObservation": 956,
+    "browserLabel": "1157",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "truckreturned",
+    "retailObservation": 973,
+    "browserLabel": "1174",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "recheckmilk",
+    "retailObservation": 979,
+    "browserLabel": "1179",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "takeMilk",
+    "retailObservation": 982,
+    "browserLabel": "1182",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gotmilk",
+    "retailObservation": 988,
+    "browserLabel": "1187",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jumptruck",
+    "retailObservation": 995,
+    "browserLabel": "1194",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hopmilk",
+    "retailObservation": 999,
+    "browserLabel": "1198",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "reached",
+    "retailObservation": 1002,
+    "browserLabel": "1201",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "liftmilkbottle",
+    "retailObservation": 1005,
+    "browserLabel": "1204",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "glass",
+    "retailObservation": 1011,
+    "browserLabel": "1209",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "retreatmilk",
+    "retailObservation": 1016,
+    "browserLabel": "1213",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "thankmilk",
+    "retailObservation": 1022,
+    "browserLabel": "1219",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "aroundhouse",
+    "retailObservation": 1057,
+    "browserLabel": "0455",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "yard",
+    "retailObservation": 1060,
+    "browserLabel": "0457",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "homewithmilk",
+    "retailObservation": 1074,
+    "browserLabel": "1247",
+    "sameSceneAndMode": false,
+    "retail": [
+     "1etage",
+     9
+    ],
+    "browser": [
+     "jardin",
+     9
+    ],
+    "retailCommands": [
+     "scene:1etage",
+     "wait:4200",
+     "settle:6600",
+     "shot:homewithmilk",
+     "go:6.16:-1.64",
+     "look:DS3_Maid",
+     "Tab:150:1900",
+     "Right:145:450"
+    ],
+    "browserCommands": [
+     "skip:4100",
+     "wait:3600",
+     "settle:6600",
+     "shot:homewithmilk",
+     "go:.15:5.72",
+     "go:-2.1:5.72",
+     "run:-7.9:5.64",
+     "go:-10.32:5.15"
+    ]
+   },
+   {
+    "shot": "milkhandoff",
+    "retailObservation": 1085,
+    "browserLabel": "1309",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidfinished",
+    "retailObservation": 1087,
+    "browserLabel": "1311",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "maidthanks",
+    "retailObservation": 1097,
+    "browserLabel": "1315",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "beforepause",
+    "retailObservation": 1101,
+    "browserLabel": "1318",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "returnmenu",
+    "retailObservation": 1107,
+    "browserLabel": "1323",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "loadfile",
+    "retailObservation": 1122,
+    "browserLabel": "1330",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "continuing",
+    "retailObservation": 1127,
+    "browserLabel": "1334",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "savedbag",
+    "retailObservation": 1131,
+    "browserLabel": "1337",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottlepersist",
+    "retailObservation": 1133,
+    "browserLabel": "1339",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2offer",
+    "retailObservation": 1154,
+    "browserLabel": "1362",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherprompt",
+    "retailObservation": 1156,
+    "browserLabel": "1363",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherhelp",
+    "retailObservation": 1159,
+    "browserLabel": "1366",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherexplain",
+    "retailObservation": 1162,
+    "browserLabel": "1369",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherno",
+    "retailObservation": 1164,
+    "browserLabel": "1371",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherdeclined",
+    "retailObservation": 1167,
+    "browserLabel": "1374",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherretry",
+    "retailObservation": 1171,
+    "browserLabel": "1378",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherdetail",
+    "retailObservation": 1174,
+    "browserLabel": "1381",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "detailno",
+    "retailObservation": 1176,
+    "browserLabel": "1383",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "declineddetail",
+    "retailObservation": 1178,
+    "browserLabel": "1386",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterdetail",
+    "retailObservation": 1180,
+    "browserLabel": "1388",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2yes",
+    "retailObservation": 1183,
+    "browserLabel": "1391",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "listen",
+    "retailObservation": 1200,
+    "browserLabel": "1409",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cellarstair",
+    "retailObservation": 1205,
+    "browserLabel": "1414",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "needhelp",
+    "retailObservation": 1211,
+    "browserLabel": "1420",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "helprepeat",
+    "retailObservation": 1214,
+    "browserLabel": "1423",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wrongbottle",
+    "retailObservation": 1223,
+    "browserLabel": "1428",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "givingplaster",
+    "retailObservation": 1236,
+    "browserLabel": "1439",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "brotherhealed",
+    "retailObservation": 1238,
+    "browserLabel": "1441",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "lockedwood",
+    "retailObservation": 1244,
+    "browserLabel": "1447",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottlewood",
+    "retailObservation": 1252,
+    "browserLabel": "1452",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gardenearly",
+    "retailObservation": 1279,
+    "browserLabel": "1477",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2cap1",
+    "retailObservation": 1313,
+    "browserLabel": "1507",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2cap2",
+    "retailObservation": 1348,
+    "browserLabel": "1536",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "mushrooms",
+    "retailObservation": 1353,
+    "browserLabel": "1541",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2need",
+    "retailObservation": 1377,
+    "browserLabel": "1564",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitbottle",
+    "retailObservation": 1386,
+    "browserLabel": "1570",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "partialoffer",
+    "retailObservation": 1392,
+    "browserLabel": "1575",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "notenough",
+    "retailObservation": 1399,
+    "browserLabel": "1582",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wantmore",
+    "retailObservation": 1401,
+    "browserLabel": "1584",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2cap3",
+    "retailObservation": 1424,
+    "browserLabel": "1604",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "allshrooms",
+    "retailObservation": 1429,
+    "browserLabel": "1608",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "head1",
+    "retailObservation": 1435,
+    "browserLabel": "1614",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hypefront",
+    "retailObservation": 1439,
+    "browserLabel": "1618",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hypeface",
+    "retailObservation": 1441,
+    "browserLabel": "1620",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hypeafter",
+    "retailObservation": 1443,
+    "browserLabel": "1622",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hypeagain",
+    "retailObservation": 1445,
+    "browserLabel": "1624",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "hypeheard",
+    "retailObservation": 1447,
+    "browserLabel": "1626",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitmenu",
+    "retailObservation": 1459,
+    "browserLabel": "1635",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitload",
+    "retailObservation": 1473,
+    "browserLabel": "1643",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitresumed",
+    "retailObservation": 1478,
+    "browserLabel": "1647",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitbag",
+    "retailObservation": 1482,
+    "browserLabel": "1650",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "savedfruit",
+    "retailObservation": 1484,
+    "browserLabel": "1652",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "exchangeafter",
+    "retailObservation": 1502,
+    "browserLabel": "1665",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "pickrepeat",
+    "retailObservation": 1506,
+    "browserLabel": "1669",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wantbanana",
+    "retailObservation": 1510,
+    "browserLabel": "1673",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "choosingbanana",
+    "retailObservation": 1512,
+    "browserLabel": "1688",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "banana",
+    "retailObservation": 1515,
+    "browserLabel": "1676",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bananafood",
+    "retailObservation": 1520,
+    "browserLabel": "1680",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bananareach",
+    "retailObservation": 1526,
+    "browserLabel": "1685",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bananagiven",
+    "retailObservation": 1532,
+    "browserLabel": "1690",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bananaitem",
+    "retailObservation": 1537,
+    "browserLabel": "1694",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fruitthanks",
+    "retailObservation": 1543,
+    "browserLabel": "1700",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "southagain",
+    "retailObservation": 1555,
+    "browserLabel": "1712",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "homebananas",
+    "retailObservation": 1577,
+    "browserLabel": "1734",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2bedroom",
+    "retailObservation": 1593,
+    "browserLabel": "1749",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "babyearly",
+    "retailObservation": 1601,
+    "browserLabel": "1757",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "nospoon",
+    "retailObservation": 1609,
+    "browserLabel": "1762",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fooddenied",
+    "retailObservation": 1611,
+    "browserLabel": "1764",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "foodcheck",
+    "retailObservation": 1615,
+    "browserLabel": "1767",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2nappy",
+    "retailObservation": 1635,
+    "browserLabel": "1786",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "items1",
+    "retailObservation": 1639,
+    "browserLabel": "1789",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "items2",
+    "retailObservation": 1641,
+    "browserLabel": "1791",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "items3",
+    "retailObservation": 1643,
+    "browserLabel": "1793",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "items4",
+    "retailObservation": 1645,
+    "browserLabel": "1795",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "emptywardrobe",
+    "retailObservation": 1651,
+    "browserLabel": "1801",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "rightwardrobe",
+    "retailObservation": 1656,
+    "browserLabel": "1806",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeatwardrobe",
+    "retailObservation": 1659,
+    "browserLabel": "1809",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2drank",
+    "retailObservation": 1676,
+    "browserLabel": "1821",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterdrink",
+    "retailObservation": 1678,
+    "browserLabel": "1824",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterdrink2",
+    "retailObservation": 1680,
+    "browserLabel": "1826",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterdrink3",
+    "retailObservation": 1682,
+    "browserLabel": "1828",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlychange",
+    "retailObservation": 1693,
+    "browserLabel": "1835",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "noeat",
+    "retailObservation": 1703,
+    "browserLabel": "1845",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2spoon",
+    "retailObservation": 1715,
+    "browserLabel": "1857",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "spoon1",
+    "retailObservation": 1717,
+    "browserLabel": "1860",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "spoon2",
+    "retailObservation": 1719,
+    "browserLabel": "1862",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "spoon3",
+    "retailObservation": 1721,
+    "browserLabel": "1864",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wardroberight2",
+    "retailObservation": 1726,
+    "browserLabel": "1870",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wardroberight3",
+    "retailObservation": 1729,
+    "browserLabel": "1873",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wardroberight4",
+    "retailObservation": 1732,
+    "browserLabel": "1876",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ladderup",
+    "retailObservation": 1739,
+    "browserLabel": "1883",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2bear",
+    "retailObservation": 1743,
+    "browserLabel": "1887",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ladderdown",
+    "retailObservation": 1749,
+    "browserLabel": "1892",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "givefood",
+    "retailObservation": 1760,
+    "browserLabel": "1900",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2ate",
+    "retailObservation": 1764,
+    "browserLabel": "1904",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ateone",
+    "retailObservation": 1766,
+    "browserLabel": "1907",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atetwo",
+    "retailObservation": 1768,
+    "browserLabel": "1909",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atethree",
+    "retailObservation": 1770,
+    "browserLabel": "1911",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atefour",
+    "retailObservation": 1772,
+    "browserLabel": "1913",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "teddyearly",
+    "retailObservation": 1783,
+    "browserLabel": "1920",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "changing",
+    "retailObservation": 1792,
+    "browserLabel": "1930",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2clean",
+    "retailObservation": 1796,
+    "browserLabel": "1934",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterchange",
+    "retailObservation": 1799,
+    "browserLabel": "1938",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2sleep",
+    "retailObservation": 1811,
+    "browserLabel": "1947",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "sleepagain",
+    "retailObservation": 1814,
+    "browserLabel": "1950",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2invitations",
+    "retailObservation": 1835,
+    "browserLabel": "1972",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gift1",
+    "retailObservation": 1837,
+    "browserLabel": "1975",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gift2",
+    "retailObservation": 1839,
+    "browserLabel": "1977",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gift3",
+    "retailObservation": 1841,
+    "browserLabel": "1979",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "beforeposting",
+    "retailObservation": 1846,
+    "browserLabel": "1985",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "northbox",
+    "retailObservation": 1877,
+    "browserLabel": "2018",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "emptyhandmail",
+    "retailObservation": 1880,
+    "browserLabel": "2021",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "mailfirst",
+    "retailObservation": 1890,
+    "browserLabel": "2026",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "lettersleft",
+    "retailObservation": 1894,
+    "browserLabel": "2031",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "duplicatemail",
+    "retailObservation": 1905,
+    "browserLabel": "2038",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "stillfour",
+    "retailObservation": 1907,
+    "browserLabel": "2041",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2mail1",
+    "retailObservation": 1936,
+    "browserLabel": "2058",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "threeleft",
+    "retailObservation": 1940,
+    "browserLabel": "2063",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2mail2",
+    "retailObservation": 1962,
+    "browserLabel": "2081",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "twoleft",
+    "retailObservation": 1966,
+    "browserLabel": "2086",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2mail4",
+    "retailObservation": 1989,
+    "browserLabel": "2105",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "oneleft",
+    "retailObservation": 1993,
+    "browserLabel": "2110",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "m2mail5",
+    "retailObservation": 2023,
+    "browserLabel": "2133",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "postdone",
+    "retailObservation": 2025,
+    "browserLabel": "2136",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "homemother",
+    "retailObservation": 2069,
+    "browserLabel": "2167",
+    "sameSceneAndMode": false,
+    "retail": [
+     "1etage",
+     9
+    ],
+    "browser": [
+     "jardin",
+     9
+    ],
+    "retailCommands": [
+     "scene:1etage",
+     "wait:4200",
+     "ready",
+     "shot:homemother",
+     "go:7.85:-1.7",
+     "go:7.9:4.44",
+     "go:10.1:4.46",
+     "go:10.16:1.75"
+    ],
+    "browserCommands": [
+     "skip:4100",
+     "wait:3600",
+     "settle:6600",
+     "shot:homemother",
+     "go:0.45:5.15",
+     "turn:-90",
+     "Space",
+     "skip:3200"
+    ]
+   },
+   {
+    "shot": "m2reward",
+    "retailObservation": 2091,
+    "browserLabel": "2213",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "motherafter",
+    "retailObservation": 2094,
+    "browserLabel": "2216",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "thirdpyramid",
+    "retailObservation": 2098,
+    "browserLabel": "2219",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "thirdmenu",
+    "retailObservation": 2110,
+    "browserLabel": "2228",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "thirdrestore",
+    "retailObservation": 2129,
+    "browserLabel": "2239",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bedroomreturn",
+    "retailObservation": 2144,
+    "browserLabel": "2762",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticfirst",
+    "retailObservation": 2154,
+    "browserLabel": "2264",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticdoor",
+    "retailObservation": 2161,
+    "browserLabel": "2271",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticright",
+    "retailObservation": 2164,
+    "browserLabel": "2274",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticrepeat",
+    "retailObservation": 2167,
+    "browserLabel": "2277",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticclosed",
+    "retailObservation": 2170,
+    "browserLabel": "2280",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticother",
+    "retailObservation": 2176,
+    "browserLabel": "2286",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "atticlow",
+    "retailObservation": 2183,
+    "browserLabel": "2293",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "attichigh",
+    "retailObservation": 2190,
+    "browserLabel": "2299",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "attichighagain",
+    "retailObservation": 2193,
+    "browserLabel": "2302",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wardrobeshut",
+    "retailObservation": 2197,
+    "browserLabel": "2306",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "coffre",
+    "retailObservation": 2201,
+    "browserLabel": "2310",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "openedchest",
+    "retailObservation": 2204,
+    "browserLabel": "2313",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "secondchest",
+    "retailObservation": 2207,
+    "browserLabel": "2316",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "chestreopen",
+    "retailObservation": 2214,
+    "browserLabel": "2323",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4offer",
+    "retailObservation": 2222,
+    "browserLabel": "2331",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherselectno",
+    "retailObservation": 2225,
+    "browserLabel": "2333",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherno",
+    "retailObservation": 2228,
+    "browserLabel": "2336",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatheragain",
+    "retailObservation": 2231,
+    "browserLabel": "2339",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dadleft",
+    "retailObservation": 2233,
+    "browserLabel": "2341",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherhelp",
+    "retailObservation": 2236,
+    "browserLabel": "2344",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherhelp2",
+    "retailObservation": 2240,
+    "browserLabel": "2348",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4yes",
+    "retailObservation": 2243,
+    "browserLabel": "2351",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherwrong",
+    "retailObservation": 2252,
+    "browserLabel": "2357",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherhint",
+    "retailObservation": 2260,
+    "browserLabel": "2365",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4caller",
+    "retailObservation": 2301,
+    "browserLabel": "2406",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "callpreview",
+    "retailObservation": 2305,
+    "browserLabel": "2411",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlycall",
+    "retailObservation": 2318,
+    "browserLabel": "2420",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4balloon",
+    "retailObservation": 2348,
+    "browserLabel": "2449",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ballground",
+    "retailObservation": 2351,
+    "browserLabel": "2452",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bottlejump",
+    "retailObservation": 2358,
+    "browserLabel": "2457",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4letter",
+    "retailObservation": 2374,
+    "browserLabel": "2473",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ballcatch",
+    "retailObservation": 2377,
+    "browserLabel": "2477",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "letterproof",
+    "retailObservation": 2380,
+    "browserLabel": "2481",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "pausegarden",
+    "retailObservation": 2386,
+    "browserLabel": "2486",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "secondtry",
+    "retailObservation": 2403,
+    "browserLabel": "2526",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "secondreturn",
+    "retailObservation": 2411,
+    "browserLabel": "2534",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4showletter",
+    "retailObservation": 2449,
+    "browserLabel": "2565",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fathersecondletter",
+    "retailObservation": 2452,
+    "browserLabel": "2568",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "birdapproach",
+    "retailObservation": 2500,
+    "browserLabel": "2611",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4called",
+    "retailObservation": 2512,
+    "browserLabel": "2627",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "birdempty",
+    "retailObservation": 2521,
+    "browserLabel": "2633",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "birdwrong",
+    "retailObservation": 2529,
+    "browserLabel": "2638",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4sent",
+    "retailObservation": 2546,
+    "browserLabel": "2646",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afterletter",
+    "retailObservation": 2549,
+    "browserLabel": "2650",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "birdkitchen",
+    "retailObservation": 2565,
+    "browserLabel": "2667",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "backtoparents",
+    "retailObservation": 2573,
+    "browserLabel": "2730",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4mother24",
+    "retailObservation": 2583,
+    "browserLabel": "2739",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "notepeek",
+    "retailObservation": 2586,
+    "browserLabel": "2743",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "noterepeat",
+    "retailObservation": 2590,
+    "browserLabel": "2748",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4note",
+    "retailObservation": 2634,
+    "browserLabel": "2786",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fatherflowers",
+    "retailObservation": 2637,
+    "browserLabel": "2789",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4florist",
+    "retailObservation": 2691,
+    "browserLabel": "2843",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flowercan",
+    "retailObservation": 2694,
+    "browserLabel": "2847",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "emptyflorist",
+    "retailObservation": 2701,
+    "browserLabel": "2853",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "treenote",
+    "retailObservation": 2718,
+    "browserLabel": "2870",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "treewrong",
+    "retailObservation": 2721,
+    "browserLabel": "2873",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4fill",
+    "retailObservation": 2730,
+    "browserLabel": "2881",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fullcan",
+    "retailObservation": 2733,
+    "browserLabel": "2885",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4grow",
+    "retailObservation": 2761,
+    "browserLabel": "2908",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4flowers",
+    "retailObservation": 2766,
+    "browserLabel": "2913",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flowerpreview",
+    "retailObservation": 2769,
+    "browserLabel": "2917",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "floristafter",
+    "retailObservation": 2775,
+    "browserLabel": "2924",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4gate",
+    "retailObservation": 2794,
+    "browserLabel": "2942",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4card",
+    "retailObservation": 2845,
+    "browserLabel": "2986",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "flowercard",
+    "retailObservation": 2848,
+    "browserLabel": "2990",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4mother38",
+    "retailObservation": 2891,
+    "browserLabel": "3027",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4sheet",
+    "retailObservation": 2903,
+    "browserLabel": "3038",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "sheetpreview",
+    "retailObservation": 2906,
+    "browserLabel": "3042",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bedroom-music",
+    "retailObservation": 2923,
+    "browserLabel": "3060",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancebegin",
+    "retailObservation": 2952,
+    "browserLabel": "3084",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancemiddle",
+    "retailObservation": 2954,
+    "browserLabel": "3086",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancelate",
+    "retailObservation": 2956,
+    "browserLabel": "3088",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "danceend",
+    "retailObservation": 2958,
+    "browserLabel": "3090",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "danceone",
+    "retailObservation": 2959,
+    "browserLabel": "3091",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancetwo",
+    "retailObservation": 2961,
+    "browserLabel": "3093",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancethree",
+    "retailObservation": 2963,
+    "browserLabel": "3095",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancefour",
+    "retailObservation": 2965,
+    "browserLabel": "3097",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancefive",
+    "retailObservation": 2967,
+    "browserLabel": "3099",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "dancesix",
+    "retailObservation": 2968,
+    "browserLabel": "3100",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "danceseven",
+    "retailObservation": 2970,
+    "browserLabel": "3102",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "danceeight",
+    "retailObservation": 2972,
+    "browserLabel": "3104",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f4dance",
+    "retailObservation": 3058,
+    "browserLabel": "3106",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fourmenu",
+    "retailObservation": 3068,
+    "browserLabel": "3113",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fourreload",
+    "retailObservation": 3090,
+    "browserLabel": "3124",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1ask",
+    "retailObservation": 3113,
+    "browserLabel": "3145",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gpno",
+    "retailObservation": 3115,
+    "browserLabel": "3147",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gpnofirst",
+    "retailObservation": 3118,
+    "browserLabel": "3150",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gprepeat",
+    "retailObservation": 3122,
+    "browserLabel": "3154",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gphelp",
+    "retailObservation": 3125,
+    "browserLabel": "3157",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gpafterhelp",
+    "retailObservation": 3128,
+    "browserLabel": "3160",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gptwice",
+    "retailObservation": 3133,
+    "browserLabel": "3165",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1yes",
+    "retailObservation": 3137,
+    "browserLabel": "3168",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "braceletpreview",
+    "retailObservation": 3140,
+    "browserLabel": "3172",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "immediatebracelet",
+    "retailObservation": 3152,
+    "browserLabel": "3180",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlybracelet",
+    "retailObservation": 3154,
+    "browserLabel": "3182",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1kitchen",
+    "retailObservation": 3171,
+    "browserLabel": "3196",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1glass",
+    "retailObservation": 3183,
+    "browserLabel": "3209",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1peanut",
+    "retailObservation": 3187,
+    "browserLabel": "3213",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "peanutpreview",
+    "retailObservation": 3190,
+    "browserLabel": "3217",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "emptyparrot",
+    "retailObservation": 3200,
+    "browserLabel": "3228",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wrongparrot",
+    "retailObservation": 3211,
+    "browserLabel": "3234",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-nut",
+    "retailObservation": 3226,
+    "browserLabel": "3239",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-offer",
+    "retailObservation": 3229,
+    "browserLabel": "3243",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-fed",
+    "retailObservation": 3231,
+    "browserLabel": "3245",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1feather",
+    "retailObservation": 3235,
+    "browserLabel": "3249",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "featherpreview",
+    "retailObservation": 3238,
+    "browserLabel": "3253",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1front",
+    "retailObservation": 3262,
+    "browserLabel": "3280",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1seer",
+    "retailObservation": 3278,
+    "browserLabel": "3295",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlyfeather",
+    "retailObservation": 3290,
+    "browserLabel": "3301",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "earlyfeatherend",
+    "retailObservation": 3293,
+    "browserLabel": "3303",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "feathergone",
+    "retailObservation": 3296,
+    "browserLabel": "3307",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "askingearly",
+    "retailObservation": 3301,
+    "browserLabel": "3313",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-seer-bracelet",
+    "retailObservation": 3312,
+    "browserLabel": "3319",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-seer-needs",
+    "retailObservation": 3314,
+    "browserLabel": "3321",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "needfeather",
+    "retailObservation": 3318,
+    "browserLabel": "3325",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1gate",
+    "retailObservation": 3344,
+    "browserLabel": "3345",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "secondpeanutkitchen",
+    "retailObservation": 3352,
+    "browserLabel": "3378",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "glassagain",
+    "retailObservation": 3365,
+    "browserLabel": "3392",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "anotherpeanut",
+    "retailObservation": 3369,
+    "browserLabel": "3396",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "nextpeanut",
+    "retailObservation": 3372,
+    "browserLabel": "3400",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-gp-nut",
+    "retailObservation": 3389,
+    "browserLabel": "3411",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-gp-offer",
+    "retailObservation": 3392,
+    "browserLabel": "3415",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-gp-fed",
+    "retailObservation": 3394,
+    "browserLabel": "3417",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-f1feather",
+    "retailObservation": 3398,
+    "browserLabel": "3421",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "nextfeather",
+    "retailObservation": 3401,
+    "browserLabel": "3425",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-f1front",
+    "retailObservation": 3425,
+    "browserLabel": "3452",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "again-f1seer",
+    "retailObservation": 3441,
+    "browserLabel": "3467",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-show-feather",
+    "retailObservation": 3451,
+    "browserLabel": "3470",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-mat-feather",
+    "retailObservation": 3454,
+    "browserLabel": "3474",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-placed-feather",
+    "retailObservation": 3456,
+    "browserLabel": "3476",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-mat-bracelet",
+    "retailObservation": 3467,
+    "browserLabel": "3482",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-seer-read",
+    "retailObservation": 3470,
+    "browserLabel": "3484",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "fortunernote",
+    "retailObservation": 3473,
+    "browserLabel": "3488",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gatenote",
+    "retailObservation": 3494,
+    "browserLabel": "3510",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-note-give",
+    "retailObservation": 3529,
+    "browserLabel": "3537",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-note-taken",
+    "retailObservation": 3533,
+    "browserLabel": "3539",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1desk",
+    "retailObservation": 3542,
+    "browserLabel": "3546",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-near-statue",
+    "retailObservation": 3548,
+    "browserLabel": "3550",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-taken",
+    "retailObservation": 3550,
+    "browserLabel": "3553",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-statue-collected",
+    "retailObservation": 3553,
+    "browserLabel": "3555",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "statuepreview",
+    "retailObservation": 3556,
+    "browserLabel": "3559",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bronzekey",
+    "retailObservation": 3559,
+    "browserLabel": "3562",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1cellar",
+    "retailObservation": 3576,
+    "browserLabel": "3580",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-key-ready",
+    "retailObservation": 3588,
+    "browserLabel": "3593",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-key-open",
+    "retailObservation": 3590,
+    "browserLabel": "3596",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-key-opened",
+    "retailObservation": 3592,
+    "browserLabel": "3598",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1stick",
+    "retailObservation": 3600,
+    "browserLabel": "3606",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "stickslot",
+    "retailObservation": 3603,
+    "browserLabel": "3610",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1mice",
+    "retailObservation": 3613,
+    "browserLabel": "3620",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-stick-ready",
+    "retailObservation": 3625,
+    "browserLabel": "3633",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-stick-gate",
+    "retailObservation": 3627,
+    "browserLabel": "3636",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gp-gold",
+    "retailObservation": 3629,
+    "browserLabel": "3638",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "aftergold",
+    "retailObservation": 3630,
+    "browserLabel": "3639",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "f1caverne",
+    "retailObservation": 3646,
+    "browserLabel": "3650",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartstart",
+    "retailObservation": 3663,
+    "browserLabel": "3665",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartin",
+    "retailObservation": 3665,
+    "browserLabel": "3667",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartpass",
+    "retailObservation": 3667,
+    "browserLabel": "3669",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartdown",
+    "retailObservation": 3669,
+    "browserLabel": "3671",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartbelow",
+    "retailObservation": 3671,
+    "browserLabel": "3673",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartback",
+    "retailObservation": 3673,
+    "browserLabel": "3675",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartland",
+    "retailObservation": 3675,
+    "browserLabel": "3677",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cartafter",
+    "retailObservation": 3677,
+    "browserLabel": "3679",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "faerygate",
+    "retailObservation": 3688,
+    "browserLabel": "3691",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "doorbottle",
+    "retailObservation": 3698,
+    "browserLabel": "3698",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "luminaafter",
+    "retailObservation": 3724,
+    "browserLabel": "3707",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "musicboxpreview",
+    "retailObservation": 3727,
+    "browserLabel": "3711",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "lockedportal",
+    "retailObservation": 3754,
+    "browserLabel": "3739",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "stilllocked",
+    "retailObservation": 3758,
+    "browserLabel": "3742",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "gateclosed",
+    "retailObservation": 3761,
+    "browserLabel": "3745",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "ladderback",
+    "retailObservation": 3767,
+    "browserLabel": "3750",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "laddertry",
+    "retailObservation": 3772,
+    "browserLabel": "3756",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluewalk",
+    "retailObservation": 3789,
+    "browserLabel": "3788",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluefairy",
+    "retailObservation": 3792,
+    "browserLabel": "3792",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluefairyzero",
+    "retailObservation": 3794,
+    "browserLabel": "3794",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenfairy",
+    "retailObservation": 3806,
+    "browserLabel": "3806",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenfairyzero",
+    "retailObservation": 3808,
+    "browserLabel": "3808",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenrepeat",
+    "retailObservation": 3812,
+    "browserLabel": "3812",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "jumpgreen",
+    "retailObservation": 3841,
+    "browserLabel": "3839",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "abovegreen",
+    "retailObservation": 3843,
+    "browserLabel": "3859",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "firstgreen",
+    "retailObservation": 3847,
+    "browserLabel": "3864",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "highpurple",
+    "retailObservation": 3857,
+    "browserLabel": "3874",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greentwo",
+    "retailObservation": 3884,
+    "browserLabel": "3897",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenpair",
+    "retailObservation": 3911,
+    "browserLabel": "3910",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenpairafter",
+    "retailObservation": 3913,
+    "browserLabel": "3912",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenpair2",
+    "retailObservation": 3917,
+    "browserLabel": "3916",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenpair3",
+    "retailObservation": 3922,
+    "browserLabel": "3921",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bridgeblue",
+    "retailObservation": 3933,
+    "browserLabel": "3932",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluebridge1",
+    "retailObservation": 3939,
+    "browserLabel": "3938",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluefirst",
+    "retailObservation": 3945,
+    "browserLabel": "3944",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluepair",
+    "retailObservation": 3951,
+    "browserLabel": "3950",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "bluepairafter",
+    "retailObservation": 3953,
+    "browserLabel": "3952",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "lastpurple",
+    "retailObservation": 3995,
+    "browserLabel": "3975",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "allblue",
+    "retailObservation": 4026,
+    "browserLabel": "3996",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "blueallafter",
+    "retailObservation": 4028,
+    "browserLabel": "3998",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenall",
+    "retailObservation": 4042,
+    "browserLabel": "4010",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "greenallafter",
+    "retailObservation": 4044,
+    "browserLabel": "4012",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "lockedall",
+    "retailObservation": 4075,
+    "browserLabel": "4039",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "needwand",
+    "retailObservation": 4079,
+    "browserLabel": "4042",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "descendall",
+    "retailObservation": 4090,
+    "browserLabel": "4052",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "luminalast2",
+    "retailObservation": 4125,
+    "browserLabel": "4093",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "wandfinal",
+    "retailObservation": 4128,
+    "browserLabel": "4097",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "musicfull",
+    "retailObservation": 4130,
+    "browserLabel": "4099",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "cavernwand",
+    "retailObservation": 4143,
+    "browserLabel": "4108",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "treeexit",
+    "retailObservation": 4179,
+    "browserLabel": "4139",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "aftergate",
+    "retailObservation": 4199,
+    "browserLabel": "4157",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "grandready",
+    "retailObservation": 4253,
+    "browserLabel": "4177",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "grandmenu",
+    "retailObservation": 4264,
+    "browserLabel": "4185",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "grandcenter",
+    "retailObservation": 4288,
+    "browserLabel": "4241",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "musicready",
+    "retailObservation": 4303,
+    "browserLabel": "4216",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "finishedslot",
+    "retailObservation": 4393,
+    "browserLabel": "4225",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "finishedhome",
+    "retailObservation": 4398,
+    "browserLabel": "4229",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "granddone",
+    "retailObservation": 4413,
+    "browserLabel": "4245",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "granddone2",
+    "retailObservation": 4418,
+    "browserLabel": "4250",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "afteritems",
+    "retailObservation": 4423,
+    "browserLabel": "4255",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeat1",
+    "retailObservation": 4447,
+    "browserLabel": "4273",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeat2",
+    "retailObservation": 4469,
+    "browserLabel": "4288",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeat3",
+    "retailObservation": 4491,
+    "browserLabel": "4303",
+    "sameSceneAndMode": true
+   },
+   {
+    "shot": "repeattitle",
+    "retailObservation": 4562,
+    "browserLabel": "4311",
+    "sameSceneAndMode": true
+   }
+  ]
+ }
+}

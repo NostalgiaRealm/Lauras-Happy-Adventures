@@ -1,0 +1,635 @@
+[
+ {
+  "platform": "linux",
+  "locale": "nl",
+  "archive": "Lauras-Happy-Adventures-1.0.0-linux-x64.tar.gz",
+  "sha256": "e671bded560f1a4d246419aaaae2fa0be96648478f4e6f963b095de2ee06f12f",
+  "checks": [
+   {
+    "label": "chooser",
+    "shot": "chooser",
+    "originalSha256": "eae7fb727c958dc2659bec736cbc26e41466d7e5653b7bc8eedd65096123cd6d"
+   },
+   {
+    "label": "menu",
+    "shot": "play",
+    "originalSha256": "a77f9c4e6fc7e8c56e5a23f0d301101c5e9313aaba7b1d8cf1d6c5d1670b4c90"
+   },
+   {
+    "label": "notebook",
+    "shot": "new",
+    "originalSha256": "d469d37559c30d6d9f7de628c692ec2e7811a07a1da4c043cf5619fb5cff4a55"
+   },
+   {
+    "label": "Els",
+    "shot": "name",
+    "originalSha256": "149c69a880c84e6dec3ef3969e9a30944ce1af5d3e920a4342e125e60dca4b26"
+   },
+   {
+    "label": "intro",
+    "shot": "intro",
+    "originalSha256": "29caa6bced8088a33a1a74e10d13b225a23c08c44ef82925ef66137f4382ed8c"
+   },
+   {
+    "label": "bedroom",
+    "shot": "active-two",
+    "originalSha256": "fafe9ef8f09c634cabb7d5e86d3217c6cce2d280af7c8c07ea419e7fa3a1d22d"
+   },
+   {
+    "label": "movement",
+    "shot": "walk",
+    "originalSha256": "ee756712d94ac57b6de5c101cc304a2a9c0073b758947e5077972770d20eaa49"
+   },
+   {
+    "label": "pause",
+    "shot": "pause",
+    "originalSha256": "df08a26bf16ffa618e1e32599e8482683bb3d7daebf026472846295574a743ed"
+   },
+   {
+    "label": "options",
+    "shot": "options",
+    "originalSha256": "de66bf018dfa57eee7301a7917ea7f7248be0115e8b011c80217cafc554671e6"
+   },
+   {
+    "label": "volume",
+    "shot": "quality",
+    "originalSha256": "8432a677e5f024566ea512bd81387b1fe7f0a3133ba3073a01ef99920a16bc39"
+   },
+   {
+    "label": "music down",
+    "shot": "changed-music-left",
+    "originalSha256": "ecb91646a695910e2e10213829ab3354fe68fe63bc8a13fcf48b1ad647c2f870"
+   },
+   {
+    "label": "default",
+    "shot": "changed-volume-reset",
+    "originalSha256": "167e7fa92506ab14fbdafe8406da002c522839692cee011a78880754a23c70af"
+   },
+   {
+    "label": "controls",
+    "shot": "quality-menu",
+    "originalSha256": "bf43082fdf3a4f05c4bd8f5dd6da79c749ed475ae3ca0381b6500a6882ca7601"
+   },
+   {
+    "label": "resume",
+    "shot": "resume",
+    "originalSha256": "fdf358ab90627ab9cb9594bddffa9cea270ce09e77ab2da616d3f3457383707c"
+   },
+   {
+    "label": "relaunch",
+    "shot": "saved",
+    "originalSha256": "f3e031434358f6bbbf3e5dce10068887a954ea5aa185bbbd17972c0fcfafafac"
+   },
+   {
+    "label": "continue",
+    "shot": "loaded-idle",
+    "originalSha256": "8665634657358afac4238d76e7fb0dfb6c6823b737c84d1947d719424fb6cbb8"
+   }
+  ],
+  "route": [
+   [
+    "2026-12-15T13:48:57Z",
+    "chooser",
+    ""
+   ],
+   [
+    "2026-12-15T13:49:03Z",
+    "focus",
+    "Down"
+   ],
+   [
+    "2026-12-15T13:49:23Z",
+    "menu",
+    "Return wait:13000"
+   ],
+   [
+    "2026-12-15T13:49:24Z",
+    "play",
+    ""
+   ],
+   [
+    "2026-12-15T13:49:37Z",
+    "new",
+    "Return wait:3100"
+   ],
+   [
+    "2026-12-15T13:49:46Z",
+    "name",
+    "Return wait:1600 e l s wait:450"
+   ],
+   [
+    "2026-12-15T13:50:06Z",
+    "intro",
+    "Return wait:13000"
+   ],
+   [
+    "2026-12-15T13:50:14Z",
+    "active",
+    ""
+   ],
+   [
+    "2026-12-15T13:50:18Z",
+    "room",
+    "e wait:11000"
+   ],
+   [
+    "2026-12-15T13:50:28Z",
+    "active-two",
+    ""
+   ],
+   [
+    "2026-12-15T13:50:35Z",
+    "walk",
+    "Down:1250 wait:1400"
+   ],
+   [
+    "2026-12-15T13:50:43Z",
+    "pause",
+    "Escape:320 wait:2600"
+   ],
+   [
+    "2026-12-15T13:50:51Z",
+    "options",
+    "Down Return wait:1800"
+   ],
+   [
+    "2026-12-15T13:50:58Z",
+    "quality",
+    "Return wait:1600"
+   ],
+   [
+    "2026-12-15T13:51:07Z",
+    "changed",
+    "Left:650 Down:220 Left:450 wait:450"
+   ],
+   [
+    "2026-12-15T13:51:15Z",
+    "changed-again",
+    "Left:1700"
+   ],
+   [
+    "2026-12-15T13:51:20Z",
+    "changed-after",
+    ""
+   ],
+   [
+    "2026-12-15T13:51:45Z",
+    "changed-voice",
+    "Left:450 wait:650 Left:450 wait:650 Left:450 wait:1450"
+   ],
+   [
+    "2026-12-15T13:51:54Z",
+    "changed-music",
+    "Down:450 wait:2200"
+   ],
+   [
+    "2026-12-15T13:52:03Z",
+    "changed-music-left",
+    "Left:1950 wait:1150"
+   ],
+   [
+    "2026-12-15T13:52:10Z",
+    "changed-volume-reset",
+    "space:330 wait:1800"
+   ],
+   [
+    "2026-12-15T13:52:21Z",
+    "quality-menu",
+    "Escape:320 wait:1000 Up:280 wait:1050 Return:300 wait:1600"
+   ],
+   [
+    "2026-12-15T13:52:31Z",
+    "options-controls",
+    "Escape:320 wait:1300"
+   ],
+   [
+    "2026-12-15T13:52:38Z",
+    "options-next",
+    "Down:170 wait:840"
+   ],
+   [
+    "2026-12-15T13:52:47Z",
+    "options-next-up",
+    "Up:120 wait:650 Up:120 wait:740"
+   ],
+   [
+    "2026-12-15T13:52:54Z",
+    "options-next-up-long",
+    "Up:430 wait:850"
+   ],
+   [
+    "2026-12-15T13:53:02Z",
+    "options-next-up-long2",
+    "Up:430 wait:850"
+   ],
+   [
+    "2026-12-15T13:53:21Z",
+    "out-options",
+    "Escape:320 wait:1600"
+   ],
+   [
+    "2026-12-15T13:53:33Z",
+    "resume",
+    "Up:340 wait:630 Return:290 wait:1800"
+   ],
+   [
+    "2026-12-15T13:53:55Z",
+    "relaunch",
+    ""
+   ],
+   [
+    "2026-12-15T13:54:20Z",
+    "replay",
+    "Down Return wait:15400"
+   ],
+   [
+    "2026-12-15T13:54:24Z",
+    "saved",
+    "Return wait:3200"
+   ],
+   [
+    "2026-12-15T13:55:24Z",
+    "loaded-current",
+    ""
+   ],
+   [
+    "2026-12-15T13:55:25Z",
+    "loaded",
+    "Down:290 wait:700 Return:300 wait:18000"
+   ],
+   [
+    "2026-12-15T13:55:31Z",
+    "loaded-idle",
+    ""
+   ]
+  ],
+  "sessions": {
+   "fresh": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "ff6fd59251de3d92ebefaae24fc010de0e45fc50cd11603e94b986545f5e204b"
+   },
+   "resume": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "40c3ec38a2ed1b1f704aa861ee0169af56a49fcad536bc09b3a368e3cd5beb82"
+   }
+  }
+ },
+ {
+  "platform": "win",
+  "locale": "pt-BR",
+  "archive": "Lauras-Happy-Adventures-1.0.0-win-x64.zip",
+  "sha256": "09d11ed7f5cddc27f7078d8733186b8e9ebec1489ef18d602aac53cba4123489",
+  "checks": [
+   {
+    "label": "chooser",
+    "shot": "choose-br",
+    "originalSha256": "2014a22609df00c0376ba3aab811128ee7c61049a85ffbccd5dc45b910e87f77"
+   },
+   {
+    "label": "menu",
+    "shot": "menu-late",
+    "originalSha256": "e901431337d95e6b83fe52e43829007b77fe5eb9bc7d1eff9bf013e44f9bbe25"
+   },
+   {
+    "label": "notebook",
+    "shot": "newslot",
+    "originalSha256": "b86a4091fdd48e19033bfd297a19475d6da268f850210ff44a3fbf33670d641f"
+   },
+   {
+    "label": "Ana",
+    "shot": "typed",
+    "originalSha256": "9addb6d45b0efaa0dae9297e8f9c9a224dfec5cc5d4a8055351fccdb6447fe20"
+   },
+   {
+    "label": "intro",
+    "shot": "intro",
+    "originalSha256": "75e4bd4afe42f1f3d84cb363904974d4b8f127fc6b76ebf09e8a21de12a26d5f"
+   },
+   {
+    "label": "bedroom",
+    "shot": "room",
+    "originalSha256": "3eaf7c81c4c47d5ac9377205e9c73f2755784c92b8f29478f7d7a17356ea3a53"
+   },
+   {
+    "label": "movement",
+    "shot": "step",
+    "originalSha256": "ca0789b3c8dc4b3e2e03db5796d52157aa95f0efc0cdd6228566abb104a815ce"
+   },
+   {
+    "label": "pause",
+    "shot": "pause-delay",
+    "originalSha256": "880ee7af4752294b38c6e5415015d6e82abdb79359f1e5e08a8ba1a02addd073"
+   },
+   {
+    "label": "options",
+    "shot": "options-confirm2",
+    "originalSha256": "f03f91bdebff8c68e952e5aaea852f1cbc9f40dece68b657422bfeaf219c636a"
+   },
+   {
+    "label": "controls",
+    "shot": "controls-grid",
+    "originalSha256": "0dd39a41204461211a2aad3923e1f14d231e05ffeda3b6c1bf535f53cb7d6b6c"
+   },
+   {
+    "label": "return",
+    "shot": "pause-out",
+    "originalSha256": "96ef6196bfbe8c3256027773560a402047c8fbc89cb49d5fa20c03e86aa4e4f6"
+   },
+   {
+    "label": "resume",
+    "shot": "resume-delay",
+    "originalSha256": "7b2d4c1dbbf800e55fa6e52995a324ee211a3567293f05f661cad44957e5a23c"
+   },
+   {
+    "label": "relaunch",
+    "shot": "relaunch",
+    "originalSha256": "6a363f7b3e388f5bdd402e35b901285610b9efd9d98fba2127b90e7e3a012429"
+   },
+   {
+    "label": "menu",
+    "shot": "replay",
+    "originalSha256": "ab9fa6e7d8a58ffe142c6992b87ad1063cf5d2219b2fb22ebf808a2de51c2b1b"
+   },
+   {
+    "label": "saved slot",
+    "shot": "saved-check",
+    "originalSha256": "06d27d570d78457a1a503468af25c82079c9906a3dd911d2c022f01c70cd1fd8"
+   },
+   {
+    "label": "continue",
+    "shot": "loaded-idle",
+    "originalSha256": "29568b8188ad593648491081473fee8583cbd94680f74f5caa59e0c095ca2c68"
+   }
+  ],
+  "route": [
+   [
+    "2026-12-15T14:01:19Z",
+    "chooser",
+    ""
+   ],
+   [
+    "2026-12-15T14:01:35Z",
+    "chooser-late",
+    ""
+   ],
+   [
+    "2026-12-15T14:01:45Z",
+    "chooser-complete",
+    ""
+   ],
+   [
+    "2026-12-15T14:02:06Z",
+    "chooser-running",
+    ""
+   ],
+   [
+    "2026-12-15T14:02:16Z",
+    "choose-br",
+    "Down Up Up wait:650"
+   ],
+   [
+    "2026-12-15T14:02:26Z",
+    "startup",
+    "Return"
+   ],
+   [
+    "2026-12-15T14:02:32Z",
+    "play",
+    ""
+   ],
+   [
+    "2026-12-15T14:02:41Z",
+    "menu",
+    ""
+   ],
+   [
+    "2026-12-15T14:02:49Z",
+    "menu-late",
+    ""
+   ],
+   [
+    "2026-12-15T14:02:58Z",
+    "notebook",
+    "Return:360 wait:1820"
+   ],
+   [
+    "2026-12-15T14:03:05Z",
+    "notebook-live",
+    ""
+   ],
+   [
+    "2026-12-15T14:03:16Z",
+    "newslot",
+    "Return:1400 wait:3860"
+   ],
+   [
+    "2026-12-15T14:03:32Z",
+    "ana",
+    "a:790 wait:400 n:700 wait:400 a:700 wait:4360"
+   ],
+   [
+    "2026-12-15T14:03:37Z",
+    "typed",
+    ""
+   ],
+   [
+    "2026-12-15T14:04:07Z",
+    "intro",
+    "Return:760 wait:21000"
+   ],
+   [
+    "2026-12-15T14:04:44Z",
+    "room-now",
+    ""
+   ],
+   [
+    "2026-12-15T14:04:45Z",
+    "bedroom",
+    "e:890 wait:34880"
+   ],
+   [
+    "2026-12-15T14:05:06Z",
+    "room",
+    ""
+   ],
+   [
+    "2026-12-15T14:05:25Z",
+    "step",
+    "Down:1450 wait:3200"
+   ],
+   [
+    "2026-12-15T14:05:33Z",
+    "pause",
+    "Escape:1250 wait:4200"
+   ],
+   [
+    "2026-12-15T14:05:42Z",
+    "options",
+    "Down:670 wait:1800 Return:740 wait:4200"
+   ],
+   [
+    "2026-12-15T14:05:47Z",
+    "options-live",
+    ""
+   ],
+   [
+    "2026-12-15T14:05:57Z",
+    "pause2",
+    "Escape:500 wait:2760"
+   ],
+   [
+    "2026-12-15T14:06:04Z",
+    "pause2-late",
+    ""
+   ],
+   [
+    "2026-12-15T14:06:19Z",
+    "pause-delay",
+    ""
+   ],
+   [
+    "2026-12-15T14:06:38Z",
+    "select-options",
+    "Down:600 wait:6100"
+   ],
+   [
+    "2026-12-15T14:06:39Z",
+    "inspect",
+    ""
+   ],
+   [
+    "2026-12-15T14:06:48Z",
+    "options-active",
+    "Return:700 wait:8410"
+   ],
+   [
+    "2026-12-15T14:06:52Z",
+    "options-confirm",
+    ""
+   ],
+   [
+    "2026-12-15T14:06:55Z",
+    "options-late",
+    "wait:6110"
+   ],
+   [
+    "2026-12-15T14:07:02Z",
+    "options-confirm2",
+    ""
+   ],
+   [
+    "2026-12-15T14:07:24Z",
+    "controls",
+    "Up:670 wait:5700"
+   ],
+   [
+    "2026-12-15T14:07:37Z",
+    "controls-grid",
+    "Return:630 wait:11060"
+   ],
+   [
+    "2026-12-15T14:07:46Z",
+    "options-out",
+    "Escape:660 wait:6800"
+   ],
+   [
+    "2026-12-15T14:07:55Z",
+    "pause-out",
+    "Escape:610 wait:6800"
+   ],
+   [
+    "2026-12-15T14:08:34Z",
+    "resume",
+    "Up:650 wait:2400 Return:730 wait:13400"
+   ],
+   [
+    "2026-12-15T14:08:40Z",
+    "resume-idle",
+    "wait:4400"
+   ],
+   [
+    "2026-12-15T14:09:02Z",
+    "resume-delay",
+    ""
+   ],
+   [
+    "2026-12-15T14:09:18Z",
+    "closed",
+    "Alt_L+F4:510 wait:2200"
+   ],
+   [
+    "2026-12-15T14:11:28Z",
+    "relaunch",
+    ""
+   ],
+   [
+    "2026-12-15T14:12:33Z",
+    "replay",
+    "Down Up Up Return wait:41800"
+   ],
+   [
+    "2026-12-15T14:12:39Z",
+    "live-replay",
+    ""
+   ],
+   [
+    "2026-12-15T14:12:45Z",
+    "saved",
+    "Return:780 wait:10500"
+   ],
+   [
+    "2026-12-15T14:12:50Z",
+    "saved-late",
+    "wait:4300"
+   ],
+   [
+    "2026-12-15T14:12:52Z",
+    "saved-check",
+    ""
+   ],
+   [
+    "2026-12-15T14:13:09Z",
+    "selected",
+    "Down:610 wait:5100"
+   ],
+   [
+    "2026-12-15T14:13:50Z",
+    "loaded",
+    "Return:780 wait:39100"
+   ],
+   [
+    "2026-12-15T14:14:03Z",
+    "loaded-idle",
+    "wait:12200"
+   ],
+   [
+    "2026-12-15T14:14:13Z",
+    "closed-again",
+    "Alt_L+F4:510 wait:2200"
+   ]
+  ],
+  "sessions": {
+   "fresh": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "1daafe9b1b2b5d541f8a3e4317bb9ec6260843877e9b2a3b98d64e769ac1b14d"
+   },
+   "resume": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "e8a5293d7a9ad15dcc6415a78e0687cd5b7f7537b9a311c8b1de5b4ad759c733"
+   }
+  },
+  "wine": "wine-11.23 (Staging)"
+ }
+]

@@ -1,0 +1,33 @@
+Enter wait:1550 skip:2200 ArrowDown:125:850 shot:grandpasave Enter wait:7100 settle:11800 shot:wandresume Tab wait:830 ArrowLeft shot:wandbag Space Tab settle:5200 shot:wandheld Space wait:2500 shot:wandfirst
+skip:4200 shot:wandafter
+shot:decobase ArrowRight:135:530 shot:deconext ArrowUp:120:750 shot:decoupsingle ArrowDown:125:680 shot:decoback ArrowLeft:145:630 shot:decoleft
+ArrowRight:135:650 ArrowUp:120:750 shot:parentswall ArrowRight:135:650 ArrowUp:120:750 shot:parentsbed ArrowRight:135:650 ArrowUp:120:750 shot:parentscurtain ArrowRight:135:650 ArrowUp:120:750 shot:parentsrug ArrowRight:135:650 shot:parentsexit
+ArrowUp:135:1100 wait:2200 shot:parentscommit obs
+deco:aftercommit Space wait:3500 deco:reopened shot:parentsreopen
+deco:opened shot:parentslate
+deco:opening
+ArrowUp:165:860 deco:reset shot:parentsreset ArrowRight:135:500 ArrowDown:125:670 deco:walldown shot:walllast
+ArrowUp:135:520 ArrowLeft:145:530 ArrowLeft:140:710 deco:leftwrap shot:decoexit ArrowUp:155:930 wait:1200 deco:leftcomplete shot:decoafter
+ArrowRight ArrowRight ArrowRight ArrowRight ArrowRight wait:520 deco:beforequit ArrowUp:125:650 wait:1800 deco:afterquit reload wait:1450 Enter wait:1400 skip:2500 ArrowDown:125:850 Enter wait:6800 settle:8200 bag:-1 settle:5500 Space wait:6500 deco:fixed shot:decorfixed
+sizing:wandview palette:parents:touch
+reload wait:1450 Enter wait:1400 skip:2500 ArrowDown:125:850 Enter wait:6800 settle:8200 bag:-1 settle:5500 Space wait:6500 deco:fixed shot:decorfixed2 sizing:finalview palette:parents2:touch
+shot:aftercolors Escape wait:880 ArrowDown:125:850 ArrowDown:125:850 Enter wait:5300 shot:decotitle checkpoint:changed reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:colorsloaded deco:loaded
+bag:-1 settle:5200 Space wait:6300 deco:reloadedcolors shot:decorloaded
+ArrowUp:135:650 deco:cleared ArrowRight ArrowRight ArrowRight ArrowRight ArrowRight ArrowRight ArrowRight wait:510 ArrowUp:130:710 wait:1200 deco:leftmenu shot:parentsoriginal go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 deco:hall Space wait:6700 deco:halluse shot:hallwand
+palette:grandpa:pad shot:hallredone
+go:4:4.3 go:6.95:4.45 go:6.98:1.75 skip:4100 wait:4000 settle:7300 go:7.96:-3.67 go:5.5:-2.77 deco:bedavail Space wait:6600 deco:bedopen shot:beddeco
+bag:-1 settle:5200 Space wait:6650 deco:bedtrue shot:bedtrue palette:bedroom:key
+go:5.52:3.18 go:2.86:3.08 face:1.55:3.04 Space skip:3900 wait:1450 go:-.64:1.65 settle:4500 deco:bathavail Space wait:6650 deco:bathopen shot:batheditor
+palette:bathroom:touch shot:bathcommit
+go:-.68:0 go:.5:3.05 face:1.6:3.06 Space skip:2700 go:3.56:2.89 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15 skip:4200 wait:4000 settle:7300 go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 bag:-1 settle:5200 Space wait:6650 deco:atticopen shot:atticeditor
+palette:attic:pad shot:atticcommit
+go:3.64:-2.8 go:4.47:-3.79 go:6.96:-3.91 go:6.98:-.42 skip:4200 wait:4000 settle:7300 go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:7.84:-1.43 go:6.41:-1.25 bag:-1 settle:5200 Space wait:6600 deco:kitchen shot:kitcheneditor
+settle:6800 go:4.15:1.75 turn:180 Space wait:6650 deco:kitchen2 shot:kitcheneditor2
+skip:4780 shot:maidwand
+ArrowRight Space settle:8800 go:4.15:1.75 turn:180 Space wait:6650 deco:kitchen3 shot:kitcheneditor3
+palette:kitchen:touch shot:kitchencommit
+go:7.84:3.72 go:2.6:3.1 face:1.55:3.06 Space skip:2600 wait:1200 go:-3.3:3.03 go:-6:3 Space wait:6600 deco:salon shot:saloneditor
+palette:salon:key shot:saloncommit
+go:.57:3.04 face:1.55:3.06 Space skip:2600 wait:1200 go:4.15:3.12 go:7.89:3.72 go:7.93:.44 go:8.32:.432:.08 turn:90 Space skip:4700 wait:4000 settle:6800 shot:cellarwand go:7.38:-.45 turn:180 bag:-1 settle:4850 deco:cellaravail Space wait:4450 deco:cellar shot:cellareditor
+settle:5100 go:8.38:.23 go:8.38:-4.85 go:5.66:-5.16 go:5.41:-1.13 skip:3950 wait:4000 settle:6600 shot:backkit go:7.42:-2.95 go:6.52:-4.13 turn:0 Space skip:4700 wait:4000 settle:5500 shot:garden go:-6.4:5.14 turn:180 bag:-1 settle:4850 deco:gardenavail Space wait:4450 deco:garden shot:gardeneditor settle:6400
+bag:0 settle:4300 go:-2.45:4.71:.12 turn:90 Space settle:5700 run:15.9:4.96 shot:town run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:village turn:180 bag:-1 settle:4850 deco:villageavail Space wait:4450 deco:village shot:villageeditor settle:6400

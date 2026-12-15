@@ -1,0 +1,1230 @@
+{
+ "source": {
+  "host/threads.js": "e5fe6bd5caefbdb83dd6485463570e8cfa0c07cda211b5e862b189e14228903a",
+  "host/runtime.js": "99b85fc87d3072b0f3a439fb23a619448a3a7a36465554ab564200baec768767"
+ },
+ "browser": "159.0.8154.58",
+ "before": [
+  {
+   "label": "play",
+   "actions": [
+    "launch:en-GB",
+    "shot:play"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": "dialogue-2",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 109
+  },
+  {
+   "label": "exit-focused",
+   "actions": [
+    "ArrowDown",
+    "pause:700",
+    "ArrowDown",
+    "pause:700",
+    "ArrowRight",
+    "pause:1100",
+    "shot:exit-focused"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": "dialogue-14",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 354
+  },
+  {
+   "label": "exit-prompt",
+   "actions": [
+    "Enter",
+    "pause:5200",
+    "shot:exit-prompt"
+   ],
+   "scene": "marelle_4",
+   "state": 22,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 720
+  },
+  {
+   "label": "exit-delayed",
+   "actions": [
+    "pause:3600",
+    "shot:exit-delayed"
+   ],
+   "scene": "marelle_4",
+   "state": 22,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 958
+  },
+  {
+   "label": "credit-back",
+   "actions": [
+    "Escape",
+    "pause:2300",
+    "shot:credit-back"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 1956
+  },
+  {
+   "label": "exit-tile",
+   "actions": [
+    "ArrowDown:230",
+    "pause:2200",
+    "shot:exit-tile"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  },
+  {
+   "label": "confirmed",
+   "actions": [
+    "Enter",
+    "pause:5600",
+    "shot:confirmed"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  },
+  {
+   "label": "confirm-late",
+   "actions": [
+    "pause:4200",
+    "shot:confirm-late"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  },
+  {
+   "label": "after-idle",
+   "actions": [
+    "shot:after-idle"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  },
+  {
+   "label": "exit-back",
+   "actions": [
+    "Escape",
+    "pause:2500",
+    "shot:exit-back"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  },
+  {
+   "label": "exit-retry",
+   "actions": [
+    "Enter",
+    "pause:4300",
+    "shot:exit-retry"
+   ],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 2077
+  }
+ ],
+ "declineThenAccept": [
+  {
+   "label": "play",
+   "actions": [
+    "launch:en-GB",
+    "trace",
+    "shot:play"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 109
+  },
+  {
+   "label": "options",
+   "actions": [
+    "ArrowDown:175",
+    "pause:1700",
+    "shot:options"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 274
+  },
+  {
+   "label": "selected",
+   "actions": [
+    "ArrowRight:160",
+    "pause:1700",
+    "shot:selected"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 417
+  },
+  {
+   "label": "confirmation",
+   "actions": [
+    "Enter",
+    "pause:6750",
+    "shot:confirmation"
+   ],
+   "trace": [
+    {
+     "kind": "monitor",
+     "count": 1,
+     "caller": "415da5",
+     "api": "KERNEL32.DLL!WaitForSingleObject",
+     "family": "efg",
+     "serial": 33
+    },
+    {
+     "kind": "monitor",
+     "count": 2,
+     "caller": "415da5",
+     "api": "KERNEL32.DLL!WaitForSingleObject",
+     "family": "efg",
+     "serial": 33
+    },
+    {
+     "kind": "monitor",
+     "count": 10,
+     "caller": "415da5",
+     "api": "KERNEL32.DLL!WaitForSingleObject",
+     "family": "efg",
+     "serial": 33
+    }
+   ],
+   "scene": "marelle_4",
+   "state": 15,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 707
+  },
+  {
+   "label": "no",
+   "actions": [
+    "ArrowRight",
+    "pause:1000",
+    "shot:no"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 15,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 8604
+  },
+  {
+   "label": "declined",
+   "actions": [
+    "Enter",
+    "pause:2400",
+    "shot:declined"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 9,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 8687
+  },
+  {
+   "label": "again",
+   "actions": [
+    "Enter",
+    "pause:6800",
+    "shot:again"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 15,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 9358
+  },
+  {
+   "label": "yes",
+   "actions": [
+    "ArrowLeft",
+    "pause:720",
+    "shot:yes"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 15,
+   "token": null,
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": false,
+   "transform": "",
+   "frames": 9452
+  },
+  {
+   "label": "exited",
+   "actions": [
+    "Enter",
+    "chooser",
+    "shot:exited"
+   ],
+   "trace": [],
+   "scene": "marelle_4",
+   "state": 15,
+   "token": "dialogue-53",
+   "keys": [],
+   "name": "",
+   "edit": false,
+   "home": true,
+   "transform": "",
+   "frames": 9452
+  }
+ ],
+ "retests": {
+  "exit-en-GB": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-GB",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 126
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 277
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 446
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 11
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 11
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 11
+     }
+    ],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 753
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 791
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-13",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 791
+   }
+  ],
+  "exit-en-US": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-US",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 115
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 283
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 431
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 35
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 35
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 35
+     }
+    ],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 740
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 759
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-37",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 778
+   }
+  ],
+  "exit-nl": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:nl",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-3",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 125
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 276
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-7",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 444
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     }
+    ],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 772
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 903
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-14",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 903
+   }
+  ],
+  "fallback-en-GB": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-GB",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-2",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 64
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 204
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 366
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 16
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 16
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "efg",
+      "serial": 16
+     }
+    ],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 663
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 701
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-18",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 701
+   }
+  ],
+  "fallback-en-US": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-US",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-2",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 88
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 233
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 396
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 32
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 32
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "esus",
+      "serial": 32
+     }
+    ],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 703
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 759
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-34",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 759
+   }
+  ],
+  "fallback-nl": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:nl",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-2",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 75
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 184
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-22",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 321
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "415da5",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "nlit",
+      "serial": 44680175
+     }
+    ],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 652
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": false,
+    "transform": "",
+    "frames": 783
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-31",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "home": true,
+    "transform": "",
+    "frames": 783
+   }
+  ]
+ }
+}

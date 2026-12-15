@@ -1,0 +1,412 @@
+{
+  "scope": "Same scene and UI mode at nearby commands. These are input and state comparisons, not image comparisons.",
+  "initial": 39,
+  "changed": 37,
+  "differentCaptures": [
+    {
+      "shot": "selected",
+      "note": "Early attempt before retrieving the plaster. Picked it up and selected it again.",
+      "source": {
+        "shot": "selected",
+        "retailObservation": 107,
+        "browserLabel": "0114",
+        "sameSceneAndMode": false,
+        "retail": [
+          "3rdfloor",
+          31
+        ],
+        "browser": [
+          "3rdfloor",
+          9
+        ],
+        "retailCommands": [
+          "Tab:160:2500",
+          "shot:bag-1",
+          "Space:160:3150",
+          "shot:selected",
+          "Tab:160:2650",
+          "mode:9",
+          "shot:plaster",
+          "go:-0.89:2.55"
+        ],
+        "browserCommands": [
+          "skip:700",
+          "Tab",
+          "skip:1700",
+          "shot:selected",
+          "obs",
+          "obs",
+          "go:-1.8:3.88",
+          "face:-1.76:4.65"
+        ]
+      },
+      "matchedAt": "0130",
+      "outcome": "0134",
+      "observed": [
+        {
+          "step": "0114",
+          "command": "shot:selected",
+          "scene": "3rdfloor",
+          "mode": 9,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "0130",
+          "command": "Space",
+          "scene": "3rdfloor",
+          "mode": 31,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "0134",
+          "command": "shot:plaster",
+          "scene": "3rdfloor",
+          "mode": 9,
+          "held": 61081872,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "arrival2",
+      "note": "Repeated the stair approach.",
+      "source": {
+        "shot": "arrival2",
+        "retailObservation": 128,
+        "browserLabel": "0170",
+        "sameSceneAndMode": false,
+        "retail": [
+          "2etage",
+          9
+        ],
+        "browser": [
+          "3rdfloor",
+          9
+        ],
+        "retailCommands": [
+          "shot:stairs",
+          "go:10.1:0.65",
+          "wait:7500",
+          "shot:arrival2",
+          "scene:2etage",
+          "wait:1500",
+          "shot:arrival2a",
+          "go:4.84:2.73"
+        ],
+        "browserCommands": [
+          "go:10.15:0.68",
+          "wait:3200",
+          "skip:2200",
+          "shot:arrival2",
+          "obs",
+          "obs",
+          "go:9.94:-3.67",
+          "go:10.15:0.72"
+        ]
+      },
+      "matchedAt": "0176",
+      "outcome": "0176",
+      "observed": [
+        {
+          "step": "0170",
+          "command": "shot:arrival2",
+          "scene": "3rdfloor",
+          "mode": 9,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "0176",
+          "command": "shot:arrival2a",
+          "scene": "2etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "headingout",
+      "note": "The two labels are on opposite sides of the same doorway action.",
+      "source": {
+        "shot": "headingout",
+        "retailObservation": 475,
+        "browserLabel": "0615",
+        "sameSceneAndMode": false,
+        "retail": [
+          "1etage",
+          9
+        ],
+        "browser": [
+          "jardin",
+          9
+        ],
+        "retailCommands": [
+          "go:7.84:-1.6",
+          "go:6.5:-4.21",
+          "turn:0",
+          "shot:headingout",
+          "Space:165:4100",
+          "scene:jardin",
+          "wait:4500",
+          "settle"
+        ],
+        "browserCommands": [
+          "skip:4700",
+          "wait:3900",
+          "settle:5500",
+          "shot:headingout",
+          "run:-2.92:4.89",
+          "face:-1.16:4.95",
+          "Space",
+          "settle:5700"
+        ]
+      },
+      "matchedAt": "0610",
+      "outcome": "0615",
+      "observed": [
+        {
+          "step": "0615",
+          "command": "shot:headingout",
+          "scene": "jardin",
+          "mode": 9,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "0610",
+          "command": "turn:0",
+          "scene": "1etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 5,
+          "complete": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "homewithmilk",
+      "note": "Returned through the gate and entered the house, then gave the milk.",
+      "source": {
+        "shot": "homewithmilk",
+        "retailObservation": 1074,
+        "browserLabel": "1247",
+        "sameSceneAndMode": false,
+        "retail": [
+          "1etage",
+          9
+        ],
+        "browser": [
+          "jardin",
+          9
+        ],
+        "retailCommands": [
+          "scene:1etage",
+          "wait:4200",
+          "settle:6600",
+          "shot:homewithmilk",
+          "go:6.16:-1.64",
+          "look:DS3_Maid",
+          "Tab:150:1900",
+          "Right:145:450"
+        ],
+        "browserCommands": [
+          "skip:4100",
+          "wait:3600",
+          "settle:6600",
+          "shot:homewithmilk",
+          "go:.15:5.72",
+          "go:-2.1:5.72",
+          "run:-7.9:5.64",
+          "go:-10.32:5.15"
+        ]
+      },
+      "matchedAt": "1302",
+      "outcome": "1311",
+      "observed": [
+        {
+          "step": "1247",
+          "command": "shot:homewithmilk",
+          "scene": "jardin",
+          "mode": 9,
+          "held": 0,
+          "remaining": 4,
+          "complete": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "1302",
+          "command": "shot:inwithmilk",
+          "scene": "1etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 4,
+          "complete": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "step": "1311",
+          "command": "shot:maidfinished",
+          "scene": "1etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 3,
+          "complete": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "homemother",
+      "note": "Retried the front gate, entered and spoke with Mother.",
+      "source": {
+        "shot": "homemother",
+        "retailObservation": 2069,
+        "browserLabel": "2167",
+        "sameSceneAndMode": false,
+        "retail": [
+          "1etage",
+          9
+        ],
+        "browser": [
+          "jardin",
+          9
+        ],
+        "retailCommands": [
+          "scene:1etage",
+          "wait:4200",
+          "ready",
+          "shot:homemother",
+          "go:7.85:-1.7",
+          "go:7.9:4.44",
+          "go:10.1:4.46",
+          "go:10.16:1.75"
+        ],
+        "browserCommands": [
+          "skip:4100",
+          "wait:3600",
+          "settle:6600",
+          "shot:homemother",
+          "go:0.45:5.15",
+          "turn:-90",
+          "Space",
+          "skip:3200"
+        ]
+      },
+      "matchedAt": "2190",
+      "outcome": "2212",
+      "observed": [
+        {
+          "step": "2167",
+          "command": "shot:homemother",
+          "scene": "jardin",
+          "mode": 9,
+          "held": 0,
+          "remaining": 3,
+          "complete": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "step": "2190",
+          "command": "shot:gateclear",
+          "scene": "1etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 3,
+          "complete": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "step": "2212",
+          "command": "settle:23100",
+          "scene": "2etage",
+          "mode": 9,
+          "held": 0,
+          "remaining": 2,
+          "complete": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

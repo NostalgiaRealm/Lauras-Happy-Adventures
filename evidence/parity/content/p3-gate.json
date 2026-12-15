@@ -1,0 +1,343 @@
+{
+ "note": "Script addresses inferred from observed request and actor fields. The camera collision test itself was not traced.",
+ "source": "second3/run.jsonl.gz",
+ "rule": "mCheckPoint2.Rule[0]",
+ "sites": {
+  "03134c": "If(((d[1] == 1) || (iCheckPoint.d[0] == 1)))",
+  "0313a4": "ChangeMyComport(mCheckPoint2.Rule[2])",
+  "0313c0": "If((MainActor.DistanceToPerso(Me) < 4))",
+  "031400": "If(Inv_FindObject(iEmptyCase))",
+  "031420": "If(((d[1] == 0) && (iCheckPoint.d[0] == 0)))",
+  "031478": "d[1] = 1",
+  "031490": "RunDialog('mcheckpoint2_founditems', 1)",
+  "0314a8": "ChangeComport(MainActor, Kim1.Rule[8])",
+  "0314c0": "ChangeMyComport(mCheckPoint2.Rule[2])",
+  "0314d8": "If((iCrimeScene.d[2] == 1))",
+  "031510": "iCrimeScene.d[2] = 0",
+  "031538": "RunDialog('mcheckpoint2_notfounditems', 1)",
+  "031550": "ChangeComport(MainActor, Kim1.Rule[8])",
+  "031568": "ChangeMyComport(mCheckPoint2.Rule[2])",
+  "031580": "If(((d[2] == 0) && (d[0] == 0)))",
+  "0315c8": "If((iWorldJardin.d[6] == 0))",
+  "031600": "d[0] = 1",
+  "031618": "RunDialog('mcheckpoint2_notfounditems', 1)",
+  "031630": "ChangeComport(MainActor, Kim1.Rule[8])",
+  "031648": "ChangeMyComport(mCheckPoint2.Rule[2])",
+  "031660": "If(CollisionWP(StdCamer, WayPointRef(level:1101+002624@04539614)))",
+  "031688": "d[0] = 1",
+  "0316a0": "RunDialog('mcheckpoint2_notfounditems', 1)",
+  "0316b8": "ChangeComport(MainActor, Kim1.Rule[8])",
+  "0316d0": "ChangeMyComport(mCheckPoint2.Rule[2])",
+  "0316e8": "d[0] = 0"
+ },
+ "requests": [
+  {
+   "resource": "27007f",
+   "tick": 3288,
+   "matchingSite": "031618",
+   "before": {
+    "step": "0052",
+    "tick": 3127,
+    "kim": 1,
+    "position": [
+     74.779,
+     -27.331,
+     0.033,
+     31.75
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 0
+     },
+     "iCheckPoint2": {
+      "rule": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 0
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   },
+   "after": {
+    "step": "0053",
+    "tick": 3393,
+    "kim": 9,
+    "position": [
+     82.002,
+     -27.927,
+     0.033,
+     90.34
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 0
+     },
+     "iCheckPoint2": {
+      "rule": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 0
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   }
+  },
+  {
+   "resource": "27007f",
+   "tick": 224,
+   "matchingSite": "0316a0",
+   "before": {
+    "step": "0090",
+    "tick": 176,
+    "kim": 10,
+    "position": [
+     85.31,
+     -28.062,
+     0.044,
+     -88.34
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 0
+     },
+     "iCheckPoint2": {
+      "rule": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 8
+     }
+    }
+   },
+   "after": {
+    "step": "0091",
+    "tick": 496,
+    "kim": 9,
+    "position": [
+     85.31,
+     -28.062,
+     0.044,
+     -88.34
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 0
+     },
+     "iCheckPoint2": {
+      "rule": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   }
+  },
+  {
+   "resource": "27007f",
+   "tick": 3105,
+   "matchingSite": "031538",
+   "before": {
+    "step": "0104",
+    "tick": 2920,
+    "kim": 1,
+    "position": [
+     75.059,
+     -28.19,
+     0.033,
+     -177.08
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 1
+     },
+     "iCheckPoint2": {
+      "rule": 0,
+      "0": 0,
+      "1": 0,
+      "2": 1
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   },
+   "after": {
+    "step": "0105",
+    "tick": 3211,
+    "kim": 9,
+    "position": [
+     82.036,
+     -27.845,
+     0.033,
+     87.25
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 0,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 1,
+      "2": 0
+     },
+     "iCheckPoint2": {
+      "rule": 2,
+      "0": 0,
+      "1": 0,
+      "2": 1
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   }
+  },
+  {
+   "resource": "270082",
+   "tick": 6240,
+   "matchingSite": "031490",
+   "before": {
+    "step": "0120",
+    "tick": 6060,
+    "kim": 1,
+    "position": [
+     75.033,
+     -28.244,
+     0.033,
+     -178.51
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 1,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 2,
+      "2": 1
+     },
+     "iCheckPoint2": {
+      "rule": 0,
+      "0": 0,
+      "1": 0,
+      "2": 2
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   },
+   "after": {
+    "step": "0121",
+    "tick": 6346,
+    "kim": 9,
+    "position": [
+     82.08,
+     -27.845,
+     0.033,
+     90.11
+    ],
+    "actors": {
+     "Global": {
+      "rule": 1,
+      "40": 1,
+      "46": 3,
+      "54": 4
+     },
+     "iCrimeScene": {
+      "rule": 2,
+      "2": 1
+     },
+     "iCheckPoint2": {
+      "rule": 2,
+      "0": 0,
+      "1": 1,
+      "2": 2
+     },
+     "iWorldJardin": {
+      "rule": 2,
+      "6": 1
+     },
+     "iJardinDollyCamera": {
+      "rule": 3
+     }
+    }
+   }
+  }
+ ]
+}

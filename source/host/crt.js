@@ -151,7 +151,8 @@ export function installCRT(m,h) {
   args('_ftime',1,p=>{const d=new Date();set(p,clock());v.setUint16(p+4,d.getMilliseconds(),true);v.setInt16(p+6,d.getTimezoneOffset(),true);v.setInt16(p+8,0,true);return 0;});
   raw('malloc',esp=>{
     const n=word(esp+4),p=heap.alloc(Math.max(1,n),false);
-    if(n===0x8c && word(esp)===0x49071d)h.trackTextureRecord?.(p);
+    if(h.family==='p3' ? n===0x94 && word(esp)===0x4b25df : n===0x8c && word(esp)===0x49071d)
+      h.trackTextureRecord?.(p);
 
     return p;
   });
@@ -250,6 +251,15 @@ export function installCRT(m,h) {
   const table=m.lowAlloc(257*2)+2;
   for(let i=0;i<256;i++)v.setUint16(table+i*2,classBits(i),true);
   set(data._pctype,table);set(data.__mb_cur_max,1);set(data._acmdln,cmd);set(data._adjust_fdiv,0);
+  if(h.family==='p3'){
+    args('__p__acmdln',0,()=>data._acmdln);
+    const errno=new Map();
+    args('_errno',0,()=>{
+      const tid=h.getThreadId();
+      if(!errno.has(tid))errno.set(tid,m.lowAlloc(4));
+      return errno.get(tid);
+    });
+  }
   const iat=m.meta.dataIat||{};
   for(const [slot,name] of Object.entries(iat)){
     const ident=name.split('!').pop();
@@ -380,6 +390,11 @@ export function installCRT(m,h) {
     const dest=word(esp+4),size=word(esp+8),num=word(esp+12),f=streams.get(word(esp+16));
     if(!size||!num||size*num>0xffffffff)return 0;
     const count=Math.floor(Math.max(0,read(f,dest,size*num))/size);
+    // P3's loader at 0051d150 opens one private input stream per scene.
+    // Its last fread returns here, then the routine discards its local FILE*
+    // without calling fclose. No other stream or read site is affected.
+    if(h.family==='p3' && word(esp)===0x51d4fa && dest===0x95160c &&
+       size===4 && num===1 && f && !f.writable)close(f);
     return count;
   });
   args('fwrite',4,(src,size,num,p)=>{if(!size||!num||size*num>0xffffffff)return 0;return Math.floor(Math.max(0,write(streams.get(p),u8.subarray(src,src+size*num)))/size);});
@@ -409,10 +424,20 @@ export function installCRT(m,h) {
     set(p+4,f.mtime);set(p+8,f.mtime);set(p+12,f.mtime);set(p+16,f.size);m.writeCStr(p+20,f.name.split('\\').pop(),260);
   }
   args('_findfirst',2,(pattern,p)=>{
-    const list=vfs.list(cstr(pattern));if(!list.length)return -1;
-    const id=nextSearch++;searches.set(id,{list,index:0});found(vfs.stat(list[0]),p);return id;
+    const path=vfs.resolve(cstr(pattern)), slash=path.lastIndexOf('\\');
+    const mask=path.slice(slash+1);
+    const list=vfs.list(path).map(name=>vfs.stat(name));
+    // The retail recursive remover (00585fa0) expects a directory marker
+    // first for *.*. Otherwise it tries to unlink the mask and skips the
+    // first actual file, leaving a stale .UBI when replacing a full slot.
+    if(slash>2 && (mask==='*' || mask==='*.*')){
+      const dir=path.slice(0,slash), current=vfs.stat(dir);
+      if(current?.directory)list.unshift({...current,name:'.'},{...vfs.stat(dir+'\\..'),name:'..'});
+    }
+    if(!list.length)return -1;
+    const id=nextSearch++;searches.set(id,{list,index:0});found(list[0],p);return id;
   });
-  args('_findnext',2,(id,p)=>{const s=searches.get(id);if(!s||++s.index>=s.list.length)return -1;found(vfs.stat(s.list[s.index]),p);return 0;});
+  args('_findnext',2,(id,p)=>{const s=searches.get(id);if(!s||++s.index>=s.list.length)return -1;found(s.list[s.index],p);return 0;});
   args('_findclose',1,id=>searches.delete(id)?0:-1);
   const bytes=s=>Uint8Array.from(s,c=>c.charCodeAt(0));
   for(const name of ['sprintf','vsprintf','_snprintf','_vsnprintf','fprintf','printf']){

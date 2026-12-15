@@ -18,6 +18,10 @@ def xor(a,b):
 def records(data,ext):
     if ext=='cnt':
         index=catalog/(sha(data)+'.jsonl')
+        # On the purple disc the size-only fix.cnt is also installed.
+        # This is the disc lookup table, not a graphics container.
+        if not index.exists() and json.loads((catalog/'catalog.json').read_text())[index.stem]['type']=='disc index':
+            return
         for rec in map(json.loads,index.open()):
             yield rec['offset'],rec['length'],int.from_bytes(bytes.fromhex(rec['key']),'little'),rec['sha256']
     elif ext=='bnm':
@@ -68,10 +72,10 @@ class Piece:
     def mark(self,locale,phase):
         self.users[locale]=min(phase,self.users.get(locale,3))
 
-def run():
+def run(read_profile=None, report=None):
     dest.mkdir(exist_ok=True,parents=True)
     (out/'editions').mkdir(exist_ok=True)
-    reads=json.loads((root/'tools/reads.json').read_text())
+    reads=json.loads((read_profile or root/'tools/reads.json').read_text())
     indices={p.stem:json.loads(p.read_text()) for p in sorted((src/'editions').glob('*.json'))}
     sample=next(iter(indices.values()))
     assert sha(''.join(sample['chunks']).encode())==reads['pack']
@@ -190,8 +194,18 @@ def run():
       'unique_bytes':sum(joined.values()),'unique_by_type':dict(joined),'identical_subfiles_reused':dict(reused),
       'regional_xor_lengths':dict(delta),'stored_blocks':len(blocks),'stored_bytes':sum(x[1] for x in blocks),
       'before_gzip':sum(x[2] for x in blocks),'preloads':sizes}
-    audit=root/'evidence/storage'
+    audit=report or root/'evidence/storage'
     audit.mkdir(exist_ok=True,parents=True)
     (audit/'packing.json').write_text(json.dumps(summary,indent=2)+'\n')
     print(summary['before_sharing'],summary['unique_bytes'],summary['before_gzip'],summary['stored_bytes'])
-if __name__=='__main__':run()
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--build',type=Path,default=root/'build')
+    parser.add_argument('--reads',type=Path)
+    parser.add_argument('--report',type=Path)
+    args=parser.parse_args()
+    src=args.build/'assets'
+    out=args.build/'shared'
+    dest=out/'packs'
+    run(args.reads,args.report)

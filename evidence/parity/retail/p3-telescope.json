@@ -1,0 +1,2106 @@
+{
+ "session": "p3-telescope",
+ "media": {
+  "locale": "en-GB-p3",
+  "disc": "p3",
+  "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+  "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "verifiedFiles": 435
+ },
+ "preflight": false,
+ "runs": 2,
+ "exitCodes": [
+  255,
+  1
+ ],
+ "privateCpuCompatibility": {
+  "address": "0x9540f8",
+  "offset": "0x2028f8",
+  "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+  "source": "GenuineIntel",
+  "host": "AuthenticAMD",
+  "PECodeUnchanged": true
+ },
+ "p3Language": {
+  "configuredSection": "LAURA",
+  "configured": "English",
+  "defaulted": true,
+  "effective": "English"
+ },
+ "checkpoint": {
+  "source": "UK Pentium III browser slot aftertwo.json",
+  "sourceLocale": "en-GB-p3",
+  "sourceSha256": "683c5ce2a5e83e2d1b10442f0c849c93c3ca8a4ec00b38983ae7e02731b8a54c",
+  "sha256": {
+   "1etage.sav": "c0b647d09496fae66b826d5245660ee9e93f2fff4ae6dfcc63840fbaa5ef1d04",
+   "2etage.sav": "49ca50c5b66251fb28ddc91c366fae324d22ce5746143468e4dbcd2fe9047a17",
+   "3rdfloor.sav": "f861024130c11e19fcb61eed51daffd67054770f1c8abd101f599852ef82453b",
+   "General.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+   "General000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+   "Level000.sav": "0a89938078066ef48655d4d81563cb8b3bfd583ef329dc5dbb379d6d065fc866",
+   "Liv#1.UBI": "787715be622c836b3b64802c8cda3b1e0c59eac5031d3458d7a9c89c546f83bb",
+   "cave.sav": "ab8aa4b3ac0853dda5bdb335a30b77559c080b5456df118fff0c341dac632501",
+   "caverne.sav": "2080af744e29e7d9de2553b5e225494679f33d1cbdc27b9254cef28ac67eb335",
+   "intro.sav": "e1e7aa3e83fe98e9ac853bf5ad92e03cbe9d8b86239ffd53453c367a5223a1c7",
+   "jardin.sav": "6d4ae74526986c2fb777fa88b850bbef4c1c4754010a6daf5b47ccae184d20c2",
+   "village.sav": "25be7aa3ecfee3ced5f79025b0382f2f6836b6d1610fb76253fb59d571442866"
+  }
+ },
+ "discVerified": true,
+ "observations": [
+  {
+   "ms": 36092,
+   "input": "wait:5900",
+   "s": "",
+   "k": 0,
+   "tick": 0
+  },
+  {
+   "ms": 36130,
+   "input": "shot:cpu-rejection",
+   "s": "",
+   "k": 0,
+   "tick": 0,
+   "view": "p3-telescope/cpu-rejection.webp",
+   "sounds": []
+  },
+  {
+   "ms": 37236,
+   "input": "Enter:155:950"
+  },
+  {
+   "ms": 41981,
+   "input": "scene:marelle_4",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 1,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 44231,
+   "input": "wait:2250",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 129,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1
+  },
+  {
+   "ms": 44374,
+   "input": "shot:retailmenu",
+   "s": "marelle_4",
+   "k": 9,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [],
+    "task": -1,
+    "facets": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "remaining": 5,
+    "d73": 1
+   },
+   "view": "p3-telescope/retailmenu.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ]
+   ]
+  },
+  {
+   "ms": 46139,
+   "input": "Enter:160:1600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 46140,
+   "input": "mode:19",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 46740,
+   "input": "wait:600",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 47726,
+   "input": "Down:165:820",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false
+  },
+  {
+   "ms": 47833,
+   "input": "shot:stocksaved",
+   "s": "marelle_4",
+   "k": 19,
+   "tick": 140,
+   "p": [
+    -8.1407,
+    -36.0984,
+    10.8646,
+    -23.74
+   ],
+   "r": 1,
+   "editing": false,
+   "view": "p3-telescope/stocksaved.webp",
+   "sounds": [
+    [
+     3,
+     "00390012"
+    ],
+    [
+     4,
+     "002f0009"
+    ],
+    [
+     4,
+     "00170003"
+    ]
+   ]
+  },
+  {
+   "ms": 51114,
+   "input": "Enter:180:3100",
+   "s": "2etage",
+   "k": 9,
+   "tick": 161,
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 55914,
+   "input": "wait:4800",
+   "s": "2etage",
+   "k": 9,
+   "tick": 542,
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 55915,
+   "input": "ready",
+   "s": "2etage",
+   "k": 9,
+   "tick": 542,
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 56073,
+   "input": "shot:stockrestore",
+   "s": "2etage",
+   "k": 9,
+   "tick": 556,
+   "p": [
+    -6.7864,
+    0.1446,
+    -2.6658,
+    90.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMere": {
+     "r": 15
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iGrandPere": {
+     "r": 10
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBirdy": {
+     "r": 1,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicSheetTiroir": {
+     "r": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iMagicBoxGP": {
+     "r": 1
+    },
+    "playerObjects": {}
+   },
+   "Global": {
+    "set": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   },
+   "view": "p3-telescope/stockrestore.webp",
+   "sounds": [
+    [
+     1,
+     "00210022"
+    ],
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "001f0005"
+    ],
+    [
+     2,
+     "00250031"
+    ]
+   ]
+  },
+  {
+   "ms": 59881,
+   "input": "go:-5.5:2.79",
+   "s": "2etage",
+   "k": 9,
+   "tick": 878,
+   "p": [
+    -5.4993,
+    2.7124,
+    -2.6657,
+    153.38
+   ],
+   "r": 1
+  },
+  {
+   "ms": 61384,
+   "input": "go:-4:2.79",
+   "s": "2etage",
+   "k": 9,
+   "tick": 996,
+   "p": [
+    -4.0941,
+    2.8302,
+    -2.6658,
+    94.79
+   ],
+   "r": 1
+  },
+  {
+   "ms": 62103,
+   "input": "go:-2.34:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1064,
+   "p": [
+    -2.503,
+    2.8833,
+    -2.6658,
+    91.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 62216,
+   "input": "face:-1.47:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1073,
+   "p": [
+    -2.5032,
+    2.8833,
+    -2.6657,
+    90.47
+   ],
+   "r": 1
+  },
+  {
+   "ms": 65294,
+   "input": "Space:165:2900",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1246,
+   "p": [
+    -0.8167,
+    3.1578,
+    -2.6658,
+    90.0
+   ],
+   "r": 7
+  },
+  {
+   "ms": 66300,
+   "input": "wait:1000",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1315,
+   "p": [
+    -0.1193,
+    3.185,
+    -2.6657,
+    90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 68369,
+   "input": "go:4:2.86",
+   "s": "2etage",
+   "k": 9,
+   "tick": 1477,
+   "p": [
+    3.9822,
+    2.9639,
+    -2.6657,
+    86.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 75809,
+   "input": "blocked",
+   "s": "2etage",
+   "k": 9,
+   "tick": 2118,
+   "p": [
+    3.9443,
+    3.8821,
+    -2.6657,
+    179.17
+   ],
+   "r": 1,
+   "goal": [
+    "go",
+    4.0,
+    4.3
+   ]
+  },
+  {
+   "ms": 75817,
+   "input": "go:4:4.3",
+   "s": "2etage",
+   "k": 9,
+   "tick": 2119,
+   "p": [
+    3.9443,
+    3.8821,
+    -2.6657,
+    179.17
+   ],
+   "r": 1
+  },
+  {
+   "ms": 78690,
+   "input": "go:6.95:4.45",
+   "s": "2etage",
+   "k": 9,
+   "tick": 2326,
+   "p": [
+    6.939,
+    4.4239,
+    -2.6657,
+    122.01
+   ],
+   "r": 1
+  },
+  {
+   "ms": 82853,
+   "input": "go:6.98:1.75",
+   "s": "3rdfloor",
+   "k": 5,
+   "tick": 2651
+  },
+  {
+   "ms": 83442,
+   "input": "scene:3rdfloor",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1,
+   "p": [
+    9.7529,
+    -3.4707,
+    -0.0472,
+    0.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 87642,
+   "input": "wait:4200",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 253,
+   "p": [
+    8.7805,
+    -3.7748,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 87642,
+   "input": "ready",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 253,
+   "p": [
+    8.7805,
+    -3.7748,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1
+  },
+  {
+   "ms": 87777,
+   "input": "shot:bedroomreturn",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 261,
+   "p": [
+    8.7805,
+    -3.7748,
+    -0.1056,
+    -90.0
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iTommy": {
+     "r": 1,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 2,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "IBaby": {
+     "r": 11,
+     "d0": 0,
+     "d1": 1,
+     "d2": 0
+    },
+    "iCrib": {
+     "r": 1,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 2,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 2,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iGameIntroKim": {
+     "r": 0
+    },
+    "iBinoculars": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBinocularsWithCase": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "playerObjects": {},
+    "tommyWalk": {
+     "14": false,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "view": "p3-telescope/bedroomreturn.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ],
+    [
+     1,
+     "00290001"
+    ],
+    [
+     1,
+     "00020025"
+    ]
+   ]
+  },
+  {
+   "ms": 112823,
+   "input": "blocked",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1867,
+   "p": [
+    8.6618,
+    -3.6995,
+    -0.1056,
+    -94.03
+   ],
+   "r": 8,
+   "actorChanges": {
+    "playerObjects": {
+     "15": "iBasculeHorse"
+    },
+    "tommyWalk": {
+     "14": false,
+     "15": true,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   },
+   "goal": [
+    "go",
+    7.96,
+    -3.67
+   ]
+  },
+  {
+   "ms": 112828,
+   "input": "go:7.96:-3.67",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 1868,
+   "p": [
+    8.6618,
+    -3.6995,
+    -0.1056,
+    -94.03
+   ],
+   "r": 8
+  },
+  {
+   "ms": 116546,
+   "input": "go:5.5:-2.77",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2110,
+   "p": [
+    5.6056,
+    -2.7806,
+    -0.1056,
+    -104.88
+   ],
+   "r": 1,
+   "actorChanges": {
+    "playerObjects": {},
+    "tommyWalk": {
+     "14": false,
+     "15": false,
+     "18": false,
+     "27": false,
+     "28": false,
+     "29": false,
+     "31": false,
+     "33": false,
+     "34": false
+    }
+   }
+  },
+  {
+   "ms": 120772,
+   "input": "go:5.25:3.26",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2376,
+   "p": [
+    5.2974,
+    3.0883,
+    -0.1056,
+    -178.07
+   ],
+   "r": 1
+  },
+  {
+   "ms": 123403,
+   "input": "go:8.03:4.52",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2561,
+   "p": [
+    7.8579,
+    4.4727,
+    -0.1056,
+    116.37
+   ],
+   "r": 1
+  },
+  {
+   "ms": 125128,
+   "input": "go:10.12:4.55",
+   "s": "3rdfloor",
+   "k": 9,
+   "tick": 2693,
+   "p": [
+    10.0532,
+    4.5816,
+    -0.1057,
+    92.83
+   ],
+   "r": 1
+  },
+  {
+   "ms": 130074,
+   "input": "go:10.12:.45:.15",
+   "s": "grenier",
+   "k": 5,
+   "tick": 0,
+   "p": [
+    6.4654,
+    -2.2807,
+    7.6056,
+    0.0
+   ],
+   "r": 0
+  },
+  {
+   "ms": 130301,
+   "input": "scene:grenier",
+   "s": "grenier",
+   "k": 9,
+   "tick": 1,
+   "p": [
+    6.4654,
+    -2.2807,
+    7.6013,
+    0.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 134501,
+   "input": "wait:4200",
+   "s": "grenier",
+   "k": 9,
+   "tick": 307,
+   "p": [
+    5.3942,
+    -3.8804,
+    7.7518,
+    -80.47
+   ],
+   "r": 1
+  },
+  {
+   "ms": 134501,
+   "input": "ready",
+   "s": "grenier",
+   "k": 9,
+   "tick": 307,
+   "p": [
+    5.3942,
+    -3.8804,
+    7.7518,
+    -80.47
+   ],
+   "r": 1
+  },
+  {
+   "ms": 135017,
+   "input": "go:4.47:-3.79",
+   "s": "grenier",
+   "k": 9,
+   "tick": 346,
+   "p": [
+    4.6618,
+    -3.8552,
+    7.7518,
+    -91.99
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iFlower2": {
+     "r": 0
+    },
+    "iTornTissue": {
+     "r": 0
+    },
+    "iToy": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyBottle": {
+     "r": 0,
+     "d0": 0
+    },
+    "iOs": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBottleOfMilk": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iBagOfNuts": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0
+    },
+    "iHelpWantedAd": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBabyAndSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iTeddyBear": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSpoon": {
+     "r": 0,
+     "d0": 0
+    },
+    "iDiapers": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushrooms": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom2": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMushroom3": {
+     "r": 0,
+     "d0": 0
+    },
+    "i2Mushrooms": {
+     "r": 0
+    },
+    "i3Mushrooms": {
+     "r": 0
+    },
+    "iBabyFood": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCarrots": {
+     "r": 1
+    },
+    "iApples": {
+     "r": 1
+    },
+    "iBananas": {
+     "r": 1
+    },
+    "iPere": {
+     "r": 1,
+     "d10": 0,
+     "d11": 0,
+     "d12": 0,
+     "d13": 0,
+     "d14": 0
+    },
+    "iBirdCaller": {
+     "r": 0,
+     "d0": 0
+    },
+    "iLetter": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCoffre": {
+     "r": 1,
+     "d0": 0
+    },
+    "iArmoireAtticRight": {
+     "r": 3
+    },
+    "iArmoireAttic": {
+     "r": 1,
+     "d0": 0
+    },
+    "iExoticFlower": {
+     "r": 0,
+     "d0": 0
+    },
+    "iWateringCan": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0
+    },
+    "iNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetMusic": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBouquetWithCard": {
+     "r": 0,
+     "d0": 0
+    },
+    "iSheetOnStand": {
+     "r": 0
+    },
+    "iMusicBox": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBracelet": {
+     "r": 0,
+     "d0": 0
+    },
+    "iFeather": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStatuette": {
+     "r": 0,
+     "d0": 0
+    },
+    "iClairevoyanteNote": {
+     "r": 0,
+     "d0": 0
+    },
+    "iGoldKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iBronzeKey": {
+     "r": 0,
+     "d0": 0
+    },
+    "iStick": {
+     "r": 0,
+     "d0": 0
+    },
+    "iPeanut": {
+     "r": 0,
+     "d0": 0
+    },
+    "iMagicWand": {
+     "r": 0,
+     "d0": 0,
+     "d1": 0,
+     "d2": 0,
+     "d3": 0
+    },
+    "iMereGrenier": {
+     "r": 1,
+     "d0": 0
+    },
+    "iDummyGrenier3etage": {
+     "r": 1
+    },
+    "iChoregrapheDanse": {
+     "r": 1
+    },
+    "iGrenierDollyCamera": {
+     "r": 1,
+     "d0": 0,
+     "d1": 0
+    },
+    "iDanse": {
+     "r": 1
+    },
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 4.2006
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      2.948,
+      -2.0467,
+      9.5023,
+      42.91
+     ]
+    },
+    "playerObjects": {},
+    "atticWalk": {
+     "d28": 0
+    }
+   }
+  },
+  {
+   "ms": 136535,
+   "input": "go:3.64:-2.8",
+   "s": "grenier",
+   "k": 9,
+   "tick": 465,
+   "p": [
+    3.6487,
+    -2.8782,
+    7.7517,
+    -145.19
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 3.3426
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      2.1198,
+      -1.2813,
+      9.9246,
+      43.85
+     ]
+    }
+   }
+  },
+  {
+   "ms": 136671,
+   "input": "shot:atticentrance",
+   "s": "grenier",
+   "k": 9,
+   "tick": 475,
+   "p": [
+    3.6487,
+    -2.8782,
+    7.7517,
+    -145.19
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      2.1133,
+      -1.1952,
+      9.9225,
+      42.54
+     ]
+    }
+   },
+   "view": "p3-telescope/atticentrance.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 137521,
+   "input": "go:2.95:-2.83",
+   "s": "grenier",
+   "k": 9,
+   "tick": 539,
+   "p": [
+    2.9946,
+    -2.7731,
+    7.7517,
+    -99.11
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 2.7763
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      5.7415,
+      -3.0989,
+      9.6516,
+      -96.45
+     ]
+    }
+   }
+  },
+  {
+   "ms": 137826,
+   "input": "face:1.04:-2.83",
+   "s": "grenier",
+   "k": 9,
+   "tick": 549,
+   "p": [
+    2.9946,
+    -2.7731,
+    7.7517,
+    -90.91
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      5.8159,
+      -2.9396,
+      9.6327,
+      -93.33
+     ]
+    }
+   }
+  },
+  {
+   "ms": 139199,
+   "input": "settle",
+   "s": "grenier",
+   "k": 9,
+   "tick": 631,
+   "p": [
+    2.9946,
+    -2.7731,
+    7.7517,
+    -90.91
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      5.8362,
+      -2.819,
+      9.6278,
+      -90.93
+     ]
+    }
+   }
+  },
+  {
+   "ms": 139340,
+   "input": "shot:seat",
+   "s": "grenier",
+   "k": 9,
+   "tick": 640,
+   "p": [
+    2.9946,
+    -2.7731,
+    7.7517,
+    -90.91
+   ],
+   "r": 1,
+   "view": "p3-telescope/seat.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 139673,
+   "input": "z:125",
+   "s": "grenier",
+   "k": 9,
+   "tick": 661,
+   "p": [
+    3.0644,
+    -2.7742,
+    7.7517,
+    -90.91
+   ],
+   "r": 12
+  },
+  {
+   "ms": 140484,
+   "input": "ArrowUp:610",
+   "s": "grenier",
+   "k": 9,
+   "tick": 714,
+   "p": [
+    1.6705,
+    -2.7519,
+    8.4302,
+    -90.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 141585,
+   "input": "wait:1100",
+   "s": "grenier",
+   "k": 9,
+   "tick": 782,
+   "p": [
+    1.6293,
+    -2.7511,
+    8.4313,
+    -90.91
+   ],
+   "r": 1
+  },
+  {
+   "ms": 141709,
+   "input": "shot:jumpseat",
+   "s": "grenier",
+   "k": 9,
+   "tick": 790,
+   "p": [
+    1.6293,
+    -2.7511,
+    8.4313,
+    -90.91
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 1.5554
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      4.472,
+      -2.7962,
+      10.3073,
+      -90.91
+     ]
+    }
+   },
+   "view": "p3-telescope/jumpseat.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 142526,
+   "input": "look:iDummyTelescope",
+   "s": "grenier",
+   "k": 9,
+   "tick": 839,
+   "p": [
+    1.6293,
+    -2.7509,
+    8.4313,
+    -47.94
+   ],
+   "r": 1,
+   "actorChanges": {
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 1.5555
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      3.7865,
+      -0.9085,
+      10.3074,
+      -49.47
+     ]
+    }
+   }
+  },
+  {
+   "ms": 142682,
+   "input": "shot:scopeface",
+   "s": "grenier",
+   "k": 9,
+   "tick": 848,
+   "p": [
+    1.6293,
+    -2.7509,
+    8.4313,
+    -47.94
+   ],
+   "r": 1,
+   "actorChanges": {
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      3.751,
+      -0.862,
+      10.3074,
+      -48.31
+     ]
+    }
+   },
+   "view": "p3-telescope/scopeface.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 142986,
+   "input": "Space",
+   "s": "grenier",
+   "k": 9,
+   "tick": 867,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -107.99
+   ],
+   "r": 10,
+   "actorChanges": {
+    "iDummyTelescope": {
+     "r": 2,
+     "p": [
+      0.5116,
+      -3.8324,
+      8.4004,
+      0.0
+     ],
+     "distance": 1.4315
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      3.7123,
+      -0.8185,
+      10.3074,
+      -51.64
+     ]
+    },
+    "playerObjects": {
+     "14": "iDummyTelescope"
+    }
+   },
+   "Global": {
+    "set": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     22,
+     23,
+     24,
+     25,
+     26,
+     28,
+     35,
+     36,
+     37,
+     39
+    ],
+    "task": -1,
+    "facets": [
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "remaining": 3,
+    "d73": 1
+   }
+  },
+  {
+   "ms": 146493,
+   "input": "wait:3500",
+   "s": "grenier",
+   "k": 9,
+   "tick": 1072,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 146634,
+   "input": "shot:scope",
+   "s": "grenier",
+   "k": 9,
+   "tick": 1079,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "actorChanges": {
+    "iDummyGrenier3etage": {
+     "r": 0
+    },
+    "StdCamer": {
+     "r": 11,
+     "p": [
+      4.1444,
+      -2.6387,
+      10.3074,
+      -89.98
+     ]
+    }
+   },
+   "view": "p3-telescope/scope.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 163149,
+   "input": "shot:scope-still",
+   "s": "grenier",
+   "k": 9,
+   "tick": 1986,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-still.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 164743,
+   "input": "Escape:185:1400",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2075,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 164873,
+   "input": "shot:scope-escape",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2082,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-escape.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 166413,
+   "input": "Space:185:1350",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2165,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 166553,
+   "input": "shot:scope-use",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2173,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-use.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 169130,
+   "input": "Tab:170:2400",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2319,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 169277,
+   "input": "shot:scope-tab",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2326,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-tab.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 171354,
+   "input": "Up:720:1350",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2438,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  },
+  {
+   "ms": 171492,
+   "input": "shot:scope-up",
+   "s": "grenier",
+   "k": 9,
+   "tick": 2445,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-up.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 195474,
+   "input": "shot:scope-stalled",
+   "s": "grenier",
+   "k": 9,
+   "tick": 3843,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10,
+   "view": "p3-telescope/scope-stalled.webp",
+   "sounds": [
+    [
+     3,
+     "00100003"
+    ]
+   ]
+  },
+  {
+   "ms": 195492,
+   "input": "SIGTERM-private-stalled-retail",
+   "s": "grenier",
+   "k": 9,
+   "tick": 3844,
+   "p": [
+    1.3024,
+    -2.6395,
+    8.4313,
+    -90.0
+   ],
+   "r": 10
+  }
+ ],
+ "transitions": [
+  [
+   41776,
+   "marelle_4",
+   3
+  ],
+  [
+   41980,
+   "marelle_4",
+   9
+  ],
+  [
+   44441,
+   "marelle_4",
+   19
+  ],
+  [
+   47873,
+   "2etage",
+   3
+  ],
+  [
+   48438,
+   "2etage",
+   9
+  ],
+  [
+   82745,
+   "2etage",
+   6
+  ],
+  [
+   82826,
+   "3rdfloor",
+   5
+  ],
+  [
+   83431,
+   "3rdfloor",
+   9
+  ],
+  [
+   129694,
+   "3rdfloor",
+   6
+  ],
+  [
+   129734,
+   "grenier",
+   5
+  ],
+  [
+   130299,
+   "grenier",
+   9
+  ]
+ ],
+ "voices": [
+  [
+   55824,
+   "00250031"
+  ],
+  [
+   58526,
+   "00250000"
+  ],
+  [
+   69520,
+   "00250000"
+  ],
+  [
+   77800,
+   "00250031"
+  ],
+  [
+   80524,
+   "00250000"
+  ],
+  [
+   91923,
+   "00400069"
+  ],
+  [
+   98185,
+   "00400069"
+  ],
+  [
+   105399,
+   "00400069"
+  ],
+  [
+   112830,
+   "00400069"
+  ],
+  [
+   130420,
+   "00240000"
+  ],
+  [
+   159450,
+   "00240000"
+  ],
+  [
+   187750,
+   "00240000"
+  ]
+ ],
+ "saveFileLengths": {
+  "Liv#1/1etage.sav": 7002,
+  "Liv#1/2etage.sav": 7172,
+  "Liv#1/3rdfloor.sav": 5991,
+  "Liv#1/General.sav": 8,
+  "Liv#1/General000.sav": 34,
+  "Liv#1/Level000.sav": 11954,
+  "Liv#1/Liv#1.UBI": 9736,
+  "Liv#1/cave.sav": 2463,
+  "Liv#1/caverne.sav": 3910,
+  "Liv#1/intro.sav": 1809,
+  "Liv#1/jardin.sav": 8201,
+  "Liv#1/village.sav": 8690
+ }
+}

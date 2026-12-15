@@ -1,0 +1,430 @@
+{
+  "scope": "Initial keyboard tours in the original Pentium III game with the corrected profile section. Each hash covers the UTF-8 compact JSON object mapping actor name to its three identifiers, sorted by name. Compared at shared shots in gameplay mode only. No saves used.",
+  "runs": {
+    "en-GB-p3": {
+      "test": "tour-en-GB-p3-locale.json",
+      "language": "English",
+      "observed": {
+        "menu": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "intro": {
+          "scene": "intro",
+          "count": 82,
+          "sha256": "cf6e6f9537ec5eea0195ee331c97ee90955887498cee1255bebf934e4a19fdd2"
+        },
+        "bedroom": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "walk": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "resume": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "atticfirst": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticdoor": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticright": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "bedroomreturn": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "arrival2a": {
+          "scene": "2etage",
+          "count": 92,
+          "sha256": "c392734ae64bfd61583245393576ac794f569ecaf889b8549579853e1e15d865"
+        },
+        "arrival1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "listen": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "cellarcheck": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "cellarstair": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "hall1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "frontdoor": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "garden": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "out": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "village": {
+          "scene": "village",
+          "count": 140,
+          "sha256": "369f22217b81989fea0f81bb91e2dbead1ef307a4949ac508684ea68dc6903d1"
+        },
+        "restored-return": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "postNo": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        }
+      },
+      "equalToUK": [
+        "menu",
+        "intro",
+        "bedroom",
+        "walk",
+        "resume",
+        "atticfirst",
+        "atticdoor",
+        "atticright",
+        "bedroomreturn",
+        "arrival2a",
+        "arrival1",
+        "listen",
+        "cellarcheck",
+        "cellarstair",
+        "hall1",
+        "frontdoor",
+        "garden",
+        "out",
+        "village",
+        "restored-return",
+        "postNo"
+      ]
+    },
+    "fr-p3": {
+      "test": "tour-fr-p3-locale.json",
+      "language": "French",
+      "observed": {
+        "menu": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "intro": {
+          "scene": "intro",
+          "count": 82,
+          "sha256": "cf6e6f9537ec5eea0195ee331c97ee90955887498cee1255bebf934e4a19fdd2"
+        },
+        "bedroom": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "walk": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "resume": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "atticfirst": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticdoor": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticright": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "bedroomreturn": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "arrival2a": {
+          "scene": "2etage",
+          "count": 92,
+          "sha256": "c392734ae64bfd61583245393576ac794f569ecaf889b8549579853e1e15d865"
+        },
+        "arrival1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "listen": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "cellarcheck": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "cellarstair": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "hall1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "frontdoor": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "garden": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "out": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "village": {
+          "scene": "village",
+          "count": 140,
+          "sha256": "369f22217b81989fea0f81bb91e2dbead1ef307a4949ac508684ea68dc6903d1"
+        },
+        "restored-return": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "postNo": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        }
+      },
+      "equalToUK": [
+        "menu",
+        "intro",
+        "bedroom",
+        "walk",
+        "resume",
+        "atticfirst",
+        "atticdoor",
+        "atticright",
+        "bedroomreturn",
+        "arrival2a",
+        "arrival1",
+        "listen",
+        "cellarcheck",
+        "cellarstair",
+        "hall1",
+        "frontdoor",
+        "garden",
+        "out",
+        "village",
+        "restored-return",
+        "postNo"
+      ]
+    },
+    "de-p3": {
+      "test": "tour-de-p3-locale.json",
+      "language": "German",
+      "observed": {
+        "menu": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "intro": {
+          "scene": "intro",
+          "count": 82,
+          "sha256": "cf6e6f9537ec5eea0195ee331c97ee90955887498cee1255bebf934e4a19fdd2"
+        },
+        "bedroom": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "walk": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "resume": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "atticfirst": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticdoor": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "atticright": {
+          "scene": "grenier",
+          "count": 78,
+          "sha256": "bac1aaa41ce32d0ed1d1688e1bebab8b424adc578f0d92cb6ddb16086f4b1b65"
+        },
+        "bedroomreturn": {
+          "scene": "3rdfloor",
+          "count": 90,
+          "sha256": "c0f1d41047592650fa19827062b4174ae91a29673986a1922bbf5dc54865a980"
+        },
+        "arrival2a": {
+          "scene": "2etage",
+          "count": 92,
+          "sha256": "c392734ae64bfd61583245393576ac794f569ecaf889b8549579853e1e15d865"
+        },
+        "arrival1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "listen": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "cellarcheck": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "cellarstair": {
+          "scene": "cave",
+          "count": 96,
+          "sha256": "671058a0bedf31aaa11f2eba4ff7f94c58d4dc6f9a4c27e497df7a908870f623"
+        },
+        "hall1": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "frontdoor": {
+          "scene": "1etage",
+          "count": 100,
+          "sha256": "0c0f6b8e3c39d61d5955e07189ec77719cca20cbbe00a8b5620aa368d4a1b00a"
+        },
+        "garden": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "out": {
+          "scene": "jardin",
+          "count": 189,
+          "sha256": "f1d2ead349aafa95b5c756b7ab51bae0ad224b42eb6671d5e146095ea39e5346"
+        },
+        "village": {
+          "scene": "village",
+          "count": 140,
+          "sha256": "369f22217b81989fea0f81bb91e2dbead1ef307a4949ac508684ea68dc6903d1"
+        },
+        "restored-return": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        },
+        "postNo": {
+          "scene": "marelle_4",
+          "count": 10,
+          "sha256": "aa4d77aa506a7e8308f7a71d3357551bd02eaafbca7a249774ee2cd06312bbc0"
+        }
+      },
+      "equalToUK": [
+        "menu",
+        "intro",
+        "bedroom",
+        "walk",
+        "resume",
+        "atticfirst",
+        "atticdoor",
+        "atticright",
+        "bedroomreturn",
+        "arrival2a",
+        "arrival1",
+        "listen",
+        "cellarcheck",
+        "cellarstair",
+        "hall1",
+        "frontdoor",
+        "garden",
+        "out",
+        "village",
+        "restored-return",
+        "postNo"
+      ]
+    }
+  },
+  "matchingShots": [
+    "arrival1",
+    "arrival2a",
+    "atticdoor",
+    "atticfirst",
+    "atticright",
+    "bedroom",
+    "bedroomreturn",
+    "cellarcheck",
+    "cellarstair",
+    "frontdoor",
+    "garden",
+    "hall1",
+    "intro",
+    "listen",
+    "menu",
+    "out",
+    "postNo",
+    "restored-return",
+    "resume",
+    "village",
+    "walk"
+  ]
+}

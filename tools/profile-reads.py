@@ -20,4 +20,4 @@ for f in sorted(src.glob('*.json')):
         accessed.update(pages)
     print(f.stem,len(accessed)*1024, [len(a) for a in data.values()])
 d['pack']=hashlib.sha256(''.join(index['chunks']).encode()).hexdigest()
-Path('tools/reads.json').write_text(json.dumps(d,separators=(',',':'))+'\n')
+Path('tools/reads-p3.json' if 'en-GB-p3' in d['profiles'] else 'tools/reads.json').write_text(json.dumps(d,separators=(',',':'))+'\n')

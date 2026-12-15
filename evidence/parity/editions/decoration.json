@@ -1,0 +1,114 @@
+{
+ "nlit": {
+  "module": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+  "image": "working-media/discs/br/exe/D3D/Laura.exe",
+  "activeByte": "0x5d129c",
+  "availableByte": "0x5d1298",
+  "columnByte": "0x5abc1c",
+  "countDword": "0x5abcf4",
+  "optionsPointer": "0x5d12b0",
+  "offsets": {
+   "first": "0x2c",
+   "next": "0x28",
+   "value": "0x20",
+   "valueCount": "0x22"
+  },
+  "x86": {
+   "Proc_ChangeTexture": "522620: mov BYTE PTR ds:0x5d129c,0x1",
+   "Action_WaitEndOfDeco": "52bcb0: mov al,ds:0x5d129c",
+   "Cond_Deco_IsAvail": "516da0: mov cl,BYTE PTR ds:0x5d1298",
+   "exit": "41b5f2: mov BYTE PTR ds:0x5d129c,0x0",
+   "column": "41b2d3: movsx ecx,BYTE PTR ds:0x5abc1c",
+   "count": "41b2da: mov eax,ds:0x5abcf4",
+   "optionsPointer": "41b2f6: mov eax,ds:0x5d12b0",
+   "first": "41b2fd: mov edi,DWORD PTR [eax+0x2c]",
+   "next": "41b304: mov edi,DWORD PTR [edi+0x28]",
+   "value": "41b30a: movsx ebx,WORD PTR [edi+0x20]",
+   "valueCount": "41b30e: movsx esi,WORD PTR [edi+0x22]"
+  }
+ },
+ "efg": {
+  "module": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+  "image": "working-media/discs/efg/Exe/D3D/Laura.exe",
+  "activeByte": "0x5d1294",
+  "availableByte": "0x5d1290",
+  "columnByte": "0x5abc1c",
+  "countDword": "0x5abcf4",
+  "optionsPointer": "0x5d12a8",
+  "offsets": {
+   "first": "0x2c",
+   "next": "0x28",
+   "value": "0x20",
+   "valueCount": "0x22"
+  },
+  "x86": {
+   "Proc_ChangeTexture": "5225a0: mov BYTE PTR ds:0x5d1294,0x1",
+   "Action_WaitEndOfDeco": "52bc30: mov al,ds:0x5d1294",
+   "Cond_Deco_IsAvail": "516d20: mov cl,BYTE PTR ds:0x5d1290",
+   "exit": "41b5f2: mov BYTE PTR ds:0x5d1294,0x0",
+   "column": "41b2d3: movsx ecx,BYTE PTR ds:0x5abc1c",
+   "count": "41b2da: mov eax,ds:0x5abcf4",
+   "optionsPointer": "41b2f6: mov eax,ds:0x5d12a8",
+   "first": "41b2fd: mov edi,DWORD PTR [eax+0x2c]",
+   "next": "41b304: mov edi,DWORD PTR [edi+0x28]",
+   "value": "41b30a: movsx ebx,WORD PTR [edi+0x20]",
+   "valueCount": "41b30e: movsx esi,WORD PTR [edi+0x22]"
+  }
+ },
+ "esus": {
+  "module": "979e75c8ff1f5ff8eca94661c70513b59c6306d6d2a7eef353934f4600117e1b",
+  "image": "working-media/discs/esus/Exe/D3D/Laura.exe",
+  "activeByte": "0x5d1294",
+  "availableByte": "0x5d1290",
+  "columnByte": "0x5abc1c",
+  "countDword": "0x5abcf4",
+  "optionsPointer": "0x5d12a8",
+  "offsets": {
+   "first": "0x2c",
+   "next": "0x28",
+   "value": "0x20",
+   "valueCount": "0x22"
+  },
+  "x86": {
+   "Proc_ChangeTexture": "5225a0: mov BYTE PTR ds:0x5d1294,0x1",
+   "Action_WaitEndOfDeco": "52bc30: mov al,ds:0x5d1294",
+   "Cond_Deco_IsAvail": "516d20: mov cl,BYTE PTR ds:0x5d1290",
+   "exit": "41b5f2: mov BYTE PTR ds:0x5d1294,0x0",
+   "column": "41b2d3: movsx ecx,BYTE PTR ds:0x5abc1c",
+   "count": "41b2da: mov eax,ds:0x5abcf4",
+   "optionsPointer": "41b2f6: mov eax,ds:0x5d12a8",
+   "first": "41b2fd: mov edi,DWORD PTR [eax+0x2c]",
+   "next": "41b304: mov edi,DWORD PTR [edi+0x28]",
+   "value": "41b30a: movsx ebx,WORD PTR [edi+0x20]",
+   "valueCount": "41b30e: movsx esi,WORD PTR [edi+0x22]"
+  }
+ },
+ "p3": {
+  "module": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+  "image": "working-media/discs/p3/exe/D3D/Laura.exe",
+  "activeByte": "0x6064e4",
+  "availableByte": "0x6064e0",
+  "columnByte": "0x5e1271",
+  "countDword": "0x5e134c",
+  "optionsPointer": "0x606504",
+  "offsets": {
+   "first": "0x30",
+   "next": "0x3c",
+   "value": "0x24",
+   "valueCount": "0x26"
+  },
+  "x86": {
+   "Proc_ChangeTexture": "54f6d0: mov BYTE PTR ds:0x6064e4,0x1",
+   "Action_WaitEndOfDeco": "55a6f0: mov al,ds:0x6064e4",
+   "Cond_Deco_IsAvail": "542270: mov cl,BYTE PTR ds:0x6064e0",
+   "exit": "42168b: mov BYTE PTR ds:0x6064e4,0x0",
+   "column": "4211cb: movsx esi,BYTE PTR ds:0x5e1271",
+   "count": "4211c3: mov eax,ds:0x5e134c",
+   "optionsPointer": "4211e8: mov eax,ds:0x606504",
+   "first": "4211ed: mov ebp,DWORD PTR [eax+0x30]",
+   "next": "4211f9: mov ebp,DWORD PTR [ebp+0x3c]",
+   "value": "421202: movsx ebx,WORD PTR [ebp+0x24]",
+   "valueCount": "421206: movsx ecx,WORD PTR [ebp+0x26]"
+  }
+ }
+}

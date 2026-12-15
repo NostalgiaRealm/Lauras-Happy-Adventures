@@ -1,0 +1,291 @@
+{
+  "scope": "Private stock runs with 12 unmodified copies of UK files. The first run used the baseline INI section. The next two used the section read by the P3 program. Channel 4 cue 00400009 checked against all three decoded samples using normalized envelope correlation on the private output sink. The two letter language in a tag denotes the requested language.",
+  "runs": {
+    "p3-scope-fr": {
+      "source": "p3-scope-fr.json",
+      "language": {
+        "configuredSection": "LAURA",
+        "configured": "French",
+        "defaulted": true,
+        "effective": "English"
+      },
+      "matchedRecording": "English",
+      "actorSetsVsUK": {
+        "stockrestore": {
+          "control": 92,
+          "seen": 92,
+          "extra": [],
+          "missing": []
+        },
+        "bedroomreturn": {
+          "control": 90,
+          "seen": 90,
+          "extra": [],
+          "missing": []
+        },
+        "atticentrance": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        },
+        "scope": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        }
+      },
+      "channel2Floor": [
+        88209,
+        94329,
+        169384
+      ],
+      "introAudio": {
+        "English": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3463804,
+            "bytes": 159544,
+            "sha256": "a0914bbf2d6baa4f8e2c7afce076861a2caabd67ff06d1f7be059d9587558f88",
+            "rate": 44100,
+            "frames": 662232
+          },
+          "onset": 1.841,
+          "score": 0.8423
+        },
+        "French": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3517660,
+            "bytes": 138651,
+            "sha256": "acb921715a0fa842f9c0d819786164a80537ed2425a3f10fc0042ef2fcf4573e",
+            "rate": 44100,
+            "frames": 585392
+          },
+          "onset": 6.206,
+          "score": 0.1695
+        },
+        "German": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3557196,
+            "bytes": 115716,
+            "sha256": "6a984fdee2eda294e4ed39d630cab9b900846e2cd78f46ea516a549f80ddf6ae",
+            "rate": 44100,
+            "frames": 462906
+          },
+          "onset": 8.456,
+          "score": 0.2231
+        }
+      },
+      "screenshots": {
+        "retailmenu": "p3-scope-fr/retailmenu.webp",
+        "stocksaved": "p3-scope-fr/stocksaved.webp",
+        "stockrestore": "p3-scope-fr/stockrestore.webp",
+        "scope": "p3-scope-fr/scope.webp",
+        "east": "p3-scope-fr/east.webp",
+        "escape": "p3-scope-fr/escape.webp"
+      }
+    },
+    "p3-lens-fr": {
+      "source": "p3-lens-fr.json",
+      "language": {
+        "configuredSection": "LAURA P3",
+        "configured": "French",
+        "defaulted": false,
+        "effective": "French"
+      },
+      "matchedRecording": "French",
+      "actorSetsVsUK": {
+        "stockrestore": {
+          "control": 92,
+          "seen": 92,
+          "extra": [],
+          "missing": []
+        },
+        "bedroomreturn": {
+          "control": 90,
+          "seen": 90,
+          "extra": [],
+          "missing": []
+        },
+        "atticentrance": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        },
+        "scope": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        }
+      },
+      "channel2Floor": [
+        113015,
+        164490
+      ],
+      "introAudio": {
+        "English": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3463804,
+            "bytes": 159544,
+            "sha256": "a0914bbf2d6baa4f8e2c7afce076861a2caabd67ff06d1f7be059d9587558f88",
+            "rate": 44100,
+            "frames": 662232
+          },
+          "onset": 5.897,
+          "score": 0.1185
+        },
+        "French": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3517660,
+            "bytes": 138651,
+            "sha256": "acb921715a0fa842f9c0d819786164a80537ed2425a3f10fc0042ef2fcf4573e",
+            "rate": 44100,
+            "frames": 585392
+          },
+          "onset": 2.04,
+          "score": 0.8489
+        },
+        "German": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3557196,
+            "bytes": 115716,
+            "sha256": "6a984fdee2eda294e4ed39d630cab9b900846e2cd78f46ea516a549f80ddf6ae",
+            "rate": 44100,
+            "frames": 462906
+          },
+          "onset": 7.054,
+          "score": 0.2043
+        }
+      },
+      "screenshots": {
+        "retailmenu": "p3-lens-fr/retailmenu.webp",
+        "stocksaved": "p3-lens-fr/stocksaved.webp",
+        "stockrestore": "p3-lens-fr/stockrestore.webp",
+        "scope": "p3-lens-fr/scope.webp",
+        "east": "p3-lens-fr/east.webp",
+        "escape": "p3-lens-fr/escape.webp"
+      }
+    },
+    "p3-lens-de": {
+      "source": "p3-lens-de.json",
+      "language": {
+        "configuredSection": "LAURA P3",
+        "configured": "German",
+        "defaulted": false,
+        "effective": "German"
+      },
+      "matchedRecording": "German",
+      "actorSetsVsUK": {
+        "stockrestore": {
+          "control": 92,
+          "seen": 92,
+          "extra": [],
+          "missing": []
+        },
+        "bedroomreturn": {
+          "control": 90,
+          "seen": 90,
+          "extra": [],
+          "missing": []
+        },
+        "atticentrance": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        },
+        "scope": {
+          "control": 78,
+          "seen": 78,
+          "extra": [],
+          "missing": []
+        }
+      },
+      "channel2Floor": [
+        123482,
+        184574
+      ],
+      "introAudio": {
+        "English": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3463804,
+            "bytes": 159544,
+            "sha256": "a0914bbf2d6baa4f8e2c7afce076861a2caabd67ff06d1f7be059d9587558f88",
+            "rate": 44100,
+            "frames": 662232
+          },
+          "onset": 0.1,
+          "score": 0.1842
+        },
+        "French": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3517660,
+            "bytes": 138651,
+            "sha256": "acb921715a0fa842f9c0d819786164a80537ed2425a3f10fc0042ef2fcf4573e",
+            "rate": 44100,
+            "frames": 585392
+          },
+          "onset": 0.005,
+          "score": 0.1895
+        },
+        "German": {
+          "sample": {
+            "id": "00400009",
+            "bank": "Bnk_36.bnm",
+            "index": 69,
+            "name": "LAKKKK22.mpu",
+            "offset": 3557196,
+            "bytes": 115716,
+            "sha256": "6a984fdee2eda294e4ed39d630cab9b900846e2cd78f46ea516a549f80ddf6ae",
+            "rate": 44100,
+            "frames": 462906
+          },
+          "onset": 2.38,
+          "score": 0.908
+        }
+      },
+      "screenshots": {
+        "retailmenu": "p3-lens-de/retailmenu.webp",
+        "stocksaved": "p3-lens-de/stocksaved.webp",
+        "stockrestore": "p3-lens-de/stockrestore.webp",
+        "scope": "p3-lens-de/scope.webp",
+        "east": "p3-lens-de/east.webp",
+        "escape": "p3-lens-de/escape.webp"
+      }
+    }
+  }
+}

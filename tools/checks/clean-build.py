@@ -2,9 +2,10 @@
 import hashlib,json,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[2]
+version=json.loads((root/'package.json').read_text())['version']
 tree=(Path(sys.argv[1])/'dist').resolve()
 assert tree!=(root/'dist').resolve()
-manifest=root/'evidence/desktop/runtime.json'
+manifest=root/f'evidence/desktop/v{version}/runtime.json'
 expected=json.loads(manifest.read_text())['tree']
 observed={p.relative_to(tree).as_posix():dict(size=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in tree.rglob('*') if p.is_file()}
 if expected!=observed:

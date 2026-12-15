@@ -1,0 +1,775 @@
+[
+ {
+  "id": "0001",
+  "command": "start",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G15": 0,
+   "G16": 0,
+   "G17": 0,
+   "G18": 0,
+   "G19": 0,
+   "G20": 0,
+   "G21": 0,
+   "G22": 0,
+   "G23": 0,
+   "G24": 0,
+   "G25": 0,
+   "G26": 0,
+   "G27": 0,
+   "G28": 0,
+   "G29": 0,
+   "G30": 0,
+   "G31": 0,
+   "G32": 0,
+   "G33": 0,
+   "G34": 0,
+   "G35": 0,
+   "G36": 0,
+   "G37": 0,
+   "G38": 0,
+   "G39": 0,
+   "G40": 0,
+   "G41": 0,
+   "G42": 0,
+   "G43": 0,
+   "G44": 0,
+   "G45": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G48": 0,
+   "G49": 0,
+   "G50": 0,
+   "G51": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "G56": 0,
+   "G57": 0,
+   "G58": 0,
+   "G59": 0
+  },
+  "token": "dialogue-4"
+ },
+ {
+  "id": "0002",
+  "command": "pressure",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0003",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-6"
+ },
+ {
+  "id": "0004",
+  "command": "wait:1550",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1,
+  "token": "dialogue-6"
+ },
+ {
+  "id": "0005",
+  "command": "skip:2200",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0006",
+  "command": "ArrowDown:125:850",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 19,
+  "rule": 1
+ },
+ {
+  "id": "0007",
+  "command": "Enter",
+  "scene": "village",
+  "p": [
+   262.506,
+   -58.718,
+   3.191,
+   86.39
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 1,
+   "G14": 1,
+   "G22": 1,
+   "G23": 1,
+   "G24": 1,
+   "G25": 1,
+   "G26": 1,
+   "G28": 1,
+   "G29": 1,
+   "G31": 1,
+   "G33": 1,
+   "G34": 1,
+   "G35": 1,
+   "G36": 1,
+   "G37": 1,
+   "G39": 1,
+   "G40": 1,
+   "G46": 3,
+   "G47": 1,
+   "G48": 1,
+   "G50": 1,
+   "G51": 1,
+   "G54": 1,
+   "G55": [
+    3,
+    2,
+    1,
+    4,
+    5
+   ],
+   "G56": 1,
+   "G59": 1
+  }
+ },
+ {
+  "id": "0008",
+  "command": "wait:7100",
+  "scene": "village",
+  "p": [
+   262.506,
+   -58.718,
+   3.203,
+   86.39
+  ],
+  "mode": 9,
+  "rule": 10,
+  "token": "dialogue-12"
+ },
+ {
+  "id": "0009",
+  "command": "settle:11800",
+  "scene": "village",
+  "p": [
+   266.52,
+   -58.704,
+   3.203,
+   90.17
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0010",
+  "command": "shot:carmen-start",
+  "scene": "village",
+  "p": [
+   266.52,
+   -58.704,
+   3.203,
+   90.17
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "carmen-start.jpg"
+ },
+ {
+  "id": "0011",
+  "command": "run:273:-58",
+  "scene": "village",
+  "p": [
+   272.561,
+   -57.988,
+   3.206,
+   93.27
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0012",
+  "command": "run:279:-53",
+  "scene": "village",
+  "p": [
+   278.685,
+   -53.321,
+   3.211,
+   130.25
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0013",
+  "command": "near:iLaitier:1.55",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0014",
+  "command": "shot:car-milkman",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "car-milkman.jpg"
+ },
+ {
+  "id": "0015",
+  "command": "Tab",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0016",
+  "command": "wait:750",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0017",
+  "command": "ArrowDown",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0018",
+  "command": "wait:460",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0019",
+  "command": "shot:car-bottle-item",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1,
+  "image": "car-bottle-item.jpg"
+ },
+ {
+  "id": "0020",
+  "command": "Space",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0021",
+  "command": "wait:350",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 31,
+  "rule": 1
+ },
+ {
+  "id": "0022",
+  "command": "Tab",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0023",
+  "command": "wait:750",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0024",
+  "command": "settle:5000",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0025",
+  "command": "look:iLaitier",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-47"
+ },
+ {
+  "id": "0026",
+  "command": "shot:car-bottle-0",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -99.32
+  ],
+  "mode": 9,
+  "rule": 1,
+  "token": "dialogue-47",
+  "image": "car-bottle-0.jpg"
+ },
+ {
+  "id": "0027",
+  "command": "Space",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 10,
+  "token": "dialogue-47"
+ },
+ {
+  "id": "0028",
+  "command": "wait:750",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 9,
+  "flags": {
+   "G45": 1
+  },
+  "token": "dialogue-49"
+ },
+ {
+  "id": "0029",
+  "command": "shot:car-bottle-reply0",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-49",
+  "image": "car-bottle-reply0.jpg"
+ },
+ {
+  "id": "0030",
+  "command": "settle:14200",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0031",
+  "command": "shot:car-bottle-end0",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "car-bottle-end0.jpg"
+ },
+ {
+  "id": "0032",
+  "command": "look:iLaitier",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0033",
+  "command": "shot:car-bottle-1",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -98.22
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "car-bottle-1.jpg"
+ },
+ {
+  "id": "0034",
+  "command": "Space",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 10
+ },
+ {
+  "id": "0035",
+  "command": "wait:750",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-57"
+ },
+ {
+  "id": "0036",
+  "command": "shot:car-bottle-reply1",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 9,
+  "token": "dialogue-57",
+  "image": "car-bottle-reply1.jpg"
+ },
+ {
+  "id": "0037",
+  "command": "settle:14200",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0038",
+  "command": "shot:car-bottle-end1",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "car-bottle-end1.jpg"
+ },
+ {
+  "id": "0039",
+  "command": "bag:0",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 51
+ },
+ {
+  "id": "0040",
+  "command": "settle:4300",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0041",
+  "command": "Escape",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 15,
+  "rule": 1
+ },
+ {
+  "id": "0042",
+  "command": "wait:880",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-71"
+ },
+ {
+  "id": "0043",
+  "command": "ArrowDown:125:850",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-71"
+ },
+ {
+  "id": "0044",
+  "command": "ArrowDown:125:850",
+  "scene": "village",
+  "p": [
+   277.006,
+   -52.899,
+   3.209,
+   -97.76
+  ],
+  "mode": 15,
+  "rule": 1,
+  "token": "dialogue-74"
+ },
+ {
+  "id": "0045",
+  "command": "Enter",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 0,
+  "flags": {
+   "G13": 0,
+   "G14": 0,
+   "G22": 0,
+   "G23": 0,
+   "G24": 0,
+   "G25": 0,
+   "G26": 0,
+   "G28": 0,
+   "G29": 0,
+   "G31": 0,
+   "G33": 0,
+   "G34": 0,
+   "G35": 0,
+   "G36": 0,
+   "G37": 0,
+   "G39": 0,
+   "G40": 0,
+   "G45": 0,
+   "G46": 4294967295,
+   "G47": 0,
+   "G48": 0,
+   "G50": 0,
+   "G51": 0,
+   "G54": 5,
+   "G55": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "G56": 0,
+   "G59": 0
+  }
+ },
+ {
+  "id": "0046",
+  "command": "wait:5300",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ },
+ {
+  "id": "0047",
+  "command": "shot:menu-carmen",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1,
+  "image": "menu-carmen.jpg"
+ },
+ {
+  "id": "0048",
+  "command": "checkpoint:aftercarmen",
+  "scene": "marelle_4",
+  "p": [
+   -8.141,
+   -36.098,
+   10.865,
+   -23.77
+  ],
+  "mode": 9,
+  "rule": 1
+ }
+]

@@ -1,0 +1,4220 @@
+{
+ "scope": "Fresh physical-keyboard traversals. Excludes transferred saves. Actor IDs are from the live world at each capture. Timing, active inventory and moving actors may affect the set. Early Pentium III results have no actor list. The French and German runs marked English fallback test room transitions only. The new -locale runs verify their intended language.",
+ "actorControl": "tour-en-GB",
+ "p3ActorControl": "tour-en-GB-p3-locale",
+ "trials": [
+  {
+   "tag": "tour-de",
+   "locale": "de",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "de",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-de/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-de/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-de/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-de/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.845,
+      -3.8076,
+      7.7572,
+      -80.65
+     ],
+     "view": "tour-de/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3009,
+      2.0562,
+      7.7578,
+      108.31
+     ],
+     "view": "tour-de/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2501,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-de/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3647,
+      4.0019,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-de/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-de/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4465,
+      -2.8989,
+      0.9501,
+      176.84
+     ],
+     "view": "tour-de/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-de/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9983,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-de/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4427,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-de/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-de-p3",
+   "locale": "de-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "de-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3/menu.webp"
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-de-p3/intro.webp"
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7941,
+      -1.2974,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3/walk.webp"
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7941,
+      -1.2974,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7941,
+      -1.2974,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3/resume.webp"
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.8741,
+      -3.9677,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-de-p3/atticfirst.webp"
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3003,
+      2.0689,
+      7.7517,
+      107.88
+     ],
+     "view": "tour-de-p3/atticright.webp"
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.3021,
+      4.3648,
+      -0.1056,
+      -80.39
+     ],
+     "view": "tour-de-p3/bedroomreturn.webp"
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3488,
+      3.9926,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-de-p3/arrival2a.webp"
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1905,
+      4.5436,
+      -0.128,
+      -28.64
+     ],
+     "view": "tour-de-p3/arrival1.webp"
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.444,
+      -2.8904,
+      0.9431,
+      166.0
+     ],
+     "view": "tour-de-p3/cellarstair.webp"
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-de-p3/hall1.webp"
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0535,
+      6.1936,
+      0.0322,
+      92.93
+     ],
+     "view": "tour-de-p3/garden.webp"
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4698,
+      -58.7147,
+      3.2102,
+      92.92
+     ],
+     "view": "tour-de-p3/village.webp"
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3/restored-return.webp"
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA",
+    "configured": "German",
+    "defaulted": true,
+    "effective": "English"
+   },
+   "failure": "English fallback. The P3 program does not read Language in [LAURA].",
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-de-p3-locale",
+   "locale": "de-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "de-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3-locale/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3-locale/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-de-p3-locale/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7772,
+      -1.2612,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3-locale/walk.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7772,
+      -1.2612,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3-locale/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7772,
+      -1.2612,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-de-p3-locale/resume.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.9024,
+      -3.9629,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-de-p3-locale/atticfirst.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.2802,
+      2.0331,
+      7.7517,
+      108.85
+     ],
+     "view": "tour-de-p3-locale/atticright.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2883,
+      4.3632,
+      -0.1056,
+      -80.2
+     ],
+     "view": "tour-de-p3-locale/bedroomreturn.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3818,
+      3.9963,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-de-p3-locale/arrival2a.webp",
+     "actors": 92,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1863,
+      4.5449,
+      -0.128,
+      -28.6
+     ],
+     "view": "tour-de-p3-locale/arrival1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4444,
+      -2.9094,
+      0.9591,
+      166.44
+     ],
+     "view": "tour-de-p3-locale/cellarstair.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-de-p3-locale/hall1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0779,
+      6.1923,
+      0.0322,
+      92.92
+     ],
+     "view": "tour-de-p3-locale/garden.webp",
+     "actors": 189,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4483,
+      -58.7158,
+      3.2102,
+      92.91
+     ],
+     "view": "tour-de-p3-locale/village.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3-locale/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-de-p3-locale/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA P3",
+    "configured": "German",
+    "defaulted": false,
+    "effective": "German"
+   },
+   "failure": null,
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-en-BR",
+   "locale": "en-BR",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "en-BR",
+    "disc": "br",
+    "iso": "5fb83713352ef12bf99fe1544ff3b96ed2209160899632e620a7ca7b25e8f41b",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 385
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-BR/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-BR/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-BR/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-BR/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-BR/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-BR/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.8459,
+      -3.8116,
+      7.7572,
+      -80.84
+     ],
+     "view": "tour-en-BR/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3071,
+      2.0431,
+      7.7578,
+      108.82
+     ],
+     "view": "tour-en-BR/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2501,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-en-BR/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3486,
+      3.9904,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-en-BR/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1392,
+      4.5503,
+      -0.128,
+      -28.15
+     ],
+     "view": "tour-en-BR/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4466,
+      -2.8971,
+      0.9486,
+      176.85
+     ],
+     "view": "tour-en-BR/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-en-BR/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9976,
+      6.1965,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-en-BR/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4427,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-en-BR/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-BR/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-BR/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-en-GB",
+   "locale": "en-GB",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "en-GB",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-GB/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-GB/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-GB/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-GB/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      7.0183,
+      -4.0715,
+      7.7335,
+      12.18
+     ],
+     "view": "tour-en-GB/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3831,
+      2.0653,
+      7.7578,
+      108.95
+     ],
+     "view": "tour-en-GB/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2503,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-en-GB/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3598,
+      3.9922,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-en-GB/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-en-GB/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4469,
+      -2.8957,
+      0.9474,
+      176.88
+     ],
+     "view": "tour-en-GB/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-en-GB/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9981,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-en-GB/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4427,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-en-GB/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-en-GB-p3",
+   "locale": "en-GB-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "en-GB-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3/menu.webp"
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-GB-p3/intro.webp"
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7813,
+      -1.27,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3/walk.webp"
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7813,
+      -1.27,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7813,
+      -1.27,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3/resume.webp"
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.888,
+      -3.9669,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-en-GB-p3/atticfirst.webp"
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3155,
+      2.071,
+      7.7517,
+      107.98
+     ],
+     "view": "tour-en-GB-p3/atticright.webp"
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2491,
+      4.3569,
+      -0.1056,
+      -80.12
+     ],
+     "view": "tour-en-GB-p3/bedroomreturn.webp"
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3491,
+      3.9925,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-en-GB-p3/arrival2a.webp"
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1393,
+      4.5474,
+      -0.128,
+      -28.16
+     ],
+     "view": "tour-en-GB-p3/arrival1.webp"
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4436,
+      -2.9026,
+      0.9534,
+      166.16
+     ],
+     "view": "tour-en-GB-p3/cellarstair.webp"
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-en-GB-p3/hall1.webp"
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.081,
+      6.1916,
+      0.0322,
+      93.11
+     ],
+     "view": "tour-en-GB-p3/garden.webp"
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4655,
+      -58.7149,
+      3.2102,
+      92.91
+     ],
+     "view": "tour-en-GB-p3/village.webp"
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3/restored-return.webp"
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA",
+    "configured": "English",
+    "defaulted": true,
+    "effective": "English"
+   },
+   "failure": null,
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-en-GB-p3-locale",
+   "locale": "en-GB-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "en-GB-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3-locale/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3-locale/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-GB-p3-locale/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7794,
+      -1.2659,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3-locale/walk.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7794,
+      -1.2659,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3-locale/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7794,
+      -1.2659,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-en-GB-p3-locale/resume.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.8707,
+      -3.9667,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-en-GB-p3-locale/atticfirst.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.2983,
+      2.0777,
+      7.7517,
+      107.56
+     ],
+     "view": "tour-en-GB-p3-locale/atticright.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.271,
+      4.3612,
+      -0.1056,
+      -80.04
+     ],
+     "view": "tour-en-GB-p3-locale/bedroomreturn.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3826,
+      3.9957,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-en-GB-p3-locale/arrival2a.webp",
+     "actors": 92,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1703,
+      4.5443,
+      -0.128,
+      -28.46
+     ],
+     "view": "tour-en-GB-p3-locale/arrival1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4441,
+      -2.9078,
+      0.9577,
+      166.61
+     ],
+     "view": "tour-en-GB-p3-locale/cellarstair.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-en-GB-p3-locale/hall1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0494,
+      6.1937,
+      0.0322,
+      92.94
+     ],
+     "view": "tour-en-GB-p3-locale/garden.webp",
+     "actors": 189,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4847,
+      -58.7139,
+      3.2102,
+      92.9
+     ],
+     "view": "tour-en-GB-p3-locale/village.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3-locale/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-GB-p3-locale/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA P3",
+    "configured": "English",
+    "defaulted": false,
+    "effective": "English"
+   },
+   "failure": null,
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-en-US",
+   "locale": "en-US",
+   "runs": 1,
+   "exits": [
+    5
+   ],
+   "media": {
+    "locale": "en-US",
+    "disc": "esus",
+    "iso": "3ef639442211ce65a197c68d61ea508fde94c5e0be23466a0e1269409e9a00b5",
+    "exe": "979e75c8ff1f5ff8eca94661c70513b59c6306d6d2a7eef353934f4600117e1b",
+    "verifiedFiles": 385
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-US/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    }
+   },
+   "missing": [
+    "walk",
+    "pause",
+    "resume",
+    "atticfirst",
+    "atticright",
+    "bedroomreturn",
+    "arrival2a",
+    "arrival1",
+    "cellarstair",
+    "hall1",
+    "garden",
+    "village",
+    "restored-return",
+    "close-menu"
+   ],
+   "scenes": [
+    "intro",
+    "marelle_4"
+   ],
+   "p3Language": null,
+   "failure": "Wine unhandled page fault on entering 3rdfloor, tick zero. Debugger closed by Enter. Separate fresh retry.",
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-en-US-retry",
+   "locale": "en-US",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "en-US",
+    "disc": "esus",
+    "iso": "3ef639442211ce65a197c68d61ea508fde94c5e0be23466a0e1269409e9a00b5",
+    "exe": "979e75c8ff1f5ff8eca94661c70513b59c6306d6d2a7eef353934f4600117e1b",
+    "verifiedFiles": 385
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US-retry/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US-retry/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-en-US-retry/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-US-retry/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-US-retry/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-en-US-retry/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.1496,
+      -3.919,
+      7.7572,
+      -80.16
+     ],
+     "view": "tour-en-US-retry/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.2907,
+      2.0704,
+      7.7578,
+      107.73
+     ],
+     "view": "tour-en-US-retry/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2502,
+      4.3568,
+      -0.1043,
+      -79.9
+     ],
+     "view": "tour-en-US-retry/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3598,
+      3.9922,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-en-US-retry/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-en-US-retry/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4469,
+      -2.8957,
+      0.9474,
+      176.88
+     ],
+     "view": "tour-en-US-retry/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-en-US-retry/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9974,
+      6.1965,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-en-US-retry/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4427,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-en-US-retry/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US-retry/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-en-US-retry/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-es",
+   "locale": "es",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "es",
+    "disc": "esus",
+    "iso": "3ef639442211ce65a197c68d61ea508fde94c5e0be23466a0e1269409e9a00b5",
+    "exe": "979e75c8ff1f5ff8eca94661c70513b59c6306d6d2a7eef353934f4600117e1b",
+    "verifiedFiles": 385
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-es/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-es/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-es/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.8104,
+      -1.3321,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-es/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.8104,
+      -1.3321,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-es/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.8104,
+      -1.3321,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-es/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.1499,
+      -3.9207,
+      7.7572,
+      -80.34
+     ],
+     "view": "tour-es/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3265,
+      2.0779,
+      7.7578,
+      107.86
+     ],
+     "view": "tour-es/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2501,
+      4.3568,
+      -0.1043,
+      -79.9
+     ],
+     "view": "tour-es/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.362,
+      3.9944,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-es/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1571,
+      4.55,
+      -0.128,
+      -28.31
+     ],
+     "view": "tour-es/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4465,
+      -2.8989,
+      0.9501,
+      176.84
+     ],
+     "view": "tour-es/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-es/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9982,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-es/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4425,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-es/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-es/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-es/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-fr",
+   "locale": "fr",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "fr",
+    "disc": "efg",
+    "iso": "f226519cfae708214d6feae69ba571dd219a1ac26556d4bdcc9243bccec1fd3d",
+    "exe": "378090637a5d5c1c51404b9be37105b2b47d290765474803cc8001f25d09e21a",
+    "verifiedFiles": 420
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-fr/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-fr/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-fr/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-fr/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.4552,
+      -3.8802,
+      7.7572,
+      -81.1
+     ],
+     "view": "tour-fr/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.2879,
+      2.0715,
+      7.7578,
+      107.66
+     ],
+     "view": "tour-fr/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2503,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-fr/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3598,
+      3.9922,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-fr/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-fr/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4466,
+      -2.8972,
+      0.9487,
+      176.84
+     ],
+     "view": "tour-fr/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-fr/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9975,
+      6.1965,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-fr/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.5957,
+      -58.7081,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-fr/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-fr-p3",
+   "locale": "fr-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "fr-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3/menu.webp"
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-fr-p3/intro.webp"
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7834,
+      -1.2744,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3/walk.webp"
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7834,
+      -1.2744,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7834,
+      -1.2744,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3/resume.webp"
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.9008,
+      -3.9631,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-fr-p3/atticfirst.webp"
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.4085,
+      2.0873,
+      7.7517,
+      108.47
+     ],
+     "view": "tour-fr-p3/atticright.webp"
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.3096,
+      4.3676,
+      -0.1056,
+      -80.09
+     ],
+     "view": "tour-fr-p3/bedroomreturn.webp"
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3834,
+      3.9958,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-fr-p3/arrival2a.webp"
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1813,
+      4.546,
+      -0.128,
+      -28.55
+     ],
+     "view": "tour-fr-p3/arrival1.webp"
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4429,
+      -2.903,
+      0.9537,
+      166.08
+     ],
+     "view": "tour-fr-p3/cellarstair.webp"
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-fr-p3/hall1.webp"
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0767,
+      6.1918,
+      0.0322,
+      93.08
+     ],
+     "view": "tour-fr-p3/garden.webp"
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4749,
+      -58.7144,
+      3.2102,
+      92.9
+     ],
+     "view": "tour-fr-p3/village.webp"
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3/restored-return.webp"
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA",
+    "configured": "French",
+    "defaulted": true,
+    "effective": "English"
+   },
+   "failure": "English fallback. The P3 program does not read Language in [LAURA].",
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-fr-p3-locale",
+   "locale": "fr-p3",
+   "runs": 2,
+   "exits": [
+    255,
+    0
+   ],
+   "media": {
+    "locale": "fr-p3",
+    "disc": "p3",
+    "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+    "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "verifiedFiles": 435
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3-locale/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3-locale/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-fr-p3-locale/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7789,
+      -1.2649,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3-locale/walk.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7789,
+      -1.2649,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3-locale/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7789,
+      -1.2649,
+      -0.1056,
+      0.0
+     ],
+     "view": "tour-fr-p3-locale/resume.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.8474,
+      -3.9706,
+      7.7518,
+      -90.0
+     ],
+     "view": "tour-fr-p3-locale/atticfirst.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.2851,
+      2.0381,
+      7.7517,
+      108.74
+     ],
+     "view": "tour-fr-p3-locale/atticright.webp",
+     "actors": 78,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2832,
+      4.3628,
+      -0.1056,
+      -80.16
+     ],
+     "view": "tour-fr-p3-locale/bedroomreturn.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3842,
+      3.997,
+      -2.6657,
+      -45.0
+     ],
+     "view": "tour-fr-p3-locale/arrival2a.webp",
+     "actors": 92,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1602,
+      4.5479,
+      -0.128,
+      -28.35
+     ],
+     "view": "tour-fr-p3-locale/arrival1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4444,
+      -2.899,
+      0.9504,
+      166.31
+     ],
+     "view": "tour-fr-p3-locale/cellarstair.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1272,
+      -90.0
+     ],
+     "view": "tour-fr-p3-locale/hall1.webp",
+     "actors": 100,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0814,
+      6.1919,
+      0.0322,
+      92.99
+     ],
+     "view": "tour-fr-p3-locale/garden.webp",
+     "actors": 189,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4569,
+      -58.7154,
+      3.2102,
+      92.9
+     ],
+     "view": "tour-fr-p3-locale/village.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3-locale/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-fr-p3-locale/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": {
+    "configuredSection": "LAURA P3",
+    "configured": "French",
+    "defaulted": false,
+    "effective": "French"
+   },
+   "failure": null,
+   "privateCpuCompatibility": {
+    "address": "0x9540f8",
+    "offset": "0x2028f8",
+    "original": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+    "wineOnly": "3415694fe111c5cd75114df63871c87cbb9d970254c15a62afd5843103f03ce1",
+    "source": "GenuineIntel",
+    "host": "AuthenticAMD",
+    "PECodeUnchanged": true
+   }
+  },
+  {
+   "tag": "tour-it",
+   "locale": "it",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "it",
+    "disc": "nlit",
+    "iso": "15c8ca2571a8036bb79e9bcbbe9abcab0aaeeff67c588a721e1afaaefc5d4d31",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 388
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-it/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-it/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-it/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-it/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-it/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-it/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.8465,
+      -3.9752,
+      7.7572,
+      -81.03
+     ],
+     "view": "tour-it/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3023,
+      2.0473,
+      7.7578,
+      108.63
+     ],
+     "view": "tour-it/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2503,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-it/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3616,
+      3.9929,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-it/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-it/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4465,
+      -2.8993,
+      0.9505,
+      176.84
+     ],
+     "view": "tour-it/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-it/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9983,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-it/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4425,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-it/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-it/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-it/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-nl",
+   "locale": "nl",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "nl",
+    "disc": "nlit",
+    "iso": "15c8ca2571a8036bb79e9bcbbe9abcab0aaeeff67c588a721e1afaaefc5d4d31",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 388
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-nl/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-nl/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-nl/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-nl/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-nl/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-nl/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      7.0184,
+      -4.0716,
+      7.7335,
+      12.18
+     ],
+     "view": "tour-nl/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3048,
+      2.016,
+      7.7578,
+      109.69
+     ],
+     "view": "tour-nl/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2503,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-nl/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3598,
+      3.9922,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-nl/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-nl/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4469,
+      -2.8957,
+      0.9474,
+      176.88
+     ],
+     "view": "tour-nl/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-nl/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -6.0051,
+      6.196,
+      0.0322,
+      93.17
+     ],
+     "view": "tour-nl/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4427,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-nl/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-nl/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-nl/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-pt-BR",
+   "locale": "pt-BR",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "pt-BR",
+    "disc": "br",
+    "iso": "5fb83713352ef12bf99fe1544ff3b96ed2209160899632e620a7ca7b25e8f41b",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 385
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-BR/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-BR/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-pt-BR/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-BR/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-BR/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-BR/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.1492,
+      -3.9171,
+      7.7572,
+      -79.96
+     ],
+     "view": "tour-pt-BR/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3002,
+      2.0568,
+      7.7578,
+      108.28
+     ],
+     "view": "tour-pt-BR/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2502,
+      4.3568,
+      -0.1043,
+      -79.91
+     ],
+     "view": "tour-pt-BR/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3598,
+      3.9922,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-pt-BR/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1571,
+      4.55,
+      -0.128,
+      -28.31
+     ],
+     "view": "tour-pt-BR/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4465,
+      -2.8989,
+      0.9501,
+      176.84
+     ],
+     "view": "tour-pt-BR/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-pt-BR/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9982,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-pt-BR/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.4425,
+      -58.7161,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-pt-BR/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-BR/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-BR/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  },
+  {
+   "tag": "tour-pt-PT",
+   "locale": "pt-PT",
+   "runs": 1,
+   "exits": [
+    0
+   ],
+   "media": {
+    "locale": "pt-PT",
+    "disc": "pt",
+    "iso": "794c20cac7ff196ef97b1f167209a266389f2739de6deb2ae9eff82dd4550a8c",
+    "exe": "440b3af6ed35f2977d6451458c5c101704bea775af27597f5abc4f733f2903f0",
+    "verifiedFiles": 370
+   },
+   "modes": {
+    "menu": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-PT/menu.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "notebook": {
+     "scene": "marelle_4",
+     "mode": 19,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-PT/notebook.webp"
+    },
+    "intro": {
+     "scene": "intro",
+     "mode": 9,
+     "position": [
+      107.639,
+      12.7762,
+      -3.1753,
+      -69.67
+     ],
+     "view": "tour-pt-PT/intro.webp",
+     "actors": 82,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "walk": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-PT/walk.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "pause": {
+     "scene": "3rdfloor",
+     "mode": 15,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-PT/pause.webp"
+    },
+    "resume": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      4.7736,
+      -1.2536,
+      -0.088,
+      0.0
+     ],
+     "view": "tour-pt-PT/resume.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticfirst": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      5.0205,
+      -3.9481,
+      7.7572,
+      -81.08
+     ],
+     "view": "tour-pt-PT/atticfirst.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "atticright": {
+     "scene": "grenier",
+     "mode": 9,
+     "position": [
+      4.3211,
+      2.0571,
+      7.7578,
+      108.51
+     ],
+     "view": "tour-pt-PT/atticright.webp",
+     "actors": 76,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "bedroomreturn": {
+     "scene": "3rdfloor",
+     "mode": 9,
+     "position": [
+      8.2504,
+      4.3569,
+      -0.1043,
+      -79.9
+     ],
+     "view": "tour-pt-PT/bedroomreturn.webp",
+     "actors": 87,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival2a": {
+     "scene": "2etage",
+     "mode": 9,
+     "position": [
+      5.3615,
+      3.9937,
+      -2.6476,
+      -45.0
+     ],
+     "view": "tour-pt-PT/arrival2a.webp",
+     "actors": 90,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "arrival1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      8.1615,
+      4.5488,
+      -0.128,
+      -28.36
+     ],
+     "view": "tour-pt-PT/arrival1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "cellarstair": {
+     "scene": "cave",
+     "mode": 9,
+     "position": [
+      8.4465,
+      -2.8988,
+      0.9501,
+      176.84
+     ],
+     "view": "tour-pt-PT/cellarstair.webp",
+     "actors": 85,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "hall1": {
+     "scene": "1etage",
+     "mode": 9,
+     "position": [
+      7.9172,
+      0.7438,
+      -0.1273,
+      -90.0
+     ],
+     "view": "tour-pt-PT/hall1.webp",
+     "actors": 96,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "garden": {
+     "scene": "jardin",
+     "mode": 9,
+     "position": [
+      -5.9982,
+      6.1964,
+      0.0322,
+      93.18
+     ],
+     "view": "tour-pt-PT/garden.webp",
+     "actors": 140,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "village": {
+     "scene": "village",
+     "mode": 9,
+     "position": [
+      266.5957,
+      -58.7081,
+      3.2034,
+      93.01
+     ],
+     "view": "tour-pt-PT/village.webp",
+     "actors": 97,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "restored-return": {
+     "scene": "marelle_4",
+     "mode": 9,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-PT/restored-return.webp",
+     "actors": 10,
+     "extraIds": [],
+     "absentIds": []
+    },
+    "close-menu": {
+     "scene": "marelle_4",
+     "mode": 15,
+     "position": [
+      -8.1407,
+      -36.0984,
+      10.8646,
+      -23.74
+     ],
+     "view": "tour-pt-PT/close-menu.webp"
+    }
+   },
+   "missing": [],
+   "scenes": [
+    "1etage",
+    "2etage",
+    "3rdfloor",
+    "cave",
+    "grenier",
+    "intro",
+    "jardin",
+    "marelle_4",
+    "village"
+   ],
+   "p3Language": null,
+   "failure": null,
+   "privateCpuCompatibility": null
+  }
+ ]
+}

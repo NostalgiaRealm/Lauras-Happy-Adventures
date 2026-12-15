@@ -1,0 +1,144 @@
+{
+  "samples": {
+    "English": {
+      "sample": {
+        "id": "00400009",
+        "bank": "Bnk_36.bnm",
+        "index": 69,
+        "name": "LAKKKK22.mpu",
+        "offset": 3463804,
+        "bytes": 159544,
+        "sha256": "a0914bbf2d6baa4f8e2c7afce076861a2caabd67ff06d1f7be059d9587558f88"
+      },
+      "sha256": "c9b230ca74b48c7f039e3ddfb1e5edfaa3e497aa8442a75019790a9caea184ea"
+    },
+    "French": {
+      "sample": {
+        "id": "00400009",
+        "bank": "Bnk_36.bnm",
+        "index": 69,
+        "name": "LAKKKK22.mpu",
+        "offset": 3517660,
+        "bytes": 138651,
+        "sha256": "acb921715a0fa842f9c0d819786164a80537ed2425a3f10fc0042ef2fcf4573e"
+      },
+      "sha256": "77e1cfc7dbeb39e179e08d828bec8bf3b2d4895628a0da255274622a44e52bc7"
+    },
+    "German": {
+      "sample": {
+        "id": "00400009",
+        "bank": "Bnk_36.bnm",
+        "index": 69,
+        "name": "LAKKKK22.mpu",
+        "offset": 3557196,
+        "bytes": 115716,
+        "sha256": "6a984fdee2eda294e4ed39d630cab9b900846e2cd78f46ea516a549f80ddf6ae"
+      },
+      "sha256": "8bd217ebb3a960b39615f67b4348f0526becd9650a6b4b2d7f223135dcbe5f31"
+    }
+  },
+  "results": {
+    "lensen": {
+      "language": {
+        "family": "p3",
+        "locale": "en-GB-p3",
+        "requested": "English",
+        "address": "815540",
+        "actual": "English"
+      },
+      "step": "0047",
+      "capture": {
+        "formats": [
+          "22050/2/16"
+        ],
+        "bytes": 2036320
+      },
+      "pcm_sha256": "4dd1a17a5d78862ed1d9d8b07fd09e50479382f0e38141d8f07b966fbbe45c19",
+      "matches": {
+        "English": {
+          "clip": "English.wav",
+          "onset_s": 1.257,
+          "normalized_envelope_correlation": 0.9716
+        },
+        "French": {
+          "clip": "French.wav",
+          "onset_s": 7.867,
+          "normalized_envelope_correlation": 0.1322
+        },
+        "German": {
+          "clip": "German.wav",
+          "onset_s": 6.535,
+          "normalized_envelope_correlation": 0.2242
+        }
+      }
+    },
+    "lensfr": {
+      "language": {
+        "family": "p3",
+        "locale": "fr-p3",
+        "requested": "French",
+        "address": "815540",
+        "actual": "French"
+      },
+      "step": "0059",
+      "capture": {
+        "formats": [
+          "22050/2/16"
+        ],
+        "bytes": 2036320
+      },
+      "pcm_sha256": "999219723b4faf2db873427b9503c74b4bcb9079609b17e23a861185212fafbc",
+      "matches": {
+        "English": {
+          "clip": "English.wav",
+          "onset_s": 4.575,
+          "normalized_envelope_correlation": 0.1607
+        },
+        "French": {
+          "clip": "French.wav",
+          "onset_s": 1.417,
+          "normalized_envelope_correlation": 0.9437
+        },
+        "German": {
+          "clip": "German.wav",
+          "onset_s": 6.435,
+          "normalized_envelope_correlation": 0.2249
+        }
+      }
+    },
+    "lensde": {
+      "language": {
+        "family": "p3",
+        "locale": "de-p3",
+        "requested": "German",
+        "address": "815540",
+        "actual": "German"
+      },
+      "step": "0047",
+      "capture": {
+        "formats": [
+          "22050/2/16"
+        ],
+        "bytes": 2036320
+      },
+      "pcm_sha256": "a72586c1620b8d7e18a30cdcbc5da1b373757194c28136d4d1095d6e6267fd69",
+      "matches": {
+        "English": {
+          "clip": "English.wav",
+          "onset_s": 2.579,
+          "normalized_envelope_correlation": 0.1795
+        },
+        "French": {
+          "clip": "French.wav",
+          "onset_s": 2.619,
+          "normalized_envelope_correlation": 0.1578
+        },
+        "German": {
+          "clip": "German.wav",
+          "onset_s": 1.247,
+          "normalized_envelope_correlation": 0.9864
+        }
+      }
+    }
+  }
+}

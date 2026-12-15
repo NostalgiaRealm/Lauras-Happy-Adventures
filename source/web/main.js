@@ -1,14 +1,25 @@
+import {createPlaybackClock} from './playback.js';
 import {CutsceneSkipInput} from './skip-input.js';
 import {controls} from './controls.js';
+import {displaySettings} from './display.js';
 const $=id=>document.getElementById(id);
 const query=new URLSearchParams(location.search),debug=query.has('debug');
 const languages={'nl':['Nederlands','Overslaan','Laden'],'en-GB':['English (UK)','Skip','Loading'],'en-US':['English (US)','Skip','Loading'],'fr':['Français','Passer','Chargement'],'de':['Deutsch','Überspringen','Laden'],'it':['Italiano','Salta','Caricamento'],'es':['Español','Saltar','Cargando'],'pt-BR':['Português (Brasil)','Pular','Carregando'],'pt-PT':['Português (Portugal)','Saltar','A carregar']};
-const resolution=$('resolution'),samples=$('samples'),mobile=$('mobile'),settings=$('settings');
-let worker,locale,frame,token,context,head=0,closing=false;
+// The three purple-disc releases have additional actors and dialogue.
+// Keep their files and saves distinct even where the spoken language matches.
+if($('languages').hasAttribute('data-p3')){
+  for(const id of ['en-GB','fr','de']){
+    const [label,skip,loading]=languages[id];
+    languages[id+'-p3']=[label+' · Pentium III',skip,loading];
+  }
+}
+const mobile=$('mobile'),settings=$('settings');
+let worker,locale,frame,token,context,closing=false;
+const playback=createPlaybackClock();
 const activeSources=new Set(), held=new Map();
 const send=(kind,data={})=>worker?.postMessage({kind,...data});
 const skipper=new CutsceneSkipInput(t=>send('skip',{token:t}));
-const stopAudio=()=>{for(const s of activeSources)s.stop();activeSources.clear();head=0;};
+const stopAudio=()=>{for(const s of activeSources)s.stop();activeSources.clear();playback.clear();};
 function audio({bytes,rate,channels,bits}){
   if(!context||context.state!=='running')return;
   const samples=bits===16?new Int16Array(bytes.buffer,bytes.byteOffset,bytes.byteLength/2):bytes;
@@ -22,8 +33,7 @@ function audio({bytes,rate,channels,bits}){
   const s=context.createBufferSource();
   s.buffer=b;s.connect(context.destination);
   s.onended=()=>activeSources.delete(s);activeSources.add(s);
-  if(head<context.currentTime||head>context.currentTime+0.6)head=context.currentTime+0.022;
-  s.start(head);head+=b.duration;
+  s.start(playback.schedule(context.currentTime,b.duration));
 }
 function key(code,down,source,letter){
   if(!worker||settings.open||closing)return;
@@ -37,7 +47,8 @@ function closeSession(){
   $('surface').replaceChildren();$('choose').hidden=false;
   $('unmute').hidden=$('home').hidden=$('status').hidden=$('skip').hidden=true;
   held.clear();skipper.blur();input.update(null,false,locale);
-  $('languages').querySelector('[lang="'+locale+'"]')?.focus({preventScroll:true});
+  display.resize();
+  $('languages').querySelector('[data-profile="'+locale+'"]')?.focus({preventScroll:true});
 }
 function home(){
   if(!worker||closing)return;
@@ -45,48 +56,64 @@ function home(){
   const current=worker;
   setTimeout(()=>{if(worker===current && closing)closeSession();},3000);
 }
-const input=controls({key,home,skip:down=>skipper.update('pad',down,token)});
+const input=controls({key,home,skip:down=>skipper.update('pad',down,token),
+  settings:action=>action==='open'?openSettings(true):display.navigate(action)});
 function sync(){input.update(settings.open?null:frame,mobile.checked&&!settings.open,locale);}
 function reset(){held.clear();skipper.blur();send('reset');input.reset();}
-const prefs='laura.display.v1';
-let saved={};
-try{saved=JSON.parse(localStorage.getItem(prefs)||'{}');}catch{}
-for(const n of [360,480,600,720,900,1080,1440])resolution.add(new Option(n+'p',n));
-for(const n of [2,4,8])samples.add(new Option(n+'×',n));
-resolution.value=saved.height||0;samples.value=saved.msaa||0;
-mobile.checked=saved.touch??(navigator.maxTouchPoints>0);
-function dimensions(){
-  const {clientWidth:w,clientHeight:h}=$('stage');
-  const height=+resolution.value||Math.round(h*devicePixelRatio);
-  return {width:Math.max(1,Math.round(height*w/Math.max(1,h))),height:Math.max(1,height),msaa:+samples.value};
+const display=displaySettings(sync,d=>{
+  if(!worker)return false;
+  send('resize',d);
+  return true;
+});
+function openSettings(pad=false){
+  if(settings.open)return;
+  reset();settings.showModal();sync();
+  settings.scrollTop=0;
+  if(pad)display.navigate('first');
 }
-function showGraphics(info){
-  const valid=info.supportedSamples;
-  for(const opt of samples.options)opt.disabled=+opt.value!==0&&!valid.includes(+opt.value);
-  const effective=info.samples?info.samples+'×':'Off';
-  $('actual').value=info.width+' × '+info.height+' · MSAA '+effective;
-}
-function resize(){
-  const d=dimensions();
-  if(worker)send('resize',d);
-  else $('actual').value=d.width+' × '+d.height;
-}
-for(const el of [resolution,samples,mobile])el.onchange=()=>{
-  try{localStorage.setItem(prefs,JSON.stringify({height:+resolution.value,msaa:+samples.value,touch:mobile.checked}));}catch{}
-  sync();resize();
+$('graphics').onclick=()=>openSettings();
+settings.onclose=()=>{
+  display.clearFocus();
+  sync();
+  const target=worker?$('surface').querySelector('canvas'):$('languages').querySelector('[data-profile="'+(locale||'nl')+'"]');
+  target?.focus({preventScroll:true});
 };
-new ResizeObserver(resize).observe($('stage'));
-window.addEventListener('resize',resize);
-document.addEventListener('fullscreenchange',resize);
-$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await $('stage').requestFullscreen();}catch{}};
-$('graphics').onclick=()=>{reset();settings.showModal();sync();};
-settings.onclose=()=>{sync();document.activeElement?.blur();};
+// The fullscreen button remains available when the cogwheel is hidden.
+// Consume the click generated by a long press, including on touchscreens.
+const full=$('full');
+let fullTimer,longPress=false;
+full.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  clearTimeout(fullTimer);
+  longPress=false;
+  full.setPointerCapture(e.pointerId);
+  fullTimer=setTimeout(()=>{longPress=true;openSettings();},600);
+};
+for(const event of ['pointerup','pointercancel','lostpointercapture']){
+  full.addEventListener(event,e=>{if(e.isPrimary)clearTimeout(fullTimer);});
+}
+full.oncontextmenu=e=>e.preventDefault();
+full.onclick=async e=>{
+  if(longPress&&e.detail){longPress=false;return;}
+  try{if(document.fullscreenElement)await document.exitFullscreen();else await $('stage').requestFullscreen();}catch{}
+};
 $('home').onclick=home;
 $('skip').onclick=()=>skipper.click(token);
-window.addEventListener('blur',reset);
+let f9Held=false;
+window.addEventListener('blur',()=>{f9Held=false;clearTimeout(fullTimer);reset();});
+for(const type of ['keydown','keyup'])window.addEventListener(type,e=>{
+  if(e.code!=='F9'&&e.key!=='F9')return;
+  e.preventDefault();e.stopImmediatePropagation();
+  const down=type==='keydown';
+  if(down&&!f9Held&&!e.repeat)display.toggleCog();
+  f9Held=down;
+},true);
 window.addEventListener('pointerdown',e=>{
   context?.resume();
   if(!worker||settings.open||!token||e.target.closest('nav,dialog'))return;
+  // Spoken decoration tips can overlap a selection. The direction pad
+  // must still move the cursor, just like the original arrow keys.
+  if(frame?.decorating && e.target.closest('#stick'))return;
   if(e.pointerType==='touch'||e.target.tagName==='CANVAS'){
     e.stopImmediatePropagation();e.preventDefault();
     skipper.update('pointer'+e.pointerId,true,token);
@@ -116,12 +143,15 @@ function status(text){$('status').hidden=false;$('status').textContent=text;}
 function launch(id){
   if(worker)return;
   locale=id;document.activeElement?.blur();
+  display.localize(id,languages[id][1]);
   context??=new AudioContext();
   context.onstatechange=()=>{$('unmute').hidden=!worker||context.state==='running';};
   $('unmute').onclick=()=>context.resume();
+  playback.reset();
   context.resume();stopAudio();
   setTimeout(()=>context.onstatechange(),400);
   const canvas=document.createElement('canvas');
+  canvas.tabIndex=-1;
   canvas.setAttribute('aria-label','Laura’s Happy Adventures');
   $('surface').replaceChildren(canvas);
   $('choose').hidden=true;$('home').hidden=false;
@@ -142,19 +172,20 @@ function launch(id){
         break;
       case 'state':frame=d;sync();break;
       case 'skip':token=d.token;$('skip').hidden=!token;break;
-      case 'present':$('status').hidden=true;showGraphics(d.info);break;
-      case 'graphics':showGraphics(d.info);break;
+      case 'present':$('status').hidden=true;display.showGraphics(d.info);break;
+      case 'graphics':display.showGraphics(d.info);break;
       case 'audio':audio(d);break;
       case 'clearAudio':stopAudio();break;
       case 'error':console.error(d);status(d.message.split('\n')[0]);break;
       case 'exit':closeSession();break;
     }
   };
-  const display=canvas.transferControlToOffscreen();
-  worker.postMessage({kind:'open',locale,canvas:display,base:new URL('./',location.href).href,
-    ...dimensions(),fallback:query.has('fallback'),baseline:query.has('baseline'),debug,logReads:query.has('reads')},[display]);
+  const surface=canvas.transferControlToOffscreen();
+  worker.postMessage({kind:'open',locale,canvas:surface,base:new URL('./',location.href).href,
+    ...display.dimensions(),fallback:query.has('fallback'),baseline:query.has('baseline'),debug,logReads:query.has('reads')},[surface]);
 }
 for(const [id,[name]] of Object.entries(languages)){
-  const b=document.createElement('button');b.textContent=name;b.lang=id;
+  const b=document.createElement('button');b.textContent=name;b.dataset.profile=id;
+  b.lang=id.replace(/-p3$/,'-x-p3');
   b.onclick=()=>launch(id);$('languages').append(b);
 }

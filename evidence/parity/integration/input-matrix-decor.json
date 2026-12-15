@@ -1,0 +1,322 @@
+{
+  "files": 875,
+  "manifest": "6c5ceea2b3c8addd5c331884d6fd85841834c8413119fbac6f6d69b361facfc8",
+  "engineIndex": "6a513c64bb292dda66aab66cc44a7da90ce2e6a5b97722018495fa90190b2a24",
+  "stages": [
+    "title",
+    "book",
+    "opened",
+    "name",
+    "intro",
+    "room",
+    "bag",
+    "pause",
+    "resume",
+    "chooser"
+  ],
+  "scenes": [
+    "marelle_4",
+    "marelle_4",
+    "marelle_4",
+    "marelle_4",
+    "intro",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor",
+    "3rdfloor"
+  ],
+  "hardware": "Chrome touch events, software gamepad polling",
+  "passed": 16,
+  "planned": 16,
+  "runs": {
+    "de": {
+      "log": "controls-decor/de.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3998720,
+      "bagImage": "controls-decor/de-bag.jpg"
+    },
+    "de-p3": {
+      "log": "controls-decor/de-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3992560,
+      "bagImage": "controls-decor/de-p3-bag.jpg"
+    },
+    "en-GB": {
+      "log": "controls-decor/en-GB.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4000480,
+      "bagImage": "controls-decor/en-GB-bag.jpg"
+    },
+    "en-GB-p3": {
+      "log": "controls-decor/en-GB-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4011040,
+      "bagImage": "controls-decor/en-GB-p3-bag.jpg"
+    },
+    "en-US": {
+      "log": "controls-decor/en-US.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4005760,
+      "bagImage": "controls-decor/en-US-bag.jpg"
+    },
+    "es": {
+      "log": "controls-decor/es.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4009280,
+      "bagImage": "controls-decor/es-bag.jpg"
+    },
+    "fr": {
+      "log": "controls-decor/fr.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4005760,
+      "bagImage": "controls-decor/fr-bag.jpg"
+    },
+    "fr-p3": {
+      "log": "controls-decor/fr-p3.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3980240,
+      "bagImage": "controls-decor/fr-p3-bag.jpg"
+    },
+    "it": {
+      "log": "controls-decor/it.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4011920,
+      "bagImage": "controls-decor/it-bag.jpg"
+    },
+    "nl": {
+      "log": "controls-decor/nl.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4004000,
+      "bagImage": "controls-decor/nl-bag.jpg"
+    },
+    "pt-BR": {
+      "log": "controls-decor/pt-BR.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4003120,
+      "bagImage": "controls-decor/pt-BR-bag.jpg"
+    },
+    "pt-PT": {
+      "log": "controls-decor/pt-PT.json",
+      "api": "JSPI",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 4021600,
+      "bagImage": "controls-decor/pt-PT-bag.jpg"
+    },
+    "en-GB-fallback": {
+      "log": "controls-decor/en-GB-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3951200,
+      "bagImage": "controls-decor/en-GB-fallback-bag.jpg"
+    },
+    "nl-fallback": {
+      "log": "controls-decor/nl-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3961760,
+      "bagImage": "controls-decor/nl-fallback-bag.jpg"
+    },
+    "en-US-fallback": {
+      "log": "controls-decor/en-US-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        31,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3970560,
+      "bagImage": "controls-decor/en-US-fallback-bag.jpg"
+    },
+    "en-GB-p3-fallback": {
+      "log": "controls-decor/en-GB-p3-fallback.json",
+      "api": "Asyncify",
+      "modes": [
+        9,
+        19,
+        19,
+        19,
+        9,
+        9,
+        37,
+        15,
+        9,
+        9
+      ],
+      "audioBytesOnResume": 3961760,
+      "bagImage": "controls-decor/en-GB-p3-fallback-bag.jpg"
+    }
+  }
+}

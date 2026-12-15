@@ -1,0 +1,26 @@
+settle:14500 ArrowUp:370 settle:5000 shot:autobegin watch:780 shot:autoend checkpoint:idle
+reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:idlereload
+reload wait:1500 Enter wait:1550 skip:2200 ArrowDown:125:850 Enter wait:7100 settle:11800 shot:idlereload
+pad:12:400 shot:padforward pad:13:410 pad:14:340 pad:15:340 shot:padturn pad:4:215 shot:padjump wait:1350 turn:0 pad:5+12:415 shot:padrun pad:13:810 pad:3:240 wait:600 shot:padbag pad:1:250 wait:850 shot:padclose pad:1:230 wait:620 shot:padpause pad:0:270 wait:680 shot:padresume
+pad:2:180 settle:6300 pad:13:1280 pad:12:400 shot:forward2 pad:3:240 wait:670 shot:padbag2 pad:1:250 wait:850 shot:padclose2 pad:1:230 wait:620 shot:padpause2 pad:0:270 wait:680 shot:padresume2
+pad:2:160 skip:2400 pad:1:250 wait:850 shot:padclosed3 pad:1:250 wait:750 shot:padpaused3 pad:2:165 skip:1800 pad:0:270 wait:680 shot:padresumed3
+stick:0,.74:500 stick:-.68,0:325 stick:.68,0:325 stick:0,-.55:425 shot:touchwalk tap:jump:365 shot:touchjump wait:1260 stick:0,-.98:375 shot:touchrun settle:7500 tap:bag:700 skip:2900 shot:touchbag tap:bag:710 tap:pause:620 skip:2300 shot:touchpause tap:ok:800 shot:touchresume
+go:5.54:-2.77 go:5.78:.25 look:iBabyBottle settle:5300 tap:use:350 settle:6500 shot:touchbottle tap:bag:700 skip:2900 shot:touchbottleslot tap:use:510 tap:bag:770 settle:5200 shot:touchheld pad:3:235 wait:850 pad:0:225 wait:620 pad:3:225 settle:6500 shot:padputback
+go:5.52:1.85:.14 turn:0 ArrowUp:610:620 shot:keywalk go:5.52:1.85:.14 turn:0 CapsLock:140 ArrowUp:610:620 shot:keycaps CapsLock:145 go:5.52:1.85:.14 turn:0 stick:0,-.60:610 wait:620 shot:slowtouch go:5.52:1.85:.14 turn:0 stick:0,-.98:610 wait:620 shot:fasttouch
+go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:4000 settle:5500 go:4.29:-3.66 go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-2.91:3.74:.12 turn:180 settle:6300 shot:parentscloset tap:use:430 settle:8500 shot:parentsleft
+go:-5.34:2.41 wait:1850 go:-3.24:2.75 go:-2.89:3.85:.07 turn:180 tap:use:430 settle:9600 shot:parentsinside
+go:-2.115:3.74:.11 turn:180 pad:0:200 settle:7400 shot:parentsboth go:-4.7:2.31 wait:1260 face:-2.5:4.9 shot:parentsclosed go:-2.12:3.83:.11 turn:180 pad:0:215 settle:10100 shot:parentsright
+go:-5.62:2.48 wait:2100 go:-3.29:2.76 go:-2.165:3.77:.07 turn:180 settle:6300 shot:parentsrightfacing pad:0:225 settle:9700 shot:parentsright2
+go:-.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.62:2.48 wait:2100 go:-3.29:2.76 go:-2.165:4.03:.07 turn:180 settle:6300 shot:parentsoutsideguard tap:use:430 settle:9600 shot:parentsright3
+go:-2.165:4.026:.06 turn:155 settle:5200 tap:use:430 settle:8600 shot:parentsright4
+go:-5.62:2.48 wait:1800 go:-3.29:2.76 go:-2.165:4.026:.06 turn:155 settle:5200 tap:use:430 settle:8600 shot:parentsright5
+go:-5.62:2.48 wait:1800 go:-3.29:2.76 go:-2.012:4.026:.045 turn:171 settle:5200 Space settle:9500 shot:parentsright6
+go:-2.61:4.047:.055 turn:-160 Space settle:8400 shot:parentsright7
+go:-2.68:3.85:.065 turn:180 Space settle:8300 shot:parentsright8
+go:-.68:2.86 face:-1.48:2.86 Space skip:3000 wait:1200 go:-5.62:2.48 wait:2100 go:-3.29:2.76 go:-2.63:4.017:.064 turn:180 Space settle:8300 go:-2.60:4.006:.067 turn:180 Space settle:8400 shot:parentsdouble
+go:-3.24:2.55 go:-2.89:1.04:.09 turn:90 settle:7200 Space settle:12000 shot:parentsbedside go:-5.54:1.04 go:-5.54:-2.91 go:-4.13:-3.41 go:-2.87:-3.37 turn:90 Space settle:9600 shot:rightlocked go:-4.49:-3.65:.11 turn:0 Space settle:10300 shot:parentsjewelry
+go:-4.49:-3.79:.12 turn:0 Space settle:9100 shot:dressertry2 go:-5.54:-2.95 go:-5.54:1.04 go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space skip:2900 wait:1000 go:4:2.86 go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 go:7.84:3.72 go:7.84:-1.43 go:6.41:-1.25 go:6.52:-4.13 turn:0 Space skip:5000 wait:4000 settle:6200 shot:autogarden
+go:-2.48:4.76:.13 turn:90 Space settle:5700 run:7.45:5.98 wait:1850 go:.38:4.89:.057 turn:-90 shot:firstgate Space settle:6300 shot:firstgateend
+go:-2.48:4.76:.13 turn:90 Space settle:5700 run:7.45:5.98 wait:1850 go:.716:4.3875:.067 turn:-93.43 shot:rightgate Space settle:6200 shot:rightgateend
+ArrowUp:1650 wait:400 shot:openleafblock run:7.45:5.98 wait:1850 go:.716:4.3875:.067 turn:-93.43 shot:rightclosed Space settle:6200 shot:rightpassed
+run:7.45:5.98 wait:1850 go:.716:4.3875:.067 turn:-93.43 shot:rightready Space settle:6200 shot:rightthrough run:-7.68:5.45 wait:1850 go:-2.45:5.52:.15 turn:90 Space settle:5800 shot:leftoutward run:7.45:5.98 wait:1850 go:.733:5.408:.066 turn:-94.81 shot:leftready Space settle:6300 shot:leftthrough

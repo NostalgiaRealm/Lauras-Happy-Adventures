@@ -1,0 +1,1782 @@
+{
+ "2.01": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "0027",
+  "end": "0060",
+  "observed": "Asked for help, declined, reopened, accepted, requested the second explanation and confirmed.",
+  "remaining": "Alternate sequence and unskipped timing.",
+  "verified": [
+   {
+    "test": "G46=2",
+    "at": [
+     "0050"
+    ]
+   }
+  ],
+  "images": [
+   "mother-choice2.jpg",
+   "mother-ask.jpg",
+   "mother-repeat.jpg",
+   "mother-declined.jpg",
+   "mother-retry.jpg",
+   "baby-choice.jpg",
+   "baby-no.jpg",
+   "baby-retry.jpg",
+   "baby-yes.jpg"
+  ]
+ },
+ "2.02": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "0426",
+  "end": "0435",
+  "observed": "Rocked after obtaining food.",
+  "remaining": "Repeat without food.",
+  "verified": [
+   {
+    "test": "G35=1",
+    "at": [
+     "0434"
+    ]
+   }
+  ],
+  "images": []
+ },
+ "2.03": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "0436",
+  "end": "0681",
+  "observed": "Took bottle, nappy, spoon and teddy. Opened left wardrobe and bathroom cabinet.",
+  "remaining": "Other door and revisits after consumption.",
+  "verified": [],
+  "images": [
+   "diaper3.jpg",
+   "early2.jpg",
+   "bottle-invisible.jpg",
+   "bottle-hold.jpg",
+   "bottle-given.jpg",
+   "no-rock.jpg",
+   "rock1.jpg",
+   "plain-rejected.jpg",
+   "spoon-bag.jpg",
+   "plaster-bag.jpg",
+   "ladder.jpg",
+   "climb.jpg",
+   "bear-slot.jpg",
+   "descent.jpg"
+  ]
+ },
+ "2.04": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "0133",
+  "end": "0257",
+  "observed": "Crossed low fences by jumping and took both garden mushrooms before request.",
+  "remaining": "Reverse order and after request.",
+  "verified": [
+   {
+    "test": "G19=1",
+    "at": [
+     "0189"
+    ]
+   },
+   {
+    "test": "G20=1",
+    "at": [
+     "0256"
+    ]
+   }
+  ],
+  "images": [
+   "cap2-taken.jpg"
+  ]
+ },
+ "2.05": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "0304",
+  "end": "0324",
+  "observed": "Took the third in village after speaking to the vendor.",
+  "remaining": "Collect before the other two.",
+  "verified": [
+   {
+    "test": "G21=1",
+    "at": [
+     "0320"
+    ]
+   }
+  ],
+  "images": [
+   "seller2-need.jpg",
+   "bag-three.jpg"
+  ]
+ },
+ "2.06": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "0281",
+  "end": "0350",
+  "observed": "First greeting then offered stack after acquiring the third.",
+  "remaining": "Other greetings and incorrect item.",
+  "verified": [
+   {
+    "test": "G36=1",
+    "at": [
+     "0303"
+    ]
+   }
+  ],
+  "images": [
+   "seller2-need.jpg",
+   "bag-three.jpg"
+  ]
+ },
+ "2.07": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "0351",
+  "end": "0367",
+  "observed": "Selected apples, received baby food.",
+  "remaining": "Carrots, bananas and reselect merchant.",
+  "verified": [
+   {
+    "test": "G19=0",
+    "at": [
+     "0363"
+    ]
+   },
+   {
+    "test": "G20=0",
+    "at": [
+     "0363"
+    ]
+   },
+   {
+    "test": "G21=0",
+    "at": [
+     "0363"
+    ]
+   }
+  ],
+  "images": [
+   "apple-exchange.jpg",
+   "food-bag.jpg"
+  ]
+ },
+ "2.08": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "0494",
+  "end": "0724",
+  "observed": "Tried early nappy, missed rocking and no-spoon food. Successfully delivered bottle, combined food, nappy and teddy with intervening rocking.",
+  "remaining": "Other wrong items, other random replies and interruption by scene changes.",
+  "verified": [
+   {
+    "test": "G59=1",
+    "at": [
+     "0691"
+    ]
+   },
+   {
+    "test": "G37=1",
+    "at": [
+     "0720"
+    ]
+   }
+  ],
+  "images": [
+   "early2.jpg",
+   "bottle-invisible.jpg",
+   "bottle-hold.jpg",
+   "bottle-given.jpg",
+   "no-rock.jpg",
+   "rock1.jpg",
+   "plain-rejected.jpg",
+   "spoon-bag.jpg",
+   "plaster-bag.jpg",
+   "ladder.jpg",
+   "climb.jpg",
+   "bear-slot.jpg",
+   "descent.jpg",
+   "with-spoon.jpg",
+   "eating.jpg",
+   "rock2.jpg",
+   "with-nappy.jpg",
+   "changing.jpg",
+   "rock3-end.jpg",
+   "given-bear.jpg",
+   "last-rock.jpg",
+   "sleeping.jpg",
+   "after-sleep.jpg"
+  ]
+ },
+ "2.09": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "0728",
+  "end": "0759",
+  "observed": "Reported sleeping baby, received five invitations and spoke again.",
+  "remaining": "Return with partial stack.",
+  "verified": [],
+  "images": [
+   "talk-again.jpg",
+   "invitation5.jpg"
+  ]
+ },
+ "2.10": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "0837",
+  "end": "1019",
+  "observed": "Posted to 1, 2 and 3. Tried empty hand, spoon and repeat at 1.",
+  "remaining": "Other box orders.",
+  "verified": [
+   {
+    "test": "G22=1",
+    "at": [
+     "0889"
+    ]
+   },
+   {
+    "test": "G23=1",
+    "at": [
+     "0919"
+    ]
+   },
+   {
+    "test": "G26=1",
+    "at": [
+     "1014"
+    ]
+   }
+  ],
+  "images": [
+   "empty-mail.jpg",
+   "im0.jpg",
+   "im1.jpg",
+   "wrong-mail.jpg",
+   "failed-mail.jpg",
+   "hold-invite.jpg",
+   "put-invite.jpg",
+   "posted1.jpg",
+   "postslot1.jpg",
+   "double-mail.jpg",
+   "duplicate.jpg",
+   "mail2-drop.jpg",
+   "posted2.jpg",
+   "mail3bag.jpg",
+   "posting4.jpg",
+   "mail2bag.jpg",
+   "posting5.jpg",
+   "mail1bag.jpg",
+   "posting3.jpg",
+   "posted3.jpg",
+   "only-spoon.jpg"
+  ]
+ },
+ "2.11": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "0933",
+  "end": "0982",
+  "observed": "Posted to 4, then 5.",
+  "remaining": "Other box orders and duplicates.",
+  "verified": [
+   {
+    "test": "G24=1",
+    "at": [
+     "0949"
+    ]
+   },
+   {
+    "test": "G25=1",
+    "at": [
+     "0980"
+    ]
+   }
+  ],
+  "images": [
+   "posting4.jpg",
+   "mail2bag.jpg",
+   "posting5.jpg"
+  ]
+ },
+ "2.12": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "1020",
+  "end": "1065",
+  "observed": "Returned to Mother as first completed quest, saw reward and resumed.",
+  "remaining": "As final quest.",
+  "verified": [
+   {
+    "test": "G48=1",
+    "at": [
+     "1062"
+    ]
+   },
+   {
+    "test": "G54=4",
+    "at": [
+     "1062"
+    ]
+   },
+   {
+    "test": "G46=-1",
+    "at": [
+     "1062"
+    ]
+   }
+  ],
+  "images": [
+   "mother-finish.jpg",
+   "mother-final.jpg",
+   "reward2.jpg",
+   "reward2-end.jpg"
+  ]
+ },
+ "2.13": {
+  "scene": "cave",
+  "evidence": "port input",
+  "start": "0788",
+  "end": "0827",
+  "observed": "Talked to injured Tommy twice, treated with plaster and returned upstairs.",
+  "remaining": "Other items and earlier timing.",
+  "verified": [
+   {
+    "test": "G38=1",
+    "at": [
+     "0808"
+    ]
+   },
+   {
+    "test": "G39=1",
+    "at": [
+     "0821"
+    ]
+   }
+  ],
+  "images": [
+   "mail-slot0.jpg",
+   "mail-slot1.jpg",
+   "mail-slot2.jpg",
+   "little-tom.jpg",
+   "hurt.jpg",
+   "tom-request.jpg",
+   "tom-repeat.jpg",
+   "offer-plaster.jpg",
+   "heal.jpg",
+   "healed.jpg"
+  ]
+ },
+ "side.08": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "0652",
+  "end": "0681",
+  "observed": "Climbed to upper bunk, collected teddy and returned.",
+  "remaining": "Repeat with empty bunk.",
+  "verified": [],
+  "images": [
+   "ladder.jpg",
+   "climb.jpg",
+   "bear-slot.jpg",
+   "descent.jpg"
+  ]
+ },
+ "4.01": {
+  "scene": "grenier",
+  "evidence": "port input",
+  "start": "1092",
+  "end": "1125",
+  "observed": "Met Father. Tried help, decline and retry. Accepted and asked again.",
+  "remaining": "Other quest ordering.",
+  "verified": [
+   {
+    "test": "G46=4",
+    "at": [
+     "1120"
+    ]
+   }
+  ],
+  "images": [
+   "dad-offer.jpg",
+   "father-question.jpg",
+   "father-repeat.jpg",
+   "father-no.jpg",
+   "father-decline.jpg",
+   "father-retry.jpg",
+   "father-accepted.jpg",
+   "father-reminder.jpg"
+  ]
+ },
+ "4.04": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "1167",
+  "end": "1198",
+  "observed": "Opened living room drawer, took caller and returned for the empty drawer.",
+  "remaining": "Revisit after changing scene.",
+  "verified": [],
+  "images": [
+   "open-drawer.jpg",
+   "caller-bag.jpg",
+   "empty-drawer.jpg"
+  ]
+ },
+ "4.02": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "1225",
+  "end": "1256",
+  "observed": "Jumped as balloon passed the northern part of its circuit and obtained the letter.",
+  "remaining": "Opposite side and occupied hand.",
+  "verified": [],
+  "images": [
+   "see-balloon.jpg",
+   "tracking.jpg",
+   "jump-balloon.jpg",
+   "letter-acquired.jpg",
+   "letter-preview.jpg"
+  ]
+ },
+ "4.03": {
+  "scene": "grenier",
+  "evidence": "port input",
+  "start": "1298",
+  "end": "1318",
+  "observed": "Spoke before offering letter, then presented it to Father.",
+  "remaining": "Return before delivery.",
+  "verified": [
+   {
+    "test": "G27=1",
+    "at": [
+     "1314"
+    ]
+   }
+  ],
+  "images": [
+   "father-carry.jpg",
+   "father-receives.jpg",
+   "father-letter-after.jpg"
+  ]
+ },
+ "4.05": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "1364",
+  "end": "1417",
+  "observed": "Tried the caller too far away and then approached the birdhouse. Tried spoon before showing the letter. Pigeon departed.",
+  "remaining": "Other arrival waypoint and alternate timing.",
+  "verified": [
+   {
+    "test": "G29=1",
+    "at": [
+     "1413"
+    ]
+   },
+   {
+    "test": "G27=0",
+    "at": [
+     "1413"
+    ]
+   }
+  ],
+  "images": [
+   "pigeon-lane.jpg",
+   "with-call.jpg",
+   "caller-used.jpg",
+   "pigeon-called.jpg",
+   "pigeon-third.jpg",
+   "call-third.jpg",
+   "after-third.jpg",
+   "pigeon-close.jpg",
+   "pig-spoon.jpg",
+   "pig-wrong.jpg",
+   "pig-letter.jpg",
+   "pig-sent.jpg",
+   "pig-away.jpg"
+  ]
+ },
+ "side.15": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "1344",
+  "end": "1439",
+  "observed": "Triggered the kitchen tap, tried again immediately, revisited after the pigeon errand and switched it back.",
+  "remaining": "Compare original action and repeat timing.",
+  "verified": [],
+  "images": [
+   "tap-before.jpg",
+   "tap-on.jpg",
+   "tap-off.jpg",
+   "pigeon-lane.jpg",
+   "with-call.jpg",
+   "caller-used.jpg",
+   "pigeon-called.jpg",
+   "pigeon-third.jpg",
+   "call-third.jpg",
+   "after-third.jpg",
+   "pigeon-close.jpg",
+   "pig-spoon.jpg",
+   "pig-wrong.jpg",
+   "pig-letter.jpg",
+   "pig-sent.jpg",
+   "pig-away.jpg",
+   "tap-return.jpg"
+  ]
+ },
+ "4.06": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "1440",
+  "end": "1484",
+  "observed": "Crossed the door, saw the scripted arrival, obtained a note and tried the locked drawer.",
+  "remaining": "Other approach via patio.",
+  "verified": [],
+  "images": [
+   "mother-entry.jpg",
+   "mother-msg.jpg",
+   "bird-story.jpg",
+   "bird-story-end.jpg",
+   "bird-note.jpg",
+   "mother-recall.jpg",
+   "locked-attempt.jpg",
+   "locked-drawer.jpg"
+  ]
+ },
+ "4.07": {
+  "scene": "grenier",
+  "evidence": "port input",
+  "start": "1485",
+  "end": "1529",
+  "observed": "Spoke with Father while carrying Mother's note. Equipped it and showed it to him to open the florist task.",
+  "remaining": "Different visit order.",
+  "verified": [
+   {
+    "test": "G30=1",
+    "at": [
+     "1526"
+    ]
+   }
+  ],
+  "images": [
+   "at-dad-note.jpg",
+   "note-carry.jpg",
+   "give-note.jpg",
+   "dad-note.jpg",
+   "dad-bouquet.jpg"
+  ]
+ },
+ "4.08": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "1530",
+  "end": "1683",
+  "observed": "Accepted can and tried it dry. Filled at fountain and retried. Gave the full can to florist, watched growth, approached bouquet and collected it.",
+  "remaining": "First visit before G30 and alternative approaches.",
+  "verified": [],
+  "images": [
+   "florist.jpg",
+   "florist-talk.jpg",
+   "florist-request.jpg",
+   "watering-bag.jpg",
+   "dry.jpg",
+   "dry-answer.jpg",
+   "fountain.jpg",
+   "fill-begin.jpg",
+   "filled.jpg",
+   "again-fountain.jpg",
+   "filled-preview.jpg",
+   "refill.jpg",
+   "arrive-wet.jpg",
+   "use-wet.jpg",
+   "grow.jpg",
+   "bloom.jpg",
+   "bouquet-picker.jpg",
+   "exotic-bag.jpg"
+  ]
+ },
+ "travel.07": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "1684",
+  "end": "1758",
+  "observed": "Returned from florist. First approach stayed blocked even with right gate at rule 2 and left at rule 3. Moved away, came back and passed by opening right gate again.",
+  "remaining": "Compare original gate obstruction and closure thresholds across editions.",
+  "verified": [],
+  "images": [
+   "gate-again.jpg",
+   "gate-action.jpg",
+   "gate-again-end.jpg",
+   "gate-past.jpg"
+  ]
+ },
+ "4.09": {
+  "scene": "grenier",
+  "evidence": "port input",
+  "start": "1772",
+  "end": "1844",
+  "observed": "Showed plain flowers to Mother twice before visiting Father. Spoke with Father while the bouquet was in the bag, then offered it and checked that a card was added. Asked Father again before leaving.",
+  "remaining": "Different visit order or unrelated inventory.",
+  "verified": [],
+  "images": [
+   "mum-before-card.jpg",
+   "plain-flowers.jpg",
+   "early-flower.jpg",
+   "early-reply.jpg",
+   "early-repeat.jpg",
+   "early-end.jpg",
+   "put-back-flowers.jpg",
+   "bedroom-flowers.jpg",
+   "dad-carry-flower.jpg",
+   "offer-flower.jpg",
+   "flower-given.jpg",
+   "card-get.jpg",
+   "bouquet-preview.jpg",
+   "father-card-reminder.jpg"
+  ]
+ },
+ "4.10": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "1845",
+  "end": "1924",
+  "observed": "Showed bouquet with card. Mother read the card. Repeated the interaction, received music reminder, opened the bedside drawer, took music, checked bag and tried drawer again.",
+  "remaining": "Compare other portraits and after scene re-entry.",
+  "verified": [],
+  "images": [
+   "mother-bouquet-arrive.jpg",
+   "mother-await.jpg",
+   "mum-card-ready.jpg",
+   "mum-bouquet.jpg",
+   "mum-card.jpg",
+   "card-close.jpg",
+   "music-reminder.jpg",
+   "other-drawer.jpg",
+   "other-end.jpg",
+   "open-music.jpg",
+   "take-music.jpg",
+   "music-preview.jpg",
+   "drawer-retry.jpg"
+  ]
+ },
+ "side.10": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "1894",
+  "end": "1924",
+  "observed": "Opened the dresser and heard the jewellery identification request. Opened the previously locked bedside drawer and collected the music.",
+  "remaining": "Dresser before receiving permission, comparison in retail.",
+  "verified": [],
+  "images": [
+   "other-drawer.jpg",
+   "other-end.jpg",
+   "open-music.jpg",
+   "take-music.jpg",
+   "music-preview.jpg",
+   "drawer-retry.jpg"
+  ]
+ },
+ "4.11": {
+  "scene": "grenier",
+  "evidence": "port input",
+  "start": "1925",
+  "end": "1982",
+  "observed": "Asked Father while carrying music, presented it, watched parents dance and saw control resume with three quests remaining.",
+  "remaining": "Final quest variant and unskipped lead-in.",
+  "verified": [
+   {
+    "test": "G50=1",
+    "at": [
+     "1977"
+    ]
+   },
+   {
+    "test": "G54=3",
+    "at": [
+     "1977"
+    ]
+   },
+   {
+    "test": "G46=-1",
+    "at": [
+     "1977"
+    ]
+   }
+  ],
+  "images": [
+   "bedroom-music.jpg",
+   "dad-music-carry.jpg",
+   "music-ready.jpg",
+   "music-give.jpg",
+   "dance1.jpg",
+   "dance2.jpg",
+   "dance3.jpg",
+   "dance4.jpg",
+   "dance5.jpg",
+   "dancing.jpg",
+   "father-reward.jpg"
+  ]
+ },
+ "1.01": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "1983",
+  "end": "2042",
+  "observed": "Spoke to Grandpa, chose help then declined. Asked again, accepted and checked the bracelet in the bag. Requested follow-up.",
+  "remaining": "Approach from behind, different quest order and other active stories.",
+  "verified": [
+   {
+    "test": "G46=1",
+    "at": [
+     "2028"
+    ]
+   }
+  ],
+  "images": [
+   "gp-near.jpg",
+   "gp-first.jpg",
+   "gp-ask.jpg",
+   "gp-help.jpg",
+   "gp-repeat.jpg",
+   "gp-no.jpg",
+   "gp-decline.jpg",
+   "gp-retry.jpg",
+   "gp-yes.jpg",
+   "gp-bag.jpg",
+   "gp-again.jpg"
+  ]
+ },
+ "1.02": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "2053",
+  "end": "2106",
+  "observed": "Opened the left glass door and collected the peanut. Moved away, opened the right side, moved away and opened the empty left side again.",
+  "remaining": "Re-entry after feeding the parrot.",
+  "verified": [],
+  "images": [
+   "gp-kitchen.jpg",
+   "gp-glass.jpg",
+   "gp-opening.jpg",
+   "gp-window.jpg",
+   "gp-peanut.jpg",
+   "gp-peanut-bag.jpg",
+   "gp-right-door.jpg",
+   "gp-right-open.jpg",
+   "gp-right-end.jpg",
+   "gp-empty-glass.jpg"
+  ]
+ },
+ "side.16": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "2061",
+  "end": "2106",
+  "observed": "Left door turned open. On retreat both doors returned to rule 3. Right side opened when approached from the southern half, and both were revisited.",
+  "remaining": "Kitchen cabinet and bone.",
+  "verified": [],
+  "images": [
+   "gp-glass.jpg",
+   "gp-opening.jpg",
+   "gp-window.jpg",
+   "gp-peanut.jpg",
+   "gp-peanut-bag.jpg",
+   "gp-right-door.jpg",
+   "gp-right-open.jpg",
+   "gp-right-end.jpg",
+   "gp-empty-glass.jpg"
+  ]
+ },
+ "1.03": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "2107",
+  "end": "2155",
+  "observed": "Tried interacting with the parrot empty-handed and with bracelet. Offered peanut and picked up the fallen feather. Tried the bird again.",
+  "remaining": "Repeat after using feather and compare original timing.",
+  "verified": [],
+  "images": [
+   "gp-parrot.jpg",
+   "gp-nutless.jpg",
+   "gp-wants.jpg",
+   "gp-wrong-inhand.jpg",
+   "gp-wrong.jpg",
+   "gp-wrong-reply.jpg",
+   "gp-nut.jpg",
+   "gp-offer.jpg",
+   "gp-fed.jpg",
+   "gp-pick-feather.jpg",
+   "gp-feather-bag.jpg",
+   "gp-parrot-repeat.jpg"
+  ]
+ },
+ "1.04": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "2156",
+  "end": "2226",
+  "observed": "First spoke to fortune teller empty-handed and presented bracelet. Tried it at the rug prematurely and repeated the request. Placing feather enabled the reading.",
+  "remaining": "Feather before showing bracelet, optional fortunes and visits during other stories.",
+  "verified": [],
+  "images": [
+   "gp-frontgate.jpg",
+   "gp-seer.jpg",
+   "gp-seer-empty.jpg",
+   "gp-seer-bracelet.jpg",
+   "gp-seer-needs.jpg",
+   "gp-mat-before.jpg",
+   "gp-bracelet-repeat.jpg",
+   "gp-show-feather.jpg",
+   "gp-mat-feather.jpg",
+   "gp-placed-feather.jpg"
+  ]
+ },
+ "1.05": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "2227",
+  "end": "2249",
+  "observed": "Placed bracelet, confirmed the bracelet and fortune teller's note in separate bag slots and spoke to teller again.",
+  "remaining": "Compare other readings. G15 can clear in the interval between samples.",
+  "verified": [],
+  "images": [
+   "gp-mat-bracelet.jpg",
+   "gp-seer-read.jpg",
+   "gp-read-two.jpg",
+   "gp-read-three.jpg",
+   "gp-seer-finished.jpg"
+  ]
+ },
+ "1.06": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "2274",
+  "end": "2435",
+  "observed": "Offered bracelet before and after the note. Returned after leaving the open desk without taking the statue. Approached closer, collected the statue and confirmed the bronze key.",
+  "remaining": "Present the bracelet before seeing the fortune teller. Observe return to Grandpa after taking statue.",
+  "verified": [
+   {
+    "test": "G28=1",
+    "at": [
+     "2311"
+    ]
+   },
+   {
+    "test": "G16=1",
+    "at": [
+     "2311"
+    ]
+   },
+   {
+    "test": "G16=0",
+    "at": [
+     "2420"
+    ]
+   }
+  ],
+  "images": [
+   "gp-back.jpg",
+   "gp-note-packed.jpg",
+   "gp-bracelet-before.jpg",
+   "gp-bracelet-before-end.jpg",
+   "gp-note-give.jpg",
+   "gp-note-taken.jpg",
+   "gp-forget.jpg",
+   "gp-bracelet-after.jpg",
+   "gp-bracelet-after-end.jpg",
+   "gp-open-desk.jpg",
+   "gp-statuette.jpg",
+   "gp-take-statue.jpg",
+   "gp-key-given.jpg",
+   "gp-key3.jpg",
+   "gp-stairs-down.jpg",
+   "gp-cellar.jpg",
+   "gp-wood-empty.jpg",
+   "gp-wood-locked.jpg",
+   "gp-wood-close.jpg",
+   "gp-bracelet-wood.jpg",
+   "gp-back-for-statue.jpg",
+   "gp-reopened-desk.jpg",
+   "gp-near-statue-2416.jpg",
+   "gp-taken.jpg",
+   "gp-statue-collected.jpg",
+   "gp-found-key2.jpg",
+   "gp-found-key3.jpg",
+   "gp-found-key4.jpg"
+  ]
+ },
+ "1.07": {
+  "scene": "cave",
+  "evidence": "port input",
+  "start": "2374",
+  "end": "2482",
+  "observed": "Triggered locked door hint, tried empty hand then bracelet and returned later with bronze key. Entered and picked up the stick.",
+  "remaining": "Walk through the open wood door from the other side.",
+  "verified": [],
+  "images": [
+   "gp-cellar.jpg",
+   "gp-wood-empty.jpg",
+   "gp-wood-locked.jpg",
+   "gp-wood-close.jpg",
+   "gp-bracelet-wood.jpg",
+   "gp-back-for-statue.jpg",
+   "gp-reopened-desk.jpg",
+   "gp-near-statue-2416.jpg",
+   "gp-taken.jpg",
+   "gp-statue-collected.jpg",
+   "gp-found-key2.jpg",
+   "gp-found-key3.jpg",
+   "gp-found-key4.jpg",
+   "gp-cellar-return.jpg",
+   "gp-key-ready.jpg",
+   "gp-key-open.jpg",
+   "gp-key-opened.jpg",
+   "gp-stick.jpg",
+   "gp-stick-taken.jpg",
+   "gp-stick-bag.jpg"
+  ]
+ },
+ "side.05": {
+  "scene": "cave",
+  "evidence": "port input",
+  "start": "2483",
+  "end": "2498",
+  "observed": "Approached the cellar chest from its northern side. Pressed Space, saw the mice, waited until control resumed and pressed again. Both moved Laura to rule 21 and chest to rule 2.",
+  "remaining": "Repeat after crossing grate.",
+  "verified": [],
+  "images": [
+   "gp-at-mice.jpg",
+   "gp-mice.jpg",
+   "gp-mice-end.jpg",
+   "gp-mice-again.jpg"
+  ]
+ },
+ "1.08": {
+  "scene": "cave",
+  "evidence": "port input",
+  "start": "2499",
+  "end": "2559",
+  "observed": "Triggered grate hint, tested empty and wrong item, used stick to fetch key and passed automatically. Crossed back and went through again. Moved shelf from north to enter cavern.",
+  "remaining": "Push from opposite end.",
+  "verified": [],
+  "images": [
+   "gp-grate.jpg",
+   "gp-no-grate.jpg",
+   "gp-wrong-grate.jpg",
+   "gp-stick-ready.jpg",
+   "gp-stick-gate.jpg",
+   "gp-gold.jpg",
+   "gp-after-key.jpg",
+   "gp-gate-return.jpg",
+   "gp-reclosed.jpg",
+   "gp-recrossed.jpg",
+   "gp-at-shelf.jpg",
+   "gp-push.jpg",
+   "gp-shelf.jpg",
+   "gp-cavern-entry.jpg"
+  ]
+ },
+ "1.09": {
+  "scene": "caverne",
+  "evidence": "port input",
+  "start": "2560",
+  "end": "2656",
+  "observed": "Walked onto the minecart rim by jumping and jumped a second time to ride. Climbed ladder, approached door empty-handed and saw hint. Tried statuette and no object. The hint repeated after 90 seconds. Used bracelet and entered.",
+  "remaining": "Try arriving holding the bracelet on the first approach.",
+  "verified": [],
+  "images": [
+   "gp-near-cart.jpg",
+   "gp-on-cart.jpg",
+   "gp-ride.jpg",
+   "gp-jump-cart2.jpg",
+   "gp-ride2.jpg",
+   "gp-cart-mid.jpg",
+   "gp-land2.jpg",
+   "gp-after-cart.jpg",
+   "gp-ladder.jpg",
+   "gp-ladder-top.jpg",
+   "gp-door-none.jpg",
+   "gp-near-none.jpg",
+   "gp-near-statue.jpg",
+   "gp-near-empty.jpg",
+   "gp-still-near.jpg",
+   "gp-repeated-door.jpg",
+   "gp-near-bracelet.jpg",
+   "gp-offer-bracelet.jpg",
+   "gp-after-bracelet.jpg"
+  ]
+ },
+ "1.10": {
+  "scene": "caverne",
+  "evidence": "port input",
+  "start": "2654",
+  "end": "2678",
+  "observed": "The fairy door sequence brought Laura to Lumina. The statuette transformed automatically. Inspected music box in the bag.",
+  "remaining": "Check Lumina while carrying the other story items on a return visit.",
+  "verified": [],
+  "images": [
+   "gp-after-bracelet.jpg",
+   "gp-path-lumina.jpg",
+   "gp-lumina-close.jpg",
+   "gp-lumina-hand.jpg",
+   "gp-lumina-ready.jpg",
+   "gp-lumina-box.jpg"
+  ]
+ },
+ "1.11": {
+  "scene": "caverne",
+  "evidence": "port input",
+  "start": "2679",
+  "end": "2919",
+  "observed": "Collected six gems in order purple 1, blue 1, blue 2, green 1, purple 2, green 2. Tried two automatic crawls, tapped jump under elevated gems and spoke to blue fairy at zero, one and two, green and purple at zero and one. Portal variable 1 set to 1 after the second green.",
+  "remaining": "Two green or two purple before six total, full set at ordinary fairies.",
+  "verified": [],
+  "images": [
+   "gp-lumina-zero.jpg",
+   "gp-lumina-no-gems.jpg",
+   "gp-near-red.jpg",
+   "gp-first-red.jpg",
+   "gp-got-red.jpg",
+   "gp-lumina-partial.jpg",
+   "gp-purple-cross.jpg",
+   "gp-near-first-turn.jpg",
+   "gp-near-first-blue.jpg",
+   "gp-blue-around.jpg",
+   "gp-blue-zero.jpg",
+   "gp-near-blue1.jpg",
+   "gp-blue-one.jpg",
+   "gp-blue-partial.jpg",
+   "gp-near-blue2.jpg",
+   "gp-blue-jump.jpg",
+   "gp-blue-got.jpg",
+   "gp-blue-done.jpg",
+   "gp-blue-both.jpg",
+   "gp-near-first-green.jpg",
+   "gp-green-zero.jpg",
+   "gp-near-green1.jpg",
+   "gp-crawl-left.jpg",
+   "gp-green-jumping4.jpg",
+   "gp-green-jumping5.jpg",
+   "gp-green-jumping6.jpg",
+   "gp-green-partial.jpg",
+   "gp-green-one.jpg",
+   "gp-near-last-purple.jpg",
+   "gp-purple-jump-last.jpg",
+   "gp-near-green-pool.jpg",
+   "gp-near-green-final.jpg",
+   "gp-last-jump-two.jpg",
+   "gp-all-six.jpg",
+   "gp-music-complete.jpg"
+  ]
+ },
+ "1.12": {
+  "scene": "caverne",
+  "evidence": "port input",
+  "start": "2920",
+  "end": "2992",
+  "observed": "Lumina gave wand after all six. Opened bag and inspected slot. Climbed second ladder, crossed portal to hollow tree and regained control. Script clears transient G43 at tree before the next observation.",
+  "remaining": "Approach portal before all six or before accepting wand. Return through cellar.",
+  "verified": [],
+  "images": [
+   "gp-blue-return.jpg",
+   "gp-lumina-all.jpg",
+   "gp-lumina-after-all.jpg",
+   "gp-wand.jpg",
+   "gp-wand-bag.jpg",
+   "gp-mbox-slot.jpg",
+   "gp-lumina-repeat.jpg",
+   "gp-near-exit.jpg",
+   "gp-exit-ladder.jpg",
+   "gp-exit-top.jpg",
+   "gp-near-portal.jpg",
+   "gp-hollow-tree.jpg"
+  ]
+ },
+ "1.13": {
+  "scene": "2etage",
+  "evidence": "port input",
+  "start": "2993",
+  "end": "3057",
+  "observed": "Returned through garden, tried Grandpa twice before selecting music box. Handed over the music box and gained third facet. Inspected wand in bag.",
+  "remaining": "Check as final quest and unskipped lead-in.",
+  "verified": [
+   {
+    "test": "G47=1",
+    "at": [
+     "3048"
+    ]
+   },
+   {
+    "test": "G54=2",
+    "at": [
+     "3048"
+    ]
+   },
+   {
+    "test": "G46=-1",
+    "at": [
+     "3048"
+    ]
+   }
+  ],
+  "images": [
+   "gp-near-gate.jpg",
+   "gp-near-return.jpg",
+   "gp-receive-first.jpg",
+   "gp-receive-second.jpg",
+   "gp-last-delivery.jpg",
+   "gp-handoff-box.jpg",
+   "gp-facet-award.jpg",
+   "gp-last-award.jpg",
+   "gp-three-facets.jpg"
+  ]
+ },
+ "3.01": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "3074",
+  "end": "3132",
+  "observed": "Chose No first then returned, chose help twice and accepted. Asked again before finding clues.",
+  "remaining": "Subsequent conversations once clues held and route as final story.",
+  "verified": [
+   {
+    "test": "G46=3",
+    "at": [
+     "3127"
+    ]
+   }
+  ],
+  "images": [
+   "tommy-bedroom.jpg",
+   "tommy-near.jpg",
+   "tommy-choice.jpg",
+   "tommy-decline.jpg",
+   "tommy-refused.jpg",
+   "tommy-second.jpg",
+   "tommy-repeat-query.jpg",
+   "tommy-repeat-query2.jpg",
+   "tommy-helped2.jpg",
+   "tommy-accepted.jpg",
+   "tommy-no-clue.jpg"
+  ]
+ },
+ "3.02": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "3287",
+  "end": "3324",
+  "observed": "Waited 20.6 seconds in the search zone, left by the eastern path without the clues, returned and left by northern path without clues. Collected items and left by northern path again, setting checkpoint variable 0 to 1.",
+  "remaining": "Eastern success response in primary run. Enter village before visiting the search zone.",
+  "verified": [
+   {
+    "test": "G40=1",
+    "at": [
+     "3316"
+    ]
+   }
+  ],
+  "images": [
+   "tommy-inzone.jpg",
+   "tommy-post-delay.jpg",
+   "tommy-missing-east.jpg",
+   "tommy-north-missing.jpg",
+   "tommy-near-clues.jpg",
+   "tommy-discovered.jpg",
+   "tommy-north-found.jpg"
+  ]
+ },
+ "3.03": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "3325",
+  "end": "3533",
+  "observed": "Tried empty case, other held items, petal and bottle with milkman. Asked Jester twice after G45. First and repeat voice requests differed.",
+  "remaining": "Question Jester before milkman. Compare same approaches and hint timing.",
+  "verified": [
+   {
+    "test": "G45=1",
+    "at": [
+     "3499"
+    ]
+   },
+   {
+    "test": "G41=1",
+    "at": [
+     "3525"
+    ]
+   }
+  ],
+  "images": [
+   "tommy-village.jpg",
+   "tommy-clue3.jpg",
+   "tommy-equipped-case.jpg",
+   "tommy-milk-case.jpg",
+   "tommy-milk-case-repeat.jpg",
+   "tmi0.jpg",
+   "tmi1.jpg",
+   "tmi2.jpg",
+   "tmi3.jpg",
+   "tmi4.jpg",
+   "tmi5.jpg",
+   "tms0.jpg",
+   "tms1.jpg",
+   "tm-petal.jpg",
+   "tm-petal-one.jpg",
+   "tm-bottle.jpg",
+   "tm-bottle-one.jpg",
+   "tm-near-jester.jpg",
+   "tm-ask-jester.jpg",
+   "tm-jester-repeat.jpg"
+  ]
+ },
+ "3.04": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "3191",
+  "end": "3621",
+  "observed": "Fed the bone before collecting clues. No flower. Returned after Jester, approached the dog with the toy in the bag. Two refusals with empty hands followed by a different hint. Offered the toy, received a flower with one petal missing.",
+  "remaining": "Compare toy before clues and bone after Jester on separate saves.",
+  "verified": [
+   {
+    "test": "G41=1",
+    "at": [
+     "3525"
+    ]
+   },
+   {
+    "test": "G41=0",
+    "at": [
+     "3605"
+    ]
+   }
+  ],
+  "images": [
+   "tommy-early-bowl.jpg",
+   "tommy-early-bowl-question.jpg",
+   "tommy-early-bone.jpg",
+   "tommy-early-dog.jpg",
+   "tommy-toy.jpg",
+   "tommy-toy-got.jpg",
+   "tommy-toy-bag.jpg",
+   "tommy-patio-out.jpg",
+   "tommy-salon.jpg",
+   "tommy-headgate.jpg",
+   "tommy-outside.jpg",
+   "tommy-inzone.jpg",
+   "tommy-post-delay.jpg",
+   "tommy-missing-east.jpg",
+   "tommy-north-missing.jpg",
+   "tommy-near-clues.jpg",
+   "tommy-discovered.jpg",
+   "tommy-north-found.jpg",
+   "tommy-village.jpg",
+   "tommy-clue3.jpg",
+   "tommy-equipped-case.jpg",
+   "tommy-milk-case.jpg",
+   "tommy-milk-case-repeat.jpg",
+   "tmi0.jpg",
+   "tmi1.jpg",
+   "tmi2.jpg",
+   "tmi3.jpg",
+   "tmi4.jpg",
+   "tmi5.jpg",
+   "tms0.jpg",
+   "tms1.jpg",
+   "tm-petal.jpg",
+   "tm-petal-one.jpg",
+   "tm-bottle.jpg",
+   "tm-bottle-one.jpg",
+   "tm-near-jester.jpg",
+   "tm-ask-jester.jpg",
+   "tm-jester-repeat.jpg",
+   "tommy-return-east.jpg",
+   "tm-gate-return.jpg",
+   "tm-yard.jpg",
+   "tm-dog-intro.jpg",
+   "tm-dog-empty.jpg",
+   "tm-dog-again.jpg",
+   "tm-dog-hint.jpg",
+   "tm-dog-toy.jpg",
+   "tm-dog-play.jpg",
+   "tm-dog-gift.jpg",
+   "tmf4.jpg"
+  ]
+ },
+ "3.05": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "3666",
+  "end": "3701",
+  "observed": "Faced the rug with empty hands, equipped the incomplete flower, asked the teller and then used the rug. Heard the plastic flower reading.",
+  "remaining": "Rereading with the same and changed items.",
+  "verified": [
+   {
+    "test": "G42=1",
+    "at": [
+     "3698"
+    ]
+   }
+  ],
+  "images": [
+   "tm-fortune-tent.jpg",
+   "tm-first-fortune.jpg",
+   "tm-earlymat.jpg",
+   "tm-earlymat-end.jpg",
+   "tm-flower.jpg",
+   "tm-showflower.jpg",
+   "tm-showflower2.jpg",
+   "tm-mat.jpg",
+   "tm-reading.jpg"
+  ]
+ },
+ "3.06": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "3702",
+  "end": "3755",
+  "observed": "Collected fabric at (28.47, 18.19). Second bag row held A Flower and A Torn Hankie. Flower now complete.",
+  "remaining": "Try both with the merchant and milkman before the Jester.",
+  "verified": [
+   {
+    "test": "G44=1",
+    "at": [
+     "3711"
+    ]
+   }
+  ],
+  "images": [
+   "tm-fabric.jpg",
+   "tm-fabric-collect.jpg",
+   "tmg3.jpg",
+   "tmg4.jpg",
+   "tmj0.jpg",
+   "tmj1.jpg"
+  ]
+ },
+ "3.07": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "3756",
+  "end": "3821",
+  "observed": "Approached the stationary Jester after finding the torn fabric. Selected the complete flower and accused him. All three exchanges ran. Asked him again for the ashamed reply. Found binoculars in their case and an empty bottle in the bag.",
+  "remaining": "Confront with a different piece of evidence equipped. Compare earlier state before G44.",
+  "verified": [
+   {
+    "test": "G44=0",
+    "at": [
+     "3789"
+    ]
+   }
+  ],
+  "images": [
+   "tm-north-jester.jpg",
+   "tm-accuse.jpg",
+   "tm-accuse-flower.jpg",
+   "tm-accuse-flower2.jpg",
+   "tm-accuse-flower3.jpg",
+   "tm-jester-completed.jpg",
+   "tmb3.jpg",
+   "tmb4.jpg"
+  ]
+ },
+ "3.08": {
+  "scene": "3rdfloor",
+  "evidence": "port input",
+  "start": "3822",
+  "end": "3894",
+  "observed": "Returned up both flights of stairs, approached Tommy and pressed Space with empty hands. Automatic handoff of cased binoculars. Viewed the four facets and retained the bottle.",
+  "remaining": "Tommy as the last quest.",
+  "verified": [
+   {
+    "test": "G49=1",
+    "at": [
+     "3886"
+    ]
+   },
+   {
+    "test": "G54=1",
+    "at": [
+     "3886"
+    ]
+   },
+   {
+    "test": "G46=-1",
+    "at": [
+     "3886"
+    ]
+   }
+  ],
+  "images": [
+   "tm-backnorth.jpg",
+   "tm-journeyhome.jpg",
+   "tm-backgate.jpg",
+   "tm-homestory.jpg",
+   "tm-return2.jpg",
+   "tm-return3.jpg",
+   "tm-back-boy.jpg",
+   "tm-binoreturn.jpg",
+   "tm-last-award.jpg",
+   "tm-four-facets.jpg"
+  ]
+ },
+ "5.01": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "3918",
+  "end": "3983",
+  "observed": "Declined, tried to choose help while the new prompt was appearing and then accepted. Showed the empty bottle twice. Both times the maid requested the nuts.",
+  "remaining": "Check question-mark reply after the prompt fully appears. Test wrong object after the theft.",
+  "verified": [
+   {
+    "test": "G46=5",
+    "at": [
+     "3966"
+    ]
+   },
+   {
+    "test": "G33=1",
+    "at": [
+     "3966"
+    ]
+   }
+  ],
+  "images": [
+   "tommy-second-floor.jpg",
+   "tommy-kitchen.jpg",
+   "maid-offer.jpg",
+   "maid-choice.jpg",
+   "maid-refuse.jpg",
+   "maid-refused.jpg",
+   "maid-retry.jpg",
+   "maid-explain.jpg",
+   "maid-after-help.jpg",
+   "maid-accept.jpg",
+   "maid-task.jpg",
+   "maid-empty-bottle.jpg",
+   "maid-wrong-item.jpg",
+   "maid-wrong-repeat.jpg"
+  ]
+ },
+ "5.02": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "3984",
+  "end": "4050",
+  "observed": "Asked the milkman twice before buying nuts for greeting requests. Approached the seller, received nuts, spoke again for a different answer. Verified A Bag of Nuts in the rucksack.",
+  "remaining": "Ask the seller after the squirrel and before recovery.",
+  "verified": [],
+  "images": [
+   "maidadventure.jpg",
+   "vmaid.jpg",
+   "adclose.jpg",
+   "helptalking.jpg",
+   "adreturn.jpg",
+   "milk-early-repeat.jpg",
+   "sellnuts.jpg",
+   "asknuts.jpg",
+   "firstnuts.jpg",
+   "repeatnuts.jpg",
+   "nuts-check.jpg"
+  ]
+ },
+ "5.03": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "4051",
+  "end": "4108",
+  "observed": "Returned through northern pillars after buying nuts. Squirrel stole them. Bench cutscene blocked early Tab. After it ended showed the empty bottle, triggering return of the nuts. Spoke again while holding the spoon. Separate tommy-last run used the southern door.",
+  "remaining": "Ask the maid before recovering the nuts.",
+  "verified": [
+   {
+    "test": "G32=1",
+    "at": [
+     "4069"
+    ]
+   },
+   {
+    "test": "G32=0",
+    "at": [
+     "4086"
+    ]
+   }
+  ],
+  "images": [
+   "maid-pillar.jpg",
+   "maid-pillartheft.jpg",
+   "maid-north.jpg",
+   "maid-vagabond.jpg",
+   "maid-vagrant-look.jpg",
+   "maid-vagrant-bottle.jpg",
+   "vagrant.jpg",
+   "getnuts.jpg",
+   "findnuts2.jpg",
+   "replynuts.jpg",
+   "recovernuts.jpg",
+   "nuts-recovered.jpg"
+  ]
+ },
+ "5.04": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "4109",
+  "end": "4165",
+  "observed": "Offered a spoon while carrying nuts. Heard the nuts reminder again. Equipped nuts and gave them to the maid. Heard the milk request and asked again for the repeated response.",
+  "remaining": "Return after starting milk errand without milk or ad.",
+  "verified": [
+   {
+    "test": "G34=1",
+    "at": [
+     "4158"
+    ]
+   }
+  ],
+  "images": [
+   "maid-gate.jpg",
+   "maid-enterhome.jpg",
+   "maid-bag-test.jpg",
+   "maid-wrong-spoon.jpg",
+   "nuts-again.jpg",
+   "offer-nuts.jpg",
+   "give-nuts.jpg",
+   "gave-nuts.jpg",
+   "maid-milk-reminder.jpg"
+  ]
+ },
+ "5.05": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "4166",
+  "end": "4371",
+  "observed": "Got the help wanted ad from the milkman. Space at the rear of the truck and after the first jump did not collect milk. Jumped a second time and took the bottle before delivering the ad. Confirmed bottle in second inventory row. Jumped back out.",
+  "remaining": "Take milk before even speaking to the milkman.",
+  "verified": [],
+  "images": [
+   "milk-adventure.jpg",
+   "milk-village.jpg",
+   "milk-retry-adventure.jpg",
+   "milk-retry-village.jpg",
+   "maid-floor-again.jpg",
+   "milk-correct-adventure.jpg",
+   "milk-correct-village.jpg",
+   "milk-correct-adclose.jpg",
+   "milk-correct-helptalking.jpg",
+   "milk-correct-adreturn.jpg",
+   "ad-check.jpg",
+   "recheckmilk.jpg",
+   "takeMilk.jpg",
+   "jumptruck.jpg",
+   "reached.jpg",
+   "liftmilkbottle.jpg",
+   "prejob-milk.jpg",
+   "jumptruck2.jpg",
+   "reached2.jpg",
+   "liftmilkbottle2.jpg",
+   "prejob-milk2.jpg",
+   "milkget0.jpg",
+   "job-leap.jpg",
+   "job-retreat.jpg"
+  ]
+ },
+ "5.06": {
+  "scene": "jardin",
+  "evidence": "port input",
+  "start": "4372",
+  "end": "4419",
+  "observed": "Spoke at the bench while carrying the ad, offered milk, then gave the notice. This triggered employment even after collecting milk.",
+  "remaining": "No employment route in separate tommy-last game.",
+  "verified": [
+   {
+    "test": "G31=1",
+    "at": [
+     "4416"
+    ]
+   }
+  ],
+  "images": [
+   "maidenter.jpg",
+   "maidreturn.jpg",
+   "job-bench.jpg",
+   "job-before.jpg",
+   "job-show-milk.jpg",
+   "job-wrong.jpg",
+   "job-give-ad.jpg",
+   "job-offer.jpg",
+   "job-accepted.jpg"
+  ]
+ },
+ "5.07": {
+  "scene": "village",
+  "evidence": "port input",
+  "start": "4420",
+  "end": "4452",
+  "observed": "Returned to the village with both milk and G31. Milkman answered, hired worker moved near the truck and gave the employed line twice.",
+  "remaining": "Try empty case or remaining clues with employee.",
+  "verified": [],
+  "images": [
+   "truckreturned.jpg",
+   "job-returned.jpg",
+   "job-thanks.jpg",
+   "job-person.jpg",
+   "job-person-reply.jpg",
+   "job-repeat.jpg"
+  ]
+ },
+ "5.08": {
+  "scene": "1etage",
+  "evidence": "port input",
+  "start": "4453",
+  "end": "4573",
+  "observed": "Returned with milk and G31. Selected milk, approached the maid and pressed Space. No dialogue skips. Cake handoff set fifth flag and consumed final facet. Laura moved to the kitchen target, then began the ending animation.",
+  "remaining": "No employment variant and earlier reward observed in tommy-last.",
+  "verified": [
+   {
+    "test": "G51=1",
+    "at": [
+     "4562"
+    ]
+   },
+   {
+    "test": "G54=0",
+    "at": [
+     "4562"
+    ]
+   },
+   {
+    "test": "G46=-1",
+    "at": [
+     "4562"
+    ]
+   }
+  ],
+  "images": [
+   "done-maidenter.jpg",
+   "done-maidreturn.jpg",
+   "done-milkhome.jpg",
+   "job-reset.jpg",
+   "home-forever.jpg",
+   "preaward-milk.jpg",
+   "maid-final-ready.jpg",
+   "maid-hand-00.jpg",
+   "maid-hand-01.jpg",
+   "maid-hand-02.jpg",
+   "maid-hand-03.jpg",
+   "maid-hand-04.jpg",
+   "maid-hand-05.jpg",
+   "maid-hand-06.jpg",
+   "maid-hand-07.jpg",
+   "maid-hand-08.jpg",
+   "maid-hand-09.jpg",
+   "maid-hand-10.jpg",
+   "maid-hand-11.jpg",
+   "maid-hand-12.jpg",
+   "maid-hand-13.jpg",
+   "maid-hand-14.jpg",
+   "maid-hand-15.jpg",
+   "maid-hand-16.jpg",
+   "maid-hand-17.jpg",
+   "maid-hand-18.jpg",
+   "maid-hand-19.jpg",
+   "maid-hand-20.jpg",
+   "maid-hand-21.jpg",
+   "maid-hand-22.jpg",
+   "maid-hand-23.jpg",
+   "maid-hand-24.jpg",
+   "maid-hand-25.jpg",
+   "maid-hand-26.jpg",
+   "maid-hand-27.jpg",
+   "maid-hand-28.jpg",
+   "maid-hand-29.jpg",
+   "maid-hand-30.jpg",
+   "maid-hand-31.jpg"
+  ]
+ },
+ "shared.03": {
+  "scene": "shared",
+  "evidence": "port input",
+  "start": "4508",
+  "end": "4574",
+  "observed": "Completed all stories in order 2, 4, 1, 3, 5. Final movement reached the maid-specific kitchen target and triggered rules 49 and 64 before the ending.",
+  "remaining": "See handoff index for other orders and the separate final helper sequences.",
+  "verified": [
+   {
+    "test": "G51=1",
+    "at": [
+     "4562"
+    ]
+   },
+   {
+    "test": "G54=0",
+    "at": [
+     "4562"
+    ]
+   }
+  ],
+  "images": [
+   "maid-final-ready.jpg",
+   "maid-hand-00.jpg",
+   "maid-hand-01.jpg",
+   "maid-hand-02.jpg",
+   "maid-hand-03.jpg",
+   "maid-hand-04.jpg",
+   "maid-hand-05.jpg",
+   "maid-hand-06.jpg",
+   "maid-hand-07.jpg",
+   "maid-hand-08.jpg",
+   "maid-hand-09.jpg",
+   "maid-hand-10.jpg",
+   "maid-hand-11.jpg",
+   "maid-hand-12.jpg",
+   "maid-hand-13.jpg",
+   "maid-hand-14.jpg",
+   "maid-hand-15.jpg",
+   "maid-hand-16.jpg",
+   "maid-hand-17.jpg",
+   "maid-hand-18.jpg",
+   "maid-hand-19.jpg",
+   "maid-hand-20.jpg",
+   "maid-hand-21.jpg",
+   "maid-hand-22.jpg",
+   "maid-hand-23.jpg",
+   "maid-hand-24.jpg",
+   "maid-hand-25.jpg",
+   "maid-hand-26.jpg",
+   "maid-hand-27.jpg",
+   "maid-hand-28.jpg",
+   "maid-hand-29.jpg",
+   "maid-hand-30.jpg",
+   "maid-hand-31.jpg"
+  ]
+ },
+ "ending.01": {
+  "scene": "fin",
+  "evidence": "port input",
+  "start": "4574",
+  "end": "4622",
+  "observed": "Watched unskipped lead-in, finale, party, fireworks and credits. Returned automatically to main menu, used the completed notebook entry and regained control with all five flags set. Opened bag and received the completed maid response twice.",
+  "remaining": "See separate final-helper and credits records for replay and other orders.",
+  "verified": [],
+  "images": [
+   "maid-post.jpg",
+   "maid-credits-end.jpg",
+   "maid-auto-menu.jpg",
+   "maid-notebook.jpg",
+   "maid-saved-row.jpg",
+   "maid-record-now.jpg",
+   "maid-reload.jpg",
+   "maid-reentry.jpg",
+   "maid-replay-freedom.jpg",
+   "maid-replay-bag.jpg",
+   "maid-replay-visit.jpg",
+   "maid-replay-response.jpg",
+   "maid-near-done.jpg",
+   "maid-done-line.jpg",
+   "maid-done-again.jpg",
+   "maid-cake-final.jpg",
+   "maid-cake-try.jpg"
+  ]
+ }
+}

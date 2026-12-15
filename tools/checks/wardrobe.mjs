@@ -122,6 +122,14 @@ try{
   await steer('ArrowLeft',18000,s=>s.heading>=166||s.heading< -160);
   await steer('ArrowUp',16000,s=>s.position[1]>3.86);
   await shot('approach');
+  if(process.argv.includes('--scale')){
+    await page.locator('#graphics').click();
+    await page.locator('#scale').press('ArrowRight');
+    await page.locator('#settings .close').click();await wait(640);
+    const info=await w.evaluate(()=>report.scaled=laura.h.graphics.dimensions());
+    assert.deepEqual([info.width,info.height,info.nativeWidth,info.nativeHeight],[1000,750,800,600]);
+    await shot('approach-scaled');
+  }
   await w.evaluate(()=>self.tracking=true);
   await page.evaluate(()=>window.recording=true);
   await key('Space');await wait(480);await shot('reach');await wait(1800);await shot('open');

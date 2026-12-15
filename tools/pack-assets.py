@@ -58,6 +58,7 @@ def game_bytes(name):
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out',type=Path,default=ROOT/'build/assets')
+    parser.add_argument('--p3',action='store_true',help='Append the three Pentium III profiles after the standard editions')
     args=parser.parse_args()
     out=args.out
     (out/'packs').mkdir(parents=True,exist_ok=True)
@@ -75,7 +76,9 @@ def main():
         d=json.loads(line)
         if d['tree_id'] in disc_files:directories.setdefault(d['tree_id'],[]).append(d['original_path'])
     indices={}
-    for path in sorted((MEDIA/'runtime').glob('*.json')):
+    profiles=sorted((MEDIA/'runtime').glob('*.json'))
+    if args.p3:profiles.extend(sorted((MEDIA/'hardware').glob('*-p3.json')))
+    for path in profiles:
         runtime=json.loads(path.read_text())
         locale=runtime['language']
         if locale=='en-BR':continue  # duplicate UK voice set, also preserved in research

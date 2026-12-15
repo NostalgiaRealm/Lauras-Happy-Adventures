@@ -1,0 +1,303 @@
+{
+ "latestlinux": {
+  "locale": "en-GB-p3",
+  "candidate": "0aa9dee60e6179252cdc508b4fb3f9844ddc52a3e3712e0965ce8d7879a2e249",
+  "checks": [
+   {
+    "label": "chooser",
+    "sha256": "55e990af6ecc50324db6efe8658c65cd95305c5bb78cf6100a1791fa2931d3b5"
+   },
+   {
+    "label": "menu",
+    "sha256": "68abc0dbf3186f14f1f14dbc1f7ba00597bb59679661706c9c77a50a35913bbd"
+   },
+   {
+    "label": "notebook",
+    "sha256": "a5d46252de85c2ae108bbba748489523e8efb3c2630c6c0f86c67e5f4fd5d851"
+   },
+   {
+    "label": "typed",
+    "sha256": "9b7d4d13c1b48c880ac41afe02b25c4fc1eb1449d899f6c63beecc76e812904b"
+   },
+   {
+    "label": "intro",
+    "sha256": "b1cb56548f137d50256511d699f4c82bb575b2662a48ca8fb86424e0d368936e"
+   },
+   {
+    "label": "idle",
+    "sha256": "b9f632b4b7684397c27668677ffc30633652b2352a833be29055cfb4baaf4436"
+   },
+   {
+    "label": "walk",
+    "sha256": "cf5eb892fd47151127548b20131c0d6807a1b1a2b442a7c3c98fe096d1fec525"
+   },
+   {
+    "label": "pause",
+    "sha256": "8c8509617ffe51f8429a0bc06a45562213e4b57b913fdfa22f635a7bd5788376"
+   },
+   {
+    "label": "return",
+    "sha256": "7737ea4381cd8e7b25279a887b38153d6c636c13e763086479b7f5ce3963af1f"
+   },
+   {
+    "label": "saved",
+    "sha256": "952a426f1d8aabe8591f389ed78609c18596bad999651ef8869ae2dda5b67a09"
+   },
+   {
+    "label": "confirm",
+    "sha256": "72a0bd32ccd14b3b5415bd68e2190f8980951b8a03de48ed23b95307b4fcea38"
+   },
+   {
+    "label": "closed",
+    "sha256": "55e990af6ecc50324db6efe8658c65cd95305c5bb78cf6100a1791fa2931d3b5"
+   }
+  ],
+  "route": [
+   [
+    "2026-12-15T17:02:47Z",
+    "launch",
+    "wait:1300"
+   ],
+   [
+    "2026-12-15T17:02:53Z",
+    "chooser",
+    "Down Up Up Up wait:450"
+   ],
+   [
+    "2026-12-15T17:03:06Z",
+    "menu",
+    "Return:320 wait:9800"
+   ],
+   [
+    "2026-12-15T17:03:15Z",
+    "notebook",
+    "Return:360 wait:3400"
+   ],
+   [
+    "2026-12-15T17:03:21Z",
+    "typed",
+    "Return:360 wait:1900 l i v wait:790"
+   ],
+   [
+    "2026-12-15T17:03:38Z",
+    "intro",
+    "Return:360 wait:11800"
+   ],
+   [
+    "2026-12-15T17:03:57Z",
+    "idle",
+    "e:600 wait:13500"
+   ],
+   [
+    "2026-12-15T17:04:04Z",
+    "walk",
+    "Down:880 wait:1150"
+   ],
+   [
+    "2026-12-15T17:04:08Z",
+    "pause",
+    "Escape:250 wait:2200"
+   ],
+   [
+    "2026-12-15T17:04:22Z",
+    "return",
+    "Down:300 wait:1000 Down:300 wait:1100 Return:300 wait:5900"
+   ],
+   [
+    "2026-12-15T17:04:31Z",
+    "saved",
+    "Return:380 wait:2600"
+   ],
+   [
+    "2026-12-15T17:04:52Z",
+    "exit",
+    "Escape:300 wait:1800 Down:300 wait:1300 Down:300 wait:1300 Right:300 wait:1500"
+   ],
+   [
+    "2026-12-15T17:04:58Z",
+    "confirm",
+    "Return:360 wait:4600"
+   ],
+   [
+    "2026-12-15T17:05:04Z",
+    "yes",
+    "Left:330 wait:650"
+   ],
+   [
+    "2026-12-15T17:05:09Z",
+    "closed",
+    "Return:360 wait:3400"
+   ],
+   [
+    "2026-12-15T17:05:13Z",
+    "alt-f4",
+    "Alt_L+F4:510 wait:2200"
+   ]
+  ],
+  "sessions": {
+   "fresh": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "c8cb4ce1ed1a35b53290c56190c3a9f72771e4dcad0b287d1b3aa1c19be5c14f"
+   }
+  }
+ },
+ "latestwin": {
+  "locale": "de-p3",
+  "candidate": "0aa9dee60e6179252cdc508b4fb3f9844ddc52a3e3712e0965ce8d7879a2e249",
+  "checks": [
+   {
+    "label": "chooser",
+    "sha256": "db9b90161a47efa6b23e75751fccbc5f6bf49604e7e84e8889ad147fde02f081"
+   },
+   {
+    "label": "menu",
+    "sha256": "b0f04b291bae0c5135705739a584ff6a8a4c98c95c9e7cb09094db4348093694"
+   },
+   {
+    "label": "notebook",
+    "sha256": "dfd347229980bd82f5008461c5b407c52d3518d46ef9d4ed7485377586a27c87"
+   },
+   {
+    "label": "typed",
+    "sha256": "ee78561ed99f7e6887acd7b7414318e66db34a1922e4fe6905d6df17ddf4d81b"
+   },
+   {
+    "label": "intro",
+    "sha256": "6c2c2161ed930612d9379d158a0b99617983fac1c1d71cb539b83015d5308cdc"
+   },
+   {
+    "label": "idle",
+    "sha256": "705f4e814aeef90c13aba365193a555d59d0efbcaae16cf683d4158265072ccb"
+   },
+   {
+    "label": "walk",
+    "sha256": "095b2e1b15e9cb12aa55b4e3cf74e361b8744aabfb462f1309555e356b5ea9bc"
+   },
+   {
+    "label": "pause",
+    "sha256": "7d03de75bde47c2935db222cf39b30a143c5e4c93927415b7a546d963f9057c1"
+   },
+   {
+    "label": "return",
+    "sha256": "12b0326c7d7c51ac86fb9d2902234eda84a6e535e931ea1de9ab5218af50cb10"
+   },
+   {
+    "label": "saved",
+    "sha256": "0508c36cc9afa7dacdabc7576fc59351a6cebf8181d87fcae8e6f3a7aa33564b"
+   },
+   {
+    "label": "confirm",
+    "sha256": "eed53a2b5255703301abdbbc0d6b77de71a8083131e3e2875d9cfcd66145b40c"
+   },
+   {
+    "label": "closed",
+    "sha256": "119bafc9fb6bab20b801e8115b08476d837f19d9ba9f92120a27f42e376a211a"
+   }
+  ],
+  "route": [
+   [
+    "2026-12-15T17:05:48Z",
+    "startup",
+    "wait:4200"
+   ],
+   [
+    "2026-12-15T17:06:02Z",
+    "postboot",
+    "wait:10700"
+   ],
+   [
+    "2026-12-15T17:06:10Z",
+    "chooser",
+    "Down:260 wait:350 Up:260 wait:900"
+   ],
+   [
+    "2026-12-15T17:06:29Z",
+    "menu",
+    "Return:550 wait:13900"
+   ],
+   [
+    "2026-12-15T17:06:41Z",
+    "notebook",
+    "Return:950 wait:4900"
+   ],
+   [
+    "2026-12-15T17:06:51Z",
+    "typed",
+    "Return:800 wait:2650 l:650 wait:460 i:650 wait:460 v:650 wait:2000"
+   ],
+   [
+    "2026-12-15T17:07:14Z",
+    "intro",
+    "Return:820 wait:17900"
+   ],
+   [
+    "2026-12-15T17:07:41Z",
+    "idle",
+    "e:850 wait:24900"
+   ],
+   [
+    "2026-12-15T17:07:50Z",
+    "walk",
+    "Down:1250 wait:3200"
+   ],
+   [
+    "2026-12-15T17:07:55Z",
+    "pause",
+    "Escape:760 wait:3600"
+   ],
+   [
+    "2026-12-15T17:08:06Z",
+    "mainmenu",
+    "Down:560 wait:1950 Down:560 wait:2300"
+   ],
+   [
+    "2026-12-15T17:08:22Z",
+    "return",
+    "Return:730 wait:14300"
+   ],
+   [
+    "2026-12-15T17:08:32Z",
+    "saved",
+    "Return:730 wait:3800"
+   ],
+   [
+    "2026-12-15T17:08:43Z",
+    "exit",
+    "Escape:500 wait:2800 Down:480 wait:1680 Down:480 wait:1680 Right:480 wait:1750"
+   ],
+   [
+    "2026-12-15T17:08:50Z",
+    "confirm",
+    "Return:730 wait:4700"
+   ],
+   [
+    "2026-12-15T17:09:01Z",
+    "yes",
+    "Left:630 wait:1450"
+   ],
+   [
+    "2026-12-15T17:09:07Z",
+    "closed",
+    "Return:730 wait:4700"
+   ],
+   [
+    "2026-12-15T17:09:11Z",
+    "alt-f4",
+    "Alt_L+F4:510 wait:2200"
+   ]
+  ],
+  "sessions": {
+   "fresh": {
+    "exitCode": 0,
+    "interfaces": [
+     "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+    ],
+    "logSha256": "d659a336271891652eb6688c54f0a9d2db38b9b63a3cd37f646265d7b5ea1cee"
+   }
+  },
+  "wine": "wine-11.23 (Staging)"
+ }
+}

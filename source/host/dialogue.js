@@ -1,18 +1,18 @@
 // The translated sound manager owns the list and the wait conditions.
 // A request is identified by its 32-bit serial, even if a slot is reused.
 const FLAT = 0xffffffff;
-const VOICE = 0x6f4924;
-const MENU = 0x6f4914;
-const MENU_ALT = 0x6f4920;
-
 export function createDialogue(m, h) {
+  const p3=h.family==='p3';
+  const VOICE = p3?0x80e004:0x6f4924;
+  const MENU = p3?0x80dff4:0x6f4914;
+  const MENU_ALT = p3?0x80e000:0x6f4920;
   // The NL/IT family also has unaligned relocated pointers.
   const word = p => p + 4 <= m.u8.length ? m.view.getUint32(p, true) : 0;
   const late = h.family === 'nlit';
-  const head = late ? 0x6c14a8 : 0x6c14a0;
-  const query = late ? 0x4d9630 : 0x4d95b0;
-  const stop = late ? 0x4d96d0 : 0x4d9650;
-  const preview = late ? 0x5d08a4 : 0x5d089c;
+  const head = p3 ? 0x7d9a08 : late ? 0x6c14a8 : 0x6c14a0;
+  const query = p3 ? 0x5015d0 : late ? 0x4d9630 : 0x4d95b0;
+  const stop = p3 ? 0x501670 : late ? 0x4d96d0 : 0x4d9650;
+  const preview = p3 ? 0x5dffcc : late ? 0x5d08a4 : 0x5d089c;
 
   // A finished request can stay on the list throughout the notebook.
   // Cache its terminal state until its slot receives a new serial.
@@ -60,8 +60,8 @@ export function createDialogue(m, h) {
     // Proc_LSY_StopSpeech also clears the actor's current speech pointer.
     // The DLG and AI loops can now perform their normal transition and leave
     // the next response, if any, waiting for the player's selection.
-    if (group === word(VOICE) && body && word(body + 0x19c)) {
-      h.runCallback(0x41d150, [owner]);
+    if (group === word(VOICE) && body && word(body + (p3 ? 0x1a4 : 0x19c))) {
+      h.runCallback(p3 ? 0x423360 : 0x41d150, [owner]);
     } else {
       h.runCallback(stop, [owner, group]);
     }

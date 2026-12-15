@@ -1,0 +1,362 @@
+{
+ "exit-en-GB-p3": {
+  "browser": "159.0.8154.58",
+  "url": "http://127.0.0.1:18953/playmobil_laura/",
+  "checks": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-GB-p3",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 141,
+    "issue": null
+   },
+   {
+    "label": "replay",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:replay"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 287,
+    "issue": null
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 453,
+    "issue": null
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 603,
+    "issue": null
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 1112,
+    "issue": null
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 1225,
+    "issue": null
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     }
+    ],
+    "fallback": false,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-36",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": true,
+    "transform": "",
+    "frames": 1225,
+    "issue": null
+   }
+  ],
+  "layout": [],
+  "errors": []
+ },
+ "fallback-en-GB-p3": {
+  "browser": "159.0.8154.58",
+  "url": "http://127.0.0.1:18953/playmobil_laura/",
+  "checks": [
+   {
+    "label": "play",
+    "actions": [
+     "launch:en-GB-p3",
+     "trace",
+     "shot:play"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": "dialogue-2",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 99,
+    "issue": null
+   },
+   {
+    "label": "replay",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:replay"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 267,
+    "issue": null
+   },
+   {
+    "label": "options",
+    "actions": [
+     "ArrowDown:175",
+     "pause:1700",
+     "shot:options"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 412,
+    "issue": null
+   },
+   {
+    "label": "selected",
+    "actions": [
+     "ArrowRight:160",
+     "pause:1700",
+     "shot:selected"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 9,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 582,
+    "issue": null
+   },
+   {
+    "label": "confirmation",
+    "actions": [
+     "Enter",
+     "pause:6750",
+     "state:15",
+     "shot:confirmation"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 1057,
+    "issue": null
+   },
+   {
+    "label": "yes",
+    "actions": [
+     "affirmative",
+     "shot:yes"
+    ],
+    "trace": [],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": null,
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": false,
+    "transform": "",
+    "frames": 1185,
+    "issue": null
+   },
+   {
+    "label": "exited",
+    "actions": [
+     "Enter",
+     "chooser",
+     "shot:exited"
+    ],
+    "trace": [
+     {
+      "kind": "monitor",
+      "count": 1,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     },
+     {
+      "kind": "monitor",
+      "count": 2,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     },
+     {
+      "kind": "monitor",
+      "count": 10,
+      "caller": "419fb4",
+      "api": "KERNEL32.DLL!WaitForSingleObject",
+      "family": "p3"
+     }
+    ],
+    "fallback": true,
+    "scene": "marelle_4",
+    "state": 15,
+    "token": "dialogue-47",
+    "keys": [],
+    "name": "",
+    "edit": false,
+    "actual": "640 × 480 · MSAA Off",
+    "home": true,
+    "transform": "",
+    "frames": 1185,
+    "issue": null
+   }
+  ],
+  "layout": [],
+  "errors": []
+ },
+ "initialAttempt": {
+  "tag": "p3-credits",
+  "route": "Down Right Enter",
+  "observedState": 22,
+  "result": "Reached Credits and timed out waiting for exit confirmation."
+ }
+}

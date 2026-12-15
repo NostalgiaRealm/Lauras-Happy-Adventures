@@ -173,14 +173,20 @@ def pack(src, out, working):
             size = len(index) + sum(manifest['families'][f][k].get('blob', ['',0])[1]
                                     for f in {FAMILIES[0], family} for k in ('shared',kind))
             counts.append(size)
-        print(f'{family} JSPI {counts[0]:,} Asyncify {counts[1]:,}')
+        print(family,*(f'{kind} {size:,}' for kind,size in zip(MODES,counts)))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--src', type=Path, default=ROOT / 'public/game')
     parser.add_argument('--out', type=Path, default=ROOT / 'build/engines')
+    parser.add_argument('--p3', action='store_true', help='Include the Pentium III game family')
+    parser.add_argument('--jspi-only',action='store_true',help='Test a local JSPI build without the alternate engine')
     args = parser.parse_args()
+    if args.jspi_only:
+        MODES = ('jspi',)
+    if args.p3:
+        FAMILIES += ('p3',)
     (ROOT / 'work').mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=ROOT/'work') as tmp:
         pack(args.src.resolve(), args.out.resolve(), Path(tmp))

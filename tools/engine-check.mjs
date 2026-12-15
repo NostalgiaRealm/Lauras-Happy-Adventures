@@ -14,7 +14,7 @@ try {
   await fs.mkdir(out,{recursive:true});
   const result={browser:browser.version(), softwareGzip, runs:[]};
   for (const fallback of [false,true]) for (const [family,locale] of [
-      ['efg','en-GB'],['esus','en-US'],['nlit','nl']]) {
+      ['efg','en-GB'],['esus','en-US'],['nlit','nl'],['p3','en-GB-p3']]) {
     const page=await browser.newPage({viewport:{width:800,height:600}});
     const url=base+'?debug'+(fallback?'&fallback':'');
     const requests=[], failures=[];
@@ -22,8 +22,7 @@ try {
     page.on('response',resp=>{
       if(new URL(resp.url()).pathname.includes('/game/')) {
         if(!resp.ok()) failures.push(resp.status()+' '+resp.url());
-        requests.push({name:new URL(resp.url()).pathname.split('/').pop(),
-          bytes:Number(resp.headers()['content-length'])});
+        requests.push(new URL(resp.url()).pathname.split('/').pop());
       }
     });
     await page.goto(url);
@@ -40,8 +39,19 @@ try {
     const prefix='public/game/'+family+'/laura.';
     for(const [field,ext] of [['wasm',fallback?'asyncify.wasm':'wasm'],['meta','meta.json'],['map','codemap.bin']])
       assert.equal(decoded[field],sha(await fs.readFile(prefix+ext)),family+' '+ext);
-    const files=requests.map(r=>r.name).sort();
-    const transferred=requests.reduce((sum,r)=>sum+r.bytes,0);
+    const files=[...requests].sort();
+    // Nginx can stream compressed JSON without Content-Length. Resource
+    // Timing reports the encoded and decoded body sizes after fetch ends.
+    const sizes=await page.evaluate(()=>performance.getEntriesByType('resource')
+      .filter(e=>new URL(e.name).pathname.includes('/game/'))
+      .map(e=>({file:new URL(e.name).pathname.split('/').pop(),
+        encoded:e.encodedBodySize,decoded:e.decodedBodySize})));
+    assert.deepEqual(sizes.map(r=>r.file).sort(),files);
+    assert.ok(sizes.every(r=>Number.isSafeInteger(r.encoded)&&r.encoded>0&&r.decoded>0),JSON.stringify(sizes));
+    const transferred=sizes.reduce((sum,r)=>sum+r.encoded,0);
+    const stored=sizes.reduce((sum,r)=>sum+r.decoded,0);
+    for(const entry of sizes)
+      assert.equal(entry.decoded,(await fs.stat('dist/game/'+entry.file)).size,entry.file);
     requests.length=0;
     await page.reload();
     await page.evaluate(()=>{
@@ -53,19 +63,19 @@ try {
         if(d.kind==='error') report.error=d.message;
       });
     });
-    await page.locator('#languages [lang="'+locale+'"]').click();
+    await page.locator('#languages [data-profile="'+locale+'"]').click();
     await page.waitForFunction(()=>report.error || (report.scene==='marelle_4' && report.frames>=3),null,{timeout:45000});
     await page.waitForTimeout(1600);
     const live=await page.evaluate(()=>window.report);
     assert.deepEqual(failures,[]);
     assert.ok(!live.error,live.error);
     assert.equal(live.fallback,fallback);
-    assert.deepEqual(requests.map(r=>r.name).sort(),files);
+    assert.deepEqual([...requests].sort(),files);
     const label=family+'-'+(fallback?'asyncify':'jspi');
     const screenshot=await page.screenshot({path:out+'/'+label+'.png'});
     assert.ok(screenshot.length>150000,'Expected a rendered menu');
     await page.close();
-    const row={family,locale,fallback,transferred,files,decoded,live};
+    const row={family,locale,fallback,transferred,stored,sizes,files,decoded,live};
     console.log(label,transferred,'bytes',decoded.elapsed,'ms',live);
     result.runs.push(row);
   }

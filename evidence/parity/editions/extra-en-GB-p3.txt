@@ -1,0 +1,41 @@
+settle:9000 map:grenier settle:10000 shot:attic
+go:4.7:-3.3 run:1.55:-3.13 face:0.51:-3.83 shot:telescope Space:200:1000 shot:telescope-use wait:1800 shot:telescope-reply
+settle:7000 map:jardin settle:9000 shot:gardengate run:-2.92:4.89 face:-1.16:4.95 shot:gate Space skip:2400 run:6.7:4.96 shot:out near:iGarconBrouette:1.55 shot:barrow Space:160:920 shot:barrow-talk wait:2200 shot:barrow-reply
+settle:6000 run:16:-8 run:21.3:-9.25 near:iDameBalais:1.55 shot:sweeper Space:160:1450 shot:sweeper-talk settle:15500 shot:sweeper-end
+run:35.5:-9.46 run:36.5:-20.62 run:40:-26.2 near:iGarconGlace:1.55 shot:icecream Space:160:1150 shot:icecream-talk settle:15500 shot:icecream-end
+follow:iGarconBrouette:1.55 shot:barrow2 Space:180:1100 shot:barrow2-talk settle:14000 shot:barrow2-end
+follow:iGarconBrouette:0.91 Space:160:980 shot:barrow3-talk settle:10500 shot:barrow3-end
+follow:iGarconBrouette:1.04 Space:210:720 Space:220:600 shot:barrow4-talk settle:14000 shot:barrow4-end run:69:-19.7 run:74.7:-22.8 near:iGKite:1.12 shot:kite Space:220:950 shot:kite-talk settle:14000 shot:kite-end
+go:74.95:-25.73 go:73.3:-24.95 look:iGKite shot:kite2 Space:190:850 shot:kite2-talk settle:13800 shot:kite2-end
+run:75:-29.15 run:75:-42.4 run:81.9:-48.9 near:iMonsieurBanc:1.32 shot:bench Space:170:1080 shot:bench-talk settle:14000 shot:bench-end
+settle:4400 map:1etage settle:14000 shot:kitchen
+go:7.88:2.87 go:7.84:-1.64 go:6.16:-1.64 look:DS3_Maid shot:maidspeak Space skip:6600 shot:maidchoice
+settle:7000 go:7.84:-1.64 go:6.16:-1.64 look:DS3_Maid shot:maidspeak2 Space skip:6600 shot:maidchoice2
+settle:7000 go:6.16:-1.64 look:DS3_Maid shot:maidspeak3 Space skip:6600 shot:maidchoice3
+Space settle:11000 shot:maidyes
+go:6.5:-4.21 turn:0 shot:door Space skip:4700 wait:4000 settle:5500 shot:gardentask go:-2.65:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:outsidetask
+run:16:17.75 run:27.5:18 run:35.76:18.05 near:iAnnaLolypop2:1.28 shot:anna Space:180:1080 shot:anna-talk settle:13400 shot:anna-end
+run:39.63:17.65 run:39.6:8 run:40:-9 run:37:-22 run:41:-28 near:iGarconGlace:1.28 shot:icecream5 Space:160:980 shot:icecream5-talk settle:14000 shot:icecream5-end
+run:39.63:17.65 run:29:17.65 run:18.1:17.65 run:16:5 run:16:-8 run:26:-9 run:35.5:-9.46 run:36.5:-20.62 run:40:-26.2 near:iGarconGlace:1.28 shot:icecream5b Space:200:1110 shot:icecream5b-talk settle:14000 shot:icecream5b-end
+run:56:-27 run:56:-21 run:63:-18.5 run:70:-19 run:75:-22 follow:iGKite:1.28 shot:kite5 Space:210:1150 shot:kite5-talk settle:14400 shot:kite5-end
+go:75.03:-27.97 go:73.55:-27.98 follow:iGKite:1.28 shot:kite5b Space:200:1000 shot:kite5b-talk settle:14400 shot:kite5b-end
+run:75:-42.4 run:81.9:-48.9 near:iMonsieurBanc:1.32 shot:bench5 Space:170:1080 shot:bench5-talk settle:14000 shot:bench5-end
+run:75:-42.4 run:75:-27.8 run:87.97:-27.8 turn:90 shot:villagegate Space skip:3200 wait:4000 settle:5500 shot:village
+run:272:-58 near:iBonne3:1.55 shot:maid-village Space:180:1100 shot:maid-village-talk settle:10500 shot:maid-village-end
+run:275:-58 run:279:-53 run:279:-46.8 run:295:-46.8 run:307:-46.8 shot:fishstall near:iDummyPoisson:1.55 shot:fish Space:190:900 shot:fish-identity settle:9300 shot:fish-end
+run:298:-51 run:297.7:-56 run:300:-60 run:310:-60 follow:iMadameParapluie:1.55 shot:umbrella Space:180:1010 shot:umbrella-talk settle:15000 shot:umbrella-end
+run:313.22:-60.72 near:iMTerrasse:1.55 shot:terrace Space:190:1100 shot:terrace-talk settle:15500 shot:terrace-end
+run:313.22:-60.72 run:313.9:-54.65 near:iDummyPoisson:1.26 shot:fish2 Space:180:1100 shot:fish2-identity settle:9600 shot:fish2-end
+run:313.22:-60.72 run:319:-61:0.55 run:323:-48:0.5 run:324:-34:0.6 run:322:-29:0.45 run:308:-27:0.7 run:305:-20 near:iKidsBall:1.55 shot:kids Space:190:1050 shot:kids-talk settle:16000 shot:kids-end
+near:iKidsTalk1:1.21 shot:kids2 Space:190:1050 shot:kids2-talk settle:15500 shot:kids2-end
+run:320.5:-30.2 run:315.5:-30 run:308:-28 run:305:-24 run:305:-19 shot:square near:iKidsTalk1:1.24 shot:kids3 Space:190:1050 shot:kids3-talk settle:15500 shot:kids3-end
+turn:40 KeyZ:125 ArrowUp:610 wait:630 shot:getdown turn:12 KeyZ:125 ArrowUp:775 wait:620 shot:freetree
+run:321.8:-30.9 run:315.5:-30.15 run:308:-28 run:305:-24 run:305:-19 shot:square2 near:iKidsTalk1:1.24 shot:kids4 Space:190:1050 shot:kids4-talk settle:15500 shot:kids4-end
+run:305:-23.6 run:294:-23.6 run:292:-18.5 near:iLadyCafe:1.55 shot:lady Space:175:1050 shot:lady-talk settle:15500 shot:lady-end
+run:293:-24 run:278:-24 near:iMNPaper:1.55 shot:paper Space:175:1050 shot:paper-talk settle:15500 shot:paper-end
+run:278:-24 run:267:-24 go:267.3:-24.1 go:270.22:-25.32 look:iHypeHead shot:hype5 wait:1800 shot:hype5-approach Space:175:990 shot:hype5-talk settle:12000 shot:hype5-end
+look:iDummyHypeHead shot:hype-dummy Space:220:1100 shot:hype-dummy-talk settle:10500 shot:hype-dummy-end
+run:267:-24 run:265:-8 run:260:-.55 turn:-90 shot:roadwest run:251:-.55 wait:5000 shot:uppertheft settle:15300 shot:uppersquirrel
+follow:iLBJardin:1.55 shot:advice Space:190:1110 shot:advice-talk settle:14000 shot:advice-end
+Escape:210:1150 shot:pause5 Enter:180:1200 shot:resume5
+exit

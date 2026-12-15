@@ -87,12 +87,14 @@ try{
  await clearCues(5000);
  console.log('After tutorial',await page.evaluate(()=>[last.position,window.cues]));
  report.display=await page.evaluate(()=>({viewport:[innerWidth,innerHeight],dpr:devicePixelRatio,touch:navigator.maxTouchPoints,
-   heightSetting:document.querySelector('#resolution').value,samplesSetting:document.querySelector('#samples').value,
+   heightSetting:document.querySelector('#resolution').value,scaleSetting:document.querySelector('#scale').value,
+   samplesSetting:document.querySelector('#samples').value,
    fallback:window.fallback}));
  assert.deepEqual(report.display.viewport,[800,360]);
  assert.equal(report.display.dpr,2);
  assert.equal(report.display.fallback,false);
  assert.equal(report.display.heightSetting,'0');
+ assert.equal(+report.display.scaleSetting,1);
  assert.equal(report.display.samplesSetting,'0');
  report.renderer=await worker.evaluate(()=>{
    const {h,m}=self.laura,gl=h.graphics.gl,ext=gl.getExtension('WEBGL_debug_renderer_info');

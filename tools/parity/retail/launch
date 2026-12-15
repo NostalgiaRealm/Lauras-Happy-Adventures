@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# No host display, documents, installation, camera, printer or input devices.
+set -euo pipefail
+tag=${1:?session tag}
+locale=${2:?locale}
+screen=${3:?display number}
+[[ "$tag" =~ ^[a-zA-Z0-9_-]+$ && "$locale" =~ ^[a-zA-Z0-9-]+$ && "$screen" =~ ^9[4-8][0-9]$ ]] && (( screen >= 941 )) || exit 2
+if [[ -S /tmp/.X11-unix/X$screen || -e /tmp/.X$screen-lock ]]; then echo "Display in use" >&2; exit 1; fi
+mode=${4:-normal}
+[[ "$mode" == normal || "$mode" == without-disc || "$mode" == credits-60 ]] || exit 2
+if [[ "$mode" == credits-60 ]]; then
+  case "$tag/$locale" in
+    pt-credits-60/pt-PT|pt-restore-60/pt-PT|br-restore-60/pt-BR|pt-handoff/pt-PT|br-handoff/pt-BR|enbr-handoff/en-BR|enbr-cart/en-BR) ;;
+    *) exit 2 ;;
+  esac
+fi
+tool="$PWD/tools/parity/retail"
+base="$PWD/work/parity/retail/$tag"
+mkdir -p "$base"/{home,run,cd}
+chmod 700 "$base/run"
+echo "$screen" > "$base/display"
+iso=$(python3 "$tool/install.py" "$base" "$locale")
+x86_64-w64-mingw32-gcc -o "$base/disc.exe" tools/retail/disc.c
+sink="laura_parity_$screen"
+module=$(pactl load-module module-null-sink sink_name="$sink")
+Xvfb ":$screen" -screen 0 640x480x24 -nolisten tcp -noreset >"$base/xvfb.log" 2>&1 &
+xvfb=$!
+trap 'pactl unload-module "$module"; kill "$xvfb" || true' EXIT
+for i in {1..60}; do [[ -S /tmp/.X11-unix/X$screen ]] && break; sleep .1; done
+fuseiso="${FUSEISO:-/mnt/Storage/Cloud/Programs/Game Data Extraction/fuseiso/fuseiso}"
+args=(--unshare-net --unshare-pid --die-with-parent --clearenv
+  --ro-bind /usr /usr --ro-bind /etc /etc --ro-bind /sys /sys
+  --symlink usr/bin /bin --symlink usr/sbin /sbin --symlink usr/lib /lib --symlink usr/lib64 /lib64
+  --dev /dev --dev-bind /dev/fuse /dev/fuse --proc /proc --tmpfs /tmp --tmpfs /run --dir /var --dir /var/tmp
+  --ro-bind "/tmp/.X11-unix/X$screen" "/tmp/.X11-unix/X$screen"
+  --bind "$base/run" /run/user/0 --ro-bind "$XDG_RUNTIME_DIR/pulse/native" /run/user/0/pulse/native
+  --bind "$base" /qa --ro-bind "$tool" /retail --ro-bind "$fuseiso" /fuseiso
+  --ro-bind "$iso" /game.iso --chdir /qa
+  --setenv XDG_RUNTIME_DIR /run/user/0 --setenv HOME /qa/home --setenv USER test
+  --setenv TEST_MEDIUM "$mode" --setenv DISPLAY ":$screen" --setenv PULSE_SERVER unix:/run/user/0/pulse/native
+  --setenv PULSE_SINK "$sink" --setenv PULSE_SOURCE "$sink.monitor"
+  --setenv PATH /usr/bin:/bin --setenv LANG en_US.UTF-8
+  --setenv LP_NUM_THREADS 2 --setenv CUPS_SERVER /no-printer --setenv WINEPREFIX /qa/home/.wine --setenv WINEDEBUG -all
+  --setenv WINEDLLOVERRIDES 'mscoree,mshtml=')
+bwrap "${args[@]}" unshare --user --map-root-user --mount bash /retail/inside

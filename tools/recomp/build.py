@@ -297,9 +297,10 @@ def load_inputs(family):
     analysis = json.loads((root / 'native/analysis-index.json').read_text())
     known = {row['sha256'] for row in analysis}
     profiles = {}
-    for p in sorted((root / 'media/runtime').glob('*.json')):
+    folder='media/hardware' if family=='p3' else 'media/runtime'
+    for p in sorted((root / folder).glob('*.json')):
         data=json.loads(p.read_text())
-        if data['edition'] in {'efg': ('efg',), 'esus': ('esus',), 'nlit': ('nlit', 'br', 'pt')}[family]:
+        if data['edition'] in {'efg': ('efg',), 'esus': ('esus',), 'nlit': ('nlit', 'br', 'pt'), 'p3': ('p3',)}[family]:
             profiles[p.stem]=data['install']
     specs = {}
     runtime_sets = {}
@@ -321,10 +322,12 @@ def load_inputs(family):
     for locale, tree in profiles.items():
         dlls={}
         for filename, desc in sorted(tree.items()):
-            if filename.startswith('dll/') and filename.endswith('.dll'):
+            if filename.startswith('dll/') and filename.endswith('bvr.dll'):
                 base=filename.rsplit('/',1)[1]
                 dlls[base]=include(base,desc['sha256'],True)
-        if set(dlls) != {'apmmxbvr.dll','mpgmxbvr.dll','wavmwbvr.dll','wavx2bvr.dll'}:
+        expected={'apmmxbvr.dll','mpgmxbvr.dll','wavmwbvr.dll','wavx2bvr.dll'}
+        if family=='p3':expected.add('wavd3bvr.dll')
+        if set(dlls) != expected:
             raise ValueError(f'Incomplete retail module set for {locale}')
         runtime_sets[locale] = dlls
     return list(specs.values()), runtime_sets
@@ -350,6 +353,18 @@ def load_inventory(img):
     # MOV [EAX+8],EDX. Keep the actual 0x425032 loop and discard this alias.
     def raw(va,n):
         return bytes(img.mem[va-img.base:va-img.base+n])
+    if img.p3:
+        # Text suffixes APB and PHY happen to point into MOV ECX,EBX and
+        # ADD ESP,0x28 respectively. Retain the enclosing instructions.
+        assert raw(0x5e224c,5)==b'.APB\0' and raw(0x425040,2)==bytes.fromhex('8bcb')
+        assert raw(0x5e2ec0,4)==raw(0x958c20,4)==b'PHY\0' and raw(0x59484f,3)==bytes.fromhex('83c428')
+        ghidra.pop(0x425041,None)
+        ghidra.pop(0x594850,None)
+        assert raw(0x516870,23)==bytes.fromhex('505266bada03ec6625080074f9ec6625080075f95a58c3')
+        assert raw(0x47ccf0,9)==bytes.fromhex('d94564d80d7c499500')
+        assert raw(0x47d78a,15)==bytes.fromhex('3d80020000750e8b45083de0010000')
+        img.retrace_ports={0x516876:8,0x51687d:0}
+        return ghidra
     assert raw(0x5ade4c,5)==b'.APB\0' and raw(0x425040,3)==b'\x89\x50\x08'
     ghidra.pop(0x425041,None)
     # 0x495450 passes two 24-byte descriptor records to a COM interface.
@@ -366,6 +381,42 @@ def load_inventory(img):
     assert raw(0x46ce69,9)==bytes.fromhex('d94064d80d64ca5800')
     assert raw(0x48216f,16)==bytes.fromhex('817f0c80020000750d817f08e0010000')
     return ghidra
+
+
+def p3_switches(rec):
+    """The PIII compiler separates the table load and register jump.
+    Recover the range from CMP / JA and check every target stays inside
+    the owner recorded by the archived analysis.
+    """
+    img=rec.img
+    sites=Path(DEC)/'native/modules'/img.modules[0]['sha256']/'indirect-flow.tsv'
+    def raw(pc,n):return bytes(img.mem[pc-img.base:pc-img.base+n])
+    with sites.open() as stream:
+        for row in csv.DictReader(stream,delimiter='\t'):
+            if row['assembly'] not in ('JMP EAX','JMP EDX','JMP ESI'):continue
+            pc=int(row['instruction_va'],16)
+            if pc in (0x4b6349,0x4b6439):continue  # two genuine tail calls
+            owner=int(row['function_va'],16)
+            load=pc-7
+            compare=pc-16
+            if pc==0x56861e:
+                # The last switch copies its target through ESI and
+                # reloads EAX with an argument before the branch.
+                assert raw(pc-6,8)==bytes.fromhex('8bf08b442420ffe6')
+                load=0x568611
+                compare=0x5685f8
+            reg=2 if row['assembly']=='JMP EDX' else 0
+            assert raw(compare,2)==bytes([0x83,0xf8+reg])
+            assert raw(compare+3,2)==b'\x0f\x87'
+            assert raw(load,3)==bytes([0x8b,4+reg*8,0x85+reg*8])
+            count=raw(compare+2,1)[0]+1
+            base=img.u32(load+3)
+            targets=sorted({img.u32(base+4*i)for i in range(count)})
+            for target in targets:
+                if not any(a<=target<=b for a,b in rec.ghidra[owner]['ranges']):
+                    raise ValueError(f'Outside jump at {pc:08x} to {target:08x}')
+            rec.verified_jumps[pc]=(owner,targets)
+    if len(rec.verified_jumps)!=16:raise ValueError('Missing PIII jump-table sites')
 
 
 def infer_native_return_pop(rec, address):
@@ -397,6 +448,7 @@ def compile_build(args):
     t0 = time.time()
     specs, runtime_sets = load_inputs(args.family)
     img = Image(specs, first_dll_base=R.DLL_BASE)
+    img.p3=args.family=='p3'
     for m in img.modules:
         print('%-9s base %08x (preferred %08x) size %06x entry %08x exports %d sha256 %s' % (m['name'], m['base'], m['preferred'], m['size'], m['entry'], len(m['exports']), m['sha256'][:16]))
     if img.end > CODE_MAP or CODE_MAP + (img.end - MAP_LO) * 2 > HEAP_BASE:
@@ -410,6 +462,7 @@ def compile_build(args):
     # C++ throw is added by signature.
     rec = Recompiler(img, ghidra, set(), (), repl, debug_ret=not args.no_ret_store,
                      fpu_pc=args.fpu_pc)
+    if img.p3:p3_switches(rec)
     rec.eh_prolog = eh_prolog
     rec.fold_x87 = not args.scalar_x87
     roots = []
@@ -534,6 +587,11 @@ def compile_build(args):
     n_imports = len(mod.imports)
 
     add_machine_globals(mod)
+    if img.p3:
+        # Four lanes per register. The existing per-thread register bank
+        # save/restore routines include every global.
+        assert len(mod.globals)==35
+        for _ in range(8*4):mod.add_global(I32,0)
     helpers = build_runtime_helpers(ctx, n_imports)
     from native_fpu import add_helpers
     add_helpers(ctx, n_imports, helpers)
@@ -729,7 +787,8 @@ def compile_build(args):
     if len(table) > 65535:
         raise SystemExit('table too large for 16-bit code map')
     mod.elems.append((0, table))
-    mod.mem_pages = MEM_PAGES
+    # P3 reserves over 331 MB at startup including a 200,000,016-byte memory channel.
+    mod.mem_pages = 8192 if img.p3 else MEM_PAGES
 
     # Map every PE section, including text bytes read as data, as nonzero runs.
     for name, va, vsize, rawptr, rawsize in img.sections:
@@ -772,7 +831,7 @@ def compile_build(args):
         f.write(wasm)
 
     meta = {
-        'source': 'Laura.exe (Direct3D) and the edition’s four retail sound DLLs',
+        'source': 'Laura.exe (Pentium III Direct3D) and the edition’s five retail sound DLLs' if img.p3 else 'Laura.exe (Direct3D) and the edition’s four retail sound DLLs',
         'family': args.family,
         'runtime_sets': runtime_sets,
         'modules': [{'name': m['name'], 'file': m['file'], 'sha256': m['sha256'], 'base': m['base'],
@@ -783,7 +842,7 @@ def compile_build(args):
         'layout': {
             'POP_TABLE': POP_TABLE, 'STACK_LOW': STACK_LOW, 'STACK_TOP': STACK_TOP, 'TIB_BASE': TIB_BASE,
             'THUNK_BASE': THUNK_BASE, 'N_THUNKS': N_THUNKS, 'CODE_MAP': CODE_MAP, 'MAP_LO': MAP_LO,
-            'HEAP_BASE': HEAP_BASE, 'MEM_PAGES': MEM_PAGES, 'IMAGE_END': img.end,
+            'HEAP_BASE': HEAP_BASE, 'MEM_PAGES': mod.mem_pages, 'IMAGE_END': img.end,
         },
         'thunks': {str(k): v for k, v in names.items()},
         'hooks': hooks,
@@ -891,7 +950,7 @@ def build(args):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--family',choices=('efg','esus','nlit'),required=True)
+    ap.add_argument('--family',choices=('efg','esus','nlit','p3'),required=True)
     ap.add_argument('--out', help='Defaults to public/game/<family>')
     ap.add_argument('--asyncify', action='store_true', help='also compile the non-JSPI continuation build using Binaryen wasm-opt')
     ap.add_argument('--optimize', action='store_true', help='optimize the JSPI build using Binaryen; enabled for --asyncify release builds')
@@ -903,5 +962,5 @@ if __name__ == '__main__':
     ap.add_argument('--trace', default='', help='comma-separated function addresses that call env.trace on entry')
     args=ap.parse_args()
     args.out = args.out or os.path.join(ROOT,'public','game',args.family)
-    args.trace = args.trace or '0x401ac0,0x4012f0,0x49ad90,' + ('0x515230' if args.family=='nlit' else '0x5151b0')
+    if args.family!='p3':args.trace = args.trace or '0x401ac0,0x4012f0,0x49ad90,' + ('0x515230' if args.family=='nlit' else '0x5151b0')
     build(args)

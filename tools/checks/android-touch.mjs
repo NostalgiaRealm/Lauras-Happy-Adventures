@@ -35,8 +35,9 @@ async function install(){
  });
 }
 const selectors = {
+ p3:'#languages [lang="en-GB-x-p3"]',
  en:'#languages [lang="en-GB"]', full:'#full', skip:'#skip', settings:'#graphics',
- stick:'#stick', dismiss:'#settings .close', surface:'#surface canvas', home:'#home',
+ stick:'#stick', dismiss:'#settings .close', cogcheck:'#show-cog', resetScale:'#scale-reset', slider:'#scale', surface:'#surface canvas', home:'#home',
 };
 async function point(item,x=.5,y=.5,id=1){
  const selector=selectors[item] || (item.length===1 ? '[data-letter="'+item+'"]' : '[data-action="'+item+'"]');
@@ -52,6 +53,16 @@ async function tap(item,duration=70,x=.5,y=.5){
  await wait(duration);
  await touch('touchEnd');
  await wait(300);
+}
+async function waitForScale(){
+ // A rotated Android WebView can report the new CSS size several render
+ // frames before the worker has finished reallocating the scene targets.
+ await page.waitForFunction(()=>{
+   const t=route.target,q=+document.querySelector('#scale').value;
+   const w=Math.round(innerWidth*devicePixelRatio),h=Math.round(innerHeight*devicePixelRatio);
+   return t && t.nativeWidth===w && t.nativeHeight===h &&
+     t.width===Math.round(w*q) && t.height===Math.round(h*q);
+ },null,{timeout:120000});
 }
 async function report(name){
  const r=await page.evaluate(()=>{
@@ -102,6 +113,25 @@ try {
    adb('shell','wm','user-rotation','lock',arg);
    await page.waitForFunction(landscape=>(innerWidth>innerHeight)===landscape,arg==='1'||arg==='3');
    await wait(1400);
+  } else if(action==='settled')await waitForScale();
+  else if(action==='scale'){
+   await tap('settings');
+   await tap('slider',120,Number(arg),.5);
+   await waitForScale();
+   assert.notEqual(await page.locator('#scale').inputValue(),'1');
+   await tap('dismiss');
+  } else if(action==='restoreCog'){
+   await tap('settings');
+   const checkbox=page.locator('#show-cog');
+   await checkbox.scrollIntoViewIfNeeded();
+   await tap('cogcheck');await tap('dismiss');
+   assert.ok(await page.locator('#graphics').isHidden());
+   await tap('full',850);
+   assert.ok(await page.locator('#settings').isVisible());
+   await checkbox.scrollIntoViewIfNeeded();await tap('cogcheck');
+   await page.locator('#scale-reset').scrollIntoViewIfNeeded();await tap('resetScale');
+   await tap('dismiss');assert.ok(await page.locator('#graphics').isVisible());
+   assert.equal(await page.locator('#scale').inputValue(),'1');
   } else if(action==='type'){
    for(const c of arg)await tap(c);
   } else if(action==='move'){

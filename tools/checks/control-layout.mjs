@@ -46,6 +46,22 @@ const textKeys = await read();
 assert.deepEqual(textKeys.map(([k,d])=>[k,d]), ['KeyL','KeyE','Backspace','Enter'].flatMap(k=>[[k,true],[k,false]]));
 assert.equal(textKeys[2][3],'é');
 await page.evaluate(()=>state('3rdfloor'));await tick();
+for (const scene of ['intro','fin','Fin']) {
+ await page.evaluate(s=>state(s),scene);await tick();
+ assert.ok(await page.locator('#touch').isHidden());
+ await padKey(4,true);await padKey(4,false);
+ await padKey(2,true);await padKey(2,false);
+ assert.deepEqual(await read(),[['skip',true],['skip',false]]);
+}
+for (const scene of ['marelle_4','fin']) {
+ await page.evaluate(s=>state(s,22),scene);await tick();
+ assert.ok(await page.locator('#stick').isHidden());
+ assert.ok(await action('ok').isHidden());
+ await action('back').tap();
+ assert.deepEqual((await read()).map(([k,d])=>[k,d]),[['Escape',true],['Escape',false]]);
+}
+await page.evaluate(()=>state('3rdfloor'));await tick();
+assert.ok(await page.locator('#touch').isVisible());
 const stick=page.locator('#stick');
 const front=await point(1,stick,.5,.02),jump=await point(2,action('jump'));
 await touch('touchStart',front);await touch('touchStart',jump);await touch('touchEnd',jump);
@@ -62,8 +78,8 @@ assert.deepEqual((await read()).map(([k,d])=>[k,d]),['Space','Enter','KeyQ','Ent
 const sizes=[[800,360],[360,800],[320,460],[540,284],[640,480],[1024,768],[1600,720],[393,760],[390,590],[800,270]];
 for(const [width,height] of sizes){
  await page.setViewportSize({width,height});await tick();
- for(const mode of ['play','menu','inventory','book','typing']){
-  await page.evaluate(mode=>state(mode==='play'?'3rdfloor':'marelle_4',({book:19,typing:19,inventory:31})[mode]||9,mode==='typing'),mode);
+ for(const mode of ['play','menu','inventory','book','typing','credits']){
+  await page.evaluate(mode=>state(mode==='play'?'3rdfloor':'marelle_4',({book:19,typing:19,inventory:31,credits:22})[mode]||9,mode==='typing'),mode);
   const summary=await page.evaluate(()=>{
    const errors=[];
    const boxes=Array.from(document.querySelectorAll('#stick,#touch button,#toolbar button')).filter(e=>e.getBoundingClientRect().width>0).map(e=>[e.id||e.dataset.action||e.dataset.letter,e.getBoundingClientRect()]);

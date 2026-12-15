@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+set -euo pipefail
+test "$WINEPREFIX" = /qa/home/.wine
+/fuseiso -n /game.iso /qa/cd
+trap 'fusermount3 -u /qa/cd' EXIT
+if [[ ! -f "$WINEPREFIX/system.reg" ]]; then
+  wineboot -u
+  wine reg add 'HKLM\Software\Wine\Drives' /v 'd:' /t REG_SZ /d cdrom /f
+  wineserver -w
+fi
+if [[ ! -f "$WINEPREFIX/drive_c/UbiSoft/Laura/laura.exe" ]]; then
+  cp -R --reflink=auto /qa/install/drive_c/UbiSoft "$WINEPREFIX/drive_c/"
+  cp -R --reflink=auto /qa/install/drive_c/windows/UbiSoft "$WINEPREFIX/drive_c/windows/"
+fi
+if [[ "$TEST_MEDIUM" == without-disc ]]; then
+  test ! -L "$WINEPREFIX/dosdevices/d:"
+  echo 'No D drive for this test' > /qa/disc.txt
+else
+  ln -sfn /qa/cd "$WINEPREFIX/dosdevices/d:"
+  ln -sfn /game.iso "$WINEPREFIX/dosdevices/d::"
+  wine /qa/disc.exe | tee /qa/disc.txt
+fi
+date +%s%3N >>/qa/starts
+python3 /retail/observe.py >>/qa/state.jsonl 2>>/qa/observe.log &
+observer=$!
+code=0
+launcher=(wine)
+if [[ "$TEST_MEDIUM" == credits-60 ]]; then
+  export MANGOHUD_CONFIG='no_display,fps_limit=60,fps_limit_method=late'
+  mangohud --version >/qa/cap-version
+  printf '%s\n' "$MANGOHUD_CONFIG" >/qa/cap-settings
+  launcher=(mangohud wine)
+fi
+"${launcher[@]}" start /wait /d 'C:\UbiSoft\Laura' 'C:\UbiSoft\Laura\laura.exe' || code=$?
+echo "$code" >>/qa/status
+sleep .5
+kill "$observer" || true
+exit "$code"

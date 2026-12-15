@@ -1,15 +1,18 @@
 // Confirm every installed and disc payload in all language addresses against the whole-file layout.
 import {createVFS} from '../../source/host/vfs.js';
-import {readFileSync as file,writeFileSync as write,openSync,readSync,closeSync} from 'node:fs';
+import {existsSync,readFileSync as file,writeFileSync as write,openSync,readSync,closeSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
-const baseURL=pathToFileURL(resolve('build/shared')+'/'),sha=b=>createHash('sha256').update(b).digest('hex');
+const build=process.env.LAURA_BUILD || 'build', report=process.env.LAURA_VERIFIED || 'evidence/storage/verified.json';
+const baseURL=pathToFileURL(resolve(build,'shared')+'/'),sha=b=>createHash('sha256').update(b).digest('hex');
 const seen=new Set(),digests=new Map(),outputs={};
-for(const locale of ['nl','en-GB','en-US','it','de','fr','es','pt-BR','pt-PT']){
- const index=JSON.parse(file('build/shared/editions/'+locale+'.json'));
- const legacy=JSON.parse(file('build/assets/editions/'+locale+'.json'));
+const profiles=['nl','en-GB','en-US','it','de','fr','es','pt-BR','pt-PT'];
+if(process.argv.includes('--p3') || existsSync(build+'/shared/editions/en-GB-p3.json'))profiles.push('en-GB-p3','fr-p3','de-p3');
+for(const locale of profiles){
+ const index=JSON.parse(file(build+'/shared/editions/'+locale+'.json'));
+ const legacy=JSON.parse(file(build+'/assets/editions/'+locale+'.json'));
  const vfs=await createVFS(locale,{index,storage:null,baseURL,rangeReader:url=>{
     const data=file(new URL(url)),hash=url.split('/').at(-1).slice(0,64);
     if(!seen.has(hash))assert.equal(sha(data),hash);
@@ -32,7 +35,7 @@ for(const locale of ['nl','en-GB','en-US','it','de','fr','es','pt-BR','pt-PT']){
     const data=Buffer.alloc(size);
     for(let i=0;i<size;){
       const n=offset+i,chunk=legacy.chunks[Math.floor(n/legacy.chunkBytes)],at=n%legacy.chunkBytes;
-      const fd=openSync('build/assets/'+chunk,'r');
+      const fd=openSync(build+'/assets/'+chunk,'r');
       const count=readSync(fd,data,i,Math.min(size-i,legacy.chunkBytes-at),at);closeSync(fd);
       assert.ok(count);i+=count;
     }
@@ -49,4 +52,4 @@ for(const locale of ['nl','en-GB','en-US','it','de','fr','es','pt-BR','pt-PT']){
  outputs[locale]={paths,unique:unique.size,total,partial,cacheBytes:vfs.cacheBytes};
  console.log(locale,outputs[locale]);
 }
-write('evidence/storage/verified.json',JSON.stringify({uniquePayloads:digests.size,blocks:seen.size,outputs},null,1)+'\n');
+write(report,JSON.stringify({uniquePayloads:digests.size,blocks:seen.size,outputs},null,1)+'\n');

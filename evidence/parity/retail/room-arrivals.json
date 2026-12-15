@@ -1,0 +1,107 @@
+{
+  "scope": "Same 13 game files in isolated original Wine installations. Each new player uses Play, Down and Enter to restore the existing slot. Tick rate covers the first bedroom entrance through the original capture. The repeat uses a 60 fps limit and a second observation 4.8 s later. These samples test timing sensitivity.",
+  "runs": {
+    "pt-restore-60": {
+      "source": "pt-restore-60.json",
+      "control": "pt-handoff.json",
+      "sameSlot": "ptbinoculars.json",
+      "sameFiles": 13,
+      "browser": {
+        "source": "../lusitania/progress.jsonl",
+        "step": 2661,
+        "position": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ]
+      },
+      "capped": {
+        "position": [
+          4.8048,
+          -1.2492,
+          -0.088,
+          0.0
+        ],
+        "intro": 0,
+        "ticks": 432,
+        "elapsedMs": 7265,
+        "tickHz": 59.4632,
+        "mangohud": "v0.8.2",
+        "settings": "no_display,fps_limit=60,fps_limit_method=late",
+        "followup": {
+          "position": [
+            4.8048,
+            -1.2492,
+            -0.088,
+            0.0
+          ],
+          "intro": 0
+        }
+      },
+      "uncapped": {
+        "position": [
+          5.7097,
+          -3.8636,
+          -0.1029,
+          19.1
+        ],
+        "intro": 1,
+        "ticks": 1140,
+        "elapsedMs": 7854,
+        "tickHz": 145.149
+      }
+    },
+    "br-restore-60": {
+      "source": "br-restore-60.json",
+      "control": "br-handoff.json",
+      "sameSlot": "brbinoculars.json",
+      "sameFiles": 13,
+      "browser": {
+        "source": "../brstory/progress.jsonl",
+        "step": 2696,
+        "position": [
+          4.805,
+          -1.249,
+          -0.088,
+          0
+        ]
+      },
+      "capped": {
+        "position": [
+          4.8048,
+          -1.2492,
+          -0.088,
+          0.0
+        ],
+        "intro": 0,
+        "ticks": 429,
+        "elapsedMs": 7269,
+        "tickHz": 59.0177,
+        "mangohud": "v0.8.2",
+        "settings": "no_display,fps_limit=60,fps_limit_method=late",
+        "followup": {
+          "position": [
+            4.8048,
+            -1.2492,
+            -0.088,
+            0.0
+          ],
+          "intro": 0
+        }
+      },
+      "uncapped": {
+        "position": [
+          5.7591,
+          -4.0063,
+          -0.1049,
+          19.1
+        ],
+        "intro": 1,
+        "ticks": 1155,
+        "elapsedMs": 7890,
+        "tickHz": 146.3878
+      }
+    }
+  }
+}
