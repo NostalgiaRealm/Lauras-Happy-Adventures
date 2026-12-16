@@ -45,6 +45,7 @@ function key(code,down,source,letter){
 function closeSession(){
   stopAudio();worker?.terminate();worker=null;closing=false;frame=token=null;
   $('surface').replaceChildren();$('choose').hidden=false;
+  $('caption').hidden=true;
   $('unmute').hidden=$('home').hidden=$('status').hidden=$('skip').hidden=true;
   held.clear();skipper.blur();input.update(null,false,locale);
   display.resize();
@@ -134,7 +135,7 @@ for(const event of ['keydown','keyup'])window.addEventListener(event,e=>{
     return;
   }
   if(e.code==='F11' && down){e.preventDefault();$('full').click();return;}
-  if(!/^(Arrow|Key|Digit|Space|Tab|Escape|Enter|Shift|Backspace|Delete|Minus)/.test(e.code))return;
+  if(!/^(Arrow|Key|Digit|Space|Tab|Escape|Enter|NumpadEnter|Shift|Backspace|Delete|Minus)/.test(e.code))return;
   e.preventDefault();
   if(e.code==='KeyE'&&skipper.update('keyboard',down,frame?.editing?null:token,e.repeat))return;
   if(!e.repeat)key(e.code,down,'keyboard',e.key);
@@ -171,6 +172,7 @@ function launch(id){
         else $('status').hidden=true;
         break;
       case 'state':frame=d;sync();break;
+      case 'caption':$('caption').textContent=d.text;$('caption').lang=id;$('caption').hidden=!d.text;break;
       case 'skip':token=d.token;$('skip').hidden=!token;break;
       case 'present':$('status').hidden=true;display.showGraphics(d.info);break;
       case 'graphics':display.showGraphics(d.info);break;

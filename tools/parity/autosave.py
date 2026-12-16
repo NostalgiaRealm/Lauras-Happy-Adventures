@@ -1,6 +1,6 @@
 """Recover an earlier unmodified slot from closed QA IndexedDB tables.
 
-Only these four isolated recordings are supported. The number is the last
+Only the listed isolated recordings are supported. The number is the last
 LevelDB sequence to include, specific to this playthrough. No saves in use
 are opened or written. Published receipts contain file hashes only.
 """
@@ -11,6 +11,7 @@ cases={
  'uk':('earned','afterthree',18931),
  'p3':('purpleplay','aftertwo',18954),
  'nl':('nlstory','nlfirst',18954),
+ 'pt':('lusitania','ptfirst',18958),
  'us':('usstory','afterustommy',18954)
 }
 

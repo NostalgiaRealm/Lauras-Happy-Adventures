@@ -40,8 +40,14 @@ export async function manifest(root) {
     const file = path.join(root,name);
     tree[name] = { size:(await stat(file)).size, sha256:await hash(file) };
   }
-  for (const name of ['index.html','media/laura.ico','source/web/main.js','source/web/worker.js'])
+  for (const name of ['index.html','media/laura.ico','source/web/main.js','source/web/worker.js',
+    'source/host/runtime.js','source/host/choice.js','source/host/fortune.js',
+    'source/host/german-speech.js','source/host/gift.js','source/host/pigeon.js'])
     assert.ok(tree[name], 'Missing '+name);
+  // A matched version string alone does not detect a stale browser stage.
+  // These modules are copied verbatim by tools/build.py.
+  for (const name of Object.keys(tree).filter(k=>k.startsWith('source/')))
+    assert.equal(tree[name].sha256, await hash(path.join(project,name)), 'Restage '+name);
   const languages = Object.keys(tree).filter(k=>k.startsWith('assets/editions/')&&k.endsWith('.json'));
   const families = {
     'en-GB':'efg', fr:'efg', de:'efg', 'en-US':'esus', es:'esus',

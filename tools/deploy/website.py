@@ -1,92 +1,174 @@
 """Install only the frozen runtime under the dedicated Laura releases directory."""
-import hashlib,json,os,subprocess,sys
+import argparse
+import hashlib
+import json
+import re
+import subprocess
+import tempfile
 from pathlib import Path
-from compatibility import prior_payloads
-root=Path(__file__).resolve().parents[2]
-version=json.loads((root/'package.json').read_text())['version']
-manifest=root/f'evidence/desktop/v{version}/runtime.json'
-config=json.loads(manifest.read_text())
-entries=config['tree']
-legacy=prior_payloads(entries)
-original='releases/v1.0.0-da493372a67c'
-# An interim browser build preceded the last change to frame scheduling.
-# Accept only that exact predecessor or a rollback to 1.0.0.
-candidate='releases/v1.1.0-87e7a998ebfb'
-digest=hashlib.sha256(manifest.read_bytes()).hexdigest()
-assert config['version']==version
-assert all(n.isdigit() for n in version.split('.'))
-key='v'+version+'-'+digest[:12]
-base='/var/www/games.nostalgiarealm.com/playmobil_laura'
+
+from compatibility import TARGETS, coverage, prior_payloads, release_version, root, runtime, validate_deployment
+
+version = release_version()
+entries, digest = runtime(version)
+legacy = prior_payloads(entries)
+key = f'v{version}-{digest[:12]}'
+base = '/var/www/games.nostalgiarealm.com/playmobil_laura'
+latest, original = TARGETS['1.1.0'], TARGETS['1.0.0']
+lock = 'exec 9>.laura-deploy.lock\nflock -x 9'
+predecessor = f'''test "$(readlink current)" = {latest}
+for path in {latest} {original}; do
+    test ! -L "$path"
+    test -d "$path/playmobil_laura"
+    test ! -L "$path/playmobil_laura"
+done'''
+
+
+def listing(files):
+    return ''.join(v['sha256'] + '  playmobil_laura/' + path + '\n'
+                   for path, v in sorted(files.items())).encode()
+
+
+def inspect_tree(directory, files):
+    # Bind the remote file list to local evidence, including retained blocks.
+    fingerprint = hashlib.sha256(listing(files)).hexdigest()
+    return f'''test ! -L {directory}
+(
+    cd {directory}
+    test -f SHA256SUMS
+    test ! -L SHA256SUMS
+    test "$(sha256sum SHA256SUMS)" = "{fingerprint}  SHA256SUMS"
+    test -d playmobil_laura
+    test -z "$(find playmobil_laura ! -type f ! -type d -print -quit)"
+    test "$(find playmobil_laura -type f | wc -l)" = {len(files)}
+    sha256sum --quiet -c SHA256SUMS
+)'''
+
+
 def remote(command):
-    return subprocess.check_output(['ssh','-n','-o','BatchMode=yes','Debian','set -eu; cd '+base+'; test "$(pwd -P)" = '+base+'; '+command],text=True).strip()
+    guard = f'''set -eu
+cd {base}
+test "$(pwd -P)" = {base}
+test ! -L staging
+test ! -L releases
+test ! -L .laura-deploy.lock
+'''
+    return subprocess.check_output(['ssh', '-n', '-o', 'BatchMode=yes', 'Debian', guard + command],
+                                   text=True).strip()
+
+
 def verify():
-    dist=root/'dist'
-    assert set(entries)=={p.relative_to(dist).as_posix() for p in dist.rglob('*') if p.is_file()}
-    for path,meta in entries.items():
-        assert path.split('/')[0] in ('assets','game','index.html','media','source')
-        f=dist/path
-        assert not f.is_symlink() and f.stat().st_size==meta['size'] and hashlib.sha256(f.read_bytes()).hexdigest()==meta['sha256'],path
+    dist = root / 'dist'
+    assert not dist.is_symlink() and dist.is_dir()
+    files = set()
+    for path in dist.rglob('*'):
+        assert not path.is_symlink(), path
+        if not path.is_dir():
+            assert path.is_file(), path
+            files.add(path.relative_to(dist).as_posix())
+    assert files == set(entries), sorted(files ^ set(entries))[:10]
+    for path, meta in entries.items():
+        f = dist / path
+        assert f.stat().st_size == meta['size'], path
+        with f.open('rb') as data:
+            assert hashlib.file_digest(data, 'sha256').hexdigest() == meta['sha256'], path
+    print(key, 'verified', len(entries), 'runtime files and planned', len(legacy),
+          'retained payloads', coverage(entries))
+
+
 def stage():
     verify()
-    remote('test ! -e releases/'+key+'; test ! -L staging/'+key+'; mkdir -p staging/'+key+'/playmobil_laura')
-    staging=base+'/staging/'+key
-    listing=root/'work/site-hashes.txt'
-    listing.write_text(''.join(v['sha256']+'  playmobil_laura/'+path+'\n' for path,v in sorted((entries|legacy).items())))
-    subprocess.run(['rsync','-rlt','--chmod=D755,F644','--checksum','--delete-delay',str(root/'dist')+'/', 'Debian:'+staging+'/playmobil_laura/'],check=True)
-    subprocess.run(['scp','-q',listing,'Debian:'+staging+'/SHA256SUMS'],check=True)
-    # Match the exact prior payloads by SHA-256. No legacy scripts, pages,
-    # edition manifests or mutable names are served under the new version.
-    remote(f'''last=$(readlink current)
-test "$last" = {original} || test "$last" = {candidate}
-old="$PWD/{original}"
-cd staging/{key}
-while read -r hash file; do
-    test ! -L "$file"
-    if test ! -e "$file"; then
-        test -f "$old/$file"
-        test ! -L "$old/$file"
-        ln "$old/$file" "$file" || cp --reflink=auto "$old/$file" "$file"
-    fi
-done < SHA256SUMS''')
-    remote(f'cd staging/{key}; sha256sum --quiet -c SHA256SUMS; test "$(find playmobil_laura -type f |wc -l)" = {len(entries)+len(legacy)}; cd ../..; test ! -e releases/{key}; mv -T staging/{key} releases/{key}')
-    print('staged',key)
+    # A private per-attempt directory avoids overwriting a previous stage, a
+    # published release or hard-linked blocks when retrying after interruption.
+    staging = remote(f'''{predecessor}
+test ! -e releases/{key}
+test ! -L releases/{key}
+mktemp -d staging/{key}.XXXXXXXX''')
+    assert re.fullmatch('staging/' + re.escape(key) + r'\.[A-Za-z0-9]{8}', staging)
+    destination = 'Debian:' + base + '/' + staging
+    files = entries | legacy
+    subprocess.run(['rsync', '-e', 'ssh -o BatchMode=yes', '-rpt', '--chmod=D755,F644',
+                    str(root / 'dist') + '/', destination + '/playmobil_laura/'], check=True)
+    with tempfile.TemporaryDirectory(dir=root / 'work') as folder:
+        sums = Path(folder) / 'SHA256SUMS'
+        sums.write_bytes(listing(files))
+        subprocess.run(['scp', '-q', '-B', sums, destination + '/SHA256SUMS'], check=True)
+    # Copy only content-addressed binaries absent from the current upload.
+    # The predecessor already includes old blocks, but allow direct retrieval
+    # from 1.0.0 as well. Never relink mutable manifests or JS across releases.
+    fingerprint = hashlib.sha256(listing(files)).hexdigest()
+    remote(f'''{lock}
+{predecessor}
+test ! -L {staging}
+(
+    previous="$PWD/{latest}"
+    first="$PWD/{original}"
+    cd {staging}
+    test ! -L SHA256SUMS
+    test "$(sha256sum SHA256SUMS)" = "{fingerprint}  SHA256SUMS"
+    test -z "$(find playmobil_laura -type l -print -quit)"
+    while read -r hash file; do
+        if test ! -e "$file"; then
+            case "$file" in
+                playmobil_laura/assets/packs/*.bin|playmobil_laura/assets/prefetch/*.bin|playmobil_laura/game/*.bin) ;;
+                *) exit 1 ;;
+            esac
+            src="$previous/$file"
+            if test ! -f "$src"; then src="$first/$file"; fi
+            test ! -L "$src"
+            test -f "$src"
+            mkdir -p "$(dirname "$file")"
+            ln "$src" "$file" || cp --reflink=auto "$src" "$file"
+        fi
+    done < SHA256SUMS
+)
+{inspect_tree(staging, files)}
+test ! -e releases/{key}
+test ! -L releases/{key}
+chmod 755 {staging}
+mv -T {staging} releases/{key}''')
+    print('staged', key)
+
+
 def publish():
     verify()
-    result=remote(f'''exec 9>.laura-deploy.lock
-flock -x 9
-test ! -e current || test -L current
-cd releases/{key}
-sha256sum --quiet -c SHA256SUMS
-cd ../..
-target=releases/{key}
-last=$(readlink current || true)
-test "$last" = {original} || test "$last" = {candidate}
-test -d "$last/playmobil_laura"
-test -d "{original}/playmobil_laura"
-ln -s "{original}" ".previous.$$"
+    result = remote(f'''{lock}
+{predecessor}
+{inspect_tree('releases/' + key, entries | legacy)}
+ln -s {latest} ".previous.$$"
 mv -Tf ".previous.$$" previous
-ln -s "$target" ".current.$$"
+ln -s releases/{key} ".current.$$"
 mv -Tf ".current.$$" current
 readlink current
 readlink previous''')
-    live,prior=result.splitlines()
-    out=root/f'evidence/hosting/v{version}'
-    out.mkdir(exist_ok=True,parents=True)
-    record=dict(url='https://games.nostalgiarealm.com/playmobil_laura/',version=version,runtime_manifest_sha256=digest,current=live,rollback=prior,prior_payloads=len(legacy),files=len(entries),bytes=sum(r['size'] for r in entries.values()))
-    (out/'deployment.json').write_text(json.dumps(record,indent=2)+'\n')
+    live, prior = result.splitlines()
+    out = root / f'evidence/hosting/v{version}'
+    out.mkdir(exist_ok=True, parents=True)
+    record = dict(url='https://games.nostalgiarealm.com/playmobil_laura/', version=version,
+                  runtime_manifest_sha256=digest, current=live, rollback=prior,
+                  prior_payloads=len(legacy), compatibility=coverage(entries),
+                  files=len(entries), bytes=sum(r['size'] for r in entries.values()))
+    validate_deployment(record, version, digest, entries)
+    (out / 'deployment.json').write_text(json.dumps(record, indent=2) + '\n')
     print(record)
+
+
 def rollback():
-    print(remote(f'''exec 9>.laura-deploy.lock
-flock -x 9
+    # 1.1.0 used the same sorted SHA256SUMS format, with 1.0.0-only files.
+    old = json.loads((root / 'evidence/desktop/v1.1.0/runtime.json').read_text())['tree']
+    print(remote(f'''{lock}
 test "$(readlink current)" = releases/{key}
-target=$(readlink previous)
-test -d "$target/playmobil_laura"
-if [ "$target" = releases/before-first-publish ]; then
-    mv -T current "withdrawn-{key}"
-else
-    ln -s "$target" .rollback.$$
-    mv -Tf .rollback.$$ current
-fi
-echo "Restored $target"'''))
-if __name__=='__main__':
-    {'verify':verify,'stage':stage,'publish':publish,'rollback':rollback}[sys.argv[1]]()
+test "$(readlink previous)" = {latest}
+{inspect_tree(latest, old | prior_payloads(old))}
+ln -s {latest} ".rollback.$$"
+mv -Tf ".rollback.$$" current
+ln -s {original} ".previous.$$"
+mv -Tf ".previous.$$" previous
+echo "Restored $(readlink current)"'''))
+
+
+if __name__ == '__main__':
+    actions = {'verify': verify, 'stage': stage, 'publish': publish, 'rollback': rollback}
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('action', choices=actions)
+    actions[parser.parse_args().action]()

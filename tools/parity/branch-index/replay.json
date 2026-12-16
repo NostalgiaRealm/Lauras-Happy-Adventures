@@ -1,0 +1,169 @@
+{
+ "routes": {
+  "direct": [
+   "A1"
+  ],
+  "retry": [
+   "A2",
+   "C2",
+   "C3",
+   "B3",
+   "B1"
+  ],
+  "repeat": [
+   "A3",
+   "B2",
+   "C1"
+  ]
+ },
+ "baby": {
+  "direct": [
+   "D1"
+  ],
+  "retry": [
+   "D2",
+   "E2",
+   "E1"
+  ],
+  "repeat": [
+   "D1"
+  ]
+ },
+ "legend": {
+  "A": "first offer",
+  "B": "after requesting repetition",
+  "C": "ask again following refusal",
+  "D": "first baby offer",
+  "E": "baby offer following refusal",
+  "1": "Enter",
+  "2": "ArrowRight Enter",
+  "3": "ArrowRight ArrowRight Enter",
+  "again": "After No on A, B or C wait for control, turn towards the same helper and press Space. Baby No automatically prompts again. Begin each route with a clean copy of its listed save."
+ },
+ "helpers": {
+  "grandpa": {
+   "scene": "2etage",
+   "actor": "iGrandPere",
+   "story": 1,
+   "menus": {
+    "A": "mgrandpere_introhistoire",
+    "B": "mgrandpere_repetehistoire",
+    "C": "mgrandpere_redemandehistoire"
+   },
+   "standard": {
+    "save": "ukhistory/6727",
+    "at": "earned/3144",
+    "startScene": "3rdfloor",
+    "transfer": "go:5.25:3.26 go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65"
+   },
+   "p3": {
+    "save": "p3history/202",
+    "at": "purpleplay/0031",
+    "startScene": "3rdfloor",
+    "transfer": "go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65"
+   },
+   "approach": "go:4:2.86 go:0.18:2.46 go:.54:-.63 go:.61:-1.6 look:iGrandPere",
+   "retry": "go:.54:-.63 go:.61:-1.6 look:iGrandPere",
+   "face": "look:iGrandPere"
+  },
+  "mother": {
+   "scene": "2etage",
+   "actor": "iMere",
+   "story": 2,
+   "menus": {
+    "A": "mere_racontehistoire2",
+    "B": "mere_repetehistoire",
+    "C": "mere_introrepete",
+    "D": "mere_expliquebebe",
+    "E": "mere_nonbebe"
+   },
+   "standard": {
+    "save": "ukhistory/1921",
+    "at": "earned/1361",
+    "approach": "go:4:2.86 go:-0.68:2.86 settle:4400 go:-0.68:2.86 face:-1.48:2.86 Space wait:2100 settle:5500 go:-5.55:2.55 settle:5000 go:-5.5:3 face:-6.562:3.875",
+    "startScene": "1etage",
+    "transfer": "go:7.9:4.44 go:10.1:4.46 go:10.16:1.75"
+   },
+   "p3": {
+    "save": "purpleplay/aftergrandpa",
+    "at": "purpleplay/0879",
+    "approach": "go:-5.5:2.79 go:-5.5:3 face:-6.562:3.875"
+   },
+   "retry": "go:-5.5:3 face:-6.562:3.875",
+   "face": "look:iMere"
+  },
+  "tommy": {
+   "scene": "3rdfloor",
+   "actor": "iTommy",
+   "story": 3,
+   "menus": {
+    "A": "mtommy_racontehistoire",
+    "B": "mtommy_repetehistoire",
+    "C": "mtommy_racontehistoirerepete"
+   },
+   "standard": {
+    "save": "alternate/aftergrandpa",
+    "at": "earned/0055",
+    "approach": "go:4.7:2.99 go:2.8:3.05 face:1.54:3.04 Space wait:1800 go:0.45:3.02 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8",
+    "startScene": "2etage",
+    "transfer": "go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space wait:2500 settle:6500 go:4:2.86 go:4:4.3 go:6.95:4.45 go:6.98:1.75"
+   },
+   "p3": {
+    "save": "p3history/7804",
+    "at": "purpleplay/2663",
+    "approach": "go:6.25:-3.6 go:5.7:-2.45 go:5.77:1.8 go:3.35:3.05 go:2.66:3.08 face:1.55:3.04 Space wait:2500 go:-0.31:3.03 go:-0.6:0 go:-0.55:-2.92 face:0.59:-3.8",
+    "startScene": "2etage",
+    "transfer": "go:4.29:-3.66 go:4:4.3 go:6.95:4.45 go:6.98:1.75"
+   },
+   "retry": "go:-0.55:-2.92 face:0.59:-3.8",
+   "face": "face:0.59:-3.8"
+  },
+  "father": {
+   "scene": "grenier",
+   "actor": "iPere",
+   "story": 4,
+   "menus": {
+    "A": "mpere_introhistoire",
+    "B": "mpere_repetehistoire",
+    "C": "mpere_redemandehistoire"
+   },
+   "standard": {
+    "save": "ukhistory/3220",
+    "at": "earned/2330",
+    "startScene": "3rdfloor",
+    "transfer": "go:7.96:-3.67 go:5.5:-2.77 go:5.25:3.26 go:8.03:4.52 go:10.12:4.55 go:10.12:.45:.15"
+   },
+   "p3": {
+    "save": "p3history/2647",
+    "at": "purpleplay/1574"
+   },
+   "approach": "go:4.47:-3.79 go:3.64:-2.8 go:2.62:1.25 go:-.64:1.13 go:-2.84:-.26 go:-3.21:-2.9 look:iPere",
+   "retry": "go:-3.21:-2.9 look:iPere",
+   "face": "look:iPere"
+  },
+  "maid": {
+   "scene": "1etage",
+   "actor": "DS3_Maid",
+   "story": 5,
+   "menus": {
+    "A": "bonne_racontehistoire",
+    "B": "bonne_repetehistoire",
+    "C": "bonne_racontehistoirerepete"
+   },
+   "standard": {
+    "save": "ukhistory/1162",
+    "at": "earned/0853",
+    "approach": "go:7.88:2.87 go:7.84:-1.64 go:6.16:-1.64 look:DS3_Maid",
+    "startScene": "2etage",
+    "transfer": "go:-4:2.79 go:-2.34:2.86 face:-1.47:2.86 Space wait:2500 settle:6500 go:3.72:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47"
+   },
+   "p3": {
+    "save": "p3history/6706",
+    "at": "purpleplay/2244",
+    "approach": "go:7.84:3.72 go:7.84:-1.43 go:6.16:-1.64 look:DS3_Maid"
+   },
+   "retry": "near:DS3_Maid:1.46",
+   "face": "look:DS3_Maid"
+  }
+ }
+}

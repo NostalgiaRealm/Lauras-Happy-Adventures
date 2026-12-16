@@ -1,6 +1,10 @@
 # Laura’s Happy Adventures (1999, PC)
 
-The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.0**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.1**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+
+## Publishing completed changes
+
+For every completed update, fix the issues found, finish all applicable validation and verify the desktop packages before committing or uploading. Keep unfinished changes local. Once the work is complete, publish it automatically without another approval request. Commit the finished changes including the full decompilation to both GitHub and GitLab, use a new matching annotated version tag, and publish the downloads, checksums and tagged source links on both. Update the game's website with that same build. Verify both releases, their source archives and the live game, preserve older releases and report the version, commit, links and verification. Keep private test profiles, saves and credentials out of all uploads.
 
 ## Full functional parity testing
 
@@ -33,7 +37,8 @@ LAURA_VERIFIED=work/reads.json node tools/checks/shared.mjs --p3
 node tools/checks/basket.mjs
 node tools/checks/arrival.mjs
 node tools/checks/credit-clock.mjs
-python3 tools/parity/errands/fixtures.py
+python3 tools/parity/errands/check.py
+node tools/parity/branch-index/fortune.mjs
 npm run serve
 ```
 
@@ -71,11 +76,12 @@ python3 tools/checks/heap-summary.py
 * The Android scale and performance verification commands audit recorded samples. See [touch replay](docs/android-touch.md), [performance setup](docs/mobile-performance.md) and [the bug retests](docs/functional-parity.md#version-110-corrections) to collect fresh results. To reproduce a garden or handoff failure, use the [basket](docs/parity-basket.md), [gate and bench](docs/parity-errands.md) and [camera entry](source/host/arrival.js) records. Use only disposable checkpoints. The original source data in Git must remain unchanged when correcting runtime behavior.
 * The [software rendering regression](docs/functional-parity.md#audio-under-software-rendering) compares Web Audio packet scheduling and the [desktop recording](docs/desktop.md#sound-regression-and-retest). In the browser host, keep GPU waits off the translated mixer, preserve the order of overdue waveOut callbacks and test reset while a notification is queued. A successful scheduling check alone cannot establish that the mixed sound played correctly.
 * [The nine original public profiles](evidence/hosting/editions/) passed the menu, notebook, intro, bedroom and pause/resume sequence. Match recordings using the [edition guide](docs/editions.md). The [wardrobe trace](docs/action.md) follows Space through 0x5151b0, the script and audible resource 0x210004. E, a simulated Square/X and a tap passed dialogue and early and late intro checks. Natural completion was checked in UK English. These earlier checks left later errands, choices, earned credits and a full playthrough unverified. See the [parity report](docs/functional-parity.md) for subsequent results.
+* The [dialogue comparison](docs/dialogue-parity.md) records original x86 behavior, both compiled engines, voice banks, input timing and ordinary play. Keep the unmodified references separate from the [intentional fixes](docs/functional-parity.md#dialogue-follow-up-after-v110). Exercise the active speaker and a second person talking in another room when changing input handling.
 * The [version 1.1.0 public checks](evidence/hosting/v1.1.0/) cover the twelve-profile chooser and the [render scale slider](evidence/hosting/v1.1.0/live/results.json). The [cogwheel menu](docs/scale.md) scales the selected native or fixed base from 0.25× to 5× in quarter steps. Keep MSAA independent.
 * [Version 1.0.0 graphics](evidence/hosting/live/results.json) covered actual Off, 2×, 4× and 8× counts, fixed height, Auto, persisted 600p 8×, fullscreen, portrait and ultrawide. [Android Chrome](docs/android-touch.md) passed touch, simultaneous movement and run, inventory, rotation, restored bars, pause and 8× fallback to 4×. The wide view can expose room edges.
 * [Android loading](docs/loading.md) at a 90% single-core quota and 12 Mbit/s plus 80 ms reached the menu in 31.13 s cold and 8.41 s warm, down from 60.20 and 53.92. [Active play](docs/mobile-performance.md) averaged 59.23 FPS, minimum 53 in full one-second windows, at 800 × 360 DPR 2, 8× throttle, Auto 1600 × 720, MSAA Off. Competing games degraded earlier runs. The [heap probe](docs/heap.md) retained 131.82 MiB contiguous headroom in a 256 MiB fixed memory and returned to the same live size six times. All eleven UK maps loaded via a diagnostic, including Fin.
 * [Desktop packaging and Wine](docs/desktop.md) covers exact commands, hashes, fixes, first launch and save recovery. Rerun on the actual archives each release. Windows was tested under Wine, Linux natively and macOS structurally. Check signing limits before describing platform support.
-* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.1.0.json`. Do not replace the first-release rollback target or deploy sibling folders.
+* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.1.1.json`. Do not replace the first-release rollback target or deploy sibling folders.
 
 ## Fix original and port bugs
 

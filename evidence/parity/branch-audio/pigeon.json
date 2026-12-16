@@ -1,0 +1,109 @@
+{
+ "source": {
+  "tools/pigeon.py": "9dd614aae44e3dbced472f566f84a99975bb23520971c498d4b13ef21cbaa783",
+  "source/host/vfs.js": "18140197da5441e35ae0db96723d9c0eeed0e729ac1d8bdb8cfe946883a14815",
+  "source/host/pigeon.js": "325249dcda3c2ee8298f8cfc85d150debdf4df5908a602cd034c0a0dc03ad676"
+ },
+ "profiles": {
+  "en-GB": {
+   "paths": 2855,
+   "changed": []
+  },
+  "fr": {
+   "paths": 2855,
+   "changed": []
+  },
+  "de": {
+   "paths": 2855,
+   "changed": []
+  },
+  "nl": {
+   "paths": 2652,
+   "changed": []
+  },
+  "it": {
+   "paths": 2652,
+   "changed": []
+  },
+  "pt-PT": {
+   "paths": 2495,
+   "changed": [
+    "C:/UbiSoft/Laura/gamedata/world/levels/2etage/2etage.lng",
+    "C:/UbiSoft/Laura/gamedata/world/sound/bnk_38.bnm"
+   ]
+  },
+  "pt-BR": {
+   "paths": 2491,
+   "changed": []
+  },
+  "en-US": {
+   "paths": 2025,
+   "changed": []
+  },
+  "es": {
+   "paths": 2025,
+   "changed": []
+  },
+  "en-GB-p3": {
+   "paths": 2889,
+   "changed": []
+  },
+  "fr-p3": {
+   "paths": 2889,
+   "changed": []
+  },
+  "de-p3": {
+   "paths": 2889,
+   "changed": []
+  }
+ },
+ "files": {
+  "2etage.lng": {
+   "before": "5a69425531ecf0343ed99fdb22bfc887cfb1e6298befe9fb5263c62e85e86d7a",
+   "after": "f6163b9d36d1c94933a134a84bae0127eac7bf10dda662eb78a840a1665e1de9",
+   "bytes": 352094,
+   "rangeChecks": 225
+  },
+  "bnk_38.bnm": {
+   "before": "5b9c5d32cbe391b74cac31129101ce8c5c6e7d78ac731ec148cbd83d0ca8ccdf",
+   "after": "c0c9f4cbcfdd4de7647d3a968a1ef5a85a5750e31e7ce1111cc8e36665d532dd",
+   "bytes": 11241500,
+   "rangeChecks": 460
+  }
+ },
+ "reusedBlock": [
+  "1f1ba67c32a55d4fb4d99e4f46966cbca6ef4dbd0f5740993feced2cc7ae1911",
+  1486347,
+  1658643
+ ],
+ "sound": {
+  "key": "2etage/mgrandpere_aidesurpigeon2",
+  "resource": "002a000d",
+  "bank": 38,
+  "subsong": 106,
+  "eventsUnchanged": 115,
+  "otherSamplesUnchanged": 113,
+  "originalBritishPCM": "479f2956d4275b632ae0208effcf6af43f84772d80a75ee342088b84d99ca3e9",
+  "brazilianPCM": "acb12b4d5fd4e35c76164744cd930c4f846ad0819e9c3a8435bdeadbbbc24499",
+  "activePCM": "acb12b4d5fd4e35c76164744cd930c4f846ad0819e9c3a8435bdeadbbbc24499",
+  "payload": "964c707956120a6e45d301f43211fbc312944470f5d0378d5035e3ad49dea44e",
+  "format": [
+   44100,
+   16,
+   2
+  ],
+  "frames": 574271
+ },
+ "lips": {
+  "event": "00260069",
+  "field": "1500+01be64",
+  "speech": "1401+006268",
+  "originalFrames": 180,
+  "frames": 197,
+  "perSecond": 15,
+  "bytes": 591,
+  "sha256": "a8bb80fe27aaf4171079728cdcd7966d8c31b675e0558fe1b4bfb932471a5036",
+  "relocationSites": 2020,
+  "soleChangedTarget": "1401+006270"
+ }
+}

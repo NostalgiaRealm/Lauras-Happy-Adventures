@@ -1,0 +1,783 @@
+{
+ "germanP3": [
+  {
+   "before": "1400+00057c",
+   "after": "1400+000668",
+   "delta": 236,
+   "event": "00240015",
+   "resource": "0027008b",
+   "keys": [
+    "caverne/lumina_petal#1",
+    "caverne/amelys_petal#1",
+    "caverne/eliade_petal#1",
+    "jardin/mfleuriste_introflowerpetal#1"
+   ],
+   "candidate": {
+    "source": "Lawwhl16.MPU",
+    "bank": "GameData/World/Sound/German/Bnk_36.bnm",
+    "subsong": 22,
+    "at": 452668,
+    "bytes": 97654,
+    "pcmSha256": "3765aa67ee3ed2ff059a223cfea737c6917c73faf373284e644f8e2256dd3c09",
+    "sha256": "644e8eeae6f6862cd2815f45ae0ad057717e8997ff60431f80f488476f2f2062",
+    "frames": 410910,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 9.317687
+   },
+   "identicalStandardGerman": true
+  },
+  {
+   "before": "1400+000774",
+   "after": "1400+000860",
+   "delta": 236,
+   "event": "00240016",
+   "resource": "002700a8",
+   "keys": [
+    "caverne/lumina_torntissue#1",
+    "caverne/amelys_torntissue#1",
+    "caverne/eliade_torntissue#1",
+    "jardin/mfleuriste_torntissue#1"
+   ],
+   "candidate": {
+    "source": "Lawwhl44.MPU",
+    "bank": "GameData/World/Sound/German/Bnk_36.bnm",
+    "subsong": 23,
+    "at": 550324,
+    "bytes": 72627,
+    "pcmSha256": "2f04e550cd8653da790ae1e2addf805b69de21c03ac005281726e8fe08e02a63",
+    "sha256": "b7b341104feefcff4075cc7515625b695680baa7e8dab83790661d1caf31134d",
+    "frames": 303858,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 6.890204
+   },
+   "identicalStandardGerman": true
+  },
+  {
+   "before": "1400+000900",
+   "after": "1400+0009ec",
+   "delta": 236,
+   "event": "00240017",
+   "resource": "002700a9",
+   "keys": [
+    "caverne/lumina_flower#1",
+    "caverne/amelys_flower#1",
+    "caverne/eliade_flower#1",
+    "jardin/mfleuriste_completedflower#1"
+   ],
+   "candidate": {
+    "source": "Lawwhl45.MPU",
+    "bank": "GameData/World/Sound/German/Bnk_36.bnm",
+    "subsong": 24,
+    "at": 622956,
+    "bytes": 68889,
+    "pcmSha256": "f87af318433dc8dcd94b15e71f26ce7f20d22661f21b981c842864c430049843",
+    "sha256": "26b5ef81db77d4a0caa3095b1254950037115a193b6b62329a8cda4f3d5b6118",
+    "frames": 282272,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 6.400726
+   },
+   "identicalStandardGerman": true
+  },
+  {
+   "before": "1400+000af8",
+   "after": "1400+000be4",
+   "delta": 236,
+   "event": "00240019",
+   "resource": "002700a7",
+   "keys": [
+    "cave/mkim_tissueandpetal2",
+    "caverne/mkim_tissueandpetal2",
+    "fin/mkim_tissueandpetal2",
+    "intro/mkim_tissueandpetal2",
+    "jardin/mkim_tissueandpetal2",
+    "village/mkim_tissueandpetal2"
+   ],
+   "candidate": {
+    "source": "Lawwhl43.mpu",
+    "bank": "GameData/World/Sound/German/Bnk_36.bnm",
+    "subsong": 26,
+    "at": 703004,
+    "bytes": 187629,
+    "pcmSha256": "0f0e168dabc3baebf8472ef7b0846a1429f12a17317a333992da28bbc52e7433",
+    "sha256": "a8fd9150bc0202e45da0f0e73873a89b72adae9b6c1fbbf1e4feb528b314211a",
+    "frames": 817864,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 18.545669
+   },
+   "identicalStandardGerman": true
+  }
+ ],
+ "missingGift": {
+  "disc": "esus",
+  "banks": 69,
+  "matches": [],
+  "directFiles": [],
+  "case": "caverne/lumina_diamantportebonneheure_intro#1",
+  "adjacent": {
+   "en-GB": {
+    "lookup": {
+     "Resource": {
+      "numbers": [
+       115,
+       116,
+       117
+      ],
+      "slots": [
+       "002a0001",
+       "002a0002",
+       "00200031"
+      ]
+     },
+     "Event": {
+      "numbers": [
+       111,
+       112,
+       113
+      ],
+      "slots": [
+       "002a0001",
+       "002a0002",
+       "00200031"
+      ]
+     }
+    },
+    "record": {
+     "address": "1500+016498",
+     "event": "002a0002",
+     "field": "1500+016868",
+     "label": "Lumina_Rep2",
+     "lipDelta": 60,
+     "lipFrames": 155,
+     "lipRate": 15,
+     "offset": 976,
+     "resource": "00270074",
+     "snd": "caverne",
+     "speech": "1401+003b7c"
+    },
+    "bank": {
+     "events": 40,
+     "resources": 40,
+     "maxUnindexedBytes": 8
+    },
+    "samples": {
+     "002f001f": {
+      "source": "Lmwwhg01.mpu",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 9,
+      "at": 446452,
+      "bytes": 140731,
+      "pcmSha256": "1463674b6704b697024ee094beb7a942cc9aeea8ba28ef0accedd0bd788b8cba",
+      "sha256": "73296fbcd989f8b164b1d1937845722d96089945bfc3ce03851abf85af5e8a22",
+      "frames": 646800,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 14.666667
+     },
+     "00270073": {
+      "source": "Lawwhg11.MPU",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 2,
+      "at": 62484,
+      "bytes": 46661,
+      "pcmSha256": "2e2e72222e95c0180d1294a4e4a7a84f1684cc6a6489561270db71a93b25a4ee",
+      "sha256": "8056f284e5ef20117cf3888f14e979ed74c1a2120708c5280fa51f1a040a5391",
+      "frames": 223936,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 5.077914
+     },
+     "002f0020": {
+      "source": "Lmwwhg02.mpu",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 10,
+      "at": 587188,
+      "bytes": 198402,
+      "pcmSha256": "65d8ea6927f5e5da5b019e78ac4f41630edef9cac9804e2590b6dc22f123232e",
+      "sha256": "b31a1486e0bd4629c2178dfe348a42f9abb2c74c5caa9588a2d2b5e260453f63",
+      "frames": 889984,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 20.181043
+     },
+     "00270074": {
+      "source": "Lawwhg12.MPU",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 3,
+      "at": 109148,
+      "bytes": 115473,
+      "pcmSha256": "e141add3f8fc058ea5f584ae05890f2fbcfa5b58b3371d2e889fac7d6d5bbafc",
+      "sha256": "be82c0c964bfa7f633ef86ba50915a71f1777a48474965cf166339f010eb5d51",
+      "frames": 511344,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 11.595102
+     },
+     "002f0022": {
+      "source": "Lmwwhg03.mpu",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 11,
+      "at": 785596,
+      "bytes": 67011,
+      "pcmSha256": "0484c9dab78010a2253dbce58f3e72be6f30f9bd7a852af43ecc24e904e5c475",
+      "sha256": "0136096b547ba5acaa1e1f9c5e800ef75998932418ac1a2a68a4b39390cb7f12",
+      "frames": 304672,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 6.908662
+     },
+     "002f0023": {
+      "source": "Lmwwhg04.mpu",
+      "bank": "LangData/English/World/Sound_Memory/Bnk_42.bnm",
+      "subsong": 12,
+      "at": 852612,
+      "bytes": 72024,
+      "pcmSha256": "4478429a43586cbe869cd45a1a0c8c914f3d560aa8cb05a50f184781ae7ae9e5",
+      "sha256": "eaaba329a8557b4696980c1133c45bb96513be6cae2c55fef78376d2fbc90917",
+      "frames": 329456,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 7.470658
+     }
+    }
+   },
+   "es": {
+    "lookup": {
+     "Resource": {
+      "numbers": [
+       115,
+       116,
+       117
+      ],
+      "slots": [
+       "00080001",
+       null,
+       "001a0031"
+      ]
+     },
+     "Event": {
+      "numbers": [
+       111,
+       112,
+       113
+      ],
+      "slots": [
+       "00080001",
+       null,
+       "001a0031"
+      ]
+     }
+    },
+    "record": {
+     "address": "1500+016498",
+     "event": "fffe0000",
+     "field": "1500+016868",
+     "label": "Lumina_Rep2",
+     "lipDelta": 60,
+     "lipFrames": 114,
+     "lipRate": 15,
+     "offset": 976,
+     "sentinel": true,
+     "snd": "caverne",
+     "speech": "1401+00392c"
+    },
+    "bank": {
+     "events": 39,
+     "resources": 39,
+     "maxUnindexedBytes": 8
+    },
+    "samples": {
+     "002f001f": {
+      "source": "Lmwwhg01.mpu",
+      "bank": "LangData/Spanish/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 8,
+      "at": 297472,
+      "bytes": 129383,
+      "pcmSha256": "7b090bf5f6f905dc9547fa1c42c13269cab14b19ebcc4c15da8ae60ab8731671",
+      "sha256": "f0b76e0e5937cd72a2a62b028f9b29ee379bf9d1c5c55321bd30717c05c5c22c",
+      "frames": 512416,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 11.61941
+     },
+     "00270073": {
+      "source": "Lawwhg11.MPU",
+      "bank": "LangData/Spanish/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 2,
+      "at": 63720,
+      "bytes": 44960,
+      "pcmSha256": "c7d475baacae3a2460dd0481d021b47b33e83d7402893c59042775b2aece16c6",
+      "sha256": "8d2d4314b23f913a380bc24756e9c123ed1e26187e944f667134f92c52d2ae0f",
+      "frames": 211040,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 4.785488
+     },
+     "002f0020": {
+      "source": "Lmwwhg02.mpu",
+      "bank": "LangData/Spanish/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 9,
+      "at": 426856,
+      "bytes": 226860,
+      "pcmSha256": "561f3229f0e5af746afa7b64ea6bacc738960e002cee666285dbc4b55ae3797b",
+      "sha256": "b7c993e7e81c587865e04165b94d5d6de57c2ada96d1fa21c0b4adb21db17fc9",
+      "frames": 905056,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 20.522812
+     },
+     "002f0022": {
+      "source": "Lmwwhg03.mpu",
+      "bank": "LangData/Spanish/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 10,
+      "at": 653720,
+      "bytes": 65731,
+      "pcmSha256": "0ef5a21aac535c189418d28474d23a5628bbb42d32c1bfa9139b7c886b06b3c7",
+      "sha256": "a08e3ac19efc92bb567023f4c34a425c46d7680a916ddd09ec1e5381223c9b46",
+      "frames": 267872,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 6.074195
+     },
+     "002f0023": {
+      "source": "Lmwwhg04.mpu",
+      "bank": "LangData/Spanish/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 11,
+      "at": 719456,
+      "bytes": 77608,
+      "pcmSha256": "3a1a2a8a163d2955a4c851040af0e6cd90addcea45c5aaae0be4151765fb363e",
+      "sha256": "b2457e4d63bd211afd30b755a7a02b43c2aa2149d9a2fcf2e02db0bf17f3032f",
+      "frames": 323104,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 7.326621
+     }
+    }
+   },
+   "en-US": {
+    "lookup": {
+     "Resource": {
+      "numbers": [
+       115,
+       116,
+       117
+      ],
+      "slots": [
+       "00080001",
+       null,
+       "001a0031"
+      ]
+     },
+     "Event": {
+      "numbers": [
+       111,
+       112,
+       113
+      ],
+      "slots": [
+       "00080001",
+       null,
+       "001a0031"
+      ]
+     }
+    },
+    "record": {
+     "address": "1500+016498",
+     "event": "fffe0000",
+     "field": "1500+016868",
+     "label": "Lumina_Rep2",
+     "lipDelta": 60,
+     "lipFrames": 187,
+     "lipRate": 15,
+     "offset": 976,
+     "sentinel": true,
+     "snd": "caverne",
+     "speech": "1401+003fb8"
+    },
+    "bank": {
+     "events": 39,
+     "resources": 39,
+     "maxUnindexedBytes": 8
+    },
+    "samples": {
+     "002f001f": {
+      "source": "Lmwwhg01.mpu",
+      "bank": "LangData/US/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 8,
+      "at": 425808,
+      "bytes": 153336,
+      "pcmSha256": "10cb7171a4ab4e747c28a5919efa59bb9cdb6956c7b1b1d7e29eea47ebf29d90",
+      "sha256": "f9f239e706af0bbce61e8a24dbc2d1f2e61c997238e6d6cd377166a32e1ba31a",
+      "frames": 639344,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 14.497596
+     },
+     "00270073": {
+      "source": "Lawwhg11.MPU",
+      "bank": "LangData/US/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 2,
+      "at": 89616,
+      "bytes": 73241,
+      "pcmSha256": "7851f459f7d57128c04e604fd7848ac3dae3ac235ecee7840bd2e555095f186c",
+      "sha256": "e295cba98e6942168bde675a5a9b72ed957d247d59de3f3b6ec32eefb8fee47d",
+      "frames": 323688,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 7.339864
+     },
+     "002f0020": {
+      "source": "Lmwwhg02.mpu",
+      "bank": "LangData/US/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 9,
+      "at": 579152,
+      "bytes": 239133,
+      "pcmSha256": "e39bc2117e70954cc427e659d676a46fcf4cab09d77426c52a1b3aef166496a3",
+      "sha256": "18c7d30d55d73553c6f02584c2618768c63509f64e5841403b6c3242dd9441fe",
+      "frames": 965272,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 21.888254
+     },
+     "002f0022": {
+      "source": "Lmwwhg03.mpu",
+      "bank": "LangData/US/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 10,
+      "at": 818288,
+      "bytes": 81646,
+      "pcmSha256": "ee3aa690abbf62871e024855a5b9e655be518ffe24d36133d6875496f867995d",
+      "sha256": "1019f5d285b98ccdd94f514e485a2473f60c1836f09e6c0f3eef5b59afc01fff",
+      "frames": 331328,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 7.513107
+     },
+     "002f0023": {
+      "source": "Lmwwhg04.mpu",
+      "bank": "LangData/US/World/SOUND_MEMORY/Bnk_8.bnm",
+      "subsong": 11,
+      "at": 899936,
+      "bytes": 87100,
+      "pcmSha256": "ceb1a68d6bbe98020450f1cd1f7b6a3ca86e1f8c2f2aee2352da857886509e8e",
+      "sha256": "23c69082cec4be49ae853148b13f5983847ead31a1779fd19a51e7f78d921a14",
+      "frames": 354900,
+      "format": [
+       44100,
+       16,
+       2
+      ],
+      "seconds": 8.047619
+     }
+    }
+   }
+  }
+ },
+ "portuguese": {
+  "disc": "pt",
+  "banks": 58,
+  "matches": [
+   {
+    "bank": "LangData/Greek/World/SOUND_MEMORY/Bnk_38.bnm",
+    "source": "Gawwha02.MPU",
+    "resource": "002a000d",
+    "streamed": false,
+    "bytes": 125991,
+    "sha256": "5d16043621da07de95695bd6ef6b9e8dee61e79459940b12b13dff8d6ae37860"
+   },
+   {
+    "bank": "LangData/Greek/World/SOUND_STREAM/Bnk_38.bnm",
+    "source": "Bnk_38.bnm",
+    "resource": "002a000d",
+    "streamed": true,
+    "bytes": 125991,
+    "sha256": "5d16043621da07de95695bd6ef6b9e8dee61e79459940b12b13dff8d6ae37860"
+   }
+  ],
+  "available": {
+   "en-GB": {
+    "source": "Gawwha02.MPU",
+    "bank": "LangData/English/World/Sound_Memory/Bnk_32.bnm",
+    "subsong": 106,
+    "at": 9373668,
+    "bytes": 125991,
+    "pcmSha256": "479f2956d4275b632ae0208effcf6af43f84772d80a75ee342088b84d99ca3e9",
+    "sha256": "5d16043621da07de95695bd6ef6b9e8dee61e79459940b12b13dff8d6ae37860",
+    "frames": 527480,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 11.960998
+   },
+   "pt-PT": {
+    "source": "Gawwha02.MPU",
+    "bank": "LangData/Greek/World/SOUND_MEMORY/Bnk_38.bnm",
+    "subsong": 106,
+    "at": 8765820,
+    "bytes": 125991,
+    "pcmSha256": "479f2956d4275b632ae0208effcf6af43f84772d80a75ee342088b84d99ca3e9",
+    "sha256": "5d16043621da07de95695bd6ef6b9e8dee61e79459940b12b13dff8d6ae37860",
+    "frames": 527480,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 11.960998
+   },
+   "pt-BR": {
+    "source": "Gawwha02.MPU",
+    "bank": "LangData/Portuguese/World/SOUND_MEMORY/Bnk_33.bnm",
+    "subsong": 106,
+    "at": 9750620,
+    "bytes": 150809,
+    "pcmSha256": "acb12b4d5fd4e35c76164744cd930c4f846ad0819e9c3a8435bdeadbbbc24499",
+    "sha256": "964c707956120a6e45d301f43211fbc312944470f5d0378d5035e3ad49dea44e",
+    "frames": 574271,
+    "format": [
+     44100,
+     16,
+     2
+    ],
+    "seconds": 13.022018
+   }
+  },
+  "preexistingBankSelection": {
+   "7": {
+    "installed": {
+     "events": 9,
+     "resources": 9,
+     "path": "GameData/World/Sound/Bnk_7.bnm"
+    },
+    "olderOverlay": {
+     "events": 2,
+     "resources": 2,
+     "path": "LangData/Greek/World/SOUND_MEMORY/Bnk_7.bnm"
+    }
+   },
+   "12": {
+    "installed": {
+     "events": 28,
+     "resources": 28,
+     "path": "GameData/World/Sound/Bnk_12.bnm"
+    },
+    "olderOverlay": {
+     "events": 2,
+     "resources": 1,
+     "path": "LangData/Greek/World/SOUND_MEMORY/Bnk_12.bnm"
+    }
+   }
+  }
+ },
+ "withinProfileDuplicates": {
+  "de": [],
+  "de-p3": [],
+  "en-BR": [
+   {
+    "pcmSha256": "684b6c5f009fd97a28ce00b5d605b67746d75bd8218c340fb23f23eb7967ffc2",
+    "ids": [
+     "00330000",
+     "00330002"
+    ]
+   }
+  ],
+  "en-GB": [
+   {
+    "pcmSha256": "684b6c5f009fd97a28ce00b5d605b67746d75bd8218c340fb23f23eb7967ffc2",
+    "ids": [
+     "00330000",
+     "00330002"
+    ]
+   }
+  ],
+  "en-GB-p3": [
+   {
+    "pcmSha256": "b3384cb7b6cc431de8dea6d4e7c447c5d2c3d3282d9b54bf2fb6371cc54a242e",
+    "ids": [
+     "002f0006",
+     "00400098"
+    ]
+   },
+   {
+    "pcmSha256": "684b6c5f009fd97a28ce00b5d605b67746d75bd8218c340fb23f23eb7967ffc2",
+    "ids": [
+     "00330000",
+     "00330002"
+    ]
+   }
+  ],
+  "en-US": [
+   {
+    "pcmSha256": "3e84c1d2eab4dccbd74db55c35e98891efc856052e5ee928f9609b974cf936d4",
+    "ids": [
+     "00330000",
+     "00330002"
+    ]
+   }
+  ],
+  "es": [],
+  "fr": [],
+  "fr-p3": [],
+  "it": [],
+  "nl": [
+   {
+    "pcmSha256": "aefae02fbd8d777b5037b5eaae465b213e85aef73bd802aee0c5fbf610d7c3b7",
+    "ids": [
+     "002b0000",
+     "002d0000"
+    ]
+   }
+  ],
+  "pt-BR": [],
+  "pt-PT": []
+ },
+ "sharedMPEGAcrossRegions": [
+  {
+   "pcmSha256": "b65ec9ac2a71e1ec1590184977bf791617e07638f707bf184f6259731a0ae0ee",
+   "uses": [
+    [
+     "en-BR",
+     "0027011c"
+    ],
+    [
+     "en-GB",
+     "0027011c"
+    ],
+    [
+     "en-GB-p3",
+     "0027011c"
+    ],
+    [
+     "en-US",
+     "0027011c"
+    ],
+    [
+     "pt-PT",
+     "0027011c"
+    ]
+   ],
+   "dlgKeys": []
+  },
+  {
+   "pcmSha256": "479f2956d4275b632ae0208effcf6af43f84772d80a75ee342088b84d99ca3e9",
+   "uses": [
+    [
+     "en-BR",
+     "002a000d"
+    ],
+    [
+     "en-GB",
+     "002a000d"
+    ],
+    [
+     "en-GB-p3",
+     "002a000d"
+    ],
+    [
+     "pt-PT",
+     "002a000d"
+    ]
+   ],
+   "dlgKeys": [
+    "2etage/mgrandpere_aidesurpigeon2"
+   ]
+  },
+  {
+   "pcmSha256": "c5fe8f95d5b3a15be73055f64abaf584a145a2af6fa8b400ee4b9b8675d61ee1",
+   "uses": [
+    [
+     "it",
+     "0027011c"
+    ],
+    [
+     "nl",
+     "0027011c"
+    ]
+   ],
+   "dlgKeys": []
+  }
+ ],
+ "overlap": {
+  "en-BR": {
+   "common": 594,
+   "samePCM": 594,
+   "comparedWith": "en-GB"
+  },
+  "en-GB-p3": {
+   "common": 594,
+   "samePCM": 586,
+   "comparedWith": "en-GB"
+  },
+  "fr-p3": {
+   "common": 594,
+   "samePCM": 587,
+   "comparedWith": "fr"
+  },
+  "de-p3": {
+   "common": 594,
+   "samePCM": 594,
+   "comparedWith": "de"
+  }
+ }
+}

@@ -1,0 +1,7079 @@
+{
+ "standard": {
+  "choices": {
+   "1etage/bonne_racontehistoire#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [
+     84
+    ],
+    "port": [
+     24,
+     53,
+     67,
+     69,
+     70,
+     77
+    ]
+   },
+   "1etage/bonne_racontehistoire#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [],
+    "port": [
+     15
+    ]
+   },
+   "1etage/bonne_racontehistoire#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [
+     88
+    ],
+    "port": [
+     30,
+     78
+    ]
+   },
+   "1etage/bonne_repetehistoire#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_repetehistoire#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [
+     89
+    ],
+    "port": [
+     31,
+     79
+    ]
+   },
+   "1etage/bonne_repetehistoire#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoirerepete#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [
+     90
+    ],
+    "port": [
+     16,
+     32
+    ]
+   },
+   "1etage/bonne_racontehistoirerepete#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoirerepete#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_introhistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [],
+    "port": [
+     20,
+     46,
+     49,
+     58,
+     63,
+     75
+    ]
+   },
+   "2etage/mgrandpere_introhistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [
+     100
+    ],
+    "port": [
+     42
+    ]
+   },
+   "2etage/mgrandpere_introhistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [],
+    "port": [
+     8
+    ]
+   },
+   "2etage/mgrandpere_repetehistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [
+     103
+    ],
+    "port": [
+     45
+    ]
+   },
+   "2etage/mgrandpere_repetehistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [],
+    "port": [
+     9
+    ]
+   },
+   "2etage/mgrandpere_repetehistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [
+     102
+    ],
+    "port": [
+     44
+    ]
+   },
+   "2etage/mgrandpere_redemandehistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [],
+    "port": [
+     10
+    ]
+   },
+   "2etage/mgrandpere_redemandehistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_redemandehistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [
+     101
+    ],
+    "port": [
+     43
+    ]
+   },
+   "2etage/mere_racontehistoire2#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [
+     81
+    ],
+    "port": [
+     17,
+     21,
+     50,
+     55,
+     59,
+     61,
+     64,
+     72
+    ]
+   },
+   "2etage/mere_racontehistoire2#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_racontehistoire2#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [
+     91
+    ],
+    "port": [
+     0,
+     33
+    ]
+   },
+   "2etage/mere_repetehistoire#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_repetehistoire#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [
+     92
+    ],
+    "port": [
+     1,
+     34
+    ]
+   },
+   "2etage/mere_repetehistoire#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_introrepete#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [
+     93
+    ],
+    "port": [
+     2,
+     35
+    ]
+   },
+   "2etage/mere_introrepete#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_introrepete#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_expliquebebe#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_expliquebebe#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouibebe#1",
+    "after": "2etage/mere_continuebebe",
+    "retail": [
+     82
+    ],
+    "port": [
+     18,
+     22,
+     51,
+     56,
+     60,
+     62,
+     65,
+     73
+    ]
+   },
+   "2etage/mere_expliquebebe#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_expliquebebe#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononbebe#1",
+    "after": "2etage/mere_nonbebe",
+    "retail": [
+     94
+    ],
+    "port": [
+     3,
+     36
+    ]
+   },
+   "2etage/mere_nonbebe#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_nonbebe#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouibebe#1",
+    "after": "2etage/mere_continuebebe",
+    "retail": [
+     95
+    ],
+    "port": [
+     4,
+     37
+    ]
+   },
+   "2etage/mere_nonbebe#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_nonbebe#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononbebe#1",
+    "after": "2etage/mere_nonbebe",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoire#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [
+     83
+    ],
+    "port": [
+     19,
+     25,
+     26,
+     54,
+     68,
+     71,
+     76,
+     80
+    ]
+   },
+   "3rdfloor/mtommy_racontehistoire#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [],
+    "port": [
+     11
+    ]
+   },
+   "3rdfloor/mtommy_racontehistoire#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [
+     85
+    ],
+    "port": [
+     27
+    ]
+   },
+   "3rdfloor/mtommy_repetehistoire#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [],
+    "port": [
+     14
+    ]
+   },
+   "3rdfloor/mtommy_repetehistoire#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [
+     86
+    ],
+    "port": [
+     28
+    ]
+   },
+   "3rdfloor/mtommy_repetehistoire#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [],
+    "port": [
+     13
+    ]
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [
+     87
+    ],
+    "port": [
+     29
+    ]
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [],
+    "port": [
+     12
+    ]
+   },
+   "grenier/mpere_introhistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [],
+    "port": [
+     23,
+     47,
+     48,
+     52,
+     57,
+     66,
+     74
+    ]
+   },
+   "grenier/mpere_introhistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [
+     96
+    ],
+    "port": [
+     38
+    ]
+   },
+   "grenier/mpere_introhistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [],
+    "port": [
+     5
+    ]
+   },
+   "grenier/mpere_repetehistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [
+     99
+    ],
+    "port": [
+     41
+    ]
+   },
+   "grenier/mpere_repetehistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [],
+    "port": [
+     6
+    ]
+   },
+   "grenier/mpere_repetehistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [
+     98
+    ],
+    "port": [
+     40
+    ]
+   },
+   "grenier/mpere_redemandehistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [],
+    "port": [
+     7
+    ]
+   },
+   "grenier/mpere_redemandehistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_redemandehistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [
+     97
+    ],
+    "port": [
+     39
+    ]
+   }
+  },
+  "instances": [
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "00270102",
+     "00250029"
+    ],
+    "samples": [
+     "0034",
+     "0039",
+     "0040"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#3",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      34,
+      9,
+      "skip:4500"
+     ],
+     [
+      35,
+      9,
+      "shot:mother-choice2"
+     ],
+     [
+      36,
+      9,
+      "ArrowRight"
+     ],
+     [
+      37,
+      9,
+      "ArrowRight"
+     ],
+     [
+      38,
+      9,
+      "shot:mother-ask"
+     ],
+     [
+      39,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     34,
+     39,
+     40
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00270102",
+     "00250029",
+     "002700fd",
+     "0025002a"
+    ],
+    "samples": [
+     "0040",
+     "0044",
+     "0045"
+    ],
+    "questions": [
+     "2etage/mere_repetehistoire"
+    ],
+    "answer": "2etage/mere_repetehistoire#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      40,
+      9,
+      "skip:4600"
+     ],
+     [
+      41,
+      9,
+      "shot:mother-repeat"
+     ],
+     [
+      42,
+      9,
+      "ArrowRight"
+     ],
+     [
+      43,
+      9,
+      "shot:mother-no"
+     ],
+     [
+      44,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     40,
+     44,
+     45
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "0025002a",
+     "0025002b",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0048",
+     "0051",
+     "0051"
+    ],
+    "questions": [
+     "2etage/mere_introrepete"
+    ],
+    "answer": "2etage/mere_introrepete#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      48,
+      9,
+      "skip:3000"
+     ],
+     [
+      49,
+      9,
+      "shot:mother-retry"
+     ],
+     [
+      50,
+      8,
+      "Enter"
+     ],
+     [
+      51,
+      9,
+      "skip:5100"
+     ]
+    ],
+    "at": [
+     48,
+     51,
+     51
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b9",
+     "0025001d"
+    ],
+    "samples": [
+     "0051",
+     "0055",
+     "0056"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      51,
+      9,
+      "skip:5100"
+     ],
+     [
+      52,
+      9,
+      "shot:baby-choice"
+     ],
+     [
+      53,
+      9,
+      "ArrowRight"
+     ],
+     [
+      54,
+      9,
+      "shot:baby-no"
+     ],
+     [
+      55,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     51,
+     55,
+     56
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700b9",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0056",
+     "0058",
+     "0059"
+    ],
+    "questions": [
+     "2etage/mere_nonbebe"
+    ],
+    "answer": "2etage/mere_nonbebe#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      56,
+      9,
+      "skip:4100"
+     ],
+     [
+      57,
+      9,
+      "shot:baby-retry"
+     ],
+     [
+      58,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     56,
+     58,
+     59
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "00270101",
+     "00240022"
+    ],
+    "samples": [
+     "1103",
+     "1108",
+     "1109"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#3",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      1103,
+      9,
+      "skip:4900"
+     ],
+     [
+      1104,
+      9,
+      "shot:dad-offer"
+     ],
+     [
+      1105,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1106,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1107,
+      9,
+      "shot:father-question"
+     ],
+     [
+      1108,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1103,
+     1108,
+     1109
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00270101",
+     "00240022",
+     "002700fa",
+     "00240023"
+    ],
+    "samples": [
+     "1109",
+     "1113",
+     "1114"
+    ],
+    "questions": [
+     "grenier/mpere_repetehistoire"
+    ],
+    "answer": "grenier/mpere_repetehistoire#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      1109,
+      9,
+      "skip:5200"
+     ],
+     [
+      1110,
+      9,
+      "shot:father-repeat"
+     ],
+     [
+      1111,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1112,
+      9,
+      "shot:father-no"
+     ],
+     [
+      1113,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1109,
+     1113,
+     1114
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00240023",
+     "00240024",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "1117",
+     "1120",
+     "1121"
+    ],
+    "questions": [
+     "grenier/mpere_redemandehistoire"
+    ],
+    "answer": "grenier/mpere_redemandehistoire#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      1117,
+      8,
+      "Space"
+     ],
+     [
+      1118,
+      9,
+      "skip:4700"
+     ],
+     [
+      1119,
+      9,
+      "shot:father-retry"
+     ],
+     [
+      1120,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1117,
+     1120,
+     1121
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "002700ff",
+     "002a0023"
+    ],
+    "samples": [
+     "2009",
+     "2016",
+     "2017"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#3",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      2009,
+      10,
+      "wait:1750"
+     ],
+     [
+      2010,
+      10,
+      "shot:gp-first"
+     ],
+     [
+      2011,
+      9,
+      "skip:6100"
+     ],
+     [
+      2012,
+      9,
+      "shot:gp-ask"
+     ],
+     [
+      2013,
+      9,
+      "ArrowRight"
+     ],
+     [
+      2014,
+      9,
+      "ArrowRight"
+     ],
+     [
+      2015,
+      9,
+      "shot:gp-help"
+     ],
+     [
+      2016,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     2009,
+     2016,
+     2017
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700ff",
+     "002a0023",
+     "002700f6",
+     "002a0024"
+    ],
+    "samples": [
+     "2017",
+     "2021",
+     "2022"
+    ],
+    "questions": [
+     "2etage/mgrandpere_repetehistoire"
+    ],
+    "answer": "2etage/mgrandpere_repetehistoire#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      2017,
+      9,
+      "skip:6000"
+     ],
+     [
+      2018,
+      9,
+      "shot:gp-repeat"
+     ],
+     [
+      2019,
+      9,
+      "ArrowRight"
+     ],
+     [
+      2020,
+      9,
+      "shot:gp-no"
+     ],
+     [
+      2021,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     2017,
+     2021,
+     2022
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0025",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "2026",
+     "2029",
+     "2029"
+    ],
+    "questions": [
+     "2etage/mgrandpere_redemandehistoire"
+    ],
+    "answer": "2etage/mgrandpere_redemandehistoire#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      2026,
+      9,
+      "skip:5900"
+     ],
+     [
+      2027,
+      9,
+      "shot:gp-retry"
+     ],
+     [
+      2028,
+      10,
+      "Enter"
+     ],
+     [
+      2029,
+      1,
+      "settle:23700"
+     ]
+    ],
+    "at": [
+     2026,
+     2029,
+     2029
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "002700f8",
+     "00290010"
+    ],
+    "samples": [
+     "3100",
+     "3106",
+     "3107"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3100,
+      9,
+      "skip:5900"
+     ],
+     [
+      3101,
+      9,
+      "shot:tommy-offer"
+     ],
+     [
+      3102,
+      9,
+      "obs"
+     ],
+     [
+      3103,
+      9,
+      "shot:tommy-choice"
+     ],
+     [
+      3104,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3105,
+      9,
+      "shot:tommy-decline"
+     ],
+     [
+      3106,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     3100,
+     3106,
+     3107
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00290010",
+     "00290011",
+     "00270100",
+     "0029000f"
+    ],
+    "samples": [
+     "3111",
+     "3117",
+     "3118"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoirerepete"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoirerepete#3",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3111,
+      9,
+      "skip:5700"
+     ],
+     [
+      3112,
+      9,
+      "shot:tommy-second"
+     ],
+     [
+      3113,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3114,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3115,
+      9,
+      "wait:450"
+     ],
+     [
+      3116,
+      9,
+      "shot:tommy-repeat-query"
+     ],
+     [
+      3117,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3111,
+     3117,
+     3118
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00270100",
+     "0029000f",
+     "00270100",
+     "0029000f"
+    ],
+    "samples": [
+     "3118",
+     "3124",
+     "3125"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_repetehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_repetehistoire#3",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3118,
+      9,
+      "skip:4200"
+     ],
+     [
+      3119,
+      9,
+      "shot:tommy-helped"
+     ],
+     [
+      3120,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3121,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3122,
+      9,
+      "wait:460"
+     ],
+     [
+      3123,
+      9,
+      "shot:tommy-repeat-query2"
+     ],
+     [
+      3124,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3118,
+     3124,
+     3125
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "00270100",
+     "0029000f",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "3125",
+     "3127",
+     "3128"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_repetehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_repetehistoire#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3125,
+      9,
+      "skip:4300"
+     ],
+     [
+      3126,
+      9,
+      "shot:tommy-helped2"
+     ],
+     [
+      3127,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3125,
+     3127,
+     3128
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700f3",
+     "00280017"
+    ],
+    "samples": [
+     "3948",
+     "3953",
+     "3954"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#2",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3948,
+      9,
+      "skip:5900"
+     ],
+     [
+      3949,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      3950,
+      9,
+      "shot:maid-choice"
+     ],
+     [
+      3951,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3952,
+      9,
+      "shot:maid-refuse"
+     ],
+     [
+      3953,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     3948,
+     3953,
+     3954
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/alternate",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f4",
+     "00280018",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "3958",
+     "3966",
+     "3967"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoirerepete"
+    ],
+    "answer": "1etage/bonne_racontehistoirerepete#1",
+    "source": "evidence/parity/content/alternate/run.jsonl.gz",
+    "commands": [
+     [
+      3958,
+      9,
+      "skip:5900"
+     ],
+     [
+      3959,
+      9,
+      "shot:maid-retry"
+     ],
+     [
+      3960,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3961,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3962,
+      9,
+      "shot:maid-explain"
+     ],
+     [
+      3963,
+      9,
+      "Enter"
+     ],
+     [
+      3964,
+      9,
+      "skip:5300"
+     ],
+     [
+      3965,
+      9,
+      "shot:maid-after-help"
+     ],
+     [
+      3966,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3958,
+     3966,
+     3967
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/babyhelp",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0033",
+     "0035",
+     "0036"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/babyhelp/progress.jsonl",
+    "commands": [
+     [
+      33,
+      9,
+      "skip:4500"
+     ],
+     [
+      34,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      35,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     33,
+     35,
+     36
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/babyhelp",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0036",
+     "0038",
+     "0039"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/babyhelp/progress.jsonl",
+    "commands": [
+     [
+      36,
+      9,
+      "skip:5100"
+     ],
+     [
+      37,
+      9,
+      "shot:m2description"
+     ],
+     [
+      38,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     36,
+     38,
+     39
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/bottlefix",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0050",
+     "0053",
+     "0053"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/bottlefix/progress.jsonl",
+    "commands": [
+     [
+      50,
+      9,
+      "skip:9200"
+     ],
+     [
+      51,
+      9,
+      "shot:choosing2"
+     ],
+     [
+      52,
+      8,
+      "Space"
+     ],
+     [
+      53,
+      1,
+      "settle:13000"
+     ]
+    ],
+    "at": [
+     50,
+     53,
+     53
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0049",
+     "0052",
+     "0052"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      49,
+      9,
+      "skip:8700"
+     ],
+     [
+      50,
+      9,
+      "shot:retryask"
+     ],
+     [
+      51,
+      25,
+      "Enter"
+     ],
+     [
+      52,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     49,
+     52,
+     52
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0703",
+     "0705",
+     "0706"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      703,
+      9,
+      "skip:5200"
+     ],
+     [
+      704,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      705,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     703,
+     705,
+     706
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0706",
+     "0708",
+     "0709"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      706,
+      9,
+      "skip:5100"
+     ],
+     [
+      707,
+      9,
+      "shot:m2description"
+     ],
+     [
+      708,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     706,
+     708,
+     709
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "1256",
+     "1258",
+     "1259"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      1256,
+      9,
+      "skip:4900"
+     ],
+     [
+      1257,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      1258,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1256,
+     1258,
+     1259
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "1901",
+     "1903",
+     "1904"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      1901,
+      9,
+      "skip:7300"
+     ],
+     [
+      1902,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      1903,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     1901,
+     1903,
+     1904
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/brstory",
+    "locale": "pt-BR",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "2249",
+     "2251",
+     "2252"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/brstory/progress.jsonl",
+    "commands": [
+     [
+      2249,
+      9,
+      "skip:8500"
+     ],
+     [
+      2250,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      2251,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2249,
+     2251,
+     2252
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earlytalk",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0037",
+     "0039",
+     "0040"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/earlytalk/progress.jsonl",
+    "commands": [
+     [
+      37,
+      9,
+      "skip:8500"
+     ],
+     [
+      38,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      39,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     37,
+     39,
+     40
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "00270100",
+     "0029000f"
+    ],
+    "samples": [
+     "0055",
+     "0062",
+     "0063"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      55,
+      9,
+      "skip:5700"
+     ],
+     [
+      56,
+      9,
+      "shot:story"
+     ],
+     [
+      57,
+      9,
+      "obs"
+     ],
+     [
+      58,
+      9,
+      "ArrowRight"
+     ],
+     [
+      59,
+      9,
+      "ArrowRight"
+     ],
+     [
+      60,
+      9,
+      "wait:500"
+     ],
+     [
+      61,
+      9,
+      "shot:question"
+     ],
+     [
+      62,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     55,
+     62,
+     63
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00270100",
+     "0029000f",
+     "002700f8",
+     "00290010"
+    ],
+    "samples": [
+     "0063",
+     "0068",
+     "0069"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_repetehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_repetehistoire#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      63,
+      9,
+      "skip:2900"
+     ],
+     [
+      64,
+      9,
+      "shot:help"
+     ],
+     [
+      65,
+      9,
+      "obs"
+     ],
+     [
+      66,
+      9,
+      "ArrowRight"
+     ],
+     [
+      67,
+      9,
+      "shot:no"
+     ],
+     [
+      68,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     63,
+     68,
+     69
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00290010",
+     "00290011",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0072",
+     "0074",
+     "0075"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoirerepete"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoirerepete#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      72,
+      9,
+      "skip:5000"
+     ],
+     [
+      73,
+      9,
+      "shot:repeat"
+     ],
+     [
+      74,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     72,
+     74,
+     75
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700fe",
+     "00280016"
+    ],
+    "samples": [
+     "0853",
+     "0858",
+     "0859"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      853,
+      9,
+      "skip:6600"
+     ],
+     [
+      854,
+      9,
+      "shot:maidchoice"
+     ],
+     [
+      855,
+      9,
+      "ArrowRight"
+     ],
+     [
+      856,
+      9,
+      "ArrowRight"
+     ],
+     [
+      857,
+      9,
+      "shot:maidhelp"
+     ],
+     [
+      858,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     853,
+     858,
+     859
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fe",
+     "00280016",
+     "002700f3",
+     "00280017"
+    ],
+    "samples": [
+     "0859",
+     "0863",
+     "0864"
+    ],
+    "questions": [
+     "1etage/bonne_repetehistoire"
+    ],
+    "answer": "1etage/bonne_repetehistoire#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      859,
+      9,
+      "skip:4500"
+     ],
+     [
+      860,
+      9,
+      "shot:maidhelpend"
+     ],
+     [
+      861,
+      9,
+      "ArrowRight"
+     ],
+     [
+      862,
+      9,
+      "shot:maidno"
+     ],
+     [
+      863,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     859,
+     863,
+     864
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f4",
+     "00280018",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "0868",
+     "0873",
+     "0874"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoirerepete"
+    ],
+    "answer": "1etage/bonne_racontehistoirerepete#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      868,
+      9,
+      "skip:5600"
+     ],
+     [
+      869,
+      9,
+      "shot:maidagain"
+     ],
+     [
+      870,
+      9,
+      "Space"
+     ],
+     [
+      871,
+      9,
+      "settle:11000"
+     ],
+     [
+      872,
+      9,
+      "shot:maidyes"
+     ],
+     [
+      873,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     868,
+     873,
+     874
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "00270102",
+     "00250029"
+    ],
+    "samples": [
+     "1361",
+     "1367",
+     "1368"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      1361,
+      9,
+      "skip:4500"
+     ],
+     [
+      1362,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      1363,
+      9,
+      "shot:motherprompt"
+     ],
+     [
+      1364,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1365,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1366,
+      9,
+      "shot:motherhelp"
+     ],
+     [
+      1367,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     1361,
+     1367,
+     1368
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00270102",
+     "00250029",
+     "002700fd",
+     "0025002a"
+    ],
+    "samples": [
+     "1368",
+     "1372",
+     "1373"
+    ],
+    "questions": [
+     "2etage/mere_repetehistoire"
+    ],
+    "answer": "2etage/mere_repetehistoire#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      1368,
+      9,
+      "skip:6000"
+     ],
+     [
+      1369,
+      9,
+      "shot:motherexplain"
+     ],
+     [
+      1370,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1371,
+      9,
+      "shot:motherno"
+     ],
+     [
+      1372,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1368,
+     1372,
+     1373
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "0025002a",
+     "0025002b",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "1377",
+     "1380",
+     "1380"
+    ],
+    "questions": [
+     "2etage/mere_introrepete"
+    ],
+    "answer": "2etage/mere_introrepete#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      1377,
+      9,
+      "skip:5200"
+     ],
+     [
+      1378,
+      9,
+      "shot:motherretry"
+     ],
+     [
+      1379,
+      8,
+      "Enter"
+     ],
+     [
+      1380,
+      9,
+      "skip:6100"
+     ]
+    ],
+    "at": [
+     1377,
+     1380,
+     1380
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b9",
+     "0025001d"
+    ],
+    "samples": [
+     "1380",
+     "1384",
+     "1385"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      1380,
+      9,
+      "skip:6100"
+     ],
+     [
+      1381,
+      9,
+      "shot:motherdetail"
+     ],
+     [
+      1382,
+      9,
+      "ArrowRight"
+     ],
+     [
+      1383,
+      9,
+      "shot:detailno"
+     ],
+     [
+      1384,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1380,
+     1384,
+     1385
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700b9",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "1385",
+     "1389",
+     "1390"
+    ],
+    "questions": [
+     "2etage/mere_nonbebe"
+    ],
+    "answer": "2etage/mere_nonbebe#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      1385,
+      9,
+      "skip:6500"
+     ],
+     [
+      1386,
+      9,
+      "shot:declineddetail"
+     ],
+     [
+      1387,
+      9,
+      "settle:9300"
+     ],
+     [
+      1388,
+      9,
+      "shot:afterdetail"
+     ],
+     [
+      1389,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1385,
+     1389,
+     1390
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "002700fa",
+     "00240023"
+    ],
+    "samples": [
+     "2330",
+     "2334",
+     "2335"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      2330,
+      9,
+      "skip:5900"
+     ],
+     [
+      2331,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      2332,
+      9,
+      "ArrowRight:133:580"
+     ],
+     [
+      2333,
+      9,
+      "shot:fatherselectno"
+     ],
+     [
+      2334,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2330,
+     2334,
+     2335
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00240023",
+     "00240024",
+     "00270101",
+     "00240022"
+    ],
+    "samples": [
+     "2337",
+     "2342",
+     "2343"
+    ],
+    "questions": [
+     "grenier/mpere_redemandehistoire"
+    ],
+    "answer": "grenier/mpere_redemandehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      2337,
+      8,
+      "Space"
+     ],
+     [
+      2338,
+      9,
+      "skip:5900"
+     ],
+     [
+      2339,
+      9,
+      "shot:fatheragain"
+     ],
+     [
+      2340,
+      9,
+      "ArrowLeft:120:410"
+     ],
+     [
+      2341,
+      9,
+      "shot:dadleft"
+     ],
+     [
+      2342,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     2337,
+     2342,
+     2343
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00270101",
+     "00240022",
+     "00270101",
+     "00240022"
+    ],
+    "samples": [
+     "2343",
+     "2346",
+     "2347"
+    ],
+    "questions": [
+     "grenier/mpere_repetehistoire"
+    ],
+    "answer": "grenier/mpere_repetehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      2343,
+      9,
+      "skip:5600"
+     ],
+     [
+      2344,
+      9,
+      "shot:fatherhelp"
+     ],
+     [
+      2345,
+      9,
+      "ArrowLeft:105:410"
+     ],
+     [
+      2346,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2343,
+     2346,
+     2347
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "00270101",
+     "00240022",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "2347",
+     "2349",
+     "2350"
+    ],
+    "questions": [
+     "grenier/mpere_repetehistoire"
+    ],
+    "answer": "grenier/mpere_repetehistoire#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      2347,
+      9,
+      "skip:6000"
+     ],
+     [
+      2348,
+      9,
+      "shot:fatherhelp2"
+     ],
+     [
+      2349,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2347,
+     2349,
+     2350
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "002700f6",
+     "002a0024"
+    ],
+    "samples": [
+     "3144",
+     "3148",
+     "3149"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#2",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      3144,
+      10,
+      "skip:6100"
+     ],
+     [
+      3145,
+      10,
+      "shot:f1ask"
+     ],
+     [
+      3146,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3147,
+      9,
+      "shot:gpno"
+     ],
+     [
+      3148,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3144,
+     3148,
+     3149
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0025",
+     "002700ff",
+     "002a0023"
+    ],
+    "samples": [
+     "3153",
+     "3158",
+     "3159"
+    ],
+    "questions": [
+     "2etage/mgrandpere_redemandehistoire"
+    ],
+    "answer": "2etage/mgrandpere_redemandehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      3153,
+      9,
+      "skip:5200"
+     ],
+     [
+      3154,
+      9,
+      "shot:gprepeat"
+     ],
+     [
+      3155,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3156,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3157,
+      9,
+      "shot:gphelp"
+     ],
+     [
+      3158,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3153,
+     3158,
+     3159
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700ff",
+     "002a0023",
+     "002700ff",
+     "002a0023"
+    ],
+    "samples": [
+     "3159",
+     "3163",
+     "3164"
+    ],
+    "questions": [
+     "2etage/mgrandpere_repetehistoire"
+    ],
+    "answer": "2etage/mgrandpere_repetehistoire#3",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      3159,
+      9,
+      "skip:7800"
+     ],
+     [
+      3160,
+      9,
+      "shot:gpafterhelp"
+     ],
+     [
+      3161,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3162,
+      9,
+      "ArrowRight"
+     ],
+     [
+      3163,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3159,
+     3163,
+     3164
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/earned",
+    "locale": "en-GB",
+    "sequence": [
+     "002700ff",
+     "002a0023",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "3164",
+     "3167",
+     "3167"
+    ],
+    "questions": [
+     "2etage/mgrandpere_repetehistoire"
+    ],
+    "answer": "2etage/mgrandpere_repetehistoire#1",
+    "source": "evidence/parity/earned/progress.jsonl",
+    "commands": [
+     [
+      3164,
+      9,
+      "skip:6700"
+     ],
+     [
+      3165,
+      9,
+      "shot:gptwice"
+     ],
+     [
+      3166,
+      10,
+      "Enter"
+     ],
+     [
+      3167,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     3164,
+     3167,
+     3167
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/fatherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0022",
+     "0027",
+     "0027"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/fatherlast/progress.jsonl",
+    "commands": [
+     [
+      22,
+      10,
+      "skip:6100"
+     ],
+     [
+      23,
+      10,
+      "shot:f1ask"
+     ],
+     [
+      24,
+      9,
+      "skip:3300"
+     ],
+     [
+      25,
+      9,
+      "shot:gp-choice"
+     ],
+     [
+      26,
+      10,
+      "Enter"
+     ],
+     [
+      27,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     22,
+     27,
+     27
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/fatherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "0641",
+     "0643",
+     "0644"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/fatherlast/progress.jsonl",
+    "commands": [
+     [
+      641,
+      9,
+      "skip:4900"
+     ],
+     [
+      642,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      643,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     641,
+     643,
+     644
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/fathernote",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "0045",
+     "0047",
+     "0048"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/fathernote/progress.jsonl",
+    "commands": [
+     [
+      45,
+      9,
+      "skip:4900"
+     ],
+     [
+      46,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      47,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     45,
+     47,
+     48
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0023",
+     "0026",
+     "0026"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      23,
+      9,
+      "skip:8700"
+     ],
+     [
+      24,
+      9,
+      "shot:f1ask"
+     ],
+     [
+      25,
+      10,
+      "Enter"
+     ],
+     [
+      26,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     23,
+     26,
+     26
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0671",
+     "0673",
+     "0674"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      671,
+      9,
+      "skip:7400"
+     ],
+     [
+      672,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      673,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     671,
+     673,
+     674
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0674",
+     "0676",
+     "0677"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      674,
+      9,
+      "skip:5100"
+     ],
+     [
+      675,
+      9,
+      "shot:m2description"
+     ],
+     [
+      676,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     674,
+     676,
+     677
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "1253",
+     "1255",
+     "1256"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      1253,
+      9,
+      "skip:4900"
+     ],
+     [
+      1254,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      1255,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1253,
+     1255,
+     1256
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "1886",
+     "1888",
+     "1889"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      1886,
+      9,
+      "skip:7300"
+     ],
+     [
+      1887,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      1888,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     1886,
+     1888,
+     1889
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/lusitania",
+    "locale": "pt-PT",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "2224",
+     "2226",
+     "2227"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/lusitania/progress.jsonl",
+    "commands": [
+     [
+      2224,
+      9,
+      "skip:8500"
+     ],
+     [
+      2225,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      2226,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2224,
+     2226,
+     2227
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/mailreview",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0040",
+     "0042",
+     "0043"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/content/mailreview/run.jsonl.gz",
+    "commands": [
+     [
+      40,
+      9,
+      "skip:4500"
+     ],
+     [
+      41,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      42,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     40,
+     42,
+     43
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/mailreview",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0043",
+     "0045",
+     "0046"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/content/mailreview/run.jsonl.gz",
+    "commands": [
+     [
+      43,
+      9,
+      "skip:5100"
+     ],
+     [
+      44,
+      9,
+      "shot:m2description"
+     ],
+     [
+      45,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     43,
+     45,
+     46
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/motherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "0048",
+     "0050",
+     "0051"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/motherlast/progress.jsonl",
+    "commands": [
+     [
+      48,
+      9,
+      "skip:4900"
+     ],
+     [
+      49,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      50,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     48,
+     50,
+     51
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/motherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0665",
+     "0668",
+     "0668"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/motherlast/progress.jsonl",
+    "commands": [
+     [
+      665,
+      10,
+      "skip:6100"
+     ],
+     [
+      666,
+      10,
+      "shot:f1ask"
+     ],
+     [
+      667,
+      10,
+      "Enter"
+     ],
+     [
+      668,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     665,
+     668,
+     668
+    ],
+    "status": "sequence"
+   },
+   {
+    "run": "port/motherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "1227",
+     "1229",
+     "1230"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/motherlast/progress.jsonl",
+    "commands": [
+     [
+      1227,
+      9,
+      "skip:4500"
+     ],
+     [
+      1228,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      1229,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1227,
+     1229,
+     1230
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/motherlast",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "1230",
+     "1232",
+     "1233"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/motherlast/progress.jsonl",
+    "commands": [
+     [
+      1230,
+      9,
+      "skip:5100"
+     ],
+     [
+      1231,
+      9,
+      "shot:m2description"
+     ],
+     [
+      1232,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1230,
+     1232,
+     1233
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/mushrooms",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0040",
+     "0042",
+     "0043"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/content/mushrooms/run.jsonl.gz",
+    "commands": [
+     [
+      40,
+      9,
+      "skip:4500"
+     ],
+     [
+      41,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      42,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     40,
+     42,
+     43
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/mushrooms",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0043",
+     "0045",
+     "0046"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/content/mushrooms/run.jsonl.gz",
+    "commands": [
+     [
+      43,
+      9,
+      "skip:5100"
+     ],
+     [
+      44,
+      9,
+      "shot:m2description"
+     ],
+     [
+      45,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     43,
+     45,
+     46
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0023",
+     "0029",
+     "0029"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      23,
+      10,
+      "skip:6100"
+     ],
+     [
+      24,
+      10,
+      "shot:f1ask"
+     ],
+     [
+      25,
+      10,
+      "Enter"
+     ],
+     [
+      26,
+      9,
+      "settle:25200"
+     ],
+     [
+      27,
+      9,
+      "shot:f1yes"
+     ],
+     [
+      28,
+      25,
+      "Enter"
+     ],
+     [
+      29,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     23,
+     29,
+     29
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0637",
+     "0639",
+     "0640"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      637,
+      9,
+      "skip:7400"
+     ],
+     [
+      638,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      639,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     637,
+     639,
+     640
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0640",
+     "0642",
+     "0643"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      640,
+      9,
+      "skip:5100"
+     ],
+     [
+      641,
+      9,
+      "shot:m2description"
+     ],
+     [
+      642,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     640,
+     642,
+     643
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "1250",
+     "1252",
+     "1253"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      1250,
+      9,
+      "skip:4900"
+     ],
+     [
+      1251,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      1252,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1250,
+     1252,
+     1253
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "1872",
+     "1874",
+     "1875"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      1872,
+      9,
+      "skip:7300"
+     ],
+     [
+      1873,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      1874,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     1872,
+     1874,
+     1875
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nlstory",
+    "locale": "nl",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "2275",
+     "2277",
+     "2278"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/nlstory/progress.jsonl",
+    "commands": [
+     [
+      2275,
+      9,
+      "skip:8500"
+     ],
+     [
+      2276,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      2277,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2275,
+     2277,
+     2278
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/second",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "0168",
+     "0170",
+     "0171"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/second/progress.jsonl",
+    "commands": [
+     [
+      168,
+      9,
+      "skip:7200"
+     ],
+     [
+      169,
+      9,
+      "shot:helpoffer"
+     ],
+     [
+      170,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     168,
+     170,
+     171
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/tommy-last",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "0029",
+     "0031",
+     "0032"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/content/tommy-last/run.jsonl.gz",
+    "commands": [
+     [
+      29,
+      9,
+      "skip:5900"
+     ],
+     [
+      30,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      31,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     29,
+     31,
+     32
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/tommy-last",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0442",
+     "0444",
+     "0445"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/content/tommy-last/run.jsonl.gz",
+    "commands": [
+     [
+      442,
+      9,
+      "skip:6200"
+     ],
+     [
+      443,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      444,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     442,
+     444,
+     445
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0025",
+     "0027",
+     "0028"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      25,
+      9,
+      "skip:4500"
+     ],
+     [
+      26,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      27,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     25,
+     27,
+     28
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0028",
+     "0030",
+     "0031"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      28,
+      9,
+      "skip:5100"
+     ],
+     [
+      29,
+      9,
+      "shot:m2description"
+     ],
+     [
+      30,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     28,
+     30,
+     31
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "0886",
+     "0888",
+     "0889"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      886,
+      9,
+      "skip:4900"
+     ],
+     [
+      887,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      888,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     886,
+     888,
+     889
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "1736",
+     "1742",
+     "1742"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      1736,
+      10,
+      "skip:6100"
+     ],
+     [
+      1737,
+      10,
+      "shot:f1ask"
+     ],
+     [
+      1738,
+      10,
+      "Enter"
+     ],
+     [
+      1739,
+      9,
+      "settle:25200"
+     ],
+     [
+      1740,
+      9,
+      "shot:f1yes"
+     ],
+     [
+      1741,
+      10,
+      "Enter"
+     ],
+     [
+      1742,
+      1,
+      "settle:25500"
+     ]
+    ],
+    "at": [
+     1736,
+     1742,
+     1742
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "2476",
+     "2478",
+     "2479"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      2476,
+      9,
+      "skip:8150"
+     ],
+     [
+      2477,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      2478,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2476,
+     2478,
+     2479
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/usstory",
+    "locale": "en-US",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "3262",
+     "3264",
+     "3265"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/usstory/progress.jsonl",
+    "commands": [
+     [
+      3262,
+      9,
+      "skip:5900"
+     ],
+     [
+      3263,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      3264,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     3262,
+     3264,
+     3265
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/wand",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700fe",
+     "00280016"
+    ],
+    "samples": [
+     "0259",
+     "0265",
+     "0266"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#3",
+    "source": "evidence/parity/wand/progress.jsonl",
+    "commands": [
+     [
+      259,
+      9,
+      "wait:6600"
+     ],
+     [
+      260,
+      9,
+      "deco:kitchen"
+     ],
+     [
+      261,
+      9,
+      "shot:kitcheneditor"
+     ],
+     [
+      262,
+      9,
+      "settle:6800"
+     ],
+     [
+      263,
+      9,
+      "go:4.15:1.75"
+     ],
+     [
+      264,
+      9,
+      "turn:180"
+     ],
+     [
+      265,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     259,
+     265,
+     266
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/wand",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fe",
+     "00280016",
+     "002700f3",
+     "00280017"
+    ],
+    "samples": [
+     "0266",
+     "0272",
+     "0273"
+    ],
+    "questions": [
+     "1etage/bonne_repetehistoire"
+    ],
+    "answer": "1etage/bonne_repetehistoire#2",
+    "source": "evidence/parity/wand/progress.jsonl",
+    "commands": [
+     [
+      266,
+      9,
+      "wait:6650"
+     ],
+     [
+      267,
+      9,
+      "deco:kitchen2"
+     ],
+     [
+      268,
+      9,
+      "shot:kitcheneditor2"
+     ],
+     [
+      269,
+      9,
+      "skip:4780"
+     ],
+     [
+      270,
+      9,
+      "shot:maidwand"
+     ],
+     [
+      271,
+      9,
+      "ArrowRight"
+     ],
+     [
+      272,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     266,
+     272,
+     273
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/witnesses",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0040",
+     "0042",
+     "0043"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/content/witnesses/run.jsonl.gz",
+    "commands": [
+     [
+      40,
+      9,
+      "skip:6200"
+     ],
+     [
+      41,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      42,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     40,
+     42,
+     43
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/babyhelp",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     1689,
+     2134,
+     2168
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/retail/babyhelp.json",
+    "commands": [
+     [
+      86190,
+      9,
+      "prompt"
+     ],
+     [
+      86345,
+      9,
+      "shot:motherprompt"
+     ],
+     [
+      89356,
+      9,
+      "Enter:165:2550"
+     ]
+    ],
+    "at": [
+     68699,
+     86796,
+     88180
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/babyhelp",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     2344,
+     2924,
+     2973
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/retail/babyhelp.json",
+    "commands": [
+     [
+      118525,
+      9,
+      "prompt"
+     ],
+     [
+      118671,
+      9,
+      "shot:m2description"
+     ],
+     [
+      121544,
+      9,
+      "Enter:165:2700"
+     ]
+    ],
+    "at": [
+     95322,
+     118839,
+     120826
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/en-US",
+    "locale": "en-US",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     8612,
+     9352,
+     9572
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/retail/en-US.json",
+    "commands": [
+     [
+      959203,
+      9,
+      "quiet"
+     ],
+     [
+      960727,
+      9,
+      "wait:1500"
+     ],
+     [
+      961025,
+      9,
+      "shot:tommy-offer"
+     ],
+     [
+      963957,
+      9,
+      "Space:170:2700"
+     ]
+    ],
+    "at": [
+     930801,
+     961370,
+     970420
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/milkside",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     3098,
+     3780,
+     3833
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/retail/milkside.json",
+    "commands": [
+     [
+      149722,
+      9,
+      "quiet"
+     ],
+     [
+      149946,
+      9,
+      "shot:maidchoice"
+     ],
+     [
+      156495,
+      9,
+      "Space:165:3200"
+     ]
+    ],
+    "at": [
+     125643,
+     153331,
+     155481
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "00270100",
+     "0029000f"
+    ],
+    "samples": [
+     3866,
+     7033,
+     7198
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      274728,
+      9,
+      "shot:tommy-offer"
+     ],
+     [
+      287762,
+      9,
+      "Right:150:250"
+     ],
+     [
+      288167,
+      9,
+      "Right:150:250"
+     ],
+     [
+      288735,
+      9,
+      "shot:tommy-question"
+     ],
+     [
+      289065,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     158689,
+     289003,
+     296003
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00270100",
+     "0029000f",
+     "002700f8",
+     "00290010"
+    ],
+    "samples": [
+     7198,
+     8082,
+     8239
+    ],
+    "questions": [
+     "3rdfloor/mtommy_repetehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_repetehistoire#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      316513,
+      9,
+      "Right:150:320"
+     ],
+     [
+      316683,
+      9,
+      "shot:tommy-no"
+     ],
+     [
+      316989,
+      9,
+      "Enter"
+     ],
+     [
+      318390,
+      9,
+      "wait:1400"
+     ],
+     [
+      318752,
+      9,
+      "shot:tommy-decline"
+     ],
+     [
+      326231,
+      9,
+      "Right:150:320"
+     ],
+     [
+      326451,
+      9,
+      "shot:tommy-no2"
+     ],
+     [
+      335684,
+      9,
+      "Enter:170:3000"
+     ]
+    ],
+    "at": [
+     296003,
+     332718,
+     339212
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00290010",
+     "00290011",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     8590,
+     8959,
+     9104
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoirerepete"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoirerepete#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      354386,
+      9,
+      "Space:170:1700"
+     ],
+     [
+      354694,
+      9,
+      "shot:repeat-working"
+     ],
+     [
+      363631,
+      9,
+      "shot:retry-check"
+     ],
+     [
+      371447,
+      9,
+      "Space:160:2300"
+     ]
+    ],
+    "at": [
+     353866,
+     369179,
+     375188
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700fe",
+     "00280016"
+    ],
+    "samples": [
+     63037,
+     64074,
+     64118
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      2625490,
+      9,
+      "quiet"
+     ],
+     [
+      2625846,
+      9,
+      "shot:maidchoice"
+     ],
+     [
+      2642870,
+      9,
+      "Right:150:400"
+     ],
+     [
+      2643421,
+      9,
+      "Right:150:400"
+     ],
+     [
+      2643730,
+      9,
+      "shot:maidhelp"
+     ],
+     [
+      2646728,
+      9,
+      "Space:170:2800"
+     ]
+    ],
+    "at": [
+     2601093,
+     2643956,
+     2645777
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fe",
+     "00280016",
+     "002700f3",
+     "00280017"
+    ],
+    "samples": [
+     64118,
+     64555,
+     64669
+    ],
+    "questions": [
+     "1etage/bonne_repetehistoire"
+    ],
+    "answer": "1etage/bonne_repetehistoire#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      2646728,
+      9,
+      "Space:170:2800"
+     ],
+     [
+      2660903,
+      9,
+      "quiet"
+     ],
+     [
+      2662134,
+      9,
+      "wait:1200"
+     ],
+     [
+      2662500,
+      9,
+      "shot:maidhelpend"
+     ],
+     [
+      2663125,
+      9,
+      "Right:155:450"
+     ],
+     [
+      2663458,
+      9,
+      "shot:maidno"
+     ],
+     [
+      2666545,
+      9,
+      "Enter:170:2900"
+     ]
+    ],
+    "at": [
+     2645777,
+     2663662,
+     2668337
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f4",
+     "00280018",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     64913,
+     65151,
+     65204
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoirerepete"
+    ],
+    "answer": "1etage/bonne_racontehistoirerepete#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      2686103,
+      9,
+      "quiet"
+     ],
+     [
+      2687621,
+      9,
+      "wait:1500"
+     ],
+     [
+      2687913,
+      9,
+      "shot:maidagain"
+     ],
+     [
+      2691306,
+      9,
+      "Space:165:3200"
+     ]
+    ],
+    "at": [
+     2678346,
+     2688178,
+     2690355
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "00270102",
+     "00250029"
+    ],
+    "samples": [
+     100886,
+     101363,
+     101446
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      4164391,
+      9,
+      "quiet"
+     ],
+     [
+      4164572,
+      9,
+      "shot:motherprompt"
+     ],
+     [
+      4165189,
+      9,
+      "Right:155:450"
+     ],
+     [
+      4165795,
+      9,
+      "Right:155:450"
+     ],
+     [
+      4165942,
+      9,
+      "shot:motherhelp"
+     ],
+     [
+      4168518,
+      9,
+      "Space:165:2400"
+     ]
+    ],
+    "at": [
+     4146813,
+     4166149,
+     4169507
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00270102",
+     "00250029",
+     "002700fd",
+     "0025002a"
+    ],
+    "samples": [
+     101446,
+     101916,
+     102021
+    ],
+    "questions": [
+     "2etage/mere_repetehistoire"
+    ],
+    "answer": "2etage/mere_repetehistoire#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      4187432,
+      9,
+      "quiet"
+     ],
+     [
+      4187600,
+      9,
+      "shot:motherexplain"
+     ],
+     [
+      4188214,
+      9,
+      "Right:155:450"
+     ],
+     [
+      4188389,
+      9,
+      "shot:motherno"
+     ],
+     [
+      4191062,
+      9,
+      "Enter:165:2500"
+     ]
+    ],
+    "at": [
+     4169507,
+     4188547,
+     4192812
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "0025002a",
+     "0025002b",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     102308,
+     102437,
+     102471
+    ],
+    "questions": [
+     "2etage/mere_introrepete"
+    ],
+    "answer": "2etage/mere_introrepete#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      4204815,
+      9,
+      "Space:165:2400"
+     ],
+     [
+      4209247,
+      9,
+      "quiet"
+     ],
+     [
+      4209455,
+      9,
+      "shot:motherretry"
+     ],
+     [
+      4212033,
+      9,
+      "Enter:165:2400"
+     ]
+    ],
+    "at": [
+     4204413,
+     4209630,
+     4211009
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b9",
+     "0025001d"
+    ],
+    "samples": [
+     102648,
+     103331,
+     103410
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      4241482,
+      9,
+      "quiet"
+     ],
+     [
+      4241666,
+      9,
+      "shot:motherdetail"
+     ],
+     [
+      4245405,
+      9,
+      "Right:155:450"
+     ],
+     [
+      4245610,
+      9,
+      "shot:detailno"
+     ],
+     [
+      4248785,
+      9,
+      "Enter:165:3000"
+     ]
+    ],
+    "at": [
+     4218174,
+     4245825,
+     4249035
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700b9",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     103410,
+     103996,
+     104047
+    ],
+    "questions": [
+     "2etage/mere_nonbebe"
+    ],
+    "answer": "2etage/mere_nonbebe#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      4272392,
+      9,
+      "quiet"
+     ],
+     [
+      4272605,
+      9,
+      "shot:afterdetail"
+     ],
+     [
+      4275881,
+      9,
+      "Enter:165:3100"
+     ]
+    ],
+    "at": [
+     4249035,
+     4272787,
+     4274856
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "002700fa",
+     "00240023"
+    ],
+    "samples": [
+     173872,
+     174834,
+     174971
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      7125222,
+      9,
+      "Space:165:3650"
+     ],
+     [
+      7151963,
+      9,
+      "quiet"
+     ],
+     [
+      7152112,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      7154537,
+      9,
+      "shot:fatherdialog"
+     ],
+     [
+      7160994,
+      9,
+      "Right:140:750"
+     ],
+     [
+      7161136,
+      9,
+      "shot:fatherselectno"
+     ],
+     [
+      7163557,
+      9,
+      "Space:165:2250"
+     ]
+    ],
+    "at": [
+     7122473,
+     7161276,
+     7166801
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00240023",
+     "00240024",
+     "00270101",
+     "00240022"
+    ],
+    "samples": [
+     175203,
+     175451,
+     175545
+    ],
+    "questions": [
+     "grenier/mpere_redemandehistoire"
+    ],
+    "answer": "grenier/mpere_redemandehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      7179710,
+      9,
+      "Space:165:3600"
+     ],
+     [
+      7184936,
+      9,
+      "quiet"
+     ],
+     [
+      7185089,
+      9,
+      "shot:fatheragain"
+     ],
+     [
+      7185862,
+      9,
+      "Left:145:620"
+     ],
+     [
+      7186018,
+      9,
+      "shot:dadleft"
+     ],
+     [
+      7189842,
+      9,
+      "Enter:165:3650"
+     ]
+    ],
+    "at": [
+     7176167,
+     7186180,
+     7189973
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00270101",
+     "00240022",
+     "00270101",
+     "00240022"
+    ],
+    "samples": [
+     175545,
+     175970,
+     176063
+    ],
+    "questions": [
+     "grenier/mpere_repetehistoire"
+    ],
+    "answer": "grenier/mpere_repetehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      7206064,
+      9,
+      "quiet"
+     ],
+     [
+      7206216,
+      9,
+      "shot:fatherhelp"
+     ],
+     [
+      7206988,
+      9,
+      "Left:145:620"
+     ],
+     [
+      7210803,
+      9,
+      "Space:165:3650"
+     ]
+    ],
+    "at": [
+     7189973,
+     7207122,
+     7210871
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "00270101",
+     "00240022",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     176063,
+     176467,
+     176545
+    ],
+    "questions": [
+     "grenier/mpere_repetehistoire"
+    ],
+    "answer": "grenier/mpere_repetehistoire#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      7226864,
+      9,
+      "quiet"
+     ],
+     [
+      7227003,
+      9,
+      "shot:fatherhelp2"
+     ],
+     [
+      7229425,
+      9,
+      "Space:165:2250"
+     ]
+    ],
+    "at": [
+     7210871,
+     7227165,
+     7230309
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "002700f6",
+     "002a0024"
+    ],
+    "samples": [
+     242060,
+     243384,
+     243442
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#2",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      9909139,
+      10,
+      "Space:165:4100"
+     ],
+     [
+      9922656,
+      9,
+      "shot:gpvoices"
+     ],
+     [
+      9938292,
+      9,
+      "shot:gpvoices2"
+     ],
+     [
+      9943616,
+      9,
+      "quiet"
+     ],
+     [
+      9943768,
+      9,
+      "shot:f1ask"
+     ],
+     [
+      9952740,
+      9,
+      "shot:gpvoices3"
+     ],
+     [
+      9959687,
+      9,
+      "shot:gpno"
+     ],
+     [
+      9962111,
+      9,
+      "Space:165:2250"
+     ]
+    ],
+    "at": [
+     9906355,
+     9959840,
+     9962187
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700f5",
+     "002a0025",
+     "002700ff",
+     "002a0023"
+    ],
+    "samples": [
+     243590,
+     243866,
+     243930
+    ],
+    "questions": [
+     "2etage/mgrandpere_redemandehistoire"
+    ],
+    "answer": "2etage/mgrandpere_redemandehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      9970373,
+      9,
+      "Space:165:3200"
+     ],
+     [
+      9977288,
+      9,
+      "prompt"
+     ],
+     [
+      9977449,
+      9,
+      "shot:gprepeat"
+     ],
+     [
+      9978222,
+      9,
+      "Right:145:620"
+     ],
+     [
+      9978988,
+      9,
+      "Right:145:620"
+     ],
+     [
+      9979144,
+      9,
+      "shot:gphelp"
+     ],
+     [
+      9982518,
+      9,
+      "Space:165:3200"
+     ]
+    ],
+    "at": [
+     9968170,
+     9979328,
+     9981922
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700ff",
+     "002a0023",
+     "002700ff",
+     "002a0023"
+    ],
+    "samples": [
+     243930,
+     244205,
+     244269
+    ],
+    "questions": [
+     "2etage/mgrandpere_repetehistoire"
+    ],
+    "answer": "2etage/mgrandpere_repetehistoire#3",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      9982518,
+      9,
+      "Space:165:3200"
+     ],
+     [
+      9991207,
+      9,
+      "prompt"
+     ],
+     [
+      9991352,
+      9,
+      "shot:gpafterhelp"
+     ],
+     [
+      9992122,
+      9,
+      "Right:145:620"
+     ],
+     [
+      9992888,
+      9,
+      "Right:145:620"
+     ],
+     [
+      9996504,
+      9,
+      "Space:165:3450"
+     ]
+    ],
+    "at": [
+     9981922,
+     9993032,
+     9995613
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/probe",
+    "locale": "en-GB",
+    "sequence": [
+     "002700ff",
+     "002a0023",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     244269,
+     244511,
+     244547
+    ],
+    "questions": [
+     "2etage/mgrandpere_repetehistoire"
+    ],
+    "answer": "2etage/mgrandpere_repetehistoire#1",
+    "source": "evidence/parity/retail/probe.json",
+    "commands": [
+     [
+      9996504,
+      9,
+      "Space:165:3450"
+     ],
+     [
+      10004858,
+      9,
+      "prompt"
+     ],
+     [
+      10004997,
+      9,
+      "shot:gptwice"
+     ],
+     [
+      10008368,
+      9,
+      "Enter:165:3200"
+     ]
+    ],
+    "at": [
+     9995613,
+     10005374,
+     10006826
+    ],
+    "status": "matched"
+   }
+  ],
+  "totals": {
+   "port": {
+    "matched": 36,
+    "absent": 13
+   },
+   "retail": {
+    "matched": 23,
+    "absent": 26
+   }
+  }
+ },
+ "p3": {
+  "choices": {
+   "1etage/bonne_repetehistoire#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_repetehistoire#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_repetehistoire#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoire#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [],
+    "port": [
+     9
+    ]
+   },
+   "1etage/bonne_racontehistoire#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoire#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoire#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoirerepete#1": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#1",
+    "meaning": "yes",
+    "reply": "1etage/bonne_oui#1",
+    "after": "1etage/bonne_acceptehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoirerepete#2": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#2",
+    "meaning": "no",
+    "reply": "1etage/bonne_non#1",
+    "after": "1etage/bonne_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "1etage/bonne_racontehistoirerepete#3": {
+    "actor": "DS3_Maid",
+    "key": "1etage/bonne_racontehistoirerepete#3",
+    "meaning": "repeat",
+    "reply": "1etage/bonne_aide#1",
+    "after": "1etage/bonne_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_introhistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [],
+    "port": [
+     5
+    ]
+   },
+   "2etage/mgrandpere_introhistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_introhistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_introhistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_repetehistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_repetehistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_repetehistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_redemandehistoire#1": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mgrandpere_oui#1",
+    "after": "2etage/mgrandpere_racontehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_redemandehistoire#2": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mgrandpere_non#1",
+    "after": "2etage/mgrandpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mgrandpere_redemandehistoire#3": {
+    "actor": "iGrandPere",
+    "key": "2etage/mgrandpere_redemandehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mgrandpere_aide#1",
+    "after": "2etage/mgrandpere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_racontehistoire2#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [],
+    "port": [
+     1,
+     6
+    ]
+   },
+   "2etage/mere_racontehistoire2#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_racontehistoire2#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_racontehistoire2#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_repetehistoire#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_repetehistoire#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_repetehistoire#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_introrepete#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouihistoire#1",
+    "after": "2etage/mere_debuthistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_introrepete#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononhistoire#1",
+    "after": "2etage/mere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_introrepete#3": {
+    "actor": "iMere",
+    "key": "2etage/mere_introrepete#3",
+    "meaning": "repeat",
+    "reply": "2etage/mere_introrepetehistoire#1",
+    "after": "2etage/mere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_expliquebebe#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_expliquebebe#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouibebe#1",
+    "after": "2etage/mere_continuebebe",
+    "retail": [],
+    "port": [
+     2,
+     7
+    ]
+   },
+   "2etage/mere_expliquebebe#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_expliquebebe#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononbebe#1",
+    "after": "2etage/mere_nonbebe",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_nonbebe#1": {
+    "actor": "iMere",
+    "key": "2etage/mere_nonbebe#1",
+    "meaning": "yes",
+    "reply": "2etage/mere_introouibebe#1",
+    "after": "2etage/mere_continuebebe",
+    "retail": [],
+    "port": []
+   },
+   "2etage/mere_nonbebe#2": {
+    "actor": "iMere",
+    "key": "2etage/mere_nonbebe#2",
+    "meaning": "no",
+    "reply": "2etage/mere_intrononbebe#1",
+    "after": "2etage/mere_nonbebe",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_repetehistoire#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_repetehistoire#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_repetehistoire#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoire#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [],
+    "port": [
+     0,
+     3,
+     4,
+     10,
+     13
+    ]
+   },
+   "3rdfloor/mtommy_racontehistoire#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoire#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoire#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#1": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#1",
+    "meaning": "yes",
+    "reply": "3rdfloor/mtommy_oui#1",
+    "after": "3rdfloor/mtommy_acceptehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#2": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#2",
+    "meaning": "no",
+    "reply": "3rdfloor/mtommy_non#1",
+    "after": "3rdfloor/mtommy_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "3rdfloor/mtommy_racontehistoirerepete#3": {
+    "actor": "iTommy",
+    "key": "3rdfloor/mtommy_racontehistoirerepete#3",
+    "meaning": "repeat",
+    "reply": "3rdfloor/mtommy_aide#1",
+    "after": "3rdfloor/mtommy_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_introhistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [
+     14
+    ],
+    "port": [
+     8,
+     12
+    ]
+   },
+   "grenier/mpere_introhistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [
+     15
+    ],
+    "port": [
+     11
+    ]
+   },
+   "grenier/mpere_introhistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_introhistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_repetehistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_repetehistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_repetehistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_repetehistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_redemandehistoire#1": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#1",
+    "meaning": "yes",
+    "reply": "grenier/mpere_oui#1",
+    "after": "grenier/mpere_racontehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_redemandehistoire#2": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#2",
+    "meaning": "no",
+    "reply": "grenier/mpere_non#1",
+    "after": "grenier/mpere_refusehistoire",
+    "retail": [],
+    "port": []
+   },
+   "grenier/mpere_redemandehistoire#3": {
+    "actor": "iPere",
+    "key": "grenier/mpere_redemandehistoire#3",
+    "meaning": "repeat",
+    "reply": "grenier/mpere_aide#1",
+    "after": "grenier/mpere_repetehistoire",
+    "retail": [],
+    "port": []
+   }
+  },
+  "instances": [
+   {
+    "run": "port/childclues",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0045",
+     "0047",
+     "0048"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/content/childclues/run.jsonl.gz",
+    "commands": [
+     [
+      45,
+      9,
+      "skip:8500"
+     ],
+     [
+      46,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      47,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     45,
+     47,
+     48
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nofoodp3",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0017",
+     "0019",
+     "0020"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/nofoodp3/progress.jsonl",
+    "commands": [
+     [
+      17,
+      9,
+      "skip:4500"
+     ],
+     [
+      18,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      19,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     17,
+     19,
+     20
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/nofoodp3",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0020",
+     "0022",
+     "0023"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/nofoodp3/progress.jsonl",
+    "commands": [
+     [
+      20,
+      9,
+      "skip:5100"
+     ],
+     [
+      21,
+      9,
+      "shot:m2description"
+     ],
+     [
+      22,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     20,
+     22,
+     23
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/patio3",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0066",
+     "0068",
+     "0069"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/content/patio3/run.jsonl.gz",
+    "commands": [
+     [
+      66,
+      9,
+      "skip:8500"
+     ],
+     [
+      67,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      68,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     66,
+     68,
+     69
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleclues",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0078",
+     "0080",
+     "0081"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/purpleclues/progress.jsonl",
+    "commands": [
+     [
+      78,
+      9,
+      "skip:8500"
+     ],
+     [
+      79,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      80,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     78,
+     80,
+     81
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f5",
+     "002a0022",
+     "00270066",
+     "002a000e"
+    ],
+    "samples": [
+     "0031",
+     "0034",
+     "0034"
+    ],
+    "questions": [
+     "2etage/mgrandpere_introhistoire"
+    ],
+    "answer": "2etage/mgrandpere_introhistoire#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      31,
+      9,
+      "skip:7400"
+     ],
+     [
+      32,
+      9,
+      "shot:askright"
+     ],
+     [
+      33,
+      25,
+      "Enter"
+     ],
+     [
+      34,
+      1,
+      "settle:25200"
+     ]
+    ],
+    "at": [
+     31,
+     34,
+     34
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700fc",
+     "00250028",
+     "002700b7",
+     "0025001b"
+    ],
+    "samples": [
+     "0879",
+     "0881",
+     "0882"
+    ],
+    "questions": [
+     "2etage/mere_racontehistoire2"
+    ],
+    "answer": "2etage/mere_racontehistoire2#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      879,
+      9,
+      "skip:4500"
+     ],
+     [
+      880,
+      9,
+      "shot:m2offer"
+     ],
+     [
+      881,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     879,
+     881,
+     882
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "0025001b",
+     "0025001d",
+     "002700b8",
+     "0025001e"
+    ],
+    "samples": [
+     "0882",
+     "0884",
+     "0885"
+    ],
+    "questions": [
+     "2etage/mere_expliquebebe"
+    ],
+    "answer": "2etage/mere_expliquebebe#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      882,
+      9,
+      "skip:5100"
+     ],
+     [
+      883,
+      9,
+      "shot:m2description"
+     ],
+     [
+      884,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     882,
+     884,
+     885
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "1574",
+     "1577",
+     "1578"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      1574,
+      9,
+      "skip:4900"
+     ],
+     [
+      1575,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      1576,
+      9,
+      "remaining"
+     ],
+     [
+      1577,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     1574,
+     1577,
+     1578
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f2",
+     "00280015",
+     "002700da",
+     "0028000d"
+    ],
+    "samples": [
+     "2244",
+     "2246",
+     "2247"
+    ],
+    "questions": [
+     "1etage/bonne_racontehistoire"
+    ],
+    "answer": "1etage/bonne_racontehistoire#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      2244,
+      9,
+      "skip:7300"
+     ],
+     [
+      2245,
+      9,
+      "shot:maid-offer"
+     ],
+     [
+      2246,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2244,
+     2246,
+     2247
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/purpleplay",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "2663",
+     "2665",
+     "2666"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/purpleplay/progress.jsonl",
+    "commands": [
+     [
+      2663,
+      9,
+      "skip:8500"
+     ],
+     [
+      2664,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      2665,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     2663,
+     2665,
+     2666
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/refusep3",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "002700fa",
+     "00240023"
+    ],
+    "samples": [
+     "0046",
+     "0051",
+     "0052"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#2",
+    "source": "evidence/parity/refusep3/progress.jsonl",
+    "commands": [
+     [
+      46,
+      9,
+      "Space:165:1200"
+     ],
+     [
+      47,
+      9,
+      "skip:8650"
+     ],
+     [
+      48,
+      9,
+      "shot:father-question"
+     ],
+     [
+      49,
+      9,
+      "ArrowRight:145:630"
+     ],
+     [
+      50,
+      9,
+      "shot:no"
+     ],
+     [
+      51,
+      9,
+      "Enter:165:2200"
+     ]
+    ],
+    "at": [
+     46,
+     51,
+     52
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/telescope",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     "0172",
+     "0175",
+     "0176"
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/telescope/progress.jsonl",
+    "commands": [
+     [
+      172,
+      9,
+      "skip:4900"
+     ],
+     [
+      173,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      174,
+      9,
+      "remaining"
+     ],
+     [
+      175,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     172,
+     175,
+     176
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "port/tommy3clues",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f7",
+     "0029000e",
+     "0027007b",
+     "00290006"
+    ],
+    "samples": [
+     "0045",
+     "0047",
+     "0048"
+    ],
+    "questions": [
+     "3rdfloor/mtommy_racontehistoire"
+    ],
+    "answer": "3rdfloor/mtommy_racontehistoire#1",
+    "source": "evidence/parity/content/tommy3clues/run.jsonl.gz",
+    "commands": [
+     [
+      45,
+      9,
+      "skip:8500"
+     ],
+     [
+      46,
+      9,
+      "shot:tl-offer"
+     ],
+     [
+      47,
+      9,
+      "Space"
+     ]
+    ],
+    "at": [
+     45,
+     47,
+     48
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/p3-artist",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "0027004b",
+     "00240006"
+    ],
+    "samples": [
+     3094,
+     5951,
+     6030
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#1",
+    "source": "evidence/parity/retail/p3-artist.json",
+    "commands": [
+     [
+      133124,
+      9,
+      "Space:165:4900"
+     ],
+     [
+      133315,
+      9,
+      "shot:f4offer"
+     ],
+     [
+      158958,
+      9,
+      "prompt"
+     ],
+     [
+      159098,
+      9,
+      "shot:p3ask"
+     ],
+     [
+      245513,
+      9,
+      "Enter"
+     ]
+    ],
+    "at": [
+     129439,
+     245413,
+     248627
+    ],
+    "status": "matched"
+   },
+   {
+    "run": "retail/p3-scope",
+    "locale": "en-GB-p3",
+    "sequence": [
+     "002700f9",
+     "00240021",
+     "002700fa",
+     "00240023"
+    ],
+    "samples": [
+     5206,
+     6116,
+     6254
+    ],
+    "questions": [
+     "grenier/mpere_introhistoire"
+    ],
+    "answer": "grenier/mpere_introhistoire#2",
+    "source": "evidence/parity/retail/p3-scope.json",
+    "commands": [
+     [
+      213023,
+      9,
+      "Space:165:1200"
+     ],
+     [
+      242240,
+      9,
+      "prompt"
+     ],
+     [
+      242381,
+      9,
+      "shot:scopeoffer"
+     ],
+     [
+      249293,
+      9,
+      "Right:145:630"
+     ],
+     [
+      251659,
+      9,
+      "Enter:165:2200"
+     ]
+    ],
+    "at": [
+     212736,
+     249445,
+     255019
+    ],
+    "status": "matched"
+   }
+  ],
+  "totals": {
+   "port": {
+    "absent": 42,
+    "matched": 7
+   },
+   "retail": {
+    "absent": 47,
+    "matched": 2
+   }
+  }
+ }
+}

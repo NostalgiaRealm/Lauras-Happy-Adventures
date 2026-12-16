@@ -18,7 +18,7 @@ def p3_relaunch(locale,screen,game,proc,log):
     # fresh private prefix after observing the same failed startup.
     from wand_branch import LATE_CAVERN
     tag=game.base.name
-    assert tag in ('tour-'+locale,'tour-'+locale+'-retry','tour-'+locale+'-locale','p3-nursery','p3-artist','p3-boy','p3-milkflower','p3-offers','p3-flower','p3-telescope','p3-scope','p3-scope-fr','p3-lens-fr','p3-lens-de','p3-late-fr','p3-late-de','p3-ending','grand-p3','p3-gems-628','p3-gems-571',*LATE_CAVERN) and game.profile['disc']=='p3'
+    assert tag in ('branch-menus-p3','branch-lumina-de','branch-lumina-de2','tour-'+locale,'tour-'+locale+'-retry','tour-'+locale+'-locale','p3-nursery','p3-artist','p3-boy','p3-milkflower','p3-offers','p3-flower','p3-telescope','p3-scope','p3-scope-fr','p3-lens-fr','p3-lens-de','p3-late-fr','p3-late-de','p3-ending','grand-p3','p3-gems-628','p3-gems-571',*LATE_CAVERN) and game.profile['disc']=='p3'
     game.route('wait:5900 shot:cpu-rejection Enter:155:950'.split())
     assert proc.wait(timeout=45)==255
     assert not Path(f'/tmp/.X11-unix/X{screen}').exists()

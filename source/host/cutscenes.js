@@ -1,7 +1,9 @@
+import {choiceInput} from './choice.js';
 import {createDialogue} from './dialogue.js';
 
 export function installCutscenes(m, h) {
   const dialogue = createDialogue(m, h);
+  const filterChoice = choiceInput(m, h);
   let current = null, pending = null, introConsumed = false;
   const inIntro = () => h.lastFrame?.state === 9 && h.lastFrame.scene.toLowerCase() === 'intro';
 
@@ -47,6 +49,7 @@ export function installCutscenes(m, h) {
       return current = dialogue(request);
     },
     afterInput(p, n) {
+      filterChoice(p, n);
       if (pending !== 'intro') return;
       pending = null;
       if (!inIntro() || n < 2) return;

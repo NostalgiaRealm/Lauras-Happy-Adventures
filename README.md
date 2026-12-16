@@ -1,6 +1,6 @@
 # Laura’s Happy Adventures
 
-[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0)
+[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.1) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.1)
 
 This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
 
@@ -26,9 +26,15 @@ Open **⚙ Settings** to choose Auto or a fixed base height from 360p through 14
 
 **F9** hides or restores the cogwheel. If it is hidden, hold the fullscreen button for 0.6 seconds or press the right stick (R3) on a controller. Use the directional pad to move between controls and change values. Press B to close. A current browser with WebGL 2, WebAssembly, worker canvas support and sound enabled is recommended.
 
+## Conversations
+
+Move left or right to choose an answer. Press Space, Enter or numeric keypad Enter once the answers appear. If you hold a confirmation key through the end of a question, release it and press again. E skips the current speech without choosing an answer.
+
+[Version 1.1.1](docs/release-1.1.1.md) fixes the German Pentium III clue crash, the fortune teller’s choice of errands and a confirmation timing problem. The US and Spanish editions show a short caption where Laura’s gift reply has no recording. See the [dialogue tests](docs/dialogue-parity.md) for all 49 choices, the language checks and the distinction between ordinary play and direct tests of unused lines.
+
 ## Editions and checks
 
-The twelve choices in [version 1.1.0](docs/release-1.1.0.md) include **Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal)**. The two English and two Portuguese recordings differ. All nine menus and opening voices were checked against the discs. The Brazilian disc's additional English voice set duplicates UK English. The chooser also offers the purple disc's **Pentium III** edition in UK English, French and German, for twelve choices in total. These three options include additional characters and interactions. They have separate saves and work on modern processors. See [retail comparisons](docs/parity-p3.md). No further PC localization was verified. The intro and ending use real-time scenes. No separate subtitle or film tracks were found. See the [edition inventory](docs/editions.md) and [voice comparisons](evidence/browser/voices/match.json).
+The twelve choices in [version 1.1.1](docs/release-1.1.1.md) include **Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal)**. The two English and two Portuguese recordings differ. All nine menus and opening voices were checked against the discs. The Brazilian disc's additional English voice set duplicates UK English. The chooser also offers the purple disc's **Pentium III** edition in UK English, French and German, for twelve choices in total. These three options include additional characters and interactions. They have separate saves and work on modern processors. See [retail comparisons](docs/parity-p3.md). No further PC localization was verified. The intro and ending use real-time scenes. No separate subtitle or film tracks were found. See the [edition inventory](docs/editions.md) and [voice comparisons](evidence/browser/voices/match.json).
 
 The [printing audit](evidence/print.json) found no player print command in the seven game executables, 156 localized tables or English manual. Printer calls occur in setup and configuration utilities.
 

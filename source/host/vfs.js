@@ -1,3 +1,4 @@
+import {portugueseHint} from './pigeon.js';
 import {gunzipSync} from './inflate.js';
 // The translated engine performs synchronous Win32 and CRT I/O. Run the
 // browser instance in a worker when worker WebGL 2 is available. CD and
@@ -204,6 +205,7 @@ export class GameVFS {
     if (count === 0) return new Uint8Array();
     this.onRead?.(file.name, position, count, file.offset);
     if (file.data) return file.data.subarray(position, position + count);
+    if (file.readOverlay) return file.readOverlay(position, count);
     if (file.offset < 0) throw new Error('No runtime payload for ' + file.name);
     return this.copyRange(file.offset+position,new Uint8Array(count));
   }
@@ -350,6 +352,29 @@ async function browserStorage(locale) {
   };
 }
 
+// The US/Spanish disc refers to a missing dynamic event in one reply.
+// Return the engine's no-event ID at load time. This leaves the same null
+// pointer, mouth data and gift caption marker, without two 0x42 diagnostics.
+function silentGift(vfs) {
+  const {family, locale, language} = vfs.index;
+  if (family !== 'esus') return;
+  const site = locale === 'es' && language === 'Spanish' ? 0x01d48d38 :
+               locale === 'en-US' && language === 'US' ? 0x01d493c4 : 0;
+  if (!site) return;
+  const file = vfs.stat(GAME + '/GameData/World/Levels/caverne/caverne.snd');
+  if (!file || file.data || file.offset < 0 || file.size !== 1104) return;
+  let bytes;
+  file.readOverlay = (position, count) => {
+    if (!bytes) {
+      bytes = vfs.copyRange(file.offset, new Uint8Array(file.size));
+      const view = new DataView(bytes.buffer);
+      if (view.getUint32(0x3d0, true) === 0xfffe0000 && view.getUint32(0x3d4, true) === site)
+        view.setUint32(0x3d0, 0xffffffff, true);
+    }
+    return bytes.slice(position, position + count);
+  };
+}
+
 export async function createVFS(locale, options = {}) {
   const baseURL = new URL(options.baseURL || 'assets/', globalThis.location?.href || 'file:///').href;
   const index = options.index || await (async () => {
@@ -364,5 +389,7 @@ export async function createVFS(locale, options = {}) {
     if (value.deleted) vfs.files.delete(key);
     else vfs.files.set(key,value);
   }
+  portugueseHint(vfs);
+  silentGift(vfs);
   return vfs;
 }

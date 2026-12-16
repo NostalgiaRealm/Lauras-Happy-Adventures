@@ -38,6 +38,19 @@ export async function run(env,cmd){
  const {press,wait,skip,shot}=env;
  const [action,a,b,c]=cmd.split(':');
  if(action==="arrival")return (await import("./arrival.mjs")).inspectArrival(env);
+ if(action==='fortune')return (await import('./branch-index/fortune-route.mjs?rev='+Date.now())).fortune(env,a,b);
+ if(action==='caption'){
+  const node=env.page.locator('#caption');
+  const end=Date.now()+100000;
+  while(Date.now()<end && !(await node.isVisible()))await skip(100);
+  if(!await node.isVisible())throw Error('Missing caption');
+  const text=await node.textContent(),box=await node.boundingBox();
+  env.log({caption:text,box});
+  await shot('caption');
+  await node.waitFor({state:'hidden',timeout:8500});
+  await shot('handover');
+  return;
+ }
  if(action==='wait')return wait(+a);
  if(action==='skip')return skip(+a);
  if(action==='shot')return shot(a);

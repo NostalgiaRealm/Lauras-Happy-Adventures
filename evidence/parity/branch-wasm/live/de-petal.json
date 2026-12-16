@@ -1,0 +1,2194 @@
+{
+  "original": {
+    "before": {
+      "profile": {
+        "locale": "de-p3",
+        "disc": "p3",
+        "iso": "dcb3e04860d6381e7735e7f1ddee7e45459b5428c33aa75023956b18edbc6096",
+        "exe": "17694723f0a42e7afdd84ed566506ef7392a36ec11c9178b9dcd3ea5e65d135d",
+        "verifiedFiles": 435
+      },
+      "scene": {
+        "s": "caverne",
+        "k": 9,
+        "tick": 11780,
+        "language": "German",
+        "p": [
+          92.1707,
+          -66.6538,
+          -27.932,
+          -171.44
+        ],
+        "r": 51,
+        "sounds": [
+          [
+            428,
+            3,
+            "00370002"
+          ],
+          [
+            473,
+            1,
+            "00010018"
+          ],
+          [
+            474,
+            1,
+            "00010027"
+          ]
+        ]
+      },
+      "dialogues": {
+        "mkim_tissueandpetal2": {
+          "item": 80085484,
+          "answer": 80085596,
+          "speech": 79609352,
+          "header": [
+            256,
+            67108865,
+            65536,
+            256,
+            16777217
+          ],
+          "event": 0,
+          "alternate": [
+            279,
+            15,
+            79609644,
+            413598576,
+            0
+          ],
+          "alternateEvent": 161
+        },
+        "lumina_diamantportebonneheure_intro": {
+          "item": 80094632,
+          "answer": 80094756,
+          "speech": 357768380,
+          "header": [
+            185,
+            15,
+            357768436,
+            560791696,
+            0
+          ],
+          "event": 112,
+          "alternate": [
+            0,
+            0,
+            0,
+            0,
+            196608
+          ],
+          "alternateEvent": 0
+        },
+        "lumina_petal": {
+          "item": 80097212,
+          "answer": 80097316,
+          "speech": 79607948,
+          "header": [
+            1024,
+            50331651,
+            196608,
+            1024,
+            16777216
+          ],
+          "event": 0,
+          "alternate": [
+            141,
+            15,
+            79608240,
+            413598448,
+            0
+          ],
+          "alternateEvent": 134
+        },
+        "lumina_torntissue": {
+          "item": 80097412,
+          "answer": 80097520,
+          "speech": 79608452,
+          "header": [
+            768,
+            16777217,
+            65536,
+            256,
+            67108865
+          ],
+          "event": 0,
+          "alternate": [
+            105,
+            15,
+            79608744,
+            413598480,
+            0
+          ],
+          "alternateEvent": 162
+        },
+        "lumina_flower": {
+          "item": 80097616,
+          "answer": 80097720,
+          "speech": 79608848,
+          "header": [
+            768,
+            16777219,
+            65536,
+            256,
+            16777217
+          ],
+          "event": 0,
+          "alternate": [
+            97,
+            15,
+            79609140,
+            413598512,
+            0
+          ],
+          "alternateEvent": 163
+        }
+      },
+      "actors": {
+        "iLumina": {
+          "p": [
+            92.0328,
+            -65.4895,
+            -28.0107,
+            6.75
+          ],
+          "r": 13,
+          "playerObjects": null
+        },
+        "Kim": {
+          "p": [
+            92.1707,
+            -66.6538,
+            -27.932,
+            -171.44
+          ],
+          "r": 51,
+          "playerObjects": {
+            "18": "iPetal1"
+          }
+        }
+      },
+      "errands": [
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        335,
+        25,
+        4,
+        [
+          5,
+          2,
+          3,
+          4,
+          1
+        ]
+      ],
+      "ringSize": 87
+    },
+    "exception": "wine: Unhandled page fault on read access to 00000404 at address 0050135E (thread 0138), starting debugger...",
+    "commands": [
+      "wait:5900",
+      "shot:cpu-rejection",
+      "Enter:155:950",
+      "wait:2250",
+      "shot:retailmenu",
+      "Enter:160:1600",
+      "mode:19",
+      "wait:600",
+      "Down:165:820",
+      "shot:stocksaved",
+      "Enter:180:3100",
+      "wait:4800",
+      "ready",
+      "shot:stockrestore",
+      "scene:1etage",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:7.85:-1.7",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:7.89:3.72",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:7.93:.44",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:8.32:.432:.08",
+      "motor",
+      "turn:90",
+      "Space:165:4600",
+      "scene:cave",
+      "wait:3000",
+      "settle",
+      "shot:cellar",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:8.94:-1.1:.11",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:90",
+      "Space:165:1250",
+      "shot:door",
+      "settle",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:11.59:-1.04",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:12.67:-2.32",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:14.45:-2.95",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:16.5:-2.71",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:18.25:-1.83",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:19.37:-1.90:.12",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:20.13:-1.07",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:20.95:-1.06:.13",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:90",
+      "motor",
+      "look:I_DummyCellar",
+      "shot:checkgate",
+      "Space:165:2300",
+      "shot:door2",
+      "settle",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:23.05:-1.07",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:23.28:0.91",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:25.89:0.94",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:26.8:1.04",
+      "settle",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:27.43:1.09:.08",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:0",
+      "Up:1020",
+      "wait:2450",
+      "scene:caverne",
+      "settle",
+      "shot:cavern",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:4.7:1.55",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:5.86:3.64",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:5.85:5.64",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:4.6:6.42",
+      "settle:9300",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:4.394:7.61:.14",
+      "face:4.39:7.54",
+      "z:125",
+      "Up:610",
+      "wait:1540",
+      "motor",
+      "face:4.39:7.54",
+      "z:125",
+      "Up:610",
+      "wait:1540",
+      "shot:cartstart",
+      "wait:6450",
+      "shot:cartin",
+      "wait:10200",
+      "shot:cartpass",
+      "turn:180",
+      "z:130:220",
+      "Up:560",
+      "wait:1270",
+      "shot:cartgo",
+      "wait:9100",
+      "shot:cartdown",
+      "wait:9200",
+      "shot:cartbelow",
+      "Up:370:860",
+      "shot:cartpass2",
+      "wait:13200",
+      "shot:cartback",
+      "wait:14500",
+      "shot:cartland",
+      "settle:48000",
+      "shot:cartafter",
+      "route:gpcart",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:95.87:-42.6:.16",
+      "motor",
+      "motor",
+      "motor",
+      "turn:0",
+      "Space",
+      "wait:1200",
+      "Up:3700",
+      "wait:800",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "run:95.6:-51:.35",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:95.51:-57.2",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:0",
+      "go:95.51:-57.95",
+      "settle",
+      "shot:doornear",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:95.51:-59.15:.22",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:0",
+      "Up:710",
+      "wait:1100",
+      "settle",
+      "shot:doorinside",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "run:94.71:-65.49",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "run:92.47:-68:.4",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "follow:iLumina:1.55",
+      "shot:lumina",
+      "Tab:150:1900",
+      "Right:145:450",
+      "Right:145:450",
+      "Space:155:1150",
+      "Tab:160:1750",
+      "bag:2",
+      "settle",
+      "shot:petal",
+      "follow:iLumina:1.55",
+      "look:iLumina",
+      "shot:before-petal",
+      "Space:175:460",
+      "shot:offered-petal",
+      "wait:1500",
+      "shot:given-petal",
+      "shot:fault",
+      "Enter:165:550"
+    ],
+    "steps": [
+      {
+        "ms": 1797379661461,
+        "command": "Space:175:460",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12232,
+          "language": "German",
+          "p": [
+            92.1987,
+            -66.8904,
+            -27.9333,
+            -171.92
+          ],
+          "r": 59,
+          "sounds": [
+            [
+              428,
+              3,
+              "00370002"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797379661735,
+        "command": "shot:offered-petal",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12240,
+          "language": "German",
+          "p": [
+            92.1915,
+            -66.8559,
+            -27.9331,
+            -172.06
+          ],
+          "r": 9,
+          "sounds": [
+            [
+              428,
+              3,
+              "00370002"
+            ],
+            [
+              475,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797379663242,
+        "command": "wait:1500",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12240,
+          "language": "German",
+          "p": [
+            92.1915,
+            -66.8559,
+            -27.9331,
+            -172.06
+          ],
+          "r": 9,
+          "sounds": [
+            [
+              428,
+              3,
+              "00370002"
+            ],
+            [
+              475,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797379663299,
+        "command": "shot:given-petal",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12240,
+          "language": "German",
+          "p": [
+            92.1915,
+            -66.8559,
+            -27.9331,
+            -172.06
+          ],
+          "r": 9,
+          "sounds": [
+            [
+              428,
+              3,
+              "00370002"
+            ],
+            [
+              475,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797379683194,
+        "command": "shot:fault",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12240,
+          "language": "German",
+          "p": [
+            92.1915,
+            -66.8559,
+            -27.9331,
+            -172.06
+          ],
+          "r": 9,
+          "sounds": [
+            [
+              428,
+              3,
+              "00370002"
+            ],
+            [
+              475,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797379693664,
+        "command": "Enter:165:550",
+        "state": {
+          "exit": true
+        }
+      }
+    ]
+  },
+  "browser": {
+    "build": {
+      "locale": "de-p3",
+      "version": "159.0.8154.58",
+      "checkpoint": "work/parity/xlang/afterthreeclues-de-p3.json",
+      "base": "http://127.0.0.1:18968/playmobil_laura/"
+    },
+    "commands": [
+      "start",
+      "pressure",
+      "wait:1500",
+      "Enter",
+      "wait:1550",
+      "skip:2200",
+      "ArrowDown:85:850",
+      "shot:slot",
+      "Enter",
+      "wait:7100",
+      "settle:11800",
+      "shot:restored",
+      "go:7.85:-1.7",
+      "go:7.85:-1.7",
+      "go:7.89:3.72",
+      "go:7.93:.44",
+      "go:8.32:.432:.08",
+      "turn:90",
+      "Space",
+      "skip:4700",
+      "wait:4000",
+      "settle:6800",
+      "shot:s-f1cellar",
+      "go:8.94:-1.1:.11",
+      "turn:90",
+      "settle:5200",
+      "go:8.94:-1.1:.11",
+      "turn:90",
+      "shot:s-postwood",
+      "Space:155",
+      "settle:10600",
+      "shot:s-postwood-through",
+      "go:11.59:-1.04",
+      "go:12.67:-2.32",
+      "go:14.45:-2.95",
+      "go:16.5:-2.71",
+      "go:18.25:-1.83",
+      "go:19.37:-1.90:.12",
+      "go:20.13:-1.07",
+      "go:20.95:-1.06:.13",
+      "turn:90",
+      "settle:7800",
+      "look:I_DummyCellar",
+      "shot:s-postgrate",
+      "Space:155",
+      "settle:10600",
+      "shot:s-postgrate-through",
+      "go:23.05:-1.07",
+      "go:23.28:0.91",
+      "go:25.89:0.94",
+      "go:26.8:1.04",
+      "settle:7400",
+      "go:27.43:1.09:.08",
+      "turn:0",
+      "ArrowUp:1020",
+      "wait:2450",
+      "settle:24500",
+      "shot:s-f1caverne",
+      "go:4.7:1.55",
+      "go:5.86:3.64",
+      "go:5.85:5.64",
+      "go:4.6:6.42",
+      "settle:9300",
+      "go:4.394:7.61:.14",
+      "face:4.39:7.54",
+      "KeyZ:125",
+      "ArrowUp:610",
+      "wait:1540",
+      "face:4.39:7.54",
+      "KeyZ:125",
+      "ArrowUp:610",
+      "wait:1540",
+      "wait:8000",
+      "settle:122000",
+      "shot:s-postcart",
+      "go:95.87:-42.6:.16",
+      "turn:0",
+      "Space",
+      "wait:1200",
+      "ArrowUp:3700",
+      "wait:800",
+      "run:95.6:-51:.35",
+      "go:95.51:-57.2",
+      "turn:0",
+      "go:95.51:-57.95",
+      "settle:27000",
+      "shot:s-post-door-near",
+      "go:95.51:-59.15:.22",
+      "turn:0",
+      "ArrowUp:710",
+      "wait:1100",
+      "settle:18500",
+      "shot:s-post-door-inside",
+      "run:94.71:-65.49",
+      "run:92.47:-68:.4",
+      "follow:iLumina:1.55",
+      "shot:s-start-lumina",
+      "bag:2",
+      "settle:6200",
+      "follow:iLumina:1.55",
+      "look:iLumina",
+      "shot:petal",
+      "follow:iLumina:1.55",
+      "look:iLumina",
+      "shot:before-petal",
+      "Space:175:650",
+      "shot:offered-petal",
+      "wait:2350",
+      "shot:reply",
+      "wait:10500",
+      "shot:answer-end",
+      "settle:15500",
+      "shot:resumed",
+      "ArrowUp:430:825",
+      "shot:moved",
+      "follow:iLumina:1.55",
+      "look:iLumina",
+      "Space:175:680",
+      "skip:1800",
+      "settle:13000",
+      "shot:repeat",
+      "run:92.47:-68:.26",
+      "run:99.1:-66:.39",
+      "run:102.83:-64:.41",
+      "run:105.34:-64.08:.55",
+      "run:106.16:-68.21:.46",
+      "run:109.8:-72.44:.48",
+      "run:109.95:-74.23:.25",
+      "run:103.61:-76.82:.42",
+      "run:104.98:-81.94:.5",
+      "run:114.2:-88.54:.42",
+      "run:117.1:-90:.35",
+      "run:116.35:-96:.42",
+      "run:113.76:-97.45:.25",
+      "go:113.13:-99.14:.27",
+      "run:114.37:-102.59:.27",
+      "follow:iFeeBlue:1.55",
+      "follow:iFeeBlue:1.52",
+      "look:iFeeBlue",
+      "shot:bluepetal",
+      "Space:175:690",
+      "shot:blueheard",
+      "wait:2000",
+      "settle:14000",
+      "shot:blueafter",
+      "run:114.37:-102.59:.27",
+      "run:112.32:-107.53:.51",
+      "run:111.91:-108.87:.45",
+      "run:108.43:-108.99:.21",
+      "go:103.75:-110.03:.11",
+      "run:97.57:-111.51:.28",
+      "run:92.84:-110.74:.39",
+      "run:86.69:-110.35:.4",
+      "run:84.65:-106.54:.32",
+      "run:80.27:-102:.43",
+      "follow:iFeeGreen:1.55",
+      "look:iFeeGreen",
+      "shot:greenpetal",
+      "Space:175:690",
+      "shot:greenheard",
+      "wait:2000",
+      "settle:14000",
+      "shot:greenafter",
+      "ArrowUp:370:480",
+      "shot:greenmoved",
+      "Tab",
+      "wait:1200",
+      "shot:inventory",
+      "Tab",
+      "wait:1500",
+      "settle:7500",
+      "Escape",
+      "wait:1000",
+      "shot:pause",
+      "Enter",
+      "wait:1400",
+      "shot:resume",
+      "ArrowDown:270:680",
+      "shot:movedagain"
+    ],
+    "responses": [
+      {
+        "tick": 140,
+        "label": "0003",
+        "state": {
+          "s": "marelle_4",
+          "k": 9,
+          "p": [
+            -8.141,
+            -36.098,
+            10.865,
+            -23.77
+          ],
+          "r": 1,
+          "t": "dialogue-10"
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            124,
+            10,
+            2,
+            "27003c"
+          ]
+        ]
+      },
+      {
+        "tick": 141,
+        "label": "0008",
+        "state": {
+          "s": "marelle_4",
+          "k": 19,
+          "p": [
+            -8.141,
+            -36.098,
+            10.865,
+            -23.77
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 464,
+        "label": "0012",
+        "state": {
+          "s": "1etage",
+          "k": 9,
+          "p": [
+            8.176,
+            4.544,
+            -0.128,
+            -28.49
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 446,
+        "label": "0023",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            8.443,
+            -2.905,
+            0.955,
+            166.12
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 679,
+        "label": "0029",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            8.947,
+            -1.057,
+            0.814,
+            92.87
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 839,
+        "label": "0032",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            11.069,
+            -0.935,
+            0.786,
+            90
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 1568,
+        "label": "0044",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            20.878,
+            -1.05,
+            0.786,
+            90.17
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 1788,
+        "label": "0047",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            22.722,
+            -0.275,
+            0.804,
+            115.03
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 2318,
+        "label": "0051",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            26.143,
+            0.964,
+            0.804,
+            90.23
+          ],
+          "r": 9,
+          "t": null
+        },
+        "dialogue": [
+          [
+            2212,
+            "cave",
+            "wineshelf_hint",
+            0,
+            1
+          ],
+          [
+            2213
+          ]
+        ],
+        "voice": [
+          [
+            2213,
+            179,
+            2,
+            "270070"
+          ]
+        ]
+      },
+      {
+        "tick": 2735,
+        "label": "0055",
+        "state": {
+          "s": "cave",
+          "k": 9,
+          "p": [
+            27.481,
+            0.747,
+            0.804,
+            0
+          ],
+          "r": 27,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 409,
+        "label": "0058",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            0.137,
+            -0.158,
+            -0.362,
+            115.03
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 937,
+        "label": "0062",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            5.839,
+            5.577,
+            -1.02,
+            -137.47
+          ],
+          "r": 9,
+          "t": null
+        },
+        "dialogue": [
+          [
+            832,
+            "caverne",
+            "mdummy_minecart_intro",
+            0,
+            1
+          ],
+          [
+            833
+          ]
+        ],
+        "voice": [
+          [
+            833,
+            255,
+            2,
+            "270078"
+          ]
+        ]
+      },
+      {
+        "tick": 1224,
+        "label": "0067",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            5.212,
+            6.541,
+            0.327,
+            -143.42
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 1406,
+        "label": "0071",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            4.379,
+            7.395,
+            0.699,
+            -143.42
+          ],
+          "r": 14,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 5190,
+        "label": "0074",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            96.473,
+            -41.889,
+            -34.381,
+            0
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            3472,
+            312,
+            2,
+            "27003d"
+          ]
+        ]
+      },
+      {
+        "tick": 5193,
+        "label": "0075",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            96.473,
+            -41.889,
+            -34.381,
+            0
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 5644,
+        "label": "0080",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.801,
+            -46.332,
+            -29.361,
+            -2.52
+          ],
+          "r": 24,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 6590,
+        "label": "0087",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.388,
+            -62.857,
+            -27.025,
+            -19.58
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 7133,
+        "label": "0090",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.559,
+            -61.467,
+            -26.939,
+            -0.34
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 7247,
+        "label": "0093",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.559,
+            -61.467,
+            -26.939,
+            -0.34
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 7625,
+        "label": "0097",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.369,
+            -66.552,
+            -27.928,
+            166.41
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 7805,
+        "label": "0102",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.369,
+            -66.552,
+            -27.928,
+            166.41
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 8316,
+        "label": "0105",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.369,
+            -66.552,
+            -27.928,
+            166.41
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 8368,
+        "label": "0106",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.291,
+            -66.868,
+            -27.93,
+            160.73
+          ],
+          "r": 9,
+          "t": "dialogue-406"
+        },
+        "dialogue": [
+          [
+            8363,
+            "caverne",
+            "lumina_petal",
+            0,
+            1
+          ],
+          [
+            8364
+          ]
+        ],
+        "voice": [
+          [
+            8364,
+            406,
+            2,
+            "27008b"
+          ]
+        ]
+      },
+      {
+        "tick": 8370,
+        "label": "0107",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.291,
+            -66.868,
+            -27.93,
+            160.73
+          ],
+          "r": 9,
+          "t": "dialogue-406"
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 8516,
+        "label": "0109",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.291,
+            -66.868,
+            -27.93,
+            160.73
+          ],
+          "r": 9,
+          "t": "dialogue-406"
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 9150,
+        "label": "0111",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.291,
+            -66.868,
+            -27.93,
+            160.73
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 9193,
+        "label": "0113",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.291,
+            -66.868,
+            -27.93,
+            160.73
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 9270,
+        "label": "0114",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.464,
+            -66.491,
+            -27.928,
+            160.73
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 9272,
+        "label": "0115",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.464,
+            -66.491,
+            -27.928,
+            160.73
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 9977,
+        "label": "0118",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.395,
+            -66.899,
+            -27.93,
+            164.03
+          ],
+          "r": 9,
+          "t": "dialogue-409"
+        },
+        "dialogue": [
+          [
+            9974,
+            "caverne",
+            "lumina_petal",
+            0,
+            1
+          ],
+          [
+            9975
+          ]
+        ],
+        "voice": [
+          [
+            9975,
+            409,
+            2,
+            "27008b"
+          ]
+        ]
+      },
+      {
+        "tick": 10133,
+        "label": "0121",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            93.395,
+            -66.899,
+            -27.93,
+            164.03
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 12609,
+        "label": "0139",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.62
+          ],
+          "r": 1,
+          "t": "dialogue-478"
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            12604,
+            478,
+            2,
+            "310000"
+          ]
+        ]
+      },
+      {
+        "tick": 12613,
+        "label": "0140",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.62
+          ],
+          "r": 1,
+          "t": "dialogue-478"
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 12665,
+        "label": "0141",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.13
+          ],
+          "r": 9,
+          "t": "dialogue-479"
+        },
+        "dialogue": [
+          [
+            12634,
+            "caverne",
+            "amelys_petal",
+            0,
+            1
+          ],
+          [
+            12635
+          ]
+        ],
+        "voice": [
+          [
+            12635,
+            479,
+            2,
+            "27008b"
+          ]
+        ]
+      },
+      {
+        "tick": 12670,
+        "label": "0142",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.13
+          ],
+          "r": 9,
+          "t": "dialogue-479"
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 12871,
+        "label": "0144",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.13
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            12817,
+            480,
+            2,
+            "310000"
+          ]
+        ]
+      },
+      {
+        "tick": 12875,
+        "label": "0145",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            116.588,
+            -105.6,
+            -31.342,
+            31.13
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 15052,
+        "label": "0158",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.05,
+            -104.167,
+            -32.622,
+            -74.63
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 15108,
+        "label": "0160",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.227,
+            -104.14,
+            -32.62,
+            -81.25
+          ],
+          "r": 59,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 15226,
+        "label": "0161",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.563,
+            -104.1,
+            -32.615,
+            -81.25
+          ],
+          "r": 9,
+          "t": "dialogue-551"
+        },
+        "dialogue": [
+          [
+            15134,
+            "caverne",
+            "eliade_petal",
+            0,
+            1
+          ],
+          [
+            15135
+          ]
+        ],
+        "voice": [
+          [
+            15135,
+            551,
+            2,
+            "27008b"
+          ]
+        ]
+      },
+      {
+        "tick": 15297,
+        "label": "0162",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.563,
+            -104.1,
+            -32.615,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            15261,
+            552,
+            2,
+            "300000"
+          ]
+        ]
+      },
+      {
+        "tick": 15302,
+        "label": "0163",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.563,
+            -104.1,
+            -32.615,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 15356,
+        "label": "0164",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            77.955,
+            -104.193,
+            -32.625,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 15360,
+        "label": "0165",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            77.955,
+            -104.193,
+            -32.625,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 16168,
+        "label": "0168",
+        "state": {
+          "s": "caverne",
+          "k": 37,
+          "p": [
+            77.955,
+            -104.193,
+            -32.625,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 16402,
+        "label": "0174",
+        "state": {
+          "s": "caverne",
+          "k": 15,
+          "p": [
+            77.955,
+            -104.193,
+            -32.625,
+            -81.25
+          ],
+          "r": 1,
+          "t": "dialogue-554"
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 16510,
+        "label": "0177",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            77.955,
+            -104.193,
+            -32.625,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 16571,
+        "label": "0179",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            78.045,
+            -104.179,
+            -32.623,
+            -81.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      }
+    ],
+    "captions": []
+  }
+}

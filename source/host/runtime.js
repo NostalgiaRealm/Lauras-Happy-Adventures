@@ -11,6 +11,9 @@ import {basketRepair} from './basket.js';
 import {creditClock} from './credits.js';
 import {arrivalRepair} from './arrival.js';
 import {errandRepair} from './errands.js';
+import {fortuneRepair} from './fortune.js';
+import {germanSpeechRepair} from './german-speech.js';
+import {giftCaption} from './gift.js';
 
 // GLI allocates one 140-byte record per texture at 0x49071b. On reset
 // 0x49076c clears owner+0x38 and drops the pointer without freeing it.
@@ -77,6 +80,9 @@ export async function makeGame({meta,wasm,map,vfs,locale,canvas,width=640,height
   const scroll=creditClock(m,h.family);
   const arrival=arrivalRepair(m,h);
   const errands=errandRepair(m,h);
+  const fortune=fortuneRepair(m,h);
+  const speech=germanSpeechRepair(m,h);
+  const caption=giftCaption(m,h,events.caption);
   h.frameBoundary=()=>{
     const actor=m.u32[(h.engine-0x48)>>>2],transform=actor&&actor+40<m.u8.length?m.view.getUint32(actor+0x24,true):0;
     const p3=h.family==='p3';
@@ -91,6 +97,9 @@ export async function makeGame({meta,wasm,map,vfs,locale,canvas,width=640,height
     scroll?.(frame.state);
     arrival(frame);
     errands(frame);
+    fortune(frame);
+    speech?.(frame);
+    caption?.(frame);
     if(frame.state===9)collectTextures();
     h.pollCinematic();
     events.frame?.(frame);

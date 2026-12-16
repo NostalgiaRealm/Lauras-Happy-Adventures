@@ -29,16 +29,17 @@ npm run build
 npm --prefix desktop ci --prefer-offline --no-audit --no-fund
 npm --prefix desktop test
 npm --prefix desktop run package
-(cd release/1.1.0 && sha256sum --check SHA256SUMS.txt)
+(cd release/1.1.1 && sha256sum --check SHA256SUMS.txt)
+python3 tools/desktop/archives.py --release
 ```
 
-If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.0. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
+If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.1. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
 
 The [build script](../tools/desktop/build.mjs) follows the local Barbie Paardrijclub packaging approach. It freezes the browser output in work/desktop-runtime, hashes every file and checks that all twelve language profiles resolve to the right [WebAssembly families](engines.md), compressed game blocks and virtual file ranges. It verifies the byte ranges and compares dist before staging the release. The wrapper is packaged in app.asar. Its only code is main.mjs, protocol.mjs and wine.mjs. The runtime sits outside that archive in resources/game/playmobil_laura. Icons are sampled from the original Laura icon.
 
 Each afterPack check verifies the wrapper against its source and every game file against the frozen manifest. On macOS, signing includes the helper apps. Independent checks verify Mach-O code pages, special slots, JIT entitlements, nested code references and resource seals. These are structural checks on Linux. Gatekeeper trust was not tested. The Linux builder passes an open directory handle to the macOS packager because its shell path validator rejects the apostrophe in the project name.
 
-[archives.py](../tools/desktop/archives.py) writes ZIP and tar.gz files with compression level 4, preserving framework symlinks and Unix executable bits. It reads all archive members, checks CRCs, file hashes, wrapper equality, executable architecture, signed binaries, bundle metadata and icon bytes. It rejects missing or extra entries. Run `python3 tools/desktop/archives.py` to recheck the locally built archives against the staged files. SHA256SUMS.txt covers the exact distributed archives. Timestamps can differ on a new build.
+[archives.py](../tools/desktop/archives.py) writes ZIP and tar.gz files with compression level 4, preserving framework symlinks and Unix executable bits. It reads all archive members, checks CRCs, file hashes, wrapper equality, executable architecture, signed binaries, bundle metadata and icon bytes. It rejects missing or extra entries. Run `python3 tools/desktop/archives.py` to check the private build outputs. Add `--release` to recheck the four final downloads against the unpacked applications, dist, the frozen runtime, the recorded inventory and the checksum list. SHA256SUMS.txt covers the exact distributed archives. Timestamps can differ on a new build.
 
 ## Offline execution and saves
 
@@ -46,7 +47,74 @@ Electron opens the chooser at laura://game/playmobil_laura/ using a standard sec
 
 On Wine the wrapper detects the Wine environment automatically and serves the same responses on 127.0.0.1 port 39741. Only loopback requests to the expected host and local game tree are accepted. The fixed origin keeps saves stable across launches. This port needs to be free while a Wine session starts. Native Linux does not open a listening socket. Local storage and IndexedDB live in the per-user Laura's Happy Adventures application data directory. Closing the window requests the game's regular save and flush sequence before shutdown. Saves belong to the selected language and profile.
 
+## Release 1.1.1 inventory
+
+The [archive checks](../evidence/desktop/v1.1.1/archives.json) cover all four downloads. Each contains the same [912-file runtime](../evidence/desktop/v1.1.1/runtime.json), 764,082,941 bytes, with twelve profiles and four engine families. The [clean build](../evidence/desktop/v1.1.1/clean.json) matched manifest `ddbc26938b44b51e028cacf755bb0aa1706ed6310cb8d8c5ae0adbd12dbcb250`. All four copies of app.asar have SHA-256 `915eaeefdc960ecc9ddce1c4b7d884a0f2736c18991bc1a5bf494374f0facd0a`. Both Mac archives preserve fourteen signed Mach-O binaries and fourteen framework links. The macOS checks cover bundle structure and signatures only.
+
+| Target | Archive bytes | SHA-256 |
+| --- | ---: | --- |
+| win-x64 | 921,294,162 | `c4628617840fd09a1f97a1db5c3d9ff2d8d2901d8c3607cc271e6e0247461cbf` |
+| linux-x64 | 884,202,352 | `9811f7ce6c267405ea7904f35b32935da4e89cbf15cf68f3cf63b797529a15ba` |
+| mac-x64 | 886,912,786 | `1b7ffc1d392ed4f7dc36638221622f326f09b27368fc75ec33280a51c6c5cc49` |
+| mac-arm64 | 881,828,983 | `675e46dbc798732d520cef710282f0c1eced46b6e4a3811b3029e158be3404eb` |
+
+### Reproduce the 1.1.1 offline checks
+
+The [release driver](../tools/desktop/offline.py) uses the [isolated launch and measurement routines](../tools/parity/editions/release-offline.py) with version-specific paths. Run on Fedora with Wine, Xvfb, libX11, libXtst, GCC, Bubblewrap, a PulseAudio-compatible server, FFmpeg, ImageMagick, Python 3, NumPy and pefile. Prepare [the isolated speech clips](editions.md) and keep the frozen runtime from this build in `work/desktop-runtime.json`.
+
+```bash
+python3 -B tools/desktop/test-offline.py
+python3 tools/desktop/offline.py win plan
+python3 tools/desktop/offline.py linux plan
+```
+
+The first command checks the routes without launching the game. The plans print commands for two terminals. Follow the Windows plan first, then Linux, with one application at a time. Use the same scheduling prefix in both terminals to reproduce the CPU allocation on this host, `taskset -c 10,11 nice -n 10`. Start `fresh` in terminal A and leave it running. In terminal B capture the chooser and check the screenshots in `work/parity/editions/v1.1.1/<target>/shots` between steps. Extra actions can be sent with commands such as `python3 tools/desktop/offline.py win play wait:1800 shot:status`. Use a new label per capture. The routes use absolute coordinates on the dedicated 1280 × 900 displays. The plans cover the main path. To reproduce the additional keypad, horse and wardrobe checks, use the actions in each platform’s [recorded sequence](../evidence/desktop/v1.1.1/offline.json) with the same target’s `play` command, stopping at screenshots to adjust the walk and direction. An `audio` step starts a monitor in another terminal before issuing those controls. Allow for slower loads on other systems.
+
+Each first launch extracts the verified release archive to an unused directory, with a blank home, a private Wine prefix on Windows, an Xvfb display (:946 for Wine, :947 for Linux) and a private audio sink. Only that sink’s output monitor is recorded. Bubblewrap mounts the game read-only, hides the personal home, checkout and discs, and isolates the application on loopback. The app receives no command-line options. The close command requests Alt+F4 for Wine and WM_DELETE_WINDOW for Linux. Wait for a zero exit status before launching `resume` in the same private home. The driver rechecks the full extracted runtime and application before resuming. After both relaunches have closed, run `python3 tools/desktop/offline.py report` to validate the results and collect the screenshots. Raw recordings, profiles and application logs remain private.
+
+For a second, independent opening at the default resolution, run `python3 tools/desktop/offline.py --repeat win plan` and the corresponding `--repeat linux plan`. Follow those plans sequentially with the same CPU allocation in both terminals. These runs extract the same downloads under `work/parity/editions/v1.1.1-replay`, use fresh homes and separate monitor names, then close after the introduction sample. Run `python3 tools/desktop/offline.py --repeat report` to check the original and repeat package identities, recordings, screenshots and normal exits. To include the horse cue comparisons in the primary report, set `VGMSTREAM` to the path of vgmstream-cli when running the primary report command. This requires the original purple disc sound banks.
+
+### Release 1.1.1 gameplay and recovery
+
+The [input, exit and recording log](../evidence/desktop/v1.1.1/offline.json) covers 259 actions on Windows under Wine 11.23 Staging and 274 on native Linux. Both extracted x86-64 applications reported 1.1.1 in app.asar. Windows PE FileVersion was 1.1.1 and ProductVersion was 1.1.1.0. All four launches exposed just loopback and exited with status 0. No disc, additional data or configuration was requested. Both checks used the actual keyboard and mouse paths through X11 events on private displays. Neither used the browser QA interface.
+
+| Check | Windows under Wine | Native Linux |
+| --- | --- | --- |
+| First launch, Pentium III | [German chooser](../evidence/desktop/v1.1.1/win/chooser.webp), [Liv](../evidence/desktop/v1.1.1/win/name.webp), [intro](../evidence/desktop/v1.1.1/win/intro.webp), [walk](../evidence/desktop/v1.1.1/win/walk.webp) | [UK chooser](../evidence/desktop/v1.1.1/linux/chooser.webp), [Liv](../evidence/desktop/v1.1.1/linux/name.webp), [intro](../evidence/desktop/v1.1.1/linux/intro.webp), [walk](../evidence/desktop/v1.1.1/linux/walk.webp) |
+| Auto 1×, fixed 360p, 0.75×, scale reset | [1144 × 734](../evidence/desktop/v1.1.1/win/native-settings.webp), [561 × 360](../evidence/desktop/v1.1.1/win/preset.webp), [421 × 270](../evidence/desktop/v1.1.1/win/scale-actual.webp), [561 × 360](../evidence/desktop/v1.1.1/win/scale-reset.webp) | [1152 × 768](../evidence/desktop/v1.1.1/linux/native-settings.webp), [540 × 360](../evidence/desktop/v1.1.1/linux/preset.webp), [405 × 270](../evidence/desktop/v1.1.1/linux/scale-actual.webp), [540 × 360](../evidence/desktop/v1.1.1/linux/scale-reset.webp) |
+| Close from bedroom, reopen, restore F9 control and check 360p at 0.5× | [Hidden](../evidence/desktop/v1.1.1/win/cog-persisted.webp), [shown](../evidence/desktop/v1.1.1/win/cog-shown.webp), [281 × 180](../evidence/desktop/v1.1.1/win/audio-base-persisted.webp) | [Hidden](../evidence/desktop/v1.1.1/linux/cog-persisted.webp), [shown](../evidence/desktop/v1.1.1/linux/cog-shown.webp), [270 × 180](../evidence/desktop/v1.1.1/linux/audio-base-persisted.webp) |
+| Restore Liv#1 and interact | [Notebook](../evidence/desktop/v1.1.1/win/saved.webp), [walk again](../evidence/desktop/v1.1.1/win/continued-walk.webp), [rocking horse](../evidence/desktop/v1.1.1/win/horse-response.webp) | [Notebook](../evidence/desktop/v1.1.1/linux/saved.webp), [walk again](../evidence/desktop/v1.1.1/linux/continued-walk.webp), [rocking horse](../evidence/desktop/v1.1.1/linux/horse-response.webp) |
+| Standard edition, open wardrobe, pause and resume with keypad Enter | [German Noa](../evidence/desktop/v1.1.1/win/standard-name.webp), [left door open](../evidence/desktop/v1.1.1/win/wardrobe-action.webp), [pause](../evidence/desktop/v1.1.1/win/door-pause.webp), [still open](../evidence/desktop/v1.1.1/win/door-resume.webp) | [UK Noa](../evidence/desktop/v1.1.1/linux/standard-name.webp), [right door open](../evidence/desktop/v1.1.1/linux/wardrobe-action.webp), [pause](../evidence/desktop/v1.1.1/linux/door-pause.webp), [still open](../evidence/desktop/v1.1.1/linux/door-resume.webp) |
+| MSAA after returning to Auto 1× | [Choices](../evidence/desktop/v1.1.1/win/door-options.webp), [8×](../evidence/desktop/v1.1.1/win/door-max.webp), [4×](../evidence/desktop/v1.1.1/win/door-mid.webp), [Off](../evidence/desktop/v1.1.1/win/door-off.webp) | [Choices](../evidence/desktop/v1.1.1/linux/door-options.webp), [4×](../evidence/desktop/v1.1.1/linux/door-max.webp), [Off](../evidence/desktop/v1.1.1/linux/door-off.webp) |
+
+2× was disabled on both test displays, and 8× was disabled on Linux. Wine logged the llvmpipe 26.2.8 renderer, missing DRI3 and unavailable Bluetooth and pen services. Linux logged the absent system bus. These messages did not prevent launch, rendering, input, saving or shutdown. Only the four profiles above were played in these desktop sessions. The inventory includes all twelve.
+
+### Release 1.1.1 audio checks
+
+The [primary audio measurements](../evidence/desktop/v1.1.1/offline.json) used a deliberately constrained pair of logical CPUs (10, 11 at nice +10), shared with a stock retail Wine test. The reduced replay after relaunch is called `intro-solo` in the historical driver. It still shared the pair here. The [fresh default replays](../evidence/desktop/v1.1.1/audio-repeat.json) ran one at a time with the other game closed. Each replay used an independent copy of the exact same archive, verified against the frozen manifest. MSAA was Off throughout these opening checks.
+
+Each 76-second capture came from that application's private output monitor. The [PCM check](../tools/desktop/pcm_audit.py) verifies duration and RMS from the hashed 22,050 Hz stereo recording and finds contiguous runs of 220 frames or more (9.98 ms) with both channels exactly zero. A run can cross boundaries between fixed windows. Counts exclude startup and use 10–75 seconds. The speech match compares the full 6.813-second German or 6.675-second English recording with the monitor's volume envelope, testing both expected clips and French and US English controls. The matched time is approximate.
+
+| Device, CPU condition | Resolution | RMS dBFS | Voice match | Start in seconds | Silent runs | Inside voice |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Wine, shared | [Auto 1×](../evidence/desktop/v1.1.1/win/intro-native.webp) | −27.54 | 0.7178 | 48.799 | 8 | 2 |
+| Wine, shared | [360p 0.5×](../evidence/desktop/v1.1.1/win/intro-solo.webp) | −27.46 | 0.9004 | 48.914 | 2 | 0 |
+| Wine, exclusive pair | [Auto 1×](../evidence/desktop/v1.1.1/win/repeat/native-settings.webp) | −27.28 | 0.9312 | 47.133 | 0 | 0 |
+| Linux, shared | [Auto 1×](../evidence/desktop/v1.1.1/linux/intro-native.webp) | −30.38 | 0.9506 | 53.633 | 5 | 0 |
+| Linux, shared | [360p 0.5×](../evidence/desktop/v1.1.1/linux/intro-solo.webp) | −30.12 | 0.9436 | 52.730 | 0 | 0 |
+| Linux, exclusive pair | [Auto 1×](../evidence/desktop/v1.1.1/linux/repeat/native-settings.webp) | −30.27 | 0.9493 | 53.199 | 0 | 0 |
+
+Under shared load, Windows had 14.6–25.4 ms gaps at default resolution. At 52.113 and 52.132 seconds, there were 14.6 and 15.4 ms gaps where the corresponding regions in the German clip contained signal at approximately −36.72 and −38.54 dBFS. Fixed non-overlapping windows missed both. At reduced resolution, both gaps fell outside the speech sample.
+
+The five shared Linux default gaps lasted 374–689 ms. Comparing 5,512 samples on each side against the reduced replay within two seconds of the same timestamp revealed two inserted pauses. At 15.962 and 48.446 seconds the audio around 475 and 535 ms gaps matched with correlations of 0.98989 or higher on both sides. Those same boundaries in the reduced replay overlapped by only 30 and 31 frames (about 1.4 ms). The other three comparisons were weaker and their precise causes remain undetermined.
+
+With the other test closed, neither [German on Wine](../evidence/desktop/v1.1.1/win/repeat/intro-native.webp) nor [UK English on Linux](../evidence/desktop/v1.1.1/linux/repeat/intro-native.webp) showed any qualifying silence in the 10–75 second interval. The last silent run ended at 0.875 seconds on Wine and 6.592 seconds on Linux, during initial loading. Both repeat launches used loopback alone and closed with status 0. The issue under concurrent heavy CPU load remains a limitation. Available CPU time changed, while the shipped files stayed identical.
+
+During active bedroom play, Wine measured −31.48 dBFS with a 14.8 ms gap at 5.446 seconds. Linux measured −31.65 dBFS with a 10.1 ms zero run at capture start. Both Pentium III horse interactions matched the localized `00400069` recording (0.9696 German, 0.9573 UK), well ahead of `0040006a` (0.2508 and 0.3112). These measurements concern application output through a virtual sound device. They cannot establish latency or quality through physical speakers.
+
 ## Release 1.1.0 offline test method
+
+Use the 1.1.0 source and the corresponding archives to repeat these historical checks.
 
 The [release test helper](../tools/parity/editions/release-offline.py) extracts the distributed ZIP or tar.gz into a new private directory under `work/parity/editions/v1.1.0/`. It verifies the archive digest, executable, application metadata in app.asar, four engine families and twelve language profiles against the frozen release inventory. Windows also has PE version fields. Linux's executable is the Electron launcher, with the game version in its packaged application metadata.
 

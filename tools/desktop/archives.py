@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path, PurePosixPath
 import plistlib
 import shutil
@@ -58,11 +59,11 @@ def pack(root, dest, files):
     stage.replace(dest)
 
 
-def verify(target, rebuild):
+def verify(target, rebuild, distributed=False):
     platform, folder, executable = ARCHIVES[target]
     arch = target.split('-')[1]
     root = OUTPUT / folder
-    dest = OUTPUT / (NAME + '-' + target + ('.tar.gz' if platform == 'linux' else '.zip'))
+    dest = (RELEASE if distributed else OUTPUT) / (NAME + '-' + target + ('.tar.gz' if platform == 'linux' else '.zip'))
     report = json.loads((OUTPUT / f'integrity-{platform}-{arch}.json').read_bytes())
     assert report['platform'] == platform and report['arch'] == arch and report['status'] == 'passed'
     assert report['runtime']['sha256'] == digest(MANIFEST) and report['applicationVersion'] == VERSION
@@ -163,19 +164,41 @@ def main():
     parser.add_argument('--pack', action='store_true', help='Create archives from staged executables')
     parser.add_argument('--stage', action='store_true', help='Put all verified artifacts into the release folder')
     parser.add_argument('--target', choices=list(ARCHIVES), action='append')
+    parser.add_argument('--release', action='store_true',
+                        help='Read and reverify the final four downloads, checksums and public inventory')
     options = parser.parse_args()
-    if options.stage:
-        assert not options.target, 'Stage all four platforms together'
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        results = list(pool.map(lambda target: verify(target, options.pack), options.target or ARCHIVES))
-    if not options.stage:
+    if not __debug__:
+        parser.error('Package verification requires enabled Python assertions')
+    if options.stage and options.target:
+        parser.error('Stage all four platforms together')
+    if options.release and (options.target or options.pack or options.stage):
+        parser.error('--release checks all targets and cannot create or stage files')
+    for package in ('package.json', 'desktop/package.json'):
+        assert json.loads((ROOT / package).read_bytes())['version'] == VERSION, 'Stale frozen runtime'
+    workers = int(os.getenv('LAURA_ARCHIVE_WORKERS', '4'))
+    if not 1 <= workers <= 4:
+        parser.error('Choose 1 to 4 archive workers')
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        results = list(pool.map(lambda target: verify(target, options.pack, options.release),
+                                options.target or ARCHIVES))
+    if not options.stage and not options.release:
         return
     web = ROOT / 'dist'
     assert {str(f.relative_to(web)) for f in web.rglob('*') if f.is_file()} == set(BASELINE['tree'])
     assert all(digest(web / file) == row['sha256'] for file,row in BASELINE['tree'].items())
     assert len({row['asarSha256'] for row in results}) == 1
+    evidence = {'version': VERSION, 'runtimeManifestSha256':digest(MANIFEST),
+        'runtimeBytes':sum(f['size'] for f in BASELINE['tree'].values()),
+        'languages':[Path(name).stem for name in BASELINE['languages']], 'targets':results}
+    checks = ''.join(row['sha256'] + '  ' + row['file'] + '\n'
+                     for row in sorted(results, key=lambda x:x['file']))
+    if options.release:
+        assert (RELEASE / 'SHA256SUMS.txt').read_bytes() == checks.encode(), 'Checksum file differs'
+        assert (EVIDENCE / 'runtime.json').read_bytes() == MANIFEST.read_bytes(), 'Frozen inventory differs'
+        assert json.loads((EVIDENCE / 'archives.json').read_bytes()) == evidence, 'Archive report differs'
+        print('Verified four final downloads for', VERSION, 'and', len(BASELINE['tree']), 'runtime files')
+        return
     RELEASE.mkdir(parents=True, exist_ok=True)
-    checks = []
     for item in results:
         src = OUTPUT / item['file']
         path = RELEASE / item['file']
@@ -183,12 +206,8 @@ def main():
         shutil.copyfile(src, tmp)
         assert digest(tmp) == item['sha256']
         tmp.replace(path)
-        checks.append(item['sha256'] + '  ' + item['file'])
-    (RELEASE / 'SHA256SUMS.txt').write_text('\n'.join(sorted(checks, key=lambda x:x[66:]))+'\n')
+    (RELEASE / 'SHA256SUMS.txt').write_text(checks)
     EVIDENCE.mkdir(parents=True, exist_ok=True)
-    evidence = {'version': VERSION, 'runtimeManifestSha256':digest(MANIFEST),
-        'runtimeBytes':sum(f['size'] for f in BASELINE['tree'].values()),
-        'languages':[Path(name).stem for name in BASELINE['languages']], 'targets':results}
     (EVIDENCE / 'archives.json').write_text(json.dumps(evidence, indent=2)+'\n')
     shutil.copyfile(MANIFEST, EVIDENCE / 'runtime.json')
 

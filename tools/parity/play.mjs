@@ -35,6 +35,7 @@ let err,token,frame,worker;
 await page.exposeFunction('notifyGame',d=>{
  if(d.kind==='state'){if(!frame||d.state!==frame.state||d.scene!==frame.scene)log(d);frame=d;}
  if(d.kind==='skip'){token=d.token;log(d);}
+ if(d.kind==='caption')log(d);
  if(d.kind==='error'){err=d;console.error(d.message);log(d);}
 });
 await page.addInitScript(()=>{
@@ -74,6 +75,8 @@ function install(names){
   return all;
  };
  let audio=[],last=0,history=[],before='',peak=0,gap=Infinity;
+ const dialogue=[],current=p3?0x7ea160:h.family==='nlit'?0x6d1aa4:0x6d1a9c;
+ let lastLine='';
  const old=h.frameBoundary;
  h.frameBoundary=()=>{
   old();
@@ -81,6 +84,12 @@ function install(names){
   peak=Math.max(peak,h.heap.bytesInUse);gap=Math.min(gap,h.heap.pageBump-h.heap.highWater);
   const marker=[s,k,r,t].join(',');
   if(before!==marker){history.push([w(tick),s,k,r,t,p]);before=marker;}
+  const item=k===9 && w(current);
+  const line=item && item+0x564<m.u8.length ? [s,m.cstr(item+(p3?0x3c:0x34c)),w(item+(p3?0x14:0x348)),b(item+(p3?1:0x321))+1] : [];
+  if(lastLine!==line.join(',')){
+   lastLine=line.join(',');
+   dialogue.push([w(tick),...line]);
+  }
   let max=last;
   for(let q=w(p3?0x7d9a08:h.family==='nlit'?0x6c14a8:0x6c14a0),i=0;q&&i<128;q=w(q+44),i++){
    const id=w(q+32);
@@ -88,7 +97,7 @@ function install(names){
   }
   last=max;
  };
- self.probe={state,actors,read:()=>({state:state(),actors:actors(),history:history.splice(0),audio:audio.splice(0),tick:w(tick),heap:{bytes:h.heap.bytesInUse,peak,gap,cache:h.vfs.cacheBytes}})};
+ self.probe={state,actors,read:()=>({state:state(),actors:actors(),history:history.splice(0),dialogue:dialogue.splice(0),audio:audio.splice(0),tick:w(tick),heap:{bytes:h.heap.bytesInUse,peak,gap,cache:h.vfs.cacheBytes}})};
 }
 const check=()=>{if(err)throw Error(err.message);};
 const until=async (fn,ms=60000)=>{let end=Date.now()+ms;while(!fn()){check();if(Date.now()>end)throw Error('timed out '+String(fn));await wait(60);}};

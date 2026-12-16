@@ -1,0 +1,3006 @@
+{
+  "scope": "Ordinary unmodified QA save restores. Earlier identifiers index choices.json instances. Current pairs [test, decision] index live-port.json or live-retail.json. Comparisons require actual prompt, reply and continuation voices. A missing side means no complete ordinary observation on file. The separate x86 and WebAssembly functional tests cover every answer on each individual CD profile.",
+  "standard": {
+    "stats": {
+      "retail": {
+        "earlier": 23,
+        "replay": 36,
+        "combined": 49,
+        "missing": []
+      },
+      "port": {
+        "earlier": 36,
+        "replay": 28,
+        "combined": 49,
+        "missing": []
+      },
+      "paired": 49
+    },
+    "choices": {
+      "grandpa-A1": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_introhistoire#1",
+        "resources": [
+          "002a0022",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            20,
+            46,
+            49,
+            63,
+            75
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "grandpa-A2": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_introhistoire#2",
+        "resources": [
+          "002a0022",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [
+            100
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            42
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-A3": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_introhistoire#3",
+        "resources": [
+          "002a0022",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            8
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "grandpa-B1": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_repetehistoire#1",
+        "resources": [
+          "002a0023",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [
+            103
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            45
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-B2": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_repetehistoire#2",
+        "resources": [
+          "002a0023",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            9
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "grandpa-B3": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_repetehistoire#3",
+        "resources": [
+          "002a0023",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [
+            102
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            44
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-C1": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_redemandehistoire#1",
+        "resources": [
+          "002a0025",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            10
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "grandpa-C2": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_redemandehistoire#2",
+        "resources": [
+          "002a0025",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-C3": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_redemandehistoire#3",
+        "resources": [
+          "002a0025",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [
+            101
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            43
+          ],
+          "replay": [
+            [
+              "standard-grandpa-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-A1": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "2etage/mere_racontehistoire2#1",
+        "resources": [
+          "00250028",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [
+            81
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            17,
+            21,
+            50,
+            55,
+            59,
+            61,
+            64,
+            72
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "mother-A2": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "no",
+        "edge": "2etage/mere_racontehistoire2#2",
+        "resources": [
+          "00250028",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-A3": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "2etage/mere_racontehistoire2#3",
+        "resources": [
+          "00250028",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [
+            91
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            0,
+            33
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "mother-B1": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "2etage/mere_repetehistoire#1",
+        "resources": [
+          "00250029",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-B2": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "no",
+        "edge": "2etage/mere_repetehistoire#2",
+        "resources": [
+          "00250029",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [
+            92
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            1,
+            34
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "mother-B3": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "2etage/mere_repetehistoire#3",
+        "resources": [
+          "00250029",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-C1": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "2etage/mere_introrepete#1",
+        "resources": [
+          "0025002b",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [
+            93
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            2,
+            35
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "mother-C2": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "no",
+        "edge": "2etage/mere_introrepete#2",
+        "resources": [
+          "0025002b",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-C3": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "2etage/mere_introrepete#3",
+        "resources": [
+          "0025002b",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-D1": {
+        "helper": "mother",
+        "menu": "D",
+        "answer": "yes",
+        "edge": "2etage/mere_expliquebebe#1",
+        "resources": [
+          "0025001d",
+          "002700b8",
+          "0025001e"
+        ],
+        "retail": {
+          "earlier": [
+            82
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            18,
+            22,
+            51,
+            56,
+            60,
+            62,
+            65,
+            73
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "mother-D2": {
+        "helper": "mother",
+        "menu": "D",
+        "answer": "no",
+        "edge": "2etage/mere_expliquebebe#2",
+        "resources": [
+          "0025001d",
+          "002700b9",
+          "0025001d"
+        ],
+        "retail": {
+          "earlier": [
+            94
+          ],
+          "replay": [
+            [
+              "standard-mother-retry",
+              5
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            3,
+            36
+          ],
+          "replay": [
+            [
+              "standard-mother-retry",
+              5
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-E1": {
+        "helper": "mother",
+        "menu": "E",
+        "answer": "yes",
+        "edge": "2etage/mere_nonbebe#1",
+        "resources": [
+          "0025001d",
+          "002700b8",
+          "0025001e"
+        ],
+        "retail": {
+          "earlier": [
+            95
+          ],
+          "replay": [
+            [
+              "standard-mother-retry",
+              7
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            4,
+            37
+          ],
+          "replay": [
+            [
+              "standard-mother-retry",
+              7
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-E2": {
+        "helper": "mother",
+        "menu": "E",
+        "answer": "no",
+        "edge": "2etage/mere_nonbebe#2",
+        "resources": [
+          "0025001d",
+          "002700b9",
+          "0025001d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              6
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-mother-retry",
+              6
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-A1": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_racontehistoire#1",
+        "resources": [
+          "0029000e",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [
+            83
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            19,
+            25,
+            26,
+            54,
+            68,
+            71,
+            76,
+            80
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "tommy-A2": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_racontehistoire#2",
+        "resources": [
+          "0029000e",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            11
+          ],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-A3": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_racontehistoire#3",
+        "resources": [
+          "0029000e",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [
+            85
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            27
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "tommy-B1": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_repetehistoire#1",
+        "resources": [
+          "0029000f",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            14
+          ],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-B2": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_repetehistoire#2",
+        "resources": [
+          "0029000f",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [
+            86
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            28
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "tommy-B3": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_repetehistoire#3",
+        "resources": [
+          "0029000f",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            13
+          ],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-C1": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#1",
+        "resources": [
+          "00290011",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [
+            87
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            29
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "tommy-C2": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#2",
+        "resources": [
+          "00290011",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-C3": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#3",
+        "resources": [
+          "00290011",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            12
+          ],
+          "replay": [
+            [
+              "standard-tommy-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-A1": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "grenier/mpere_introhistoire#1",
+        "resources": [
+          "00240021",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            23,
+            47,
+            48,
+            52,
+            57,
+            66,
+            74
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "father-A2": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "no",
+        "edge": "grenier/mpere_introhistoire#2",
+        "resources": [
+          "00240021",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [
+            96
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            38
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-A3": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "grenier/mpere_introhistoire#3",
+        "resources": [
+          "00240021",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            5
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "father-B1": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "grenier/mpere_repetehistoire#1",
+        "resources": [
+          "00240022",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [
+            99
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            41
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-B2": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "no",
+        "edge": "grenier/mpere_repetehistoire#2",
+        "resources": [
+          "00240022",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            6
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "father-B3": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "grenier/mpere_repetehistoire#3",
+        "resources": [
+          "00240022",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [
+            98
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            40
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-C1": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "grenier/mpere_redemandehistoire#1",
+        "resources": [
+          "00240024",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            7
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "father-C2": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "no",
+        "edge": "grenier/mpere_redemandehistoire#2",
+        "resources": [
+          "00240024",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-father-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-C3": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "grenier/mpere_redemandehistoire#3",
+        "resources": [
+          "00240024",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [
+            97
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            39
+          ],
+          "replay": [
+            [
+              "standard-father-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-A1": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "1etage/bonne_racontehistoire#1",
+        "resources": [
+          "00280015",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [
+            84
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            24,
+            53,
+            67,
+            69,
+            70,
+            77
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "maid-A2": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "no",
+        "edge": "1etage/bonne_racontehistoire#2",
+        "resources": [
+          "00280015",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            15
+          ],
+          "replay": [
+            [
+              "standard-maid-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-A3": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "1etage/bonne_racontehistoire#3",
+        "resources": [
+          "00280015",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [
+            88
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            30,
+            78
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "maid-B1": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "1etage/bonne_repetehistoire#1",
+        "resources": [
+          "00280016",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-B2": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "no",
+        "edge": "1etage/bonne_repetehistoire#2",
+        "resources": [
+          "00280016",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [
+            89
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            31,
+            79
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "maid-B3": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "1etage/bonne_repetehistoire#3",
+        "resources": [
+          "00280016",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-C1": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "1etage/bonne_racontehistoirerepete#1",
+        "resources": [
+          "00280018",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [
+            90
+          ],
+          "replay": []
+        },
+        "port": {
+          "earlier": [
+            16,
+            32
+          ],
+          "replay": []
+        },
+        "paired": true
+      },
+      "maid-C2": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "no",
+        "edge": "1etage/bonne_racontehistoirerepete#2",
+        "resources": [
+          "00280018",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-C3": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "1etage/bonne_racontehistoirerepete#3",
+        "resources": [
+          "00280018",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "standard-maid-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      }
+    }
+  },
+  "p3": {
+    "stats": {
+      "retail": {
+        "earlier": 2,
+        "replay": 49,
+        "combined": 49,
+        "missing": []
+      },
+      "port": {
+        "earlier": 7,
+        "replay": 49,
+        "combined": 49,
+        "missing": []
+      },
+      "paired": 49
+    },
+    "choices": {
+      "grandpa-A1": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_introhistoire#1",
+        "resources": [
+          "002a0022",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            5
+          ],
+          "replay": [
+            [
+              "p3-grandpa-direct",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-A2": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_introhistoire#2",
+        "resources": [
+          "002a0022",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-A3": {
+        "helper": "grandpa",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_introhistoire#3",
+        "resources": [
+          "002a0022",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-B1": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_repetehistoire#1",
+        "resources": [
+          "002a0023",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-B2": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_repetehistoire#2",
+        "resources": [
+          "002a0023",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-B3": {
+        "helper": "grandpa",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_repetehistoire#3",
+        "resources": [
+          "002a0023",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-C1": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "2etage/mgrandpere_redemandehistoire#1",
+        "resources": [
+          "002a0025",
+          "00270066",
+          "002a000e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-repeat",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-C2": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "no",
+        "edge": "2etage/mgrandpere_redemandehistoire#2",
+        "resources": [
+          "002a0025",
+          "002700f6",
+          "002a0024"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "grandpa-C3": {
+        "helper": "grandpa",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "2etage/mgrandpere_redemandehistoire#3",
+        "resources": [
+          "002a0025",
+          "002700ff",
+          "002a0023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-grandpa-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-A1": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "2etage/mere_racontehistoire2#1",
+        "resources": [
+          "00250028",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            1,
+            6
+          ],
+          "replay": [
+            [
+              "p3-mother-direct",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-A2": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "no",
+        "edge": "2etage/mere_racontehistoire2#2",
+        "resources": [
+          "00250028",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-A3": {
+        "helper": "mother",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "2etage/mere_racontehistoire2#3",
+        "resources": [
+          "00250028",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-B1": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "2etage/mere_repetehistoire#1",
+        "resources": [
+          "00250029",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-B2": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "no",
+        "edge": "2etage/mere_repetehistoire#2",
+        "resources": [
+          "00250029",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-B3": {
+        "helper": "mother",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "2etage/mere_repetehistoire#3",
+        "resources": [
+          "00250029",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-C1": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "2etage/mere_introrepete#1",
+        "resources": [
+          "0025002b",
+          "002700b7",
+          "0025001b"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-repeat",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-C2": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "no",
+        "edge": "2etage/mere_introrepete#2",
+        "resources": [
+          "0025002b",
+          "002700fd",
+          "0025002a"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-C3": {
+        "helper": "mother",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "2etage/mere_introrepete#3",
+        "resources": [
+          "0025002b",
+          "00270102",
+          "00250029"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-D1": {
+        "helper": "mother",
+        "menu": "D",
+        "answer": "yes",
+        "edge": "2etage/mere_expliquebebe#1",
+        "resources": [
+          "0025001d",
+          "002700b8",
+          "0025001e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-direct",
+              1
+            ],
+            [
+              "p3-mother-repeat",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            2,
+            7
+          ],
+          "replay": [
+            [
+              "p3-mother-direct",
+              1
+            ],
+            [
+              "p3-mother-repeat",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-D2": {
+        "helper": "mother",
+        "menu": "D",
+        "answer": "no",
+        "edge": "2etage/mere_expliquebebe#2",
+        "resources": [
+          "0025001d",
+          "002700b9",
+          "0025001d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              5
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              5
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-E1": {
+        "helper": "mother",
+        "menu": "E",
+        "answer": "yes",
+        "edge": "2etage/mere_nonbebe#1",
+        "resources": [
+          "0025001d",
+          "002700b8",
+          "0025001e"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              7
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              7
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "mother-E2": {
+        "helper": "mother",
+        "menu": "E",
+        "answer": "no",
+        "edge": "2etage/mere_nonbebe#2",
+        "resources": [
+          "0025001d",
+          "002700b9",
+          "0025001d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              6
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-mother-retry",
+              6
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-A1": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_racontehistoire#1",
+        "resources": [
+          "0029000e",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            0,
+            3,
+            4,
+            10,
+            13
+          ],
+          "replay": [
+            [
+              "p3-tommy-direct",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-A2": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_racontehistoire#2",
+        "resources": [
+          "0029000e",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-A3": {
+        "helper": "tommy",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_racontehistoire#3",
+        "resources": [
+          "0029000e",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-B1": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_repetehistoire#1",
+        "resources": [
+          "0029000f",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-B2": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_repetehistoire#2",
+        "resources": [
+          "0029000f",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-B3": {
+        "helper": "tommy",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_repetehistoire#3",
+        "resources": [
+          "0029000f",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-C1": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#1",
+        "resources": [
+          "00290011",
+          "0027007b",
+          "00290006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-repeat",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-C2": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "no",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#2",
+        "resources": [
+          "00290011",
+          "002700f8",
+          "00290010"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "tommy-C3": {
+        "helper": "tommy",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "3rdfloor/mtommy_racontehistoirerepete#3",
+        "resources": [
+          "00290011",
+          "00270100",
+          "0029000f"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-tommy-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-A1": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "grenier/mpere_introhistoire#1",
+        "resources": [
+          "00240021",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [
+            14
+          ],
+          "replay": [
+            [
+              "p3-father-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            8,
+            12
+          ],
+          "replay": [
+            [
+              "p3-father-direct",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-A2": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "no",
+        "edge": "grenier/mpere_introhistoire#2",
+        "resources": [
+          "00240021",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [
+            15
+          ],
+          "replay": [
+            [
+              "p3-father-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            11
+          ],
+          "replay": [
+            [
+              "p3-father-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-A3": {
+        "helper": "father",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "grenier/mpere_introhistoire#3",
+        "resources": [
+          "00240021",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-B1": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "grenier/mpere_repetehistoire#1",
+        "resources": [
+          "00240022",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-B2": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "no",
+        "edge": "grenier/mpere_repetehistoire#2",
+        "resources": [
+          "00240022",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-B3": {
+        "helper": "father",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "grenier/mpere_repetehistoire#3",
+        "resources": [
+          "00240022",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-C1": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "grenier/mpere_redemandehistoire#1",
+        "resources": [
+          "00240024",
+          "0027004b",
+          "00240006"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-repeat",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-C2": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "no",
+        "edge": "grenier/mpere_redemandehistoire#2",
+        "resources": [
+          "00240024",
+          "002700fa",
+          "00240023"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "father-C3": {
+        "helper": "father",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "grenier/mpere_redemandehistoire#3",
+        "resources": [
+          "00240024",
+          "00270101",
+          "00240022"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-father-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-A1": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "yes",
+        "edge": "1etage/bonne_racontehistoire#1",
+        "resources": [
+          "00280015",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-direct",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [
+            9
+          ],
+          "replay": [
+            [
+              "p3-maid-direct",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-A2": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "no",
+        "edge": "1etage/bonne_racontehistoire#2",
+        "resources": [
+          "00280015",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-A3": {
+        "helper": "maid",
+        "menu": "A",
+        "answer": "repeat",
+        "edge": "1etage/bonne_racontehistoire#3",
+        "resources": [
+          "00280015",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              0
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              0
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-B1": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "yes",
+        "edge": "1etage/bonne_repetehistoire#1",
+        "resources": [
+          "00280016",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              4
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              4
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-B2": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "no",
+        "edge": "1etage/bonne_repetehistoire#2",
+        "resources": [
+          "00280016",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-B3": {
+        "helper": "maid",
+        "menu": "B",
+        "answer": "repeat",
+        "edge": "1etage/bonne_repetehistoire#3",
+        "resources": [
+          "00280016",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              3
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              3
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-C1": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "yes",
+        "edge": "1etage/bonne_racontehistoirerepete#1",
+        "resources": [
+          "00280018",
+          "002700da",
+          "0028000d"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-repeat",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-C2": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "no",
+        "edge": "1etage/bonne_racontehistoirerepete#2",
+        "resources": [
+          "00280018",
+          "002700f3",
+          "00280017"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              1
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              1
+            ]
+          ]
+        },
+        "paired": true
+      },
+      "maid-C3": {
+        "helper": "maid",
+        "menu": "C",
+        "answer": "repeat",
+        "edge": "1etage/bonne_racontehistoirerepete#3",
+        "resources": [
+          "00280018",
+          "002700fe",
+          "00280016"
+        ],
+        "retail": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              2
+            ]
+          ]
+        },
+        "port": {
+          "earlier": [],
+          "replay": [
+            [
+              "p3-maid-retry",
+              2
+            ]
+          ]
+        },
+        "paired": true
+      }
+    }
+  }
+}

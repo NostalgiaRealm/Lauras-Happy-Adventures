@@ -17,7 +17,7 @@ The maps also contain characters, pointers and regional changes interleaved in a
 
 [profile-reads.py](../tools/profile-reads.py) compiled 1 KiB access ranges from observed menu, introduction and bedroom reads into [reads.json](../tools/reads.json). It is an optimization input, never a list of files to exclude. Grouping by locale set and first use produces content-addressed bundles up to 2 MiB uncompressed. The worker starts the menu preload alongside engine reconstruction and begins the next two phases during play. The [virtual filesystem](../source/host/vfs.js) reads other data as needed, restores the original XOR and offsets, and evicts old decoded blocks above 100 MiB. Other browser and audio memory is separate. Its synchronous fallback uses fflate. Saves are independent of these read-only mappings.
 
-Run `node tools/checks/shared.mjs` after building. [All 1,444 unique payloads and 8,931 partial reads](../evidence/storage/verified.json) were checked against the unshared mappings across all nine choices. [Six engine checks](../evidence/engines/engines.json) separately compare the rebuilt binaries to full compiler outputs. The [cold and warm tests](loading.md) include compilation, transfer, first interaction and the room change.
+The first release used `node tools/checks/shared.mjs` after building. [All 1,444 unique payloads and 8,931 partial reads](../evidence/storage/verified.json) were checked against the unshared mappings across all nine choices. [Six engine checks](../evidence/engines/engines.json) separately compare the rebuilt binaries to full compiler outputs. The [cold and warm tests](loading.md) include compilation, transfer, first interaction and the room change.
 
 ## Twelve profiles in v1.1.0
 
@@ -42,3 +42,9 @@ The [packing report](../evidence/parity/integration/packing.json) accounts for 3
 All eleven scene snapshots share one copy per multilingual disc, including the characters and maps in those snapshots. For example, the standard European bedroom snapshot takes 2,900,171 bytes for the three languages together and the purple disc version takes 1,257,657 for the three enhanced choices. The two snapshots have different content. Even within the purple disc, the language-specific persistent Fix snapshots differ. The loader keeps independent file mappings for them.
 
 The browser selects four Direct3D program families. The standard European languages use efg, the purple disc uses p3, US English and Spanish share esus, and Dutch, Italian and both Portuguese releases use nlit. Each family has one JSPI and one Asyncify implementation. The packer shares binary data across those implementations too. A saved game remains separate for each player profile and language.
+
+## Twelve profiles in v1.1.1
+
+The [new read check](../evidence/storage/verified-1.1.1.json) exercised 7,549 virtual paths, 1,851 distinct payloads and 12,228 partial reads across twelve profiles. All matched their original files before the [runtime language corrections](dialogue-audio.md). The [release inventory](../evidence/desktop/v1.1.1/runtime.json) still contains 846 compressed bundles. The additional Portuguese hint reuses the Brazilian sample already in the game. It adds no new bundle.
+
+For a fresh comparison from the current build, run `LAURA_VERIFIED=work/reads.json node tools/checks/shared.mjs --p3`. The output path keeps the earlier nine-profile results intact.

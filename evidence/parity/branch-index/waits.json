@@ -1,0 +1,1300 @@
+{
+ "uk": {
+  "waitTransitions": 356,
+  "isolatedScriptFlags": {
+   "2etage/1101+004160": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "+003e80",
+     "-003ee8",
+     "+003f68"
+    ],
+    "following": "004178 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "held music box transfers to Rule[17] and starts mgrandpere_recoitlaboite",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@08dc78d0)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "+003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-003ee8",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))"
+     ],
+     [
+      "+003f68",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iMusicBox)))"
+     ]
+    ]
+   },
+   "2etage/1101+004220": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "-003e80",
+     "+004190"
+    ],
+    "following": "004238 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "contradictory guard, prior true arm starts mgrandpere_introlaura",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@08dc78d0)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "+004190",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ]
+    ]
+   },
+   "3rdfloor/1101+0067b4": {
+    "rule": "mBaby.Rule[11]",
+    "path": [
+     "-005c0c",
+     "+005d0c",
+     "+005d74",
+     "-005e0c",
+     "+005e64",
+     "+005e94",
+     "+00605c",
+     "-00609c",
+     "-0062c4",
+     "-0063fc",
+     "-006594"
+    ],
+    "following": "0067cc ChangeMyComport(mBaby.Rule[6])",
+    "review": "all four allowed items tested, lack of match would contradict earlier crib guard",
+    "conditions": [
+     [
+      "-005c0c",
+      "If((iCrib.d[0] == 1))"
+     ],
+     [
+      "+005d0c",
+      "If(((Global.d[0] == 1) && (Global.d[2] == Me)))"
+     ],
+     [
+      "+005d74",
+      "If((AbsoluteValue(iCrib.GetAngleAroundZToPerso(MainActor)) > 130))"
+     ],
+     [
+      "-005e0c",
+      "If((IsInAction(ActionRef(level:0501+037cbc@08db7cdc)) || IsInAction(ActionRef(level:0501+05e1c8@08dde1e8))))"
+     ],
+     [
+      "+005e64",
+      "If(IsValidObject(Global.d[3]))"
+     ],
+     [
+      "+005e94",
+      "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))"
+     ],
+     [
+      "+00605c",
+      "If(IsInAction(ActionRef(level:0501+0439e4@08dc3a04)))"
+     ],
+     [
+      "-00609c",
+      "If((Global.d[3] == iBabyBottle))"
+     ],
+     [
+      "-0062c4",
+      "If((Global.d[3] == iBabyAndSpoon))"
+     ],
+     [
+      "-0063fc",
+      "If((Global.d[3] == iDiapers))"
+     ],
+     [
+      "-006594",
+      "If((Global.d[3] == iTeddyBear))"
+     ]
+    ]
+   },
+   "jardin/1101+012e5c": {
+    "rule": "mClairevoyante.Rule[1]",
+    "path": [
+     "+011f2c",
+     "+011fcc",
+     "+01201c",
+     "-012064",
+     "+0123ac",
+     "+0123dc",
+     "-012414",
+     "-0124c4",
+     "-01253c",
+     "-0125b4",
+     "-01262c"
+    ],
+    "following": "012e74 ChangeMyComport(mClairevoyante.Rule[4])",
+    "review": "would require holding the bracelet after translation with d[12] clear, outside ordinary progression",
+    "conditions": [
+     [
+      "+011f2c",
+      "If((((d[10] == 1) && (MainActor.DistanceToPerso(iClairevoyante) < 4)) && (AbsoluteValue(MainActor.GetAngleAroundZToPerso(Me)) < 45)))"
+     ],
+     [
+      "+011fcc",
+      "If((JustPressedBut(Button_Paf) && (iRemoteGiveTapis.d[3] == 0)))"
+     ],
+     [
+      "+01201c",
+      "If((IsInComport(MainActor, Kim1.Rule[1]) || IsInComport(MainActor, Kim1.Rule[58])))"
+     ],
+     [
+      "-012064",
+      "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))"
+     ],
+     [
+      "+0123ac",
+      "If(IsValidObject(MainActor.d[18]))"
+     ],
+     [
+      "+0123dc",
+      "If((MainActor.d[18] == iBracelet))"
+     ],
+     [
+      "-012414",
+      "If((((d[11] == 0) && (d[12] == 0)) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0124c4",
+      "If(((d[13] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-01253c",
+      "If(((d[12] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0125b4",
+      "If(((d[12] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-01262c",
+      "If(((d[11] == 1) && (Global.d[28] == 0)))"
+     ]
+    ]
+   },
+   "jardin/1101+013920": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "+013848"
+    ],
+    "following": "013938 RunDialog('clairevoyante_readflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "+013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   },
+   "jardin/1101+013a28": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "-013848"
+    ],
+    "following": "013a40 RunDialog('clairevoyante_plasticflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "-013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   }
+  }
+ },
+ "esus": {
+  "waitTransitions": 356,
+  "isolatedScriptFlags": {
+   "2etage/1101+004160": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "+003e80",
+     "-003ee8",
+     "+003f68"
+    ],
+    "following": "004178 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "held music box transfers to Rule[17] and starts mgrandpere_recoitlaboite",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@08b478d0)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "+003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-003ee8",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))"
+     ],
+     [
+      "+003f68",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iMusicBox)))"
+     ]
+    ]
+   },
+   "2etage/1101+004220": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "-003e80",
+     "+004190"
+    ],
+    "following": "004238 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "contradictory guard, prior true arm starts mgrandpere_introlaura",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@08b478d0)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "+004190",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ]
+    ]
+   },
+   "3rdfloor/1101+0067b4": {
+    "rule": "mBaby.Rule[11]",
+    "path": [
+     "-005c0c",
+     "+005d0c",
+     "+005d74",
+     "-005e0c",
+     "+005e64",
+     "+005e94",
+     "+00605c",
+     "-00609c",
+     "-0062c4",
+     "-0063fc",
+     "-006594"
+    ],
+    "following": "0067cc ChangeMyComport(mBaby.Rule[6])",
+    "review": "all four allowed items tested, lack of match would contradict earlier crib guard",
+    "conditions": [
+     [
+      "-005c0c",
+      "If((iCrib.d[0] == 1))"
+     ],
+     [
+      "+005d0c",
+      "If(((Global.d[0] == 1) && (Global.d[2] == Me)))"
+     ],
+     [
+      "+005d74",
+      "If((AbsoluteValue(iCrib.GetAngleAroundZToPerso(MainActor)) > 130))"
+     ],
+     [
+      "-005e0c",
+      "If((IsInAction(ActionRef(level:0501+037cbc@08b37cdc)) || IsInAction(ActionRef(level:0501+05e1c8@08b5e1e8))))"
+     ],
+     [
+      "+005e64",
+      "If(IsValidObject(Global.d[3]))"
+     ],
+     [
+      "+005e94",
+      "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))"
+     ],
+     [
+      "+00605c",
+      "If(IsInAction(ActionRef(level:0501+0439e4@08b43a04)))"
+     ],
+     [
+      "-00609c",
+      "If((Global.d[3] == iBabyBottle))"
+     ],
+     [
+      "-0062c4",
+      "If((Global.d[3] == iBabyAndSpoon))"
+     ],
+     [
+      "-0063fc",
+      "If((Global.d[3] == iDiapers))"
+     ],
+     [
+      "-006594",
+      "If((Global.d[3] == iTeddyBear))"
+     ]
+    ]
+   },
+   "jardin/1101+012e5c": {
+    "rule": "mClairevoyante.Rule[1]",
+    "path": [
+     "+011f2c",
+     "+011fcc",
+     "+01201c",
+     "-012064",
+     "+0123ac",
+     "+0123dc",
+     "-012414",
+     "-0124c4",
+     "-01253c",
+     "-0125b4",
+     "-01262c"
+    ],
+    "following": "012e74 ChangeMyComport(mClairevoyante.Rule[4])",
+    "review": "would require holding the bracelet after translation with d[12] clear, outside ordinary progression",
+    "conditions": [
+     [
+      "+011f2c",
+      "If((((d[10] == 1) && (MainActor.DistanceToPerso(iClairevoyante) < 4)) && (AbsoluteValue(MainActor.GetAngleAroundZToPerso(Me)) < 45)))"
+     ],
+     [
+      "+011fcc",
+      "If((JustPressedBut(Button_Paf) && (iRemoteGiveTapis.d[3] == 0)))"
+     ],
+     [
+      "+01201c",
+      "If((IsInComport(MainActor, Kim1.Rule[1]) || IsInComport(MainActor, Kim1.Rule[58])))"
+     ],
+     [
+      "-012064",
+      "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))"
+     ],
+     [
+      "+0123ac",
+      "If(IsValidObject(MainActor.d[18]))"
+     ],
+     [
+      "+0123dc",
+      "If((MainActor.d[18] == iBracelet))"
+     ],
+     [
+      "-012414",
+      "If((((d[11] == 0) && (d[12] == 0)) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0124c4",
+      "If(((d[13] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-01253c",
+      "If(((d[12] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0125b4",
+      "If(((d[12] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-01262c",
+      "If(((d[11] == 1) && (Global.d[28] == 0)))"
+     ]
+    ]
+   },
+   "jardin/1101+013920": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "+013848"
+    ],
+    "following": "013938 RunDialog('clairevoyante_readflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "+013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   },
+   "jardin/1101+013a28": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "-013848"
+    ],
+    "following": "013a40 RunDialog('clairevoyante_plasticflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "-013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   }
+  }
+ },
+ "nlit": {
+  "waitTransitions": 356,
+  "isolatedScriptFlags": {
+   "2etage/1101+004160": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "+003e80",
+     "-003ee8",
+     "+003f68"
+    ],
+    "following": "004178 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "held music box transfers to Rule[17] and starts mgrandpere_recoitlaboite",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@10a678df)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "+003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-003ee8",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))"
+     ],
+     [
+      "+003f68",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iMusicBox)))"
+     ]
+    ]
+   },
+   "2etage/1101+004220": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+003848",
+     "-003a48",
+     "+003b40",
+     "+003be0",
+     "-003c18",
+     "-003e80",
+     "+004190"
+    ],
+    "following": "004238 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "contradictory guard, prior true arm starts mgrandpere_introlaura",
+    "conditions": [
+     [
+      "+003848",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-003a48",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+003b40",
+      "If(IsInAction(ActionRef(level:0501+0478b0@10a678df)))"
+     ],
+     [
+      "+003be0",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-003c18",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-003e80",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "+004190",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ]
+    ]
+   },
+   "3rdfloor/1101+0067b4": {
+    "rule": "mBaby.Rule[11]",
+    "path": [
+     "-005c0c",
+     "+005d0c",
+     "+005d74",
+     "-005e0c",
+     "+005e64",
+     "+005e94",
+     "+00605c",
+     "-00609c",
+     "-0062c4",
+     "-0063fc",
+     "-006594"
+    ],
+    "following": "0067cc ChangeMyComport(mBaby.Rule[6])",
+    "review": "all four allowed items tested, lack of match would contradict earlier crib guard",
+    "conditions": [
+     [
+      "-005c0c",
+      "If((iCrib.d[0] == 1))"
+     ],
+     [
+      "+005d0c",
+      "If(((Global.d[0] == 1) && (Global.d[2] == Me)))"
+     ],
+     [
+      "+005d74",
+      "If((AbsoluteValue(iCrib.GetAngleAroundZToPerso(MainActor)) > 130))"
+     ],
+     [
+      "-005e0c",
+      "If((IsInAction(ActionRef(level:0501+037cbc@10a57ceb)) || IsInAction(ActionRef(level:0501+05e1c8@10a7e1f7))))"
+     ],
+     [
+      "+005e64",
+      "If(IsValidObject(Global.d[3]))"
+     ],
+     [
+      "+005e94",
+      "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))"
+     ],
+     [
+      "+00605c",
+      "If(IsInAction(ActionRef(level:0501+0439e4@10a63a13)))"
+     ],
+     [
+      "-00609c",
+      "If((Global.d[3] == iBabyBottle))"
+     ],
+     [
+      "-0062c4",
+      "If((Global.d[3] == iBabyAndSpoon))"
+     ],
+     [
+      "-0063fc",
+      "If((Global.d[3] == iDiapers))"
+     ],
+     [
+      "-006594",
+      "If((Global.d[3] == iTeddyBear))"
+     ]
+    ]
+   },
+   "jardin/1101+012e5c": {
+    "rule": "mClairevoyante.Rule[1]",
+    "path": [
+     "+011f2c",
+     "+011fcc",
+     "+01201c",
+     "-012064",
+     "+0123ac",
+     "+0123dc",
+     "-012414",
+     "-0124c4",
+     "-01253c",
+     "-0125b4",
+     "-01262c"
+    ],
+    "following": "012e74 ChangeMyComport(mClairevoyante.Rule[4])",
+    "review": "would require holding the bracelet after translation with d[12] clear, outside ordinary progression",
+    "conditions": [
+     [
+      "+011f2c",
+      "If((((d[10] == 1) && (MainActor.DistanceToPerso(iClairevoyante) < 4)) && (AbsoluteValue(MainActor.GetAngleAroundZToPerso(Me)) < 45)))"
+     ],
+     [
+      "+011fcc",
+      "If((JustPressedBut(Button_Paf) && (iRemoteGiveTapis.d[3] == 0)))"
+     ],
+     [
+      "+01201c",
+      "If((IsInComport(MainActor, Kim1.Rule[1]) || IsInComport(MainActor, Kim1.Rule[58])))"
+     ],
+     [
+      "-012064",
+      "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))"
+     ],
+     [
+      "+0123ac",
+      "If(IsValidObject(MainActor.d[18]))"
+     ],
+     [
+      "+0123dc",
+      "If((MainActor.d[18] == iBracelet))"
+     ],
+     [
+      "-012414",
+      "If((((d[11] == 0) && (d[12] == 0)) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0124c4",
+      "If(((d[13] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-01253c",
+      "If(((d[12] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0125b4",
+      "If(((d[12] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-01262c",
+      "If(((d[11] == 1) && (Global.d[28] == 0)))"
+     ]
+    ]
+   },
+   "jardin/1101+013920": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "+013848"
+    ],
+    "following": "013938 RunDialog('clairevoyante_readflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "+013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   },
+   "jardin/1101+013a28": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-0134b0",
+     "-013680",
+     "+013810",
+     "-013848"
+    ],
+    "following": "013a40 RunDialog('clairevoyante_plasticflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-0134b0",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-013680",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+013810",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "-013848",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   }
+  }
+ },
+ "p3": {
+  "waitTransitions": 475,
+  "isolatedScriptFlags": {
+   "2etage/1101+007790": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+006e78",
+     "-007078",
+     "+007170",
+     "+007210",
+     "-007248",
+     "+0074b0",
+     "-007518",
+     "+007598"
+    ],
+    "following": "0077a8 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "held music box transfers to Rule[17] and starts mgrandpere_recoitlaboite",
+    "conditions": [
+     [
+      "+006e78",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-007078",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+007170",
+      "If(IsInAction(ActionRef(level:0501+055d48@08525d58)))"
+     ],
+     [
+      "+007210",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-007248",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "+0074b0",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-007518",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iBracelet)))"
+     ],
+     [
+      "+007598",
+      "If((IsValidObject(MainActor.d[18]) && (MainActor.d[18] == iMusicBox)))"
+     ]
+    ]
+   },
+   "2etage/1101+007850": {
+    "rule": "mGrandPere.Rule[1]",
+    "path": [
+     "+006e78",
+     "-007078",
+     "+007170",
+     "+007210",
+     "-007248",
+     "-0074b0",
+     "+0077c0"
+    ],
+    "following": "007868 ChangeMyComport(mGrandPere.Rule[3])",
+    "review": "contradictory guard, prior true arm starts mgrandpere_introlaura",
+    "conditions": [
+     [
+      "+006e78",
+      "If((((Global.d[4] == 1) && (Global.d[5] == Me)) && (d[1] < 90)))"
+     ],
+     [
+      "-007078",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ],
+     [
+      "+007170",
+      "If(IsInAction(ActionRef(level:0501+055d48@08525d58)))"
+     ],
+     [
+      "+007210",
+      "If(IsTimeElapsed(MainActor.d[4], 200))"
+     ],
+     [
+      "-007248",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-0074b0",
+      "If(((Global.d[46] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "+0077c0",
+      "If(((Global.d[46] == -1) && (d[7] == 0)))"
+     ]
+    ]
+   },
+   "3rdfloor/1101+009d54": {
+    "rule": "mBaby.Rule[11]",
+    "path": [
+     "-0091ac",
+     "+0092ac",
+     "+009314",
+     "-0093ac",
+     "+009404",
+     "+009434",
+     "+0095fc",
+     "-00963c",
+     "-009864",
+     "-00999c",
+     "-009b34"
+    ],
+    "following": "009d6c ChangeMyComport(mBaby.Rule[6])",
+    "review": "all four allowed items tested, lack of match would contradict earlier crib guard",
+    "conditions": [
+     [
+      "-0091ac",
+      "If((iCrib.d[0] == 1))"
+     ],
+     [
+      "+0092ac",
+      "If(((Global.d[0] == 1) && (Global.d[2] == Me)))"
+     ],
+     [
+      "+009314",
+      "If((AbsoluteValue(iCrib.GetAngleAroundZToPerso(MainActor)) > 130))"
+     ],
+     [
+      "-0093ac",
+      "If((IsInAction(ActionRef(level:0501+043198@085131a8)) || IsInAction(ActionRef(level:0501+071ebc@08541ecc))))"
+     ],
+     [
+      "+009404",
+      "If(IsValidObject(Global.d[3]))"
+     ],
+     [
+      "+009434",
+      "If(((((Global.d[3] == iBabyBottle) || (Global.d[3] == iBabyAndSpoon)) || (Global.d[3] == iDiapers)) || (Global.d[3] == iTeddyBear)))"
+     ],
+     [
+      "+0095fc",
+      "If(IsInAction(ActionRef(level:0501+051930@08521940)))"
+     ],
+     [
+      "-00963c",
+      "If((Global.d[3] == iBabyBottle))"
+     ],
+     [
+      "-009864",
+      "If((Global.d[3] == iBabyAndSpoon))"
+     ],
+     [
+      "-00999c",
+      "If((Global.d[3] == iDiapers))"
+     ],
+     [
+      "-009b34",
+      "If((Global.d[3] == iTeddyBear))"
+     ]
+    ]
+   },
+   "jardin/1101+018dac": {
+    "rule": "mClairevoyante.Rule[1]",
+    "path": [
+     "+017e64",
+     "+017f1c",
+     "+017f6c",
+     "-017fb4",
+     "+0182fc",
+     "+01832c",
+     "-018364",
+     "-018414",
+     "-01848c",
+     "-018504",
+     "-01857c"
+    ],
+    "following": "018dc4 ChangeMyComport(mClairevoyante.Rule[4])",
+    "review": "would require holding the bracelet after translation with d[12] clear, outside ordinary progression",
+    "conditions": [
+     [
+      "+017e64",
+      "If((((d[10] == 1) && (MainActor.DistanceToPerso(iClairevoyante) < 4)) && (AbsoluteValue(MainActor.GetAngleAroundZToPerso(Me)) < 45)))"
+     ],
+     [
+      "+017f1c",
+      "If((JustPressedBut(Button_Paf) && (iRemoteGiveTapis.d[3] == 0)))"
+     ],
+     [
+      "+017f6c",
+      "If((IsInComport(MainActor, Kim1.Rule[1]) || IsInComport(MainActor, Kim1.Rule[58])))"
+     ],
+     [
+      "-017fb4",
+      "If((IsValidObject(MainActor.d[18]) && (((MainActor.d[18] == iPetal1) || (MainActor.d[18] == iTornTissue)) || (MainActor.d[18] == iFlower))))"
+     ],
+     [
+      "+0182fc",
+      "If(IsValidObject(MainActor.d[18]))"
+     ],
+     [
+      "+01832c",
+      "If((MainActor.d[18] == iBracelet))"
+     ],
+     [
+      "-018364",
+      "If((((d[11] == 0) && (d[12] == 0)) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-018414",
+      "If(((d[13] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-01848c",
+      "If(((d[12] == 1) && (Global.d[28] == 0)))"
+     ],
+     [
+      "-018504",
+      "If(((d[12] == 1) && (Global.d[28] == 1)))"
+     ],
+     [
+      "-01857c",
+      "If(((d[11] == 1) && (Global.d[28] == 0)))"
+     ]
+    ]
+   },
+   "jardin/1101+0198bc": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-01944c",
+     "-01961c",
+     "+0197ac",
+     "+0197e4"
+    ],
+    "following": "0198d4 RunDialog('clairevoyante_readflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-01944c",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-01961c",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+0197ac",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "+0197e4",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   },
+   "jardin/1101+0199c4": {
+    "rule": "mClairevoyante.Rule[2]",
+    "path": [
+     "-01944c",
+     "-01961c",
+     "+0197ac",
+     "-0197e4"
+    ],
+    "following": "0199dc RunDialog('clairevoyante_plasticflower', 1)",
+    "review": "next statement starts the dialogue",
+    "conditions": [
+     [
+      "-01944c",
+      "If((iRemoteGiveTapis.d[0] == iFeather))"
+     ],
+     [
+      "-01961c",
+      "If((iRemoteGiveTapis.d[0] == iBracelet))"
+     ],
+     [
+      "+0197ac",
+      "If((iRemoteGiveTapis.d[0] == iFlower1))"
+     ],
+     [
+      "-0197e4",
+      "If((Global.d[42] == 0))"
+     ]
+    ]
+   },
+   "jardin/1101+05adc4": {
+    "rule": "mLBJardin.Rule[3]",
+    "path": [
+     "+05a920",
+     "-05a998",
+     "-05a9f0",
+     "-05aa48"
+    ],
+    "following": "05addc ChangeMyComport(mLBJardin.Rule[5])",
+    "previous": "level:1101+05a908@045918f8",
+    "review": "confirmed missing fallback, see parity-basket.md for the correction",
+    "conditions": [
+     [
+      "+05a920",
+      "If(((Global.d[46] == 3) && IsValidObject(MainActor.d[18])))"
+     ],
+     [
+      "-05a998",
+      "If((MainActor.d[14] == iEmptyBottle))"
+     ],
+     [
+      "-05a9f0",
+      "If((MainActor.d[14] == iEmptyCase))"
+     ],
+     [
+      "-05aa48",
+      "If((MainActor.d[14] == iPetal1))"
+     ]
+    ]
+   },
+   "village/1101+022fc0": {
+    "rule": "mMadameParapluie.Rule[3]",
+    "path": [
+     "-022d2c",
+     "-022ddc",
+     "-022e8c"
+    ],
+    "following": "022fd8 ChangeMyComport(mMadameParapluie.Rule[2])",
+    "previous": "level:1101+022d1c@04559d0c",
+    "review": "remaining branch transfers to Rule[4], which covers all arms",
+    "conditions": [
+     [
+      "-022d2c",
+      "If(((Global.d[62] == 0) && (Global.d[46] == 2)))"
+     ],
+     [
+      "-022ddc",
+      "If(((Global.d[63] == 0) && (Global.d[46] == 4)))"
+     ],
+     [
+      "-022e8c",
+      "If(((Global.d[64] == 0) && (Global.d[46] == 5)))"
+     ]
+    ]
+   },
+   "village/1101+023644": {
+    "rule": "mMadameParapluie.Rule[4]",
+    "path": null,
+    "following": "02365c ChangeMyComport(mMadameParapluie.Rule[2])",
+    "previous": "level:1101+023000@04559ff0",
+    "review": "preceding script covers all arms"
+   },
+   "village/1101+0261d0": {
+    "rule": "mBonne3.Rule[5]",
+    "path": [
+     "-026034",
+     "-02607c",
+     "-0260c4",
+     "-02610c"
+    ],
+    "following": "0261e8 ChangeMyComport(mBonne3.Rule[3])",
+    "previous": "level:1101+025fc4@0455cfb4",
+    "review": "all outcomes 1 to 4 of RandomInt(1,5) covered",
+    "conditions": [
+     [
+      "-026034",
+      "If((d[7] == 1))"
+     ],
+     [
+      "-02607c",
+      "If((d[7] == 2))"
+     ],
+     [
+      "-0260c4",
+      "If((d[7] == 3))"
+     ],
+     [
+      "-02610c",
+      "If((d[7] == 4))"
+     ]
+    ]
+   },
+   "village/1101+027d50": {
+    "rule": "mMNP.Rule[3]",
+    "path": [
+     "-02795c",
+     "-027a04",
+     "-027aac",
+     "-027b7c",
+     "-027bc4"
+    ],
+    "following": "027d68 ChangeMyComport(mMNP.Rule[4])",
+    "previous": "level:1101+02795c@0455e94c",
+    "review": "both outcomes of RandomInt(1,d[6]) covered, instance d[6] starts at 3 and only assigned 3",
+    "conditions": [
+     [
+      "-02795c",
+      "If(((Global.d[46] == 2) && (d[8] == 0)))"
+     ],
+     [
+      "-027a04",
+      "If(((Global.d[46] == 5) && (d[10] == 0)))"
+     ],
+     [
+      "-027aac",
+      "If(((Global.d[46] == 1) && (d[9] == 0)))"
+     ],
+     [
+      "-027b7c",
+      "If((d[3] == 1))"
+     ],
+     [
+      "-027bc4",
+      "If((d[3] == 2))"
+     ]
+    ]
+   },
+   "village/1101+02b100": {
+    "rule": "mLadyCafe.Rule[2]",
+    "path": null,
+    "following": "02b118 ChangeMyComport(mLadyCafe.Rule[5])",
+    "previous": "level:1101+02ae58@04561e48",
+    "review": "preceding script covers all arms"
+   },
+   "village/1101+0331cc": {
+    "rule": "mKidsBall.Rule[2]",
+    "path": null,
+    "following": "0331e4 ChangeMyComport(mKidsBall.Rule[3])",
+    "previous": "level:1101+032d9c@04569d8c",
+    "review": "preceding script covers all arms"
+   },
+   "village/1101+0339d4": {
+    "rule": "mKidsBall.Rule[5]",
+    "path": null,
+    "following": "0339ec Action_WaitEndOfAnim",
+    "previous": "level:1101+0334c4@0456a4b4",
+    "review": "preceding script covers all arms"
+   },
+   "village/1101+0398e4": {
+    "rule": "mLBVillage.Rule[2]",
+    "path": null,
+    "following": "0398fc ChangeMyComport(mLBVillage.Rule[5])",
+    "previous": "level:1101+039460@04570450",
+    "review": "preceding script covers all arms"
+   },
+   "village/1101+03abac": {
+    "rule": "mLBVillage.Rule[8]",
+    "path": null,
+    "following": "03abc4 ChangeMyComport(mLBVillage.Rule[5])",
+    "previous": "level:1101+03a8a0@04571890",
+    "review": "preceding script covers all arms"
+   }
+  }
+ }
+}

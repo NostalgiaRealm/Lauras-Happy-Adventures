@@ -40,6 +40,7 @@ async function launch(d){
     error,log:message=>{if(d.debug)send('log',{message});},
     fileOpen:path=>{lastFile=path;},
     cinematic:token=>send('skip',{token}),
+    caption:text=>send('caption',{text}),
     clearAudio:()=>send('clearAudio'),
     audio:(bytes,rate,channels,bits)=>{
       soundBytes+=bytes.length;
@@ -114,7 +115,7 @@ self.onmessage=async e=>{
     if(d.kind==='key'){
       const scan=scanCodes[d.code];if(!scan)return;
       if(!!h.keys[scan]!==d.down){
-        if(d.down && d.code==='Enter' && h.lastFrame?.editing && h.lastFrame.name)
+        if(d.down && (d.code==='Enter'||d.code==='NumpadEnter') && h.lastFrame?.editing && h.lastFrame.name)
           h.pendingLoad=h.loadBarrier('intro');
         h.key(scan,d.down,d.letter);
         const queue=h.touchKeyEdges.get(scan)||[];

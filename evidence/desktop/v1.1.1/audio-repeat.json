@@ -1,0 +1,556 @@
+{
+  "version": "1.1.1",
+  "host": "Fedora release 45 (Forty Five)",
+  "isolation": "bubblewrap 0.13.1",
+  "runs": [
+    {
+      "target": "win",
+      "status": "passed",
+      "runtime": {
+        "files": 912,
+        "sha256": "ddbc26938b44b51e028cacf755bb0aa1706ed6310cb8d8c5ae0adbd12dbcb250"
+      },
+      "applicationVersion": "1.1.1",
+      "asarSha256": "915eaeefdc960ecc9ddce1c4b7d884a0f2736c18991bc1a5bf494374f0facd0a",
+      "profiles": {
+        "de-p3": "p3",
+        "de": "efg",
+        "en-GB-p3": "p3",
+        "en-GB": "efg",
+        "en-US": "esus",
+        "es": "esus",
+        "fr-p3": "p3",
+        "fr": "efg",
+        "it": "nlit",
+        "nl": "nlit",
+        "pt-BR": "nlit",
+        "pt-PT": "nlit"
+      },
+      "executableSha256": "59783b482e46c117b8281ab7ef9de8417304a75a626f30a8c5c38ba7b112fd05",
+      "executable": "PE32+ executable for MS Windows 10.00 (GUI), x86-64, 15 sections",
+      "wine": "wine-11.23 (Staging)",
+      "peVersion": {
+        "FileVersion": "1.1.1",
+        "OriginalFilename": "",
+        "ProductName": "Laura's Happy Adventures",
+        "ProductVersion": "1.1.1.0",
+        "binaryFileVersion": "1.1.1.0",
+        "binaryProductVersion": "1.1.1.0"
+      },
+      "archive": "Lauras-Happy-Adventures-1.1.1-win-x64.zip",
+      "bytes": 921294162,
+      "sha256": "c4628617840fd09a1f97a1db5c3d9ff2d8d2901d8c3607cc271e6e0247461cbf",
+      "command": [
+        "wine",
+        "/game/Lauras-Happy-Adventures.exe"
+      ],
+      "profile": "de-p3",
+      "initialHomeEntries": [],
+      "launches": [
+        {
+          "mode": "fresh",
+          "start": "2026-12-16T01:54:50.139+00:00",
+          "sink": "laura_release_1_1_1_win_replay",
+          "screen": ":946",
+          "rendererThreadLimit": 2,
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-16T01:56:59.688+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "98ccdd2b149d88f1ce9a9b741fb24fdb0a30d55f2ad6ecc494f4d1dacffb7a52"
+        }
+      ],
+      "actions": [
+        {
+          "time": "2026-12-16T01:54:55.642+00:00",
+          "mode": "fresh",
+          "action": "wait:8100"
+        },
+        {
+          "time": "2026-12-16T01:55:03.843+00:00",
+          "mode": "fresh",
+          "action": "shot:ready-fresh",
+          "sha256": "fc354d97f5697db2849b718f6134df9ae7ade6cdcc2e1311e87caf1ba976dcf1"
+        },
+        {
+          "time": "2026-12-16T01:55:07.965+00:00",
+          "mode": "fresh",
+          "action": "Down:260"
+        },
+        {
+          "time": "2026-12-16T01:55:08.469+00:00",
+          "mode": "fresh",
+          "action": "wait:350"
+        },
+        {
+          "time": "2026-12-16T01:55:08.819+00:00",
+          "mode": "fresh",
+          "action": "Up:260"
+        },
+        {
+          "time": "2026-12-16T01:55:09.322+00:00",
+          "mode": "fresh",
+          "action": "wait:950"
+        },
+        {
+          "time": "2026-12-16T01:55:10.369+00:00",
+          "mode": "fresh",
+          "action": "shot:chooser",
+          "sha256": "5f0ff92eecd5e28c987a91d6ae49eee7853a883af10d16c0dc065cc933bdcebb"
+        },
+        {
+          "time": "2026-12-16T01:55:10.369+00:00",
+          "mode": "fresh",
+          "action": "click:658:604"
+        },
+        {
+          "time": "2026-12-16T01:55:10.851+00:00",
+          "mode": "fresh",
+          "action": "wait:19000"
+        },
+        {
+          "time": "2026-12-16T01:55:29.972+00:00",
+          "mode": "fresh",
+          "action": "shot:menu",
+          "sha256": "404ea1f21a68989f8cd4f8b12d67bb92a136008d69c896aab91cc63b05a14b6f"
+        },
+        {
+          "time": "2026-12-16T01:55:29.972+00:00",
+          "mode": "fresh",
+          "action": "Down:240"
+        },
+        {
+          "time": "2026-12-16T01:55:30.457+00:00",
+          "mode": "fresh",
+          "action": "wait:950"
+        },
+        {
+          "time": "2026-12-16T01:55:31.528+00:00",
+          "mode": "fresh",
+          "action": "shot:replay",
+          "sha256": "0d9e211554bfa04db69d7150f7f66915832cfc3c3cef24c29eae07cca82238bb"
+        },
+        {
+          "time": "2026-12-16T01:55:31.528+00:00",
+          "mode": "fresh",
+          "action": "click:1183:123:925"
+        },
+        {
+          "time": "2026-12-16T01:55:32.775+00:00",
+          "mode": "fresh",
+          "action": "wait:1150"
+        },
+        {
+          "time": "2026-12-16T01:55:34.036+00:00",
+          "mode": "fresh",
+          "action": "shot:native-settings",
+          "sha256": "1362c6fe231cb4a57d0550daba08499d2336cee8063ccf165b3bf5cfe9a95215"
+        },
+        {
+          "time": "2026-12-16T01:55:34.037+00:00",
+          "mode": "fresh",
+          "action": "Escape:325"
+        },
+        {
+          "time": "2026-12-16T01:55:34.606+00:00",
+          "mode": "fresh",
+          "action": "wait:620"
+        },
+        {
+          "time": "2026-12-16T01:55:35.351+00:00",
+          "mode": "fresh",
+          "action": "shot:replay-selected",
+          "sha256": "4ed7bbe1362c06e31f0679c3527c0c458517fa14d6bafb255d947e9cf2ac179e"
+        },
+        {
+          "time": "2026-12-16T01:55:38.406+00:00",
+          "mode": "fresh",
+          "action": "audio:intro-native:76"
+        },
+        {
+          "time": "2026-12-16T01:55:38.408+00:00",
+          "mode": "fresh",
+          "action": "Return:480"
+        },
+        {
+          "time": "2026-12-16T01:55:39.138+00:00",
+          "mode": "fresh",
+          "action": "wait:47000"
+        },
+        {
+          "time": "2026-12-16T01:56:26.248+00:00",
+          "mode": "fresh",
+          "action": "shot:intro-native",
+          "sha256": "75aa71c758b4def34cb5ac8298766ba4ea28e278234c4261f0839a663dedaed1"
+        },
+        {
+          "time": "2026-12-16T01:56:59.501+00:00",
+          "mode": "fresh",
+          "action": "Alt_L+F4:510"
+        }
+      ],
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_1_1_1_win_replay",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "b400accca6fa627e31fc48f13d1d9c48a028d7c455079b6afe46590770761a67",
+          "leftChannelAllZero220SampleWindowFraction": 0.0058,
+          "peak_dBFS": -7.47,
+          "rms_dBFS": -27.28,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 47.133,
+              "normalized_envelope_correlation": 0.9312
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 41.79,
+              "normalized_envelope_correlation": 0.3345
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 65.925,
+              "normalized_envelope_correlation": 0.3538
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 47.482,
+              "normalized_envelope_correlation": 0.3201
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 47.133,
+            "endSec": 53.946,
+            "framesPerWindow": 220,
+            "windows": 682,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "pcmAudit": {
+            "rateHz": 22050,
+            "frames": 1674036,
+            "minFrames": 220,
+            "runs": [
+              {
+                "startFrame": 9415,
+                "frames": 9880,
+                "startSec": 0.42698,
+                "durationMs": 448.073,
+                "before20msDBFS": -51.47,
+                "after20msDBFS": -53.91
+              }
+            ],
+            "clip": {
+              "name": "p3-German-2.wav",
+              "onsetFrame": 1039283,
+              "framesAt44100": 300464,
+              "pcmSha256": "ab13af090dc205109334bc992615ffc247fada656073631b150ea5b12a0c3267"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "target": "linux",
+      "status": "passed",
+      "runtime": {
+        "files": 912,
+        "sha256": "ddbc26938b44b51e028cacf755bb0aa1706ed6310cb8d8c5ae0adbd12dbcb250"
+      },
+      "applicationVersion": "1.1.1",
+      "asarSha256": "915eaeefdc960ecc9ddce1c4b7d884a0f2736c18991bc1a5bf494374f0facd0a",
+      "profiles": {
+        "de-p3": "p3",
+        "de": "efg",
+        "en-GB-p3": "p3",
+        "en-GB": "efg",
+        "en-US": "esus",
+        "es": "esus",
+        "fr-p3": "p3",
+        "fr": "efg",
+        "it": "nlit",
+        "nl": "nlit",
+        "pt-BR": "nlit",
+        "pt-PT": "nlit"
+      },
+      "executableSha256": "987e306bbab3d7d377a08d336a4002de3edaf790e4cfd2e941546fa6f21e1256",
+      "executable": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, for GNU/Linux 3.2.0, BuildID[sha1]=f7c6c789985dc5936cbc4e9182629c73523cb280, stripped",
+      "archive": "Lauras-Happy-Adventures-1.1.1-linux-x64.tar.gz",
+      "bytes": 884202352,
+      "sha256": "9811f7ce6c267405ea7904f35b32935da4e89cbf15cf68f3cf63b797529a15ba",
+      "command": [
+        "/game/lauras-happy-adventures"
+      ],
+      "profile": "en-GB-p3",
+      "initialHomeEntries": [],
+      "launches": [
+        {
+          "mode": "fresh",
+          "start": "2026-12-16T01:57:09.677+00:00",
+          "sink": "laura_release_1_1_1_linux_replay",
+          "screen": ":947",
+          "rendererThreadLimit": 2,
+          "cpus": [
+            10,
+            11
+          ],
+          "nice": 10,
+          "end": "2026-12-16T01:59:33.837+00:00",
+          "status": 0,
+          "interfaces": [
+            "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+          ],
+          "logSha256": "f1c5b51367fe34b50abed0d40c9e806acac418080aeec72bfa1df1a88523b4e1"
+        }
+      ],
+      "actions": [
+        {
+          "time": "2026-12-16T01:57:32.619+00:00",
+          "mode": "fresh",
+          "action": "wait:1800"
+        },
+        {
+          "time": "2026-12-16T01:57:34.515+00:00",
+          "mode": "fresh",
+          "action": "shot:ready-fresh",
+          "sha256": "da0250ede25936f076887ac000436d3b81b86843597c72c539e5b09cee35088a"
+        },
+        {
+          "time": "2026-12-16T01:57:43.504+00:00",
+          "mode": "fresh",
+          "action": "Down"
+        },
+        {
+          "time": "2026-12-16T01:57:43.876+00:00",
+          "mode": "fresh",
+          "action": "Up"
+        },
+        {
+          "time": "2026-12-16T01:57:44.247+00:00",
+          "mode": "fresh",
+          "action": "Up"
+        },
+        {
+          "time": "2026-12-16T01:57:44.620+00:00",
+          "mode": "fresh",
+          "action": "Up"
+        },
+        {
+          "time": "2026-12-16T01:57:44.993+00:00",
+          "mode": "fresh",
+          "action": "wait:950"
+        },
+        {
+          "time": "2026-12-16T01:57:46.045+00:00",
+          "mode": "fresh",
+          "action": "shot:chooser",
+          "sha256": "0150d6361accb795961c2fdcc5325ec8f67c4741887049c1ab728f189723a106"
+        },
+        {
+          "time": "2026-12-16T01:57:46.045+00:00",
+          "mode": "fresh",
+          "action": "click:667:550"
+        },
+        {
+          "time": "2026-12-16T01:57:46.527+00:00",
+          "mode": "fresh",
+          "action": "wait:16000"
+        },
+        {
+          "time": "2026-12-16T01:58:02.637+00:00",
+          "mode": "fresh",
+          "action": "shot:menu",
+          "sha256": "e1f16591fb85ba581584ea07dba00248ac3dbb4e663379e436c64c8670c64cec"
+        },
+        {
+          "time": "2026-12-16T01:58:02.637+00:00",
+          "mode": "fresh",
+          "action": "Down:240"
+        },
+        {
+          "time": "2026-12-16T01:58:03.122+00:00",
+          "mode": "fresh",
+          "action": "wait:950"
+        },
+        {
+          "time": "2026-12-16T01:58:04.193+00:00",
+          "mode": "fresh",
+          "action": "shot:replay",
+          "sha256": "dac14973fbc963bb1d39dd703f2c2011b1490b2ebb081b5df9b73f343ad7d650"
+        },
+        {
+          "time": "2026-12-16T01:58:04.193+00:00",
+          "mode": "fresh",
+          "action": "click:1188:94:925"
+        },
+        {
+          "time": "2026-12-16T01:58:05.440+00:00",
+          "mode": "fresh",
+          "action": "wait:1150"
+        },
+        {
+          "time": "2026-12-16T01:58:06.682+00:00",
+          "mode": "fresh",
+          "action": "shot:native-settings",
+          "sha256": "bccf52689548489d8cc9b788272d9a0191788f4a253654a099cf91d30f8934ee"
+        },
+        {
+          "time": "2026-12-16T01:58:06.682+00:00",
+          "mode": "fresh",
+          "action": "Escape:325"
+        },
+        {
+          "time": "2026-12-16T01:58:07.251+00:00",
+          "mode": "fresh",
+          "action": "wait:620"
+        },
+        {
+          "time": "2026-12-16T01:58:07.981+00:00",
+          "mode": "fresh",
+          "action": "shot:replay-selected",
+          "sha256": "2fe565cf1d90b91a3c45976e8c7d439d2b063906b77aa699175f50d5a73012cf"
+        },
+        {
+          "time": "2026-12-16T01:58:12.762+00:00",
+          "mode": "fresh",
+          "action": "audio:intro-native:76"
+        },
+        {
+          "time": "2026-12-16T01:58:12.763+00:00",
+          "mode": "fresh",
+          "action": "Return:480"
+        },
+        {
+          "time": "2026-12-16T01:58:13.491+00:00",
+          "mode": "fresh",
+          "action": "wait:47000"
+        },
+        {
+          "time": "2026-12-16T01:59:00.582+00:00",
+          "mode": "fresh",
+          "action": "shot:intro-native",
+          "sha256": "e54586f5d3ef1e6f9f84bdfcac641d1698441582051a8b0ca0ffa1c291a8ccdc"
+        },
+        {
+          "time": "2026-12-16T01:59:33.479+00:00",
+          "mode": "fresh",
+          "action": "WM_DELETE_WINDOW"
+        }
+      ],
+      "audio": [
+        {
+          "stage": "intro-native",
+          "sink": "laura_release_1_1_1_linux_replay",
+          "format": "stereo s16le 22050 Hz",
+          "seconds": 75.92,
+          "sha256": "35b009f54d4a3075311fbf65e16eba0d47765c786d2cb71dfd00fb80d12d6ad4",
+          "leftChannelAllZero220SampleWindowFraction": 0.0669,
+          "peak_dBFS": -9.8,
+          "rms_dBFS": -30.27,
+          "correlation": [
+            {
+              "clip": "p3-German-2.wav",
+              "onset_s": 66.045,
+              "normalized_envelope_correlation": 0.3518
+            },
+            {
+              "clip": "p3-English-2.wav",
+              "onset_s": 53.199,
+              "normalized_envelope_correlation": 0.9493
+            },
+            {
+              "clip": "p3-French-2.wav",
+              "onset_s": 57.16,
+              "normalized_envelope_correlation": 0.2554
+            },
+            {
+              "clip": "esus-US-2.wav",
+              "onset_s": 67.831,
+              "normalized_envelope_correlation": 0.2851
+            }
+          ],
+          "matched": true,
+          "speechWindow": {
+            "startSec": 42,
+            "endSec": 53,
+            "framesPerWindow": 220,
+            "windows": 1102,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "afterOpeningLoad": {
+            "startSec": 10,
+            "endSec": 75,
+            "framesPerWindow": 220,
+            "windows": 6514,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "locatedPhrase": {
+            "startSec": 53.199,
+            "endSec": 59.874,
+            "framesPerWindow": 220,
+            "windows": 669,
+            "allZeroBothChannels": 0,
+            "transitions": 0
+          },
+          "pcmAudit": {
+            "rateHz": 22050,
+            "frames": 1674036,
+            "minFrames": 220,
+            "runs": [
+              {
+                "startFrame": 0,
+                "frames": 230,
+                "startSec": 0.0,
+                "durationMs": 10.431,
+                "before20msDBFS": null,
+                "after20msDBFS": -55.26
+              },
+              {
+                "startFrame": 33261,
+                "frames": 112102,
+                "startSec": 1.50844,
+                "durationMs": 5083.991,
+                "before20msDBFS": -50.8,
+                "after20msDBFS": -52.03
+              }
+            ],
+            "clip": {
+              "name": "p3-English-2.wav",
+              "onsetFrame": 1173038,
+              "framesAt44100": 294376,
+              "pcmSha256": "915af9dc6cdf1bcbb52b8f433cd4c0aaa59a9f26d4e3d200909b8303cc38dc68"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -38,7 +38,7 @@ if __name__=='__main__':
     args=argparse.ArgumentParser()
     args.add_argument('--stage-only',action='store_true')
     if not args.parse_args().stage_only:
-        for step in (['tools/coverage.py'],['tools/pack-assets.py','--p3'],['tools/shared.py','--reads','tools/reads-p3.json','--report','evidence/parity/integration'],*(
+        for step in (['tools/coverage.py'],['tools/pack-assets.py','--p3'],['tools/shared.py','--reads','tools/reads-p3.json','--report','evidence/parity/integration'],['tools/pigeon.py','build/shared'],*(
                 ['tools/recomp/build.py','--family',k,'--asyncify'] for k in ('efg','esus','nlit','p3')),['tools/engine-pack.py','--p3']):
             compiler=root/'work/build-tools/compiler/bin/python'
             executable=shutil.which('python3') or sys.executable

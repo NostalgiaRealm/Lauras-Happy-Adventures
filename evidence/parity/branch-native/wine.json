@@ -1,0 +1,946 @@
+{
+ "evidence": "Selected voice IDs observed in existing Wine sessions. Other characters can use the same resources. These are independent checks of sample order, not claims about which callbacks ran.",
+ "units": "Index references are zero-based. Observations use [ms, resource], requests [key, event, resource].",
+ "profiles": 13,
+ "trials": 17,
+ "requests": 45,
+ "matches": [
+  {
+   "profile": "en-GB",
+   "source": "evidence/parity/retail/probe.json",
+   "sha256": "bbcc8c472f48f7b6f005c5c784a8defb96d5b1608736193e9710799f2b631b51",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    388
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_oui#1",
+     "3rdfloor/mtommy_acceptehistoire#1",
+     "3rdfloor/mtommy_acceptehistoire2#1"
+    ]
+   ],
+   "voiceIndices": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "observed": [
+    [
+     369179,
+     "0027007b"
+    ],
+    [
+     375188,
+     "00290006"
+    ],
+    [
+     377829,
+     "0027007c"
+    ],
+    [
+     392360,
+     "00290007"
+    ],
+    [
+     399121,
+     "0027007d"
+    ]
+   ],
+   "nearbySceneMs": [
+    371447,
+    371710,
+    381728,
+    396995,
+    396995
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_oui#1",
+     "00280011",
+     "0027007b"
+    ],
+    [
+     "3rdfloor/mtommy_acceptehistoire",
+     "00280021",
+     "00290006"
+    ],
+    [
+     "3rdfloor/mtommy_acceptehistoire#1",
+     "00280012",
+     "0027007c"
+    ],
+    [
+     "3rdfloor/mtommy_acceptehistoire2",
+     "00280022",
+     "00290007"
+    ],
+    [
+     "3rdfloor/mtommy_acceptehistoire2#1",
+     "00280013",
+     "0027007d"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-GB",
+   "source": "evidence/parity/retail/probe.json",
+   "sha256": "bbcc8c472f48f7b6f005c5c784a8defb96d5b1608736193e9710799f2b631b51",
+   "scene": "2etage",
+   "x86PathIndices": [
+    191
+   ],
+   "paths": [
+    [
+     "2etage/mere_introrepetehistoire#1",
+     "2etage/mere_repetehistoire#2",
+     "2etage/mere_intrononhistoire#1",
+     "2etage/mere_refusehistoire#1"
+    ]
+   ],
+   "voiceIndices": [
+    152,
+    153,
+    154,
+    155
+   ],
+   "observed": [
+    [
+     4166149,
+     "00270102"
+    ],
+    [
+     4169507,
+     "00250029"
+    ],
+    [
+     4188547,
+     "002700fd"
+    ],
+    [
+     4192812,
+     "0025002a"
+    ]
+   ],
+   "nearbySceneMs": [
+    4165942,
+    4168518,
+    4188389,
+    4191062
+   ],
+   "x86Requests": [
+    [
+     "2etage/mere_introrepetehistoire#1",
+     "0020003d",
+     "00270102"
+    ],
+    [
+     "2etage/mere_repetehistoire",
+     "00200009",
+     "00250029"
+    ],
+    [
+     "2etage/mere_intrononhistoire#1",
+     "0020003c",
+     "002700fd"
+    ],
+    [
+     "2etage/mere_refusehistoire",
+     "00200008",
+     "0025002a"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-GB",
+   "source": "evidence/parity/retail/probe.json",
+   "sha256": "bbcc8c472f48f7b6f005c5c784a8defb96d5b1608736193e9710799f2b631b51",
+   "scene": "2etage",
+   "x86PathIndices": [
+    171
+   ],
+   "paths": [
+    [
+     "2etage/mere_intrononbebe#1",
+     "2etage/mere_nonbebe#1",
+     "2etage/mere_introouibebe#1",
+     "2etage/mere_continuebebe#1"
+    ]
+   ],
+   "voiceIndices": [
+    160,
+    161,
+    162,
+    163,
+    164
+   ],
+   "observed": [
+    [
+     4245825,
+     "002700b9"
+    ],
+    [
+     4249035,
+     "0025001d"
+    ],
+    [
+     4272787,
+     "002700b8"
+    ],
+    [
+     4274856,
+     "0025001e"
+    ],
+    [
+     4292224,
+     "002700ba"
+    ]
+   ],
+   "nearbySceneMs": [
+    4245610,
+    4248970,
+    4272605,
+    4275881,
+    4297139
+   ],
+   "x86Requests": [
+    [
+     "2etage/mere_intrononbebe#1",
+     "00200040",
+     "002700b9"
+    ],
+    [
+     "2etage/mere_nonbebe",
+     "0020000c",
+     "0025001d"
+    ],
+    [
+     "2etage/mere_introouibebe#1",
+     "0020003f",
+     "002700b8"
+    ],
+    [
+     "2etage/mere_continuebebe",
+     "0020000d",
+     "0025001e"
+    ],
+    [
+     "2etage/mere_continuebebe#1",
+     "00200041",
+     "002700ba"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "fr",
+   "source": "evidence/parity/retail/resume-before-credits-fr.json",
+   "sha256": "fb16a4f304362399d9319502de79f1321797793c3641f67785eab2f36a010d6d",
+   "scene": "2etage",
+   "x86PathIndices": [
+    277
+   ],
+   "paths": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "2etage/mgrandpere_discoursmusicbox#1"
+    ]
+   ],
+   "voiceIndices": [
+    6,
+    8
+   ],
+   "observed": [
+    [
+     49773,
+     "00270075"
+    ],
+    [
+     58002,
+     "002a0017"
+    ]
+   ],
+   "nearbySceneMs": [
+    46703,
+    63861
+   ],
+   "x86Requests": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "00200031",
+     "00270075"
+    ],
+    [
+     "2etage/mgrandpere_discoursmusicbox",
+     "0020005e",
+     "002a0017"
+    ]
+   ],
+   "interleaved": [
+    [
+     52934,
+     "00250000"
+    ]
+   ]
+  },
+  {
+   "profile": "de",
+   "source": "evidence/parity/retail/resume-before-credits-de.json",
+   "sha256": "46f868b53405f48fd67ccdb91d8c05126780dc7d2a3dc2643a1026b42f0c492c",
+   "scene": "2etage",
+   "x86PathIndices": [
+    277
+   ],
+   "paths": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "2etage/mgrandpere_discoursmusicbox#1"
+    ]
+   ],
+   "voiceIndices": [
+    10,
+    12
+   ],
+   "observed": [
+    [
+     50541,
+     "00270075"
+    ],
+    [
+     58442,
+     "002a0017"
+    ]
+   ],
+   "nearbySceneMs": [
+    47395,
+    64390
+   ],
+   "x86Requests": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "00200031",
+     "00270075"
+    ],
+    [
+     "2etage/mgrandpere_discoursmusicbox",
+     "0020005e",
+     "002a0017"
+    ]
+   ],
+   "interleaved": [
+    [
+     52526,
+     "00250000"
+    ]
+   ]
+  },
+  {
+   "profile": "en-US",
+   "source": "evidence/parity/retail/en-US.json",
+   "sha256": "150b5bb1d723a16dfc7ae0e85c5c355f0645bb75f5ec4e6ce70ed68fdbd75024",
+   "scene": "village",
+   "x86PathIndices": [
+    883
+   ],
+   "paths": [
+    [
+     "village/mfruitiere_introemptybottle#1",
+     "village/mfruitiere_introemptybottlebeta#1",
+     "village/mfruitiere_emptybottle#1"
+    ]
+   ],
+   "voiceIndices": [
+    28,
+    29,
+    30
+   ],
+   "observed": [
+    [
+     1502423,
+     "00270114"
+    ],
+    [
+     1503692,
+     "00270090"
+    ],
+    [
+     1507859,
+     "002b0005"
+    ]
+   ],
+   "nearbySceneMs": [
+    1501341,
+    1504235,
+    1504580
+   ],
+   "x86Requests": [
+    [
+     "village/mfruitiere_introemptybottle#1",
+     "0014000a",
+     "00270114"
+    ],
+    [
+     "village/mfruitiere_introemptybottlebeta#1",
+     "0014000d",
+     "00270090"
+    ],
+    [
+     "village/mfruitiere_emptybottle",
+     "00140023",
+     "002b0005"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-US",
+   "source": "evidence/parity/retail/maid-us.json",
+   "sha256": "356c033eb562d95ebb74575c8d3568f3f57e53bd54a11781a6423113b49341c7",
+   "scene": "1etage",
+   "x86PathIndices": [
+    37,
+    63
+   ],
+   "paths": [
+    [
+     "1etage/bonne_introrecoitlelait#1"
+    ],
+    [
+     "1etage/bonne_recoitlelait#1"
+    ]
+   ],
+   "voiceIndices": [
+    2,
+    3
+   ],
+   "observed": [
+    [
+     54492,
+     "002700e8"
+    ],
+    [
+     59023,
+     "00280013"
+    ]
+   ],
+   "nearbySceneMs": [
+    54168,
+    58642
+   ],
+   "x86Requests": [
+    [
+     "1etage/bonne_introrecoitlelait#1",
+     "001b0009",
+     "002700e8"
+    ],
+    [
+     "1etage/bonne_recoitlelait",
+     "001b001c",
+     "00280013"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "es",
+   "source": "evidence/parity/retail/maid-es.json",
+   "sha256": "52dd3a9e5747d1f34eb5e6d255280265bce2428e599e561f9d7dbfe1f704875f",
+   "scene": "1etage",
+   "x86PathIndices": [
+    37,
+    63
+   ],
+   "paths": [
+    [
+     "1etage/bonne_introrecoitlelait#1"
+    ],
+    [
+     "1etage/bonne_recoitlelait#1"
+    ]
+   ],
+   "voiceIndices": [
+    0,
+    1
+   ],
+   "observed": [
+    [
+     42007,
+     "002700e8"
+    ],
+    [
+     45897,
+     "00280013"
+    ]
+   ],
+   "nearbySceneMs": [
+    41705,
+    46384
+   ],
+   "x86Requests": [
+    [
+     "1etage/bonne_introrecoitlelait#1",
+     "001b0009",
+     "002700e8"
+    ],
+    [
+     "1etage/bonne_recoitlelait",
+     "001b001c",
+     "00280013"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "nl",
+   "source": "evidence/parity/retail/nl-gems-583.json",
+   "sha256": "a150e73b383bc313f63ddb3cca7727714e9ae637ec60d77878a136c5ff6b4c55",
+   "scene": "2etage",
+   "x86PathIndices": [
+    277
+   ],
+   "paths": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "2etage/mgrandpere_discoursmusicbox#1"
+    ]
+   ],
+   "voiceIndices": [
+    26,
+    27
+   ],
+   "observed": [
+    [
+     1384595,
+     "00270075"
+    ],
+    [
+     1393162,
+     "002a0017"
+    ]
+   ],
+   "nearbySceneMs": [
+    1381100,
+    1398161
+   ],
+   "x86Requests": [
+    [
+     "2etage/mgrandpere_recoitlamusicbox#1",
+     "00260031",
+     "00270075"
+    ],
+    [
+     "2etage/mgrandpere_discoursmusicbox",
+     "0026005e",
+     "002a0017"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "it",
+   "source": "evidence/parity/retail/tommy-it.json",
+   "sha256": "4705493f3b90522423592b7f9a34f46f8614f25409569c11fbbb8145f009f985",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    385,
+    403
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars#1"
+    ]
+   ],
+   "voiceIndices": [
+    0,
+    1
+   ],
+   "observed": [
+    [
+     60264,
+     "002700af"
+    ],
+    [
+     71149,
+     "00290009"
+    ]
+   ],
+   "nearbySceneMs": [
+    60245,
+    71538
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1",
+     "001f0018",
+     "002700af"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars",
+     "001f0024",
+     "00290009"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "pt-PT",
+   "source": "evidence/parity/retail/pt-handoff.json",
+   "sha256": "aa32bf8fb5e627119b1821bc08d16bc0430534e6d1a65448111f4cbb25b79428",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    385,
+    403
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars#1"
+    ]
+   ],
+   "voiceIndices": [
+    4,
+    5
+   ],
+   "observed": [
+    [
+     108253,
+     "002700af"
+    ],
+    [
+     120333,
+     "00290009"
+    ]
+   ],
+   "nearbySceneMs": [
+    107212,
+    120347
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1",
+     "001f0018",
+     "002700af"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars",
+     "001f0024",
+     "00290009"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "pt-BR",
+   "source": "evidence/parity/retail/br-handoff.json",
+   "sha256": "3cb38578317da956f7dd7b27724422765bbb81cbb5d5ce5e5310599bc686910d",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    385,
+    403
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars#1"
+    ]
+   ],
+   "voiceIndices": [
+    4,
+    5
+   ],
+   "observed": [
+    [
+     90877,
+     "002700af"
+    ],
+    [
+     103055,
+     "00290009"
+    ]
+   ],
+   "nearbySceneMs": [
+    91913,
+    102835
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1",
+     "00070018",
+     "002700af"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars",
+     "00070024",
+     "00290009"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-BR",
+   "source": "evidence/parity/retail/enbr-handoff.json",
+   "sha256": "431c5061614944bf0023a5a0e0468bf53080e0c2176ca3095fb67c30f5b878d9",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    385,
+    403
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars#1"
+    ]
+   ],
+   "voiceIndices": [
+    0,
+    1
+   ],
+   "observed": [
+    [
+     53712,
+     "002700af"
+    ],
+    [
+     65753,
+     "00290009"
+    ]
+   ],
+   "nearbySceneMs": [
+    54644,
+    65557
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introrecoitbinoculars#1",
+     "00070018",
+     "002700af"
+    ],
+    [
+     "3rdfloor/mtommy_recoitbinoculars",
+     "00070024",
+     "00290009"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-GB-p3",
+   "source": "evidence/parity/retail/p3-milkflower.json",
+   "sha256": "22da239dffa3245243b8bdc4c8218bd7f6d42e5b17bae34b01b7b1bcefc3aad3",
+   "scene": "village",
+   "x86PathIndices": [
+    1138
+   ],
+   "paths": [
+    [
+     "village/mlaitier_introflower#1",
+     "village/mlaitier_flower#1"
+    ]
+   ],
+   "voiceIndices": [
+    10,
+    11,
+    12
+   ],
+   "observed": [
+    [
+     235781,
+     "002700a1"
+    ],
+    [
+     239568,
+     "002c000b"
+    ],
+    [
+     249414,
+     "0040005f"
+    ]
+   ],
+   "nearbySceneMs": [
+    235093,
+    235093,
+    252118
+   ],
+   "x86Requests": [
+    [
+     "village/mlaitier_introflower#1",
+     "0026001a",
+     "002700a1"
+    ],
+    [
+     "village/mlaitier_flower",
+     "00260038",
+     "002c000b"
+    ],
+    [
+     "village/mlaitier_flower#1",
+     "00270012",
+     "0040005f"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "en-GB-p3",
+   "source": "evidence/parity/retail/p3-offers.json",
+   "sha256": "928e2b217d996c5d7fc88b5a5b9a6035898e37c82967488c36ca0a00a1a4db5a",
+   "scene": "jardin",
+   "x86PathIndices": [
+    878
+   ],
+   "paths": [
+    [
+     "jardin/mfleuriste_introbinocularcaserep#1",
+     "jardin/mfleuriste_binocularcaserep#1"
+    ]
+   ],
+   "voiceIndices": [
+    14,
+    15,
+    16
+   ],
+   "observed": [
+    [
+     341557,
+     "00270087"
+    ],
+    [
+     345025,
+     "00260008"
+    ],
+    [
+     355746,
+     "0040005f"
+    ]
+   ],
+   "nearbySceneMs": [
+    341187,
+    342070,
+    358379
+   ],
+   "x86Requests": [
+    [
+     "jardin/mfleuriste_introbinocularcaserep#1",
+     "00270000",
+     "00270087"
+    ],
+    [
+     "jardin/mfleuriste_binocularcaserep",
+     "00230006",
+     "00260008"
+    ],
+    [
+     "jardin/mfleuriste_binocularcaserep#1",
+     "00270012",
+     "0040005f"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "fr-p3",
+   "source": "evidence/parity/retail/p3-late-fr.json",
+   "sha256": "608a05c875de60aefcd388a9f201e6c03a0331f696201e628f683a6c981bfe64",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    400
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introavecindice#1",
+     "3rdfloor/mtommy_avecindice#1"
+    ]
+   ],
+   "voiceIndices": [
+    0,
+    1
+   ],
+   "observed": [
+    [
+     55691,
+     "002700b0"
+    ],
+    [
+     61464,
+     "00290008"
+    ]
+   ],
+   "nearbySceneMs": [
+    56334,
+    64911
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introavecindice#1",
+     "002a0017",
+     "002700b0"
+    ],
+    [
+     "3rdfloor/mtommy_avecindice",
+     "002a0023",
+     "00290008"
+    ]
+   ],
+   "interleaved": []
+  },
+  {
+   "profile": "de-p3",
+   "source": "evidence/parity/retail/p3-late-de.json",
+   "sha256": "d7a44a6bc1469adc0698489eace67979a472aa139eadae30d0e999e20c3db9ec",
+   "scene": "3rdfloor",
+   "x86PathIndices": [
+    400
+   ],
+   "paths": [
+    [
+     "3rdfloor/mtommy_introavecindice#1",
+     "3rdfloor/mtommy_avecindice#1"
+    ]
+   ],
+   "voiceIndices": [
+    0,
+    1
+   ],
+   "observed": [
+    [
+     57728,
+     "002700b0"
+    ],
+    [
+     67278,
+     "00290008"
+    ]
+   ],
+   "nearbySceneMs": [
+    58377,
+    70238
+   ],
+   "x86Requests": [
+    [
+     "3rdfloor/mtommy_introavecindice#1",
+     "002a0017",
+     "002700b0"
+    ],
+    [
+     "3rdfloor/mtommy_avecindice",
+     "002a0023",
+     "00290008"
+    ]
+   ],
+   "interleaved": []
+  }
+ ]
+}

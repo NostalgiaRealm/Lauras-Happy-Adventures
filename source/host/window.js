@@ -5,7 +5,7 @@ const vk=new Map([[1,27],[14,8],[15,9],[28,13],[42,16],[54,16],[57,32],[72,38],[
 const punctuation={Minus:[12,189],Equal:[13,187],BracketLeft:[26,219],BracketRight:[27,221],Semicolon:[39,186],Quote:[40,222],Backquote:[41,192],Backslash:[43,220],Comma:[51,188],Period:[52,190],Slash:[53,191],IntlBackslash:[86,226]};
 const ansi=new Map(Array.from(new TextDecoder('windows-1252').decode(Uint8Array.from({length:256},(_,i)=>i)),(letter,byte)=>[letter,byte]));
 for(const [start,s] of rows)for(let i=0;i<s.length;i++)vk.set(start+i,s.charCodeAt(i));
-export const scanCodes = {Escape:1,Backspace:14,Tab:15,Enter:28,Space:57,ShiftLeft:42,ShiftRight:54,ControlLeft:29,AltLeft:56,ArrowUp:200,ArrowDown:208,ArrowLeft:203,ArrowRight:205,Home:199,End:207,Delete:211};
+export const scanCodes = {Escape:1,Backspace:14,Tab:15,Enter:28,NumpadEnter:156,Space:57,ShiftLeft:42,ShiftRight:54,ControlLeft:29,AltLeft:56,ArrowUp:200,ArrowDown:208,ArrowLeft:203,ArrowRight:205,Home:199,End:207,Delete:211};
 for(const [code,[scan,key]] of Object.entries(punctuation)){scanCodes[code]=scan;vk.set(scan,key);}
 for(const [start,s] of rows)for(let i=0;i<s.length;i++)scanCodes[(/\d/.test(s[i])?'Digit':'Key')+s[i]]=start+i;
 for(let i=1;i<=10;i++)scanCodes['F'+i]=58+i;

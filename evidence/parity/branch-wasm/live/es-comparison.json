@@ -1,0 +1,990 @@
+{
+  "original": {
+    "commands": [
+      "wait:2250",
+      "shot:retailmenu",
+      "Enter:160:1600",
+      "mode:19",
+      "wait:600",
+      "Down:165:820",
+      "shot:stocksaved",
+      "Enter:180:3100",
+      "wait:4800",
+      "ready",
+      "shot:stockrestore",
+      "scene:caverne",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:4.7:1.55",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:5.86:3.64",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:5.85:5.64",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:4.6:6.42",
+      "settle",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "blocked",
+      "go:4.394:7.61:.14",
+      "face:4.39:7.54",
+      "z:130:220",
+      "Up:560:800",
+      "Up:370:860",
+      "shot:cartgo",
+      "wait:4300",
+      "settle",
+      "shot:cartend",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:95.87:-42.6:.16",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "turn:0",
+      "Space",
+      "wait:1200",
+      "Up:3700",
+      "wait:800",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "run:95.6:-51:.35",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:95.51:-57.2",
+      "motor",
+      "motor",
+      "turn:0",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "motor",
+      "go:95.51:-57.95",
+      "settle",
+      "shot:door",
+      "Tab:150:1900",
+      "Right:145:450",
+      "Right:145:450",
+      "Space:155:1150",
+      "Tab:160:1750",
+      "bag:2",
+      "settle",
+      "go:95.51:-57.95",
+      "turn:0",
+      "shot:gift",
+      "Space:170:250",
+      "settle",
+      "shot:aftergift",
+      "Up:280:650",
+      "shot:moved",
+      "Escape",
+      "mode:15",
+      "wait:850",
+      "Down:145:840",
+      "Down:145:840",
+      "Enter:145:4500",
+      "scene:marelle_4",
+      "wait:1200",
+      "shot:restored-return",
+      "Down:145:1450",
+      "Down:145:1450",
+      "Right:145:1450",
+      "Enter:155:6500",
+      "shot:close-menu",
+      "route:exit",
+      "Enter:165:240"
+    ],
+    "steps": [
+      {
+        "ms": 1797380409897,
+        "command": "shot:gift",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12661,
+          "language": "Spanish",
+          "p": [
+            95.519,
+            -57.7625,
+            -27.0352,
+            -0.41
+          ],
+          "r": 1,
+          "sounds": [
+            [
+              58,
+              3,
+              "00370000"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797380410329,
+        "command": "Space:170:250",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 12703,
+          "language": "Spanish",
+          "p": [
+            95.5255,
+            -57.9159,
+            -26.9847,
+            0.0
+          ],
+          "r": 11,
+          "sounds": [
+            [
+              58,
+              3,
+              "00370000"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797380529766,
+        "command": "settle",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 19473,
+          "language": "Spanish",
+          "p": [
+            95.4296,
+            -63.0734,
+            -27.1183,
+            -3.35
+          ],
+          "r": 1,
+          "sounds": [
+            [
+              101,
+              3,
+              "00370002"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797380530042,
+        "command": "shot:aftergift",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 19484,
+          "language": "Spanish",
+          "p": [
+            95.4296,
+            -63.0734,
+            -27.1183,
+            -3.35
+          ],
+          "r": 1,
+          "sounds": [
+            [
+              101,
+              3,
+              "00370002"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797380530982,
+        "command": "Up:280:650",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 19521,
+          "language": "Spanish",
+          "p": [
+            95.4686,
+            -63.6172,
+            -27.3439,
+            -3.35
+          ],
+          "r": 1,
+          "sounds": [
+            [
+              101,
+              3,
+              "00370002"
+            ],
+            [
+              135,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      },
+      {
+        "ms": 1797380531233,
+        "command": "shot:moved",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "tick": 19529,
+          "language": "Spanish",
+          "p": [
+            95.4686,
+            -63.6172,
+            -27.3439,
+            -3.35
+          ],
+          "r": 1,
+          "sounds": [
+            [
+              101,
+              3,
+              "00370002"
+            ],
+            [
+              135,
+              1,
+              "00010027"
+            ]
+          ]
+        }
+      }
+    ],
+    "voices": {
+      "115": {
+        "resource": "002f001f",
+        "tick": 13736
+      },
+      "116": {
+        "resource": "00270073",
+        "tick": 14439
+      },
+      "117": {
+        "resource": "002f0020",
+        "tick": 14648
+      },
+      "120": {
+        "resource": "002f0021",
+        "tick": 16192
+      },
+      "121": {
+        "resource": "002f0023",
+        "tick": 16316
+      },
+      "127": {
+        "resource": "002f0024",
+        "tick": 17497
+      },
+      "134": {
+        "resource": "002f0025",
+        "tick": 18572
+      }
+    }
+  },
+  "browser": {
+    "build": {
+      "locale": "es",
+      "version": "159.0.8154.58",
+      "checkpoint": "work/parity/xlang/7573-es.json",
+      "base": "http://127.0.0.1:18968/playmobil_laura/"
+    },
+    "commands": [
+      "start",
+      "pressure",
+      "wait:1500",
+      "Enter",
+      "wait:1550",
+      "skip:2200",
+      "ArrowDown:85:850",
+      "shot:slot",
+      "Enter",
+      "wait:7100",
+      "settle:11800",
+      "shot:restored",
+      "go:4.7:1.55",
+      "go:5.86:3.64",
+      "go:5.85:5.64",
+      "go:4.6:6.42",
+      "settle:9300",
+      "go:4.394:7.61:.14",
+      "face:4.39:7.54",
+      "KeyZ:125",
+      "ArrowUp:610",
+      "wait:1540",
+      "face:4.39:7.54",
+      "KeyZ:125",
+      "ArrowUp:610",
+      "wait:1540",
+      "settle:140000",
+      "shot:postcart",
+      "go:95.87:-42.6:.16",
+      "turn:0",
+      "Space",
+      "wait:1200",
+      "ArrowUp:3700",
+      "wait:800",
+      "run:95.6:-51:.35",
+      "go:95.51:-57.2",
+      "turn:0",
+      "go:95.51:-57.95",
+      "settle:7200",
+      "shot:door",
+      "bag:2",
+      "settle:4600",
+      "go:95.51:-57.95",
+      "turn:0",
+      "shot:bracelet",
+      "Space",
+      "caption",
+      "settle:75000",
+      "shot:city",
+      "ArrowUp:350:640",
+      "shot:walk"
+    ],
+    "responses": [
+      {
+        "tick": 140,
+        "label": "0008",
+        "state": {
+          "s": "marelle_4",
+          "k": 19,
+          "p": [
+            -8.141,
+            -36.098,
+            10.865,
+            -23.77
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 471,
+        "label": "0012",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            0.397,
+            0.521,
+            -0.332,
+            115.03
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 961,
+        "label": "0016",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            5.77,
+            5.676,
+            -1.022,
+            -127.73
+          ],
+          "r": 9,
+          "t": null
+        },
+        "dialogue": [
+          [
+            857,
+            "caverne",
+            "mdummy_minecart_intro",
+            0,
+            1
+          ],
+          [
+            858
+          ]
+        ],
+        "voice": [
+          [
+            858,
+            28,
+            2,
+            "270078"
+          ]
+        ]
+      },
+      {
+        "tick": 1243,
+        "label": "0021",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            5.046,
+            6.727,
+            0.327,
+            -141.25
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 1425,
+        "label": "0025",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            4.083,
+            7.395,
+            0.474,
+            -141.25
+          ],
+          "r": 14,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 5362,
+        "label": "0027",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            96.483,
+            -41.946,
+            -34.381,
+            0
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            3484,
+            40,
+            2,
+            "27003d"
+          ],
+          [
+            5246,
+            51,
+            2,
+            "32000a"
+          ]
+        ]
+      },
+      {
+        "tick": 5364,
+        "label": "0028",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            96.483,
+            -41.946,
+            -34.381,
+            0
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 16378,
+        "label": "0029",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.965,
+            -42.539,
+            -34.381,
+            -46.99
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": [
+          [
+            6872,
+            53,
+            2,
+            "27003c"
+          ],
+          [
+            9485,
+            58,
+            2,
+            "27003c"
+          ],
+          [
+            9938,
+            59,
+            2,
+            "27003c"
+          ],
+          [
+            10876,
+            60,
+            2,
+            "27003c"
+          ]
+        ]
+      },
+      {
+        "tick": 16756,
+        "label": "0033",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.807,
+            -44.701,
+            -29.559,
+            5.16
+          ],
+          "r": 24,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 17404,
+        "label": "0038",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.478,
+            -56.35,
+            -27.369,
+            0.92
+          ],
+          "r": 9,
+          "t": null
+        },
+        "dialogue": [
+          [
+            17300,
+            "caverne",
+            "fairydoor_hint",
+            0,
+            1
+          ],
+          [
+            17301
+          ]
+        ],
+        "voice": [
+          [
+            17301,
+            104,
+            2,
+            "270071"
+          ]
+        ]
+      },
+      {
+        "tick": 17474,
+        "label": "0040",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.478,
+            -56.35,
+            -27.369,
+            0.92
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 17681,
+        "label": "0045",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.502,
+            -57.817,
+            -27.017,
+            0.92
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 19028,
+        "label": "0047",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.389,
+            -62.737,
+            -27.06,
+            -2.87
+          ],
+          "r": 10,
+          "t": "dialogue-131"
+        },
+        "dialogue": [
+          [
+            18667,
+            "caverne",
+            "lumina_introstory",
+            0,
+            1
+          ],
+          [
+            18672,
+            "caverne",
+            "lumina_diamantportebonneheure_intro",
+            1,
+            1
+          ],
+          [
+            18681,
+            "caverne",
+            "lumina_diamantportebonneheure_intro",
+            0,
+            1
+          ],
+          [
+            18690
+          ]
+        ],
+        "voice": [
+          [
+            18667,
+            126,
+            2,
+            "2f001f"
+          ],
+          [
+            18672,
+            127,
+            2,
+            "270073"
+          ],
+          [
+            18681,
+            128,
+            2,
+            "2f0020"
+          ],
+          [
+            18922,
+            131,
+            2,
+            "2f0021"
+          ]
+        ]
+      },
+      {
+        "tick": 20454,
+        "label": "0048",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.382,
+            -63.092,
+            -27.122,
+            -2.87
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [
+          [
+            19045,
+            "caverne",
+            "lumina_statuette",
+            0,
+            1
+          ],
+          [
+            19049
+          ],
+          [
+            19942,
+            "caverne",
+            "lumina_musicbox",
+            0,
+            1
+          ],
+          [
+            19946
+          ],
+          [
+            20399,
+            "caverne",
+            "lumina_goexplore",
+            0,
+            1
+          ],
+          [
+            20403
+          ]
+        ],
+        "voice": [
+          [
+            19045,
+            132,
+            2,
+            "2f0023"
+          ],
+          [
+            19942,
+            138,
+            2,
+            "2f0024"
+          ],
+          [
+            20399,
+            145,
+            2,
+            "2f0025"
+          ]
+        ]
+      },
+      {
+        "tick": 20457,
+        "label": "0049",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.382,
+            -63.092,
+            -27.122,
+            -2.87
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 20519,
+        "label": "0050",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.403,
+            -63.681,
+            -27.365,
+            -2.87
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      },
+      {
+        "tick": 20522,
+        "label": "0051",
+        "state": {
+          "s": "caverne",
+          "k": 9,
+          "p": [
+            95.403,
+            -63.681,
+            -27.365,
+            -2.87
+          ],
+          "r": 1,
+          "t": null
+        },
+        "dialogue": [],
+        "voice": []
+      }
+    ],
+    "captions": [
+      {
+        "caption": "¡Gracias! El abuelo te manda saludos. Talló esta figurita para ti.",
+        "box": {
+          "x": 27.859375,
+          "y": 86.390625,
+          "width": 584.28125,
+          "height": 38.453125
+        },
+        "time": "2026-12-16T00:24:18.358Z"
+      }
+    ]
+  }
+}

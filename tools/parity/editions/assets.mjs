@@ -1,6 +1,6 @@
 // Verify the staged loader against the original per-disc path and content
 // indexes, without relying on the intermediate build/assets concatenation.
-import {createVFS} from '../../../source/host/vfs.js';
+import {GameVFS} from '../../../source/host/vfs.js';
 import fs from 'node:fs';
 import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
@@ -22,7 +22,8 @@ if(p3) profiles.push('en-GB-p3','fr-p3','de-p3');
 for(const locale of profiles){
  const index=read(assets+'/editions/'+locale+'.json');
  const media=read(root+(locale.endsWith('-p3')?'hardware/':'runtime/')+locale+'.json');
- const vfs=await createVFS(locale,{index,storage:null,baseURL,rangeReader:url=>{
+ // Audit the pristine pack before installed-file locale repairs.
+ const vfs=new GameVFS(index,{storage:null,baseURL,rangeReader:url=>{
    const bytes=fs.readFileSync(new URL(url)),hash=url.split('/').pop().slice(0,64);
    if(!blocks.has(hash))assert.equal(sha(bytes),hash);
    blocks.add(hash);return bytes;

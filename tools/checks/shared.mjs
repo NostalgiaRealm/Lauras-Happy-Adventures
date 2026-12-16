@@ -1,5 +1,5 @@
 // Confirm every installed and disc payload in all language addresses against the whole-file layout.
-import {createVFS} from '../../source/host/vfs.js';
+import {GameVFS} from '../../source/host/vfs.js';
 import {existsSync,readFileSync as file,writeFileSync as write,openSync,readSync,closeSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
@@ -13,7 +13,8 @@ if(process.argv.includes('--p3') || existsSync(build+'/shared/editions/en-GB-p3.
 for(const locale of profiles){
  const index=JSON.parse(file(build+'/shared/editions/'+locale+'.json'));
  const legacy=JSON.parse(file(build+'/assets/editions/'+locale+'.json'));
- const vfs=await createVFS(locale,{index,storage:null,baseURL,rangeReader:url=>{
+ // Audit the pristine pack before installed-file locale repairs.
+ const vfs=new GameVFS(index,{storage:null,baseURL,rangeReader:url=>{
     const data=file(new URL(url)),hash=url.split('/').at(-1).slice(0,64);
     if(!seen.has(hash))assert.equal(sha(data),hash);
     seen.add(hash);

@@ -86,3 +86,9 @@ output{display:block;color:#175457;font-weight:bold;font-variant-numeric:tabular
  #languages[data-p3]{grid-template-rows:repeat(6,1fr)}
  #languages[data-p3] button{min-height:min(10.3dvh,46px);font-size:clamp(12px,3.8dvh,16px)}
 }
+#caption{
+ position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);
+ top:max(18%,calc(env(safe-area-inset-top) + 56px));max-width:92vw;width:max-content;
+ padding:.38em .8em;border-radius:.45em;text-align:center;text-wrap:balance;
+ background:#081a24e8;color:var(--cream);font:600 clamp(14px,3.8vmin,26px)/1.35 system-ui,sans-serif;
+}
