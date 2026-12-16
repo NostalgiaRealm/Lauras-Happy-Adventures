@@ -1,5 +1,13 @@
 # Laura’s Happy Adventures
 
+**Full functional parity testing has been run for versions 1.1.0 and 1.1.1. The port is not 100% checked.** The results are recorded per feature and route, without one overall pass count.
+
+- **Tested:** all eleven locations in each of the twelve editions. Six editions were played from a new player to the final party and the other six continued from earned saves. All 14 compared endings matched the original.
+- **Found and fixed:** conversations and handovers that could block the game for good, a crash in the German Pentium III edition, wrong advice from the fortune teller, replies chosen too early, wrong or missing speech, missing objects in the bag, old save files left behind, a freeze on exit and slow credits.
+- **Still open:** some dialogue has no known route in normal play and was only tested directly. Sound can pause briefly on a heavily loaded computer. Native Windows and macOS, physical controllers and touch devices are untested.
+
+See [the parity report](docs/functional-parity.md) and [the 1.1.1 fixes](docs/release-1.1.1.md).
+
 [Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.1) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.1)
 
 This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
