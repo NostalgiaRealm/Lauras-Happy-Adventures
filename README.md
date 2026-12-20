@@ -1,6 +1,6 @@
 # Laura’s Happy Adventures
 
-**Full functional parity testing has been run for versions 1.1.0 and 1.1.1. The port is not 100% checked.** The results are recorded per feature and route, without one overall pass count.
+Tested for versions 1.1.0 and 1.1.1: the original and the port were compared feature by feature and route by route, as listed below. The port is not 100% checked.
 
 - **Tested:** all eleven locations in each of the twelve editions. Six editions were played from a new player to the final party and the other six continued from earned saves. All 14 compared endings matched the original.
 - **Found and fixed:** conversations and handovers that could block the game for good, a crash in the German Pentium III edition, wrong advice from the fortune teller, replies chosen too early, wrong or missing speech, missing objects in the bag, old save files left behind, a freeze on exit and slow credits.

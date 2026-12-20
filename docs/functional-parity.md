@@ -1,5 +1,7 @@
 # Laura functional parity, local comparison
 
+> **2026-12-20:** the full comparison is no longer required. [The shared testing rule](/home/rick/Documents/Work/Ports/preferences/functional-parity.md) sets the scope (one played-through errand, smoke loads, configurations). The results below stay as evidence; untested rows are not open work.
+
 The starting build is v1.0.0, commit 7563ad3c6f83262179b7e4da064c45497d2a8ccf. The [v1.1.0 manifest](../evidence/desktop/v1.1.0/runtime.json) includes the functional corrections, three additional Pentium III profiles, a dialogue repair and render scaling. The [release verification](hosting.md) is separate from the development runs below. The earned route uses an isolated Chrome profile and http://127.0.0.1:18931/playmobil_laura/ with test saves only. The preceding [898-file local build](../evidence/parity/integration/verified/stage-stream.sha256) runs on ports 18954 and 18958. Both trees passed the same SHA-256 manifest. Earlier tests on 18954 precede restaging and name their own builds below. The comparison uses private Wine prefixes, displays and test installations. The standard reference is the unpatched Direct3D release. The P3 CPU exception is recorded below. The [manual and recovery](../original-game-decompiled/README.md), [script guide](../original-game-decompiled/openspace/README.md), [language profiles](editions.md) and [original run](original.md) define the initial inventory. Prior results below predate the full comparison and retain their original scope.
 
 ## Comparison summary
