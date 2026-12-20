@@ -2,6 +2,12 @@
 
 The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.1**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
 
+## Public source builds and independent hosting
+
+For each release, verify a fresh clone of the public GitHub tag can build a playable browser export and personal Windows, Linux and macOS packages using its documented public inputs. Keep the GitLab mirror equivalent. Include the required runtime assets, dependency locks, packaging configuration and restoration steps. Check large inputs by hash. Document any missing public inputs or unverified platforms. Keep personal packaging independent of maintainer credentials, signing and upload steps.
+
+Document how to serve the complete browser export on a separate website. Record the output directory, base path and required MIME types, HTTPS, ranges, headers and cache settings. Test the export from a separate origin with a clean profile through a real gameplay action with sound and save/reopen where supported. Verify the same files are served without depending on the maintainer’s site or original CD. Link the build commands, hosting steps and evidence from README.md and the release notes. [Shared porting rule](/home/rick/Documents/Work/Ports/preferences/source-builds-and-self-hosting.md)
+
 ## Publishing completed changes
 
 For every completed update, fix the issues found, finish all applicable validation and verify the desktop packages before committing or uploading. Keep unfinished changes local. Once the work is complete, publish it automatically without another approval request. Commit the finished changes including the full decompilation to both GitHub and GitLab, use a new matching annotated version tag, and publish the downloads, checksums and tagged source links on both. Update the game's website with that same build. Verify both releases, their source archives and the live game, preserve older releases and report the version, commit, links and verification. Keep private test profiles, saves and credentials out of all uploads.
