@@ -4,11 +4,11 @@ export function installThreads(m,h) {
   const {u32,u8} = m, K='KERNEL32.DLL!', U='USER32.DLL!';
   const initial=m.newRegisterBank(), tib=m.layout.TIB_BASE;
   const threads=new Map(), ready=[], pending=new Set(), named=new Map(), critical=new Map();
-  let active=null, pumping=false, idSeq=1, tlsSeq=0;
+  let active=null, pumping=false, halted=false, idSeq=1, tlsSeq=0;
   const wake=()=>{ if (!pumping && !active && ready.length) { pumping=true; queueMicrotask(run); } };
   function run() {
     pumping=false;
-    if(active) return;
+    if(active||halted) return;
     const i=ready.findIndex(item=>!item.thread.suspended && !item.thread.dead);
     if(i<0) return;
     const {thread,fn}=ready.splice(i,1)[0];
@@ -23,7 +23,7 @@ export function installThreads(m,h) {
     active=null; wake();
     return t;
   }
-  function enqueue(thread,fn) {ready.push({thread,fn}); wake();}
+  function enqueue(thread,fn) {if(!halted){ready.push({thread,fn}); wake();}}
   // Wait evaluation either consumes a ready object, or arms a wakeup.
   function wait(test,timeout=0xffffffff,timeoutResult=258) {
     const result=test(); if(result!==null) return result;
@@ -97,12 +97,23 @@ export function installThreads(m,h) {
   function consume(o,tid){if(o.type==='mutex'){o.owner=tid;o.depth++;}if(o.type==='event'&&!o.manual)o.set=false;if(o.type==='sem')o.count--;}
   let frameTasks;
   const pendingFrames = [];
+  // An in-page session shares the page lifetime. Drop its scheduled work
+  // when the player returns to the chooser, just as Worker.terminate does.
+  h.stopThreads=()=>{
+    halted=true;
+    for(const thread of threads.values())thread.dead=true;
+    ready.length=pendingFrames.length=0;
+    pending.clear();
+    frameTasks?.port1.close();
+    frameTasks?.port2.close();
+  };
   function queueFrame(callback) {
+    if(halted)return;
     // A task boundary lets audio, input and other native threads run. A
     // microtask here could starve the browser when the renderer is behind.
     if (!frameTasks) {
       frameTasks = new MessageChannel();
-      frameTasks.port1.onmessage = () => pendingFrames.shift()();
+      frameTasks.port1.onmessage = () => pendingFrames.shift()?.();
     }
     pendingFrames.push(callback);
     frameTasks.port2.postMessage(null);

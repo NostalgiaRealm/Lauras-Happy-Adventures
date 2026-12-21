@@ -1,0 +1,91 @@
+{
+  "windows": [
+    {
+      "label": "stalls",
+      "wallMs": 10507.6,
+      "audioMs": 10496,
+      "clockDriftMs": -11.6,
+      "frames": 48,
+      "fps": 4.57,
+      "received": 1000,
+      "priorPackets": 18,
+      "receivedPcmMs": 9977.324,
+      "coveredMs": 9625.288,
+      "uncoveredMs": 870.712,
+      "leadingMs": 0,
+      "trailingMs": 0,
+      "gaps": [
+        {
+          "kind": "internal",
+          "offsetMs": 1427.315,
+          "durationMs": 306.685
+        },
+        {
+          "kind": "internal",
+          "offsetMs": 3480.032,
+          "durationMs": 237.968
+        },
+        {
+          "kind": "internal",
+          "offsetMs": 5503.941,
+          "durationMs": 326.059
+        }
+      ],
+      "stats": {
+        "fast": 0,
+        "late": 0,
+        "expired": 48,
+        "failed": 0
+      },
+      "render": [
+        1152,
+        768,
+        0
+      ]
+    }
+  ],
+  "recovery": {
+    "latencyMs": 32,
+    "sampleRate": 48000,
+    "stalls": [
+      {
+        "requestedMs": 480,
+        "elapsedMs": 485.4
+      },
+      {
+        "requestedMs": 710,
+        "elapsedMs": 713.1
+      },
+      {
+        "requestedMs": 880,
+        "elapsedMs": 883.2
+      }
+    ],
+    "recoveries": [
+      {
+        "offsetMs": 1427.315,
+        "lateArrivalMs": 300.685,
+        "scheduledGapMs": 306.685,
+        "extraWaitMs": 6,
+        "renderedSilenceMs": 306.667
+      },
+      {
+        "offsetMs": 3480.032,
+        "lateArrivalMs": 231.968,
+        "scheduledGapMs": 237.968,
+        "extraWaitMs": 6,
+        "renderedSilenceMs": 237.958
+      },
+      {
+        "offsetMs": 5503.941,
+        "lateArrivalMs": 320.059,
+        "scheduledGapMs": 326.059,
+        "extraWaitMs": 6,
+        "renderedSilenceMs": 326.042
+      }
+    ]
+  },
+  "skipToBedroomMs": 26525.8,
+  "errors": [],
+  "passed": true
+}

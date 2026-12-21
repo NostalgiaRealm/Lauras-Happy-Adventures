@@ -7,7 +7,12 @@ export function createPresentQueue(gl) {
       gl.TIMEOUT_EXPIRED == null) {
     return { submitted() {}, ready(resume) { resume(); } };
   }
-  let previous = null, newest = null;
+  // On slow software renderers repeated 160 ms timeouts can build up
+  // seconds of queued work before the next synchronous readPixels.
+  // Keep the normal deadline until it is missed. Only the guest frame
+  // waits, each poll yields to audio, and even a broken driver times out.
+  const normal = 160, limit = 480;
+  let previous = null, newest = null, budget = normal;
   function release(sync) {
     if (sync != null) {
       try { gl.deleteSync(sync); } catch { /* The context may have gone away. */ }
@@ -17,6 +22,7 @@ export function createPresentQueue(gl) {
     release(previous);
     release(newest);
     previous = newest = null;
+    budget = normal;
   }
   function submitted() {
     let sync;
@@ -33,7 +39,7 @@ export function createPresentQueue(gl) {
     const sync = previous;
     previous = null;
     if (sync == null) return resume();
-    const deadline = performance.now() + 160;
+    const start = performance.now(), deadline = start + budget;
     function poll() {
       let result;
       try {
@@ -42,8 +48,11 @@ export function createPresentQueue(gl) {
       if (result === gl.TIMEOUT_EXPIRED) {
         const remaining = deadline - performance.now();
         if (remaining > 0) return setTimeout(poll, Math.min(3, remaining));
+        budget = Math.min(limit, budget + normal);
       } else if (result == null || result === gl.WAIT_FAILED) {
         reset();
+      } else if (budget > normal && performance.now() - start < normal) {
+        budget = normal;
       }
       release(sync);
       resume();

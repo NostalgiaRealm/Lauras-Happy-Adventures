@@ -1,20 +1,16 @@
 # Laura’s Happy Adventures
 
-Tested for versions 1.1.0 and 1.1.1: the original and the port were compared feature by feature and route by route, as listed below. The port is not 100% checked.
+Version **1.1.2** recovers from interrupted downloads, groups small files to reduce requests and adds an optional FPS counter. It also fixes [crystals reappearing after an autosave](docs/gameplay-1.1.2.md) and [sound delays after a slow frame](docs/audio-1.1.2.md).
 
-- **Tested:** all eleven locations in each of the twelve editions. Six editions were played from a new player to the final party and the other six continued from earned saves. All 14 compared endings matched the original.
-- **Found and fixed:** conversations and handovers that could block the game for good, a crash in the German Pentium III edition, wrong advice from the fortune teller, replies chosen too early, wrong or missing speech, missing objects in the bag, old save files left behind, a freeze on exit and slow credits.
-- **Still open:** some dialogue has no known route in normal play and was only tested directly. Sound can pause briefly on a heavily loaded computer. Native Windows and macOS, physical controllers and touch devices are untested.
+The [release notes](docs/release-1.1.2.md) describe this update. The [functional report](docs/functional-parity.md) separates representative play in this version from earlier comparisons with the original. Those comparisons included all eleven locations across twelve editions, six fresh playthroughs, six continuations from earned saves and 14 ending comparisons. Some lines could only be tested directly. Native Windows and macOS launches and physical controllers and phones remain unverified.
 
-See [the parity report](docs/functional-parity.md) and [the 1.1.1 fixes](docs/release-1.1.1.md).
-
-[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.1) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.1)
+[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.2) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.2)
 
 This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
 
 ## Getting started
 
-Open the play link or extract the entire download for your system. Run the application inside the folder. All four downloads include the game and its languages. You need no disc, account or extra content. Browsers fetch the selected edition automatically. Allow a little time for the first load.
+Open the play link or extract the entire download for your system. Run the application inside the folder. All four downloads include the game and its languages. You need no disc, account or extra content. Browsers fetch the selected edition automatically. Allow a little time for the first load. If the site limits downloads, the game waits and tries again. If a Retry button appears, use it to continue in the same game.
 
 Select a language. Press Enter or tap the check mark to open the notebook. Choose an empty slot, type a name and confirm to start. For a saved game, choose the existing name. The language button returns to the chooser. Saves are local to the app or browser profile and separate by edition.
 
@@ -28,11 +24,13 @@ Select a language. Press Enter or tap the check mark to open the notebook. Choos
 | Back or pause | Escape | East face button |
 | Skip the current speech or introduction | E | Square or Xbox X |
 
+The [controls shown in the help pictures](docs/gameplay-1.1.2.md) also work during play. W jumps in editions that list it. German Pentium III uses Y as the alternative. In standard German and both Portuguese editions, Caps Lock toggles running. Shift remains available everywhere.
+
 On touchscreens use the stick and the actions beside it. Tap the game once to skip a line or the introduction. While entering a name, E types a letter. Use the visible skip button there. A held skip does not advance through the next choice.
 
 Open **⚙ Settings** to choose Auto or a fixed base height from 360p through 1440p. Drag the [render scale slider](docs/scale.md) from **0.25× through 5×** in 0.25× steps. At 1×, Auto uses the physical screen pixels of the play area. A fixed height keeps its chosen size. At 2× each dimension doubles, so the game draws four times as many pixels. If the game slows down on a device with software rendering, reduce the scale or choose a lower base height. MSAA can be Off, 2×, 4× or 8× where supported. The panel shows the actual dimensions, effective scale and sample count. It remembers your choices.
 
-**F9** hides or restores the cogwheel. If it is hidden, hold the fullscreen button for 0.6 seconds or press the right stick (R3) on a controller. Use the directional pad to move between controls and change values. Press B to close. A current browser with WebGL 2, WebAssembly, worker canvas support and sound enabled is recommended.
+Turn on **Show FPS counter** to display how many frames the game presents per second. It starts off. **F9** hides or restores the cogwheel. If it is hidden, hold the fullscreen button for 0.6 seconds or press the right stick (R3) on a controller. Use the directional pad to move between controls and change values. Press B to close. Use a current browser with WebGL 2, WebAssembly and sound enabled. If the browser only supports WebGL 2 on a normal page canvas, the game runs there.
 
 ## Conversations
 
@@ -42,7 +40,9 @@ Move left or right to choose an answer. Press Space, Enter or numeric keypad Ent
 
 ## Editions and checks
 
-The twelve choices in [version 1.1.1](docs/release-1.1.1.md) include **Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal)**. The two English and two Portuguese recordings differ. All nine menus and opening voices were checked against the discs. The Brazilian disc's additional English voice set duplicates UK English. The chooser also offers the purple disc's **Pentium III** edition in UK English, French and German, for twelve choices in total. These three options include additional characters and interactions. They have separate saves and work on modern processors. See [retail comparisons](docs/parity-p3.md). No further PC localization was verified. The intro and ending use real-time scenes. No separate subtitle or film tracks were found. See the [edition inventory](docs/editions.md) and [voice comparisons](evidence/browser/voices/match.json).
+The 1.1.2 checks covered [all twelve openings](evidence/checks/v1.1.2/editions/results.json), [the maid's errand and save recovery](docs/maid-1.1.2.md), [interrupted downloads](docs/downloads.md) and [an upgrade with an older game still open](docs/self-hosting.md). On the desktop, the [extracted packages](docs/desktop.md) reopened an existing player under Wine and on Linux with external networking disabled. Both Mac packages passed file, architecture and signature checks on Linux.
+
+The standard editions include **Nederlands, English (UK), English (US), Français, Deutsch, Italiano, Español, Português (Brasil) and Português (Portugal)**. The two English and two Portuguese recordings differ. All nine menus and opening voices were checked against the discs. The Brazilian disc's additional English voice set duplicates UK English. The chooser also offers the purple disc's **Pentium III** edition in UK English, French and German, for twelve choices in total. These three options include additional characters and interactions. They have separate saves and work on modern processors. See [retail comparisons](docs/parity-p3.md). No further PC localization was verified. The intro and ending use real-time scenes. No separate subtitle or film tracks were found. See the [edition inventory](docs/editions.md) and [voice comparisons](evidence/browser/voices/match.json).
 
 The [printing audit](evidence/print.json) found no player print command in the seven game executables, 156 localized tables or English manual. Printer calls occur in setup and configuration utilities.
 
@@ -62,6 +62,8 @@ npm run serve
 ```
 
 Open [the local game](http://127.0.0.1:4209/playmobil_laura/). Build-time translation reconstructs the x86 engine and sound code as WebAssembly. WebGL 2, Web Audio, browser input and local storage provide the host services. See [AGENTS.md](AGENTS.md) for the execution path, reproduction commands and tests.
+
+The browser export is the complete `dist/` directory. Serve its contents at the root of a website or in a folder with a trailing slash. See [hosting your own copy](docs/self-hosting.md) for the headers, types, caching and update procedure. To make personal offline applications use the [desktop build steps](docs/desktop.md#build-from-the-project-root). They require no release account or publishing credentials.
 
 [Prior work](docs/research.md) · [Data sharing](docs/storage.md) · [Engine packing](docs/engines.md) · [Performance](docs/mobile-performance.md) · [Loading](docs/loading.md) · [Release guide](docs/hosting.md)
 

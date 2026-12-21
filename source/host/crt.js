@@ -135,7 +135,20 @@ export function installCRT(m,h) {
   const cstr=p=>m.cstr(p);
   const permanent=s=>{const p=m.lowAlloc(s.length+1);m.writeCStr(p,s);return p;};
   const bindings=new Map(Object.values(m.meta.thunks).filter(s=>s.toUpperCase().startsWith(lib)).map(s=>[s.slice(lib.length),s]));
-  function raw(name,fn){if(bindings.has(name))m.bindRaw(bindings.get(name),0,fn);}
+  function raw(name,fn){
+    if(!bindings.has(name))return;
+    // Keep the FILE cursor at the start of the guest call across a cache
+    // miss, including CRLF reads that straddle two compressed blocks.
+    let invoke=fn;
+    if(['fread','fgets','getc','_read','fwrite','_write','putc','rename'].includes(name)){
+      invoke=esp=>{
+        const cursor=name==='fread'?streams.get(word(esp+16)):name==='fgets'?streams.get(word(esp+12)):
+          name==='getc'?streams.get(word(esp+4)):name==='_read'?fds.get(word(esp+4)):null;
+        return vfs.withBlocks(()=>fn(esp),cursor);
+      };
+    }
+    m.bindRaw(bindings.get(name),0,invoke);
+  }
   function args(name,n,fn) {
     raw(name,esp=>{
       // The argument slots are 32-bit even for narrow C integer types.

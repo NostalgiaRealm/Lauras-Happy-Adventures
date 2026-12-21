@@ -12,6 +12,7 @@ import {creditClock} from './credits.js';
 import {arrivalRepair} from './arrival.js';
 import {errandRepair} from './errands.js';
 import {fortuneRepair} from './fortune.js';
+import {gemRepair} from './gems.js';
 import {germanSpeechRepair} from './german-speech.js';
 import {giftCaption} from './gift.js';
 
@@ -81,6 +82,7 @@ export async function makeGame({meta,wasm,map,vfs,locale,canvas,width=640,height
   const arrival=arrivalRepair(m,h);
   const errands=errandRepair(m,h);
   const fortune=fortuneRepair(m,h);
+  const gems=gemRepair(m,h);
   const speech=germanSpeechRepair(m,h);
   const caption=giftCaption(m,h,events.caption);
   h.frameBoundary=()=>{
@@ -98,6 +100,7 @@ export async function makeGame({meta,wasm,map,vfs,locale,canvas,width=640,height
     arrival(frame);
     errands(frame);
     fortune(frame);
+    gems(frame);
     speech?.(frame);
     caption?.(frame);
     if(frame.state===9)collectTextures();

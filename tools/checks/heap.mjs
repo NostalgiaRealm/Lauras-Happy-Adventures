@@ -153,7 +153,7 @@ try{
  await page.goto(url+'?debug'+(process.env.EXTRA||''));
  await page.locator('#languages [lang="'+locale+'"]').click();
  await state('marelle_4');
- sw=page.workers().find(w=>w.url().endsWith('/worker.js'));
+ sw=page.workers().find(w=>w.url().endsWith('/worker.js')||w.url().startsWith('blob:'));
  await sw.evaluate(enabled=>self.traceCom=enabled,!!process.env.TRACE_COM);
  await sw.evaluate(enabled=>self.traceHeap=enabled,!!process.env.TRACE_HEAP);
  Object.assign(report,await sw.evaluate(instrument));

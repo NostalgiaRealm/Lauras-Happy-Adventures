@@ -206,7 +206,7 @@ try{
  await page.goto(url+'?debug&reads'+(process.env.EXTRA||''));
  await page.locator('#languages [lang="'+locale.replace(/-p3$/,'-x-p3')+'"]').click();
  await state('marelle_4');
- sw=page.workers().find(w=>w.url().endsWith('/worker.js'));
+ sw=page.workers().find(w=>w.url().endsWith('/worker.js')||w.url().startsWith('blob:'));
  await sw.evaluate(enabled=>self.traceCom=enabled,!!process.env.TRACE_COM);
  await sw.evaluate(enabled=>self.traceHeap=enabled,!!process.env.TRACE_HEAP);
  Object.assign(report,await sw.evaluate(instrument));
@@ -228,6 +228,19 @@ try{
    assert.deepEqual(request,[6,map]);
    console.log('native request',map,request);
    await state(map);await wait(1200);await sample('diagnostic-'+map);
+   if(process.env.CHECK_INPUT==='1'){
+     // Observe the key at the engine boundary, including credits where
+     // steering the player has no meaning. Keep this out of heap-only runs.
+     const observe=()=>sw.evaluate(()=>({left:self.laura.h.keys[203],position:self.laura.h.lastFrame?.position}));
+     const before=await observe();
+     await page.keyboard.down('ArrowLeft');await wait(380);
+     const pressed=await observe();
+     await page.keyboard.up('ArrowLeft');await wait(460);
+     const after=await observe();
+     const row=samples.at(-1);
+     row.input={before,pressed,after,advanced:await page.evaluate(n=>last.frames>n,row.frames)};
+     assert.ok(!before.left&&pressed.left&&!after.left&&row.input.advanced,'input '+map);
+   }
  }
  const idles=samples.filter(x=>x.label.startsWith('idle-'));
  const idle0=idles[0];

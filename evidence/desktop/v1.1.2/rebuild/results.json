@@ -1,0 +1,544 @@
+{
+  "method": "local",
+  "runtime": "302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b",
+  "personalPackages": [
+    {
+      "file": "Lauras-Happy-Adventures-1.1.2-win-x64.zip",
+      "bytes": 921360043,
+      "sha256": "ade832a3f607211875ff0cc7a8d977a329e4f53f81734531277838a78698a9be",
+      "target": "win-x64",
+      "executable": "Lauras-Happy-Adventures.exe",
+      "asarSha256": "a09b33673ce43f0c9f364e04bd11e03206ca782addbcf5a90ce98c07a97b4c98",
+      "members": 876,
+      "runtimeFiles": 804,
+      "links": 0,
+      "signedBinaries": 0,
+      "status": "passed"
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.2-linux-x64.tar.gz",
+      "bytes": 884291574,
+      "sha256": "baa37bf1e408e01219e3ba0fee67b522a1081239c81f23be14fd15e945431792",
+      "target": "linux-x64",
+      "executable": "lauras-happy-adventures",
+      "asarSha256": "a09b33673ce43f0c9f364e04bd11e03206ca782addbcf5a90ce98c07a97b4c98",
+      "members": 875,
+      "runtimeFiles": 804,
+      "links": 0,
+      "signedBinaries": 0,
+      "status": "passed"
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.2-mac-x64.zip",
+      "bytes": 886957400,
+      "sha256": "a2d89dbeba67cd8960db8a6b3753559b125a54501adfaf7b1ad24c1df06f4a86",
+      "target": "mac-x64",
+      "executable": "Laura's Happy Adventures.app/Contents/MacOS/Laura's Happy Adventures",
+      "asarSha256": "a09b33673ce43f0c9f364e04bd11e03206ca782addbcf5a90ce98c07a97b4c98",
+      "members": 1086,
+      "runtimeFiles": 804,
+      "links": 14,
+      "signedBinaries": 14,
+      "status": "passed",
+      "macOS": {
+        "CFBundleIdentifier": "com.nostalgiarealm.playmobil.laura",
+        "CFBundleVersion": "1.1.2",
+        "LSMinimumSystemVersion": "13.0",
+        "signer": "rcodesign 0.29.0",
+        "signature": "ad-hoc",
+        "sealedResources": 1042,
+        "codePages": 56968,
+        "developerId": false,
+        "notarized": false
+      }
+    },
+    {
+      "file": "Lauras-Happy-Adventures-1.1.2-mac-arm64.zip",
+      "bytes": 881873594,
+      "sha256": "09d78c855675f2d9f6a268ca03d582f40a82e22d82c1f1096ca21cc8a24c0aa3",
+      "target": "mac-arm64",
+      "executable": "Laura's Happy Adventures.app/Contents/MacOS/Laura's Happy Adventures",
+      "asarSha256": "a09b33673ce43f0c9f364e04bd11e03206ca782addbcf5a90ce98c07a97b4c98",
+      "members": 1086,
+      "runtimeFiles": 804,
+      "links": 14,
+      "signedBinaries": 14,
+      "status": "passed",
+      "macOS": {
+        "CFBundleIdentifier": "com.nostalgiarealm.playmobil.laura",
+        "CFBundleVersion": "1.1.2",
+        "LSMinimumSystemVersion": "13.0",
+        "signer": "rcodesign 0.29.0",
+        "signature": "ad-hoc",
+        "sealedResources": 1042,
+        "codePages": 55538,
+        "developerId": false,
+        "notarized": false
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "target": "win",
+      "session": {
+        "mode": "fresh",
+        "start": "2026-12-21T22:44:38.892+00:00",
+        "sink": "laura_release_1_1_2_win",
+        "screen": ":946",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          6,
+          7
+        ],
+        "nice": 12,
+        "end": "2026-12-21T22:45:59.089+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "070a85b79bba4616c675bffc6c7a52bbdbf5db0df9fbdaf4402a814622249e5e"
+      },
+      "passive": {
+        "at": "2026-12-21T22:44:41.536+00:00",
+        "ms": 2604,
+        "file": "frame-09.webp",
+        "sha256": "46d0a54a495f74d7e676a1e807659a776e1b432af721a362dd420db9a5ae3b33",
+        "tones": 10858
+      },
+      "opening": {
+        "stage": "opening",
+        "sink": "laura_release_1_1_2_win",
+        "format": "stereo s16le 22050 Hz",
+        "seconds": 7.92,
+        "sha256": "50d8cde9e9288231cca68fa52fc88176bbd087f9ebe30e8976f6eae0189922ad",
+        "leftChannelAllZero220SampleWindowFraction": 0.0,
+        "peak_dBFS": -18.45,
+        "rms_dBFS": -33.19
+      },
+      "actions": [
+        {
+          "time": "2026-12-21T22:44:47.009+00:00",
+          "mode": "fresh",
+          "action": "shot:chooser",
+          "sha256": "fc354d97f5697db2849b718f6134df9ae7ade6cdcc2e1311e87caf1ba976dcf1"
+        },
+        {
+          "time": "2026-12-21T22:44:47.009+00:00",
+          "mode": "fresh",
+          "action": "click:658:604"
+        },
+        {
+          "time": "2026-12-21T22:44:47.491+00:00",
+          "mode": "fresh",
+          "action": "wait:12000"
+        },
+        {
+          "time": "2026-12-21T22:44:59.601+00:00",
+          "mode": "fresh",
+          "action": "shot:opening",
+          "sha256": "7928dbb56994b35664213b259aceaaa6fa8ccadb96c04776105a58aa1fa8007e"
+        },
+        {
+          "time": "2026-12-21T22:44:59.601+00:00",
+          "mode": "fresh",
+          "action": "Return:350"
+        },
+        {
+          "time": "2026-12-21T22:45:00.198+00:00",
+          "mode": "fresh",
+          "action": "wait:3400"
+        },
+        {
+          "time": "2026-12-21T22:45:03.707+00:00",
+          "mode": "fresh",
+          "action": "shot:notebook",
+          "sha256": "fa063deb5061931b71aec317b24aeb5b454c84e3ada6034383c1f325e8ae46fc"
+        },
+        {
+          "time": "2026-12-21T22:45:03.707+00:00",
+          "mode": "fresh",
+          "action": "Return:350"
+        },
+        {
+          "time": "2026-12-21T22:45:04.305+00:00",
+          "mode": "fresh",
+          "action": "wait:2100"
+        },
+        {
+          "time": "2026-12-21T22:45:06.405+00:00",
+          "mode": "fresh",
+          "action": "l:315"
+        },
+        {
+          "time": "2026-12-21T22:45:06.970+00:00",
+          "mode": "fresh",
+          "action": "i:250"
+        },
+        {
+          "time": "2026-12-21T22:45:07.466+00:00",
+          "mode": "fresh",
+          "action": "v:250"
+        },
+        {
+          "time": "2026-12-21T22:45:07.963+00:00",
+          "mode": "fresh",
+          "action": "wait:700"
+        },
+        {
+          "time": "2026-12-21T22:45:08.752+00:00",
+          "mode": "fresh",
+          "action": "shot:name",
+          "sha256": "08a81ffb44503a4d0d7457fae264b45b10a08fce7e019ddc4f1b88b95a73913a"
+        },
+        {
+          "time": "2026-12-21T22:45:11.537+00:00",
+          "mode": "fresh",
+          "action": "Return:380"
+        },
+        {
+          "time": "2026-12-21T22:45:12.162+00:00",
+          "mode": "fresh",
+          "action": "wait:9600"
+        },
+        {
+          "time": "2026-12-21T22:45:21.883+00:00",
+          "mode": "fresh",
+          "action": "shot:intro",
+          "sha256": "1ab02b223fa0f0c0a003bdf12b552700ac63ae4ab3a320dca2915a2b809fbdc4"
+        },
+        {
+          "time": "2026-12-21T22:45:22.212+00:00",
+          "mode": "fresh",
+          "action": "audio:opening:8"
+        },
+        {
+          "time": "2026-12-21T22:45:33.204+00:00",
+          "mode": "fresh",
+          "action": "e:630"
+        },
+        {
+          "time": "2026-12-21T22:45:34.081+00:00",
+          "mode": "fresh",
+          "action": "wait:13000"
+        },
+        {
+          "time": "2026-12-21T22:45:47.195+00:00",
+          "mode": "fresh",
+          "action": "shot:arrival",
+          "sha256": "bbe3102cc6673ff1b52d59b1605b44cbff16d009ee42504d8bcc53a03d771990"
+        },
+        {
+          "time": "2026-12-21T22:45:47.195+00:00",
+          "mode": "fresh",
+          "action": "Down:1430"
+        },
+        {
+          "time": "2026-12-21T22:45:48.871+00:00",
+          "mode": "fresh",
+          "action": "wait:1110"
+        },
+        {
+          "time": "2026-12-21T22:45:50.098+00:00",
+          "mode": "fresh",
+          "action": "shot:walk",
+          "sha256": "c360fadc333db607d2caa26648c35095d5a92a99ebb3f15c3831cd32a1f082b1"
+        },
+        {
+          "time": "2026-12-21T22:45:50.098+00:00",
+          "mode": "fresh",
+          "action": "Escape:440"
+        },
+        {
+          "time": "2026-12-21T22:45:50.782+00:00",
+          "mode": "fresh",
+          "action": "wait:1450"
+        },
+        {
+          "time": "2026-12-21T22:45:52.339+00:00",
+          "mode": "fresh",
+          "action": "shot:pause",
+          "sha256": "c55653f7b26c8907d32955ef4c28a922006b1cb804c2f56374d344a8cadfa33f"
+        },
+        {
+          "time": "2026-12-21T22:45:52.339+00:00",
+          "mode": "fresh",
+          "action": "Return:450"
+        },
+        {
+          "time": "2026-12-21T22:45:53.034+00:00",
+          "mode": "fresh",
+          "action": "wait:1330"
+        },
+        {
+          "time": "2026-12-21T22:45:54.483+00:00",
+          "mode": "fresh",
+          "action": "shot:resumed",
+          "sha256": "fe98003f8faf6e063e75b0b1a7567068ffc611c8dfaf656bd6f4600ce4da9ba5"
+        },
+        {
+          "time": "2026-12-21T22:45:58.917+00:00",
+          "mode": "fresh",
+          "action": "Alt_L+F4:510"
+        }
+      ]
+    },
+    {
+      "target": "linux",
+      "session": {
+        "mode": "fresh",
+        "start": "2026-12-21T22:42:29.558+00:00",
+        "sink": "laura_release_1_1_2_linux",
+        "screen": ":947",
+        "rendererThreadLimit": 2,
+        "cpus": [
+          6,
+          7
+        ],
+        "nice": 12,
+        "end": "2026-12-21T22:44:20.403+00:00",
+        "status": 0,
+        "interfaces": [
+          "lo               UNKNOWN        127.0.0.1/8 ::1/128 "
+        ],
+        "logSha256": "f121b94d55e480f069be4a7aa0e2859f5b29e6043579efdab401eff8ccabc1ff"
+      },
+      "passive": {
+        "at": "2026-12-21T22:42:30.377+00:00",
+        "ms": 754,
+        "file": "frame-04.webp",
+        "sha256": "349f89b85b35d244ba0331869945b4404ea7fecbf6942627461c98691b1cd54b",
+        "tones": 11152
+      },
+      "opening": {
+        "stage": "opening",
+        "sink": "laura_release_1_1_2_linux",
+        "format": "stereo s16le 22050 Hz",
+        "seconds": 7.92,
+        "sha256": "13612faf0c3e5e63fff651b3d34aa3ee75845bdc9be6ce29942ca0ffa5cc855b",
+        "leftChannelAllZero220SampleWindowFraction": 0.005,
+        "peak_dBFS": -18.15,
+        "rms_dBFS": -34.4
+      },
+      "actions": [
+        {
+          "time": "2026-12-21T22:42:40.509+00:00",
+          "mode": "fresh",
+          "action": "shot:chooser",
+          "sha256": "da0250ede25936f076887ac000436d3b81b86843597c72c539e5b09cee35088a"
+        },
+        {
+          "time": "2026-12-21T22:42:40.509+00:00",
+          "mode": "fresh",
+          "action": "click:667:550"
+        },
+        {
+          "time": "2026-12-21T22:42:40.992+00:00",
+          "mode": "fresh",
+          "action": "wait:12000"
+        },
+        {
+          "time": "2026-12-21T22:42:53.104+00:00",
+          "mode": "fresh",
+          "action": "shot:opening",
+          "sha256": "cefb92a496ce6c004e399b41f82d1a1cc4b0e2085c3a7fc30d5df4ffc69cd644"
+        },
+        {
+          "time": "2026-12-21T22:42:53.104+00:00",
+          "mode": "fresh",
+          "action": "Return:350"
+        },
+        {
+          "time": "2026-12-21T22:42:53.698+00:00",
+          "mode": "fresh",
+          "action": "wait:3400"
+        },
+        {
+          "time": "2026-12-21T22:42:57.182+00:00",
+          "mode": "fresh",
+          "action": "shot:notebook",
+          "sha256": "0bb1a2333db18fd358e9af751e0d6913b96608bd43a42a7348a6ee21d90ebe1e"
+        },
+        {
+          "time": "2026-12-21T22:42:57.183+00:00",
+          "mode": "fresh",
+          "action": "Return:350"
+        },
+        {
+          "time": "2026-12-21T22:42:57.775+00:00",
+          "mode": "fresh",
+          "action": "wait:2100"
+        },
+        {
+          "time": "2026-12-21T22:42:59.875+00:00",
+          "mode": "fresh",
+          "action": "l:315"
+        },
+        {
+          "time": "2026-12-21T22:43:00.434+00:00",
+          "mode": "fresh",
+          "action": "i:250"
+        },
+        {
+          "time": "2026-12-21T22:43:00.927+00:00",
+          "mode": "fresh",
+          "action": "v:250"
+        },
+        {
+          "time": "2026-12-21T22:43:01.421+00:00",
+          "mode": "fresh",
+          "action": "wait:700"
+        },
+        {
+          "time": "2026-12-21T22:43:02.204+00:00",
+          "mode": "fresh",
+          "action": "shot:name",
+          "sha256": "44cf842739d3fb2e17e1d7fa7474996316126e1fa2b0119fd0eafc7755b500c4"
+        },
+        {
+          "time": "2026-12-21T22:43:08.456+00:00",
+          "mode": "fresh",
+          "action": "Return:380"
+        },
+        {
+          "time": "2026-12-21T22:43:09.078+00:00",
+          "mode": "fresh",
+          "action": "wait:9600"
+        },
+        {
+          "time": "2026-12-21T22:43:18.778+00:00",
+          "mode": "fresh",
+          "action": "shot:intro",
+          "sha256": "aa74933ef0d709df87a8d5f5f1f647d037a5c0053367ec47bfbb50becb806758"
+        },
+        {
+          "time": "2026-12-21T22:43:19.078+00:00",
+          "mode": "fresh",
+          "action": "audio:opening:8"
+        },
+        {
+          "time": "2026-12-21T22:43:31.758+00:00",
+          "mode": "fresh",
+          "action": "e:630"
+        },
+        {
+          "time": "2026-12-21T22:43:32.630+00:00",
+          "mode": "fresh",
+          "action": "wait:22400"
+        },
+        {
+          "time": "2026-12-21T22:43:55.128+00:00",
+          "mode": "fresh",
+          "action": "shot:arrival",
+          "sha256": "c8e5b1954a3b4945a01efeb382a8ef35bfe8738260f10ac6d5a38f4dc8dcb140"
+        },
+        {
+          "time": "2026-12-21T22:43:55.128+00:00",
+          "mode": "fresh",
+          "action": "Down:1430"
+        },
+        {
+          "time": "2026-12-21T22:43:56.800+00:00",
+          "mode": "fresh",
+          "action": "wait:1110"
+        },
+        {
+          "time": "2026-12-21T22:43:57.997+00:00",
+          "mode": "fresh",
+          "action": "shot:walk",
+          "sha256": "7ebc746d5fe37eadf17334ca839a6cc4ed548acecdd1b7c0c9aa0952b51e9ce2"
+        },
+        {
+          "time": "2026-12-21T22:43:57.997+00:00",
+          "mode": "fresh",
+          "action": "Escape:440"
+        },
+        {
+          "time": "2026-12-21T22:43:58.679+00:00",
+          "mode": "fresh",
+          "action": "wait:1450"
+        },
+        {
+          "time": "2026-12-21T22:44:00.219+00:00",
+          "mode": "fresh",
+          "action": "shot:pause",
+          "sha256": "d0476985555a535a9ec936e43a4ae4f5517a5318a9ba15b145bb622a2d62fc4a"
+        },
+        {
+          "time": "2026-12-21T22:44:00.219+00:00",
+          "mode": "fresh",
+          "action": "Return:450"
+        },
+        {
+          "time": "2026-12-21T22:44:00.911+00:00",
+          "mode": "fresh",
+          "action": "wait:1330"
+        },
+        {
+          "time": "2026-12-21T22:44:02.340+00:00",
+          "mode": "fresh",
+          "action": "shot:resumed",
+          "sha256": "822576ac0514d1bb524bd58a971afc6ff37c66aa0ae62bbf2cb17e0fee53548c"
+        },
+        {
+          "time": "2026-12-21T22:44:07.763+00:00",
+          "mode": "fresh",
+          "action": "shot:bedroom",
+          "sha256": "02d2d6ca0d7338399bec5850e442c7d1d9cb157f902afc9f5b5f1bdc5702719a"
+        },
+        {
+          "time": "2026-12-21T22:44:07.763+00:00",
+          "mode": "fresh",
+          "action": "Up:1470"
+        },
+        {
+          "time": "2026-12-21T22:44:09.475+00:00",
+          "mode": "fresh",
+          "action": "wait:1450"
+        },
+        {
+          "time": "2026-12-21T22:44:11.011+00:00",
+          "mode": "fresh",
+          "action": "shot:walking",
+          "sha256": "8a87ab1a8e93867b2552e170b5ca67daf4eacff9bb943d135e9331e708173445"
+        },
+        {
+          "time": "2026-12-21T22:44:11.011+00:00",
+          "mode": "fresh",
+          "action": "Escape:450"
+        },
+        {
+          "time": "2026-12-21T22:44:11.703+00:00",
+          "mode": "fresh",
+          "action": "wait:2200"
+        },
+        {
+          "time": "2026-12-21T22:44:13.987+00:00",
+          "mode": "fresh",
+          "action": "shot:paused",
+          "sha256": "281365a94e946a055db85f773f5ea043d4958ffe81f83254f0b792983517298f"
+        },
+        {
+          "time": "2026-12-21T22:44:13.987+00:00",
+          "mode": "fresh",
+          "action": "Return:440"
+        },
+        {
+          "time": "2026-12-21T22:44:14.669+00:00",
+          "mode": "fresh",
+          "action": "wait:1500"
+        },
+        {
+          "time": "2026-12-21T22:44:16.253+00:00",
+          "mode": "fresh",
+          "action": "shot:resume-play",
+          "sha256": "035f585f6da654f2b8a056e965923f99fc59f30aae4161dfe6fbd7d1454dd7bb"
+        },
+        {
+          "time": "2026-12-21T22:44:20.206+00:00",
+          "mode": "fresh",
+          "action": "WM_DELETE_WINDOW"
+        }
+      ]
+    }
+  ]
+}

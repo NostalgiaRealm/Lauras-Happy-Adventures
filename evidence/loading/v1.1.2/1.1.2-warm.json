@@ -1,0 +1,595 @@
+{
+ "id": "1.1.2-warm",
+ "browser": "134.0.6998.135",
+ "cpu": "9000 10000",
+ "rate": 1500000,
+ "latency": 80,
+ "steps": [
+  {
+   "label": "chooser",
+   "ms": 589,
+   "requests": 3,
+   "bytes": 150603,
+   "emulatorCpuMs": 425,
+   "emulatorBytes": 9113128960,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": null,
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": "ref: <Node>",
+   "demands": 0
+  },
+  {
+   "label": "menu",
+   "ms": 9644,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 8241,
+   "emulatorBytes": 7818231808,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "marelle_4",
+    9,
+    55,
+    88000,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 0,
+    "vertices": 0,
+    "frames": 54
+   },
+   "vfsBytes": 30002215,
+   "heapBytes": 52536208,
+   "peakHeap": 95095568,
+   "demands": 0
+  },
+  {
+   "label": "notebook",
+   "ms": 10994,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 9437,
+   "emulatorBytes": 7819776000,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "marelle_4",
+    19,
+    57,
+    109120,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 185,
+    "vertices": 3294,
+    "frames": 57
+   },
+   "vfsBytes": 30002215,
+   "heapBytes": 52536208,
+   "peakHeap": 95095568,
+   "demands": 0
+  },
+  {
+   "label": "confirm name",
+   "ms": 19530,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 16506,
+   "emulatorBytes": 7819534336,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "marelle_4",
+    19,
+    465,
+    901120,
+    [
+     -8.140741348266602,
+     -36.098384857177734,
+     10.864630699157715
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 3314,
+    "vertices": 15426,
+    "frames": 451
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 52536208,
+   "peakHeap": 95095568,
+   "demands": 2
+  },
+  {
+   "label": "intro",
+   "ms": 24730,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 21165,
+   "emulatorBytes": 7816581120,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "intro",
+    9,
+    527,
+    917840,
+    [
+     107.63903045654297,
+     12.776172637939453,
+     -3.170938014984131
+    ]
+   ],
+   "skippable": "intro",
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 3632,
+    "vertices": 16380,
+    "frames": 526
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 62138080,
+   "peakHeap": 104985952,
+   "demands": 2
+  },
+  {
+   "label": "skip",
+   "ms": 25439,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 21764,
+   "emulatorBytes": 7816777728,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "intro",
+    9,
+    535,
+    994400,
+    [
+     107.63903045654297,
+     12.776172637939453,
+     -3.158742904663086
+    ]
+   ],
+   "skippable": "intro",
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.588888888888889,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 4260,
+    "vertices": 30261,
+    "frames": 536
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 62138080,
+   "peakHeap": 104985952,
+   "demands": 2
+  },
+  {
+   "label": "bedroom",
+   "ms": 28841,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 24706,
+   "emulatorBytes": 7813443584,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "3rdfloor",
+    9,
+    630,
+    1134320,
+    [
+     3.9484000205993652,
+     0.5083000063896179,
+     0.008200000040233135
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 1,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 8126,
+    "vertices": 112767,
+    "frames": 624
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 61191536,
+   "peakHeap": 107840848,
+   "demands": 2
+  },
+  {
+   "label": "after walk-in",
+   "ms": 39370,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 33294,
+   "emulatorBytes": 7808405504,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "3rdfloor",
+    9,
+    894,
+    2068000,
+    [
+     4.785524845123291,
+     -1.2789981365203857,
+     -0.08799849450588226
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.588888888888889,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 33103,
+    "vertices": 734805,
+    "frames": 878
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 61191536,
+   "peakHeap": 107840848,
+   "demands": 2
+  },
+  {
+   "label": "moved",
+   "ms": 41160,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 34751,
+   "emulatorBytes": 7808290816,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "3rdfloor",
+    9,
+    943,
+    2235200,
+    [
+     4.803084373474121,
+     0.6692090034484863,
+     -0.08799949288368225
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.588888888888889,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 39754,
+    "vertices": 903417,
+    "frames": 937
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 61191536,
+   "peakHeap": 107840848,
+   "demands": 2
+  },
+  {
+   "label": "pause",
+   "ms": 41635,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 35155,
+   "emulatorBytes": 7810600960,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "3rdfloor",
+    15,
+    945,
+    2243120,
+    [
+     4.825144290924072,
+     0.680743932723999,
+     -0.08799949288368225
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.588888888888889,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 39754,
+    "vertices": 903417,
+    "frames": 937
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 61191536,
+   "peakHeap": 107840848,
+   "demands": 2
+  },
+  {
+   "label": "resumed",
+   "ms": 42108,
+   "requests": 6,
+   "bytes": 329378,
+   "emulatorCpuMs": 35560,
+   "emulatorBytes": 7809900544,
+   "emulatorPeakSinceBoot": 9466204160,
+   "frame": [
+    "3rdfloor",
+    9,
+    960,
+    2310880,
+    [
+     4.825144290924072,
+     0.680743932723999,
+     -0.08799949288368225
+    ]
+   ],
+   "skippable": null,
+   "layout": [
+    360,
+    699,
+    2
+   ],
+   "info": {
+    "width": 720,
+    "height": 1398,
+    "nativeWidth": 720,
+    "nativeHeight": 1398,
+    "allocationFailed": false,
+    "requestedWidth": 720,
+    "requestedHeight": 1398,
+    "modeWidth": 640,
+    "worldProjectionScale": 2.588888888888889,
+    "modeHeight": 480,
+    "samples": 0,
+    "supportedSamples": [
+     0,
+     2,
+     4
+    ],
+    "draws": 41727,
+    "vertices": 947844,
+    "frames": 951
+   },
+   "vfsBytes": 75710976,
+   "heapBytes": 61191536,
+   "peakHeap": 107840848,
+   "demands": 2
+  }
+ ],
+ "player": "Ava",
+ "walkInMs": 10500,
+ "inputMs": 1300,
+ "entry": {
+  "initial": 1,
+  "rule": 1,
+  "extraMs": 18
+ },
+ "rows": [
+  {
+   "at": 2878.0999999999767,
+   "fallback": true
+  },
+  {
+   "at": 9532.20000000007,
+   "scene": "marelle_4",
+   "state": 9,
+   "frames": 55
+  },
+  {
+   "at": 10882.70000000007,
+   "scene": "marelle_4",
+   "state": 19,
+   "frames": 57
+  },
+  {
+   "at": 15138.400000000023,
+   "range": 535514
+  },
+  {
+   "at": 16673.400000000023,
+   "range": 1994673
+  },
+  {
+   "at": 24608.20000000007,
+   "scene": "intro",
+   "state": 9,
+   "frames": 527
+  },
+  {
+   "at": 28731.900000000023,
+   "scene": "3rdfloor",
+   "state": 9,
+   "frames": 630
+  },
+  {
+   "at": 41332,
+   "scene": "3rdfloor",
+   "state": 15,
+   "frames": 945
+  },
+  {
+   "at": 41631.59999999998,
+   "scene": "3rdfloor",
+   "state": 9,
+   "frames": 953
+  }
+ ]
+}

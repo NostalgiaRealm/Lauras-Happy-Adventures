@@ -1,15 +1,16 @@
-"""Plan views of UK static IPO collision triangles for navigation and test design."""
+"""Static IPO collision triangles for navigation and test design."""
 from maps import ROOT,WORK,OUT,read,scenes
 from openspace import blocks,source,ci,u32
 import struct
 from collections import Counter
 
 
-def triangles(scene,stats):
-    levels=ROOT/'working-media/discs/efg/GameData/World/Levels'
+def triangles(scene,stats,edition='efg',with_ref=False):
+    disc=edition.partition('/')[0]
+    levels=ROOT/'working-media/discs'/disc/'GameData/World/Levels'
     folder=ci(levels,scene)
-    g=read(scenes()[scene]/'scene.json')
-    pool=blocks(source(folder,scene,'sna').read_bytes(),False)[0x602]
+    g=read(scenes(edition)[scene]/'scene.json')
+    pool=blocks(source(folder,scene,'sna').read_bytes(),disc=='p3')[0x602]
     def ptr(offset):
         address=u32(pool.data,offset)
         return address-pool.base if pool.base<=address<pool.base+len(pool.data) else None
@@ -50,7 +51,8 @@ def triangles(scene,stats):
             for j in range(count):
                 ids=struct.unpack_from('<3H',raw,indices+j*6)
                 assert max(ids)<n,(scene,ref,ids,n)
-                yield [tuple(a+b for a,b in zip(verts[i],translation)) for i in ids]
+                xyz=[tuple(a+b for a,b in zip(verts[i],translation)) for i in ids]
+                yield (ref,xyz) if with_ref else xyz
                 stats['triangles']+=1
 
 

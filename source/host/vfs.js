@@ -1,3 +1,4 @@
+import {downloads as defaults} from '../web/downloads.js';
 import {portugueseHint} from './pigeon.js';
 import {gunzipSync} from './inflate.js';
 // The translated engine performs synchronous Win32 and CRT I/O. Run the
@@ -38,34 +39,21 @@ function wildcard(pattern) {
   return new RegExp('^' + source + '$', 'i');
 }
 
-function browserRange(url, offset, length) {
-  const request = new XMLHttpRequest();
-  request.open('GET', url, false);
-  const inWindow = typeof document !== 'undefined';
-  // Window contexts only allow the text response type for synchronous XHR.
-  // x-user-defined preserves each original octet in the low eight bits.
-  if (inWindow) request.overrideMimeType('text/plain; charset=x-user-defined');
-  else request.responseType = 'arraybuffer';
-  // Complete content-addressed blocks can be reused by other languages.
-  request.send();
-  if (request.status !== 206 && request.status !== 200) {
-    throw new Error('Cannot read ' + url + ' (HTTP ' + request.status + ')');
-  }
-  let data;
-  if (inWindow) {
-    const text = request.responseText;
-    data = new Uint8Array(text.length);
-    for (let i=0; i<data.length; i++) data[i]=text.charCodeAt(i);
-  } else data = new Uint8Array(request.response);
-  return request.status === 206 ? data : data.slice(offset, offset + length);
+// A guest sees an ordinary blocking file call. On a browser cache miss
+// the compiled import can suspend until that one block is ready. Test and
+// extraction tools may still supply a synchronous local reader.
+class BlockMiss {
+  constructor(id){ this.id=id; }
 }
 
 export class GameVFS {
-  constructor(index, { baseURL, rangeReader = browserRange, storage = null } = {}) {
+  constructor(index, { baseURL, rangeReader, storage = null, downloads=defaults } = {}) {
+    this.downloads=downloads;
     this.locale = index.locale;
     this.index = index;
     this.baseURL = baseURL;
     this.rangeReader = rangeReader;
+    this.pendingBlocks = new Map();
     this.storage = storage;
     this.cwd = GAME;
     this.driveCwds = new Map([['C:', GAME], ['D:', 'D:\\']]);
@@ -137,33 +125,67 @@ export class GameVFS {
   block(id) {
     const hit=this.cached(id);
     if(hit)return hit;
+    if(!this.rangeReader)throw new BlockMiss(id);
     const url=this.blockURL(id),n=this.index.blocks[id][1];
     const packed=this.rangeReader(url,0,n);
     if(packed.length!==n)throw Error('Incomplete file '+url);
     return this.store(id,gunzipSync(packed));
   }
 
+  // The host operation has not committed any writes on a miss. A text
+  // stream can have scanned part of a line, so restore its cursor too.
+  withBlocks(operation, cursor) {
+    const pos=cursor?.pos;
+    try {return operation();}
+    catch(error) {
+      if(!(error instanceof BlockMiss))throw error;
+      if(cursor)cursor.pos=pos;
+      this.onDemand?.(error.id);
+      return this.fetchBlock(error.id,false).then(()=>this.withBlocks(operation,cursor));
+    }
+  }
+
+  fetchBlock(id,background) {
+    if(this.cached(id))return Promise.resolve();
+    const pending=this.pendingBlocks.get(id);
+    if(pending){
+      // A speculative load may give up. Retry on demand without restarting
+      // the level, and never fetch another copy while a request is live.
+      return background?pending:pending.catch(()=>this.fetchBlock(id,false));
+    }
+    const [,size,length]=this.index.blocks[id];
+    const load=this.downloads.get(this.blockURL(id),{size,background,decode:async packed=>{
+      const data=globalThis.DecompressionStream
+        ?new Uint8Array(await new Response(new Response(packed).body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
+        :gunzipSync(packed);
+      if(data.byteLength!==length)throw Error('Damaged data block');
+      this.store(id,data);
+    }}).finally(()=>this.pendingBlocks.delete(id));
+    this.pendingBlocks.set(id,load);
+    return load;
+  }
+
   async warm(stage,onProgress) {
-    const queue=this.index.warm[stage].slice();
+    const queue=[...new Set(this.index.warm[stage])];
     const total=queue.reduce((n,id)=>n+this.index.blocks[id][1],0);
+    const background=stage!=='menu';
     let received=0;
-    const advance=id=>{received+=this.index.blocks[id][1];onProgress?.(received,total);};
     const next=async()=>{
       while(queue.length){
         const id=queue.shift();
-        if(this.cached(id)){advance(id);continue;}
-        const url=this.blockURL(id);
-        const res=await fetch(url,{cache:'force-cache'});
-        if(!res.ok)throw Error('Missing game data '+url);
-        const data=globalThis.DecompressionStream && res.body
-          ?new Uint8Array(await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer())
-          :gunzipSync(new Uint8Array(await res.arrayBuffer()));
-        this.store(id,data);advance(id);
+        try {await this.fetchBlock(id,background);}
+        catch(error){
+          if(!background)throw error;
+          // Stop the speculative queue on exhaustion. The player can keep
+          // using the menu and the next native read will retry the file.
+          return false;
+        }
+        received+=this.index.blocks[id][1];
+        onProgress?.(received,total);
       }
+      return true;
     };
-    // A failed preload will be retried on the first blocking guest read.
-    const all=await Promise.allSettled(Array.from({length:5},next));
-    for(const result of all)if(result.status==='rejected')console.warn(result.reason);
+    return (await Promise.all(Array.from({length:background?1:3},next))).every(Boolean);
   }
 
   copyRange(absolute,out) {
@@ -376,12 +398,10 @@ function silentGift(vfs) {
 }
 
 export async function createVFS(locale, options = {}) {
+  const downloads=options.downloads||defaults;
   const baseURL = new URL(options.baseURL || 'assets/', globalThis.location?.href || 'file:///').href;
-  const index = options.index || await (async () => {
-    const res = await fetch(new URL('editions/'+encodeURIComponent(locale)+'.json',baseURL));
-    if (!res.ok) throw new Error('Edition manifest HTTP '+res.status);
-    return res.json();
-  })();
+  const index = options.index || await downloads.json(new URL('editions/'+encodeURIComponent(locale)+'.json',baseURL),
+    i=>i?.version===2 && i.locale===locale && Array.isArray(i.files) && Array.isArray(i.blocks) && i.warm?.menu);
   if (index.locale !== locale || index.version !== 2) throw new Error('Edition manifest mismatch for '+locale);
   const storage = options.storage === undefined ? await browserStorage(locale) : options.storage;
   const vfs = new GameVFS(index,{...options,baseURL,storage});

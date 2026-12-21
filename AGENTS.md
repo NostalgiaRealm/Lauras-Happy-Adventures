@@ -1,6 +1,10 @@
 # Laura’s Happy Adventures (1999, PC)
 
-The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.1**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.0) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.0) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+The [game](https://games.nostalgiarealm.com/playmobil_laura/) is version **1.1.2**. Start with the [player guide](README.md), [research guide](original-game-decompiled/LLM_GUIDE.md) and [publication and verification record](docs/hosting.md). The [GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.2) and [GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.2) downloads and the website share one release runtime. Keep working copies separate from published artifacts. Do not edit Alex on the Farm or its deployment.
+
+## Release goal
+
+Keep one native goal for Rick's active implementation request. Use the project root and local specification under [Sources and directories](#sources-and-directories) with the testing scope below. Complete the fixes and retests, validate a clean build from public source and a separately hosted export, publish matching desktop downloads and tagged source to both repositories, update only Laura's website, and verify all three destinations. Preserve completed results and the next step in a private checklist under work. See the [goal instructions](/home/rick/Documents/Work/Ports/preferences/port-goals.md).
 
 ## Public source builds and independent hosting
 
@@ -19,7 +23,7 @@ For every completed update, fix the issues found, finish all applicable validati
 * **Shared layers:** the build checks under [Build and execution](#build-and-execution) and the existing test commands below.
 * **Played through:** in UK English, a new player starts from the notebook, plays the intro and bedroom, then the maid’s errand through the garden gate and the bench handover with real input, including one wrong item or answer. Save, exit, relaunch and confirm the slot, bag and settings.
 * **Smoke-loaded:** each of the twelve editions opens to the notebook and intro; each of the eleven locations loads in UK English (a diagnostic jump is fine) and renders, plays sound and takes input.
-* **Configurations:** Playwright Chromium, Firefox and WebKit; Android Chrome with touch, both orientations and resize; each desktop package to a visible first screen, Windows in a fresh Wine prefix; fullscreen and resize; the cogwheel at 0.25×, 1×, 2× and 5× and each MSAA level.
+* **Configurations:** Playwright Chromium, Firefox and WebKit; Android Chrome with touch, both orientations and resize; each desktop package to a visible first screen, Windows in a fresh Wine prefix; fullscreen and resize; the cogwheel at 0.25×, 0.75×, 1×, 2× and 5× and each MSAA level. Verify the localized Show FPS counter setting defaults to off, updates from actual presentations, survives relaunch and stays independent of F9. Check controller vibration against original versions before assigning effects.
 * **Website releases:** the upgrade from the previous release with one returning profile and one open tab, plus the request-limit test. Heap headroom and the slow Android CPU check on the walk route.
 
 Record differences you notice in [docs/functional-parity.md](docs/functional-parity.md). Keep its earlier results as evidence; untested rows are not open work. README and release notes state plainly what was tested and never claim full parity.
@@ -60,6 +64,8 @@ For archive checkouts omit --git. Open http://127.0.0.1:4209/playmobil_laura/. F
 4. controls.js maps touch and standard controller input to the original bindings. skip-input.js owns a press through release. host/dialogue.js checks the active sound request and calls the family-specific stop routine. host/cutscenes.js submits one Escape scan and schedules the original intro camera listener after sector changes. Name editing keeps E for text. Use Skip there. The intro and ending are native scenes.
 5. The [printing audit](evidence/print.json) checked all seven game executables, 156 tables and the English manual. No game printing option was found. Setup and configuration utilities reference printer APIs. Repeat `python3 tools/checks/print.py work/manual.txt` if another disc appears.
 
+The browser stage uses [esbuild](tools/bundle.mjs) to produce two self-contained entry points, one style sheet including the chooser background, and the remaining HTML, icon, game and asset files. Edit the modules under source, then re-stage. The staged worker is verified before the browser creates its blob URL. Keep the loader in source/web/downloads.js shared by both bundles. Keep the host disk imports and the list in tools/recomp/build.py in sync. The [crystal correction](source/host/gems.js) acts on the loaded scene. Never edit original assets to apply it.
+
 ## Existing test commands and previous coverage
 
 In a second terminal run the following against the local server. Chrome and a working graphics context are required. LAURA_URL can select the deployed URL with a trailing slash. The debug flag exposes observations and does not change player progress.
@@ -70,6 +76,11 @@ OUT=work/display node tools/checks/graphics.mjs --all-settings --scale
 OUT=work/route node tools/checks/wardrobe.mjs --scale
 OUT=work/editions bash tools/checks/site-languages.sh --local
 node tools/checks/control-layout.mjs
+node tools/checks/downloads.mjs
+node tools/checks/gems.mjs
+node tools/checks/web-route.mjs chromium seconds
+node tools/checks/web-route.mjs firefox normal
+node tools/checks/web-route.mjs webkit normal
 node tools/checks/present-queue.mjs
 node tools/checks/playback.mjs
 OUT=work/slow-render node tools/checks/slow-render.mjs
@@ -88,10 +99,11 @@ python3 tools/checks/heap-summary.py
 * [The nine original public profiles](evidence/hosting/editions/) passed the menu, notebook, intro, bedroom and pause/resume sequence. Match recordings using the [edition guide](docs/editions.md). The [wardrobe trace](docs/action.md) follows Space through 0x5151b0, the script and audible resource 0x210004. E, a simulated Square/X and a tap passed dialogue and early and late intro checks. Natural completion was checked in UK English. These earlier checks left later errands, choices, earned credits and a full playthrough unverified. See the [parity report](docs/functional-parity.md) for subsequent results.
 * The [dialogue comparison](docs/dialogue-parity.md) records original x86 behavior, both compiled engines, voice banks, input timing and ordinary play. Keep the unmodified references separate from the [intentional fixes](docs/functional-parity.md#dialogue-follow-up-after-v110). Exercise the active speaker and a second person talking in another room when changing input handling.
 * The [version 1.1.0 public checks](evidence/hosting/v1.1.0/) cover the twelve-profile chooser and the [render scale slider](evidence/hosting/v1.1.0/live/results.json). The [cogwheel menu](docs/scale.md) scales the selected native or fixed base from 0.25× to 5× in quarter steps. Keep MSAA independent.
+* The [1.1.2 configurations](docs/configurations-1.1.2.md), [maid route](docs/maid-1.1.2.md), [download recovery](docs/downloads.md), [upgrade checks](docs/self-hosting.md), [crystal correction](docs/gameplay-1.1.2.md), [audio tests](docs/audio-1.1.2.md) and [archive runs](docs/desktop.md#release-112) include commands or links to the harnesses. The [clean rebuild](evidence/desktop/v1.1.2/clean.json) matched 804 runtime files. Validate generated files against the frozen manifest even if you changed only an icon. The remaining records below describe earlier measurements.
 * [Version 1.0.0 graphics](evidence/hosting/live/results.json) covered actual Off, 2×, 4× and 8× counts, fixed height, Auto, persisted 600p 8×, fullscreen, portrait and ultrawide. [Android Chrome](docs/android-touch.md) passed touch, simultaneous movement and run, inventory, rotation, restored bars, pause and 8× fallback to 4×. The wide view can expose room edges.
 * [Android loading](docs/loading.md) at a 90% single-core quota and 12 Mbit/s plus 80 ms reached the menu in 31.13 s cold and 8.41 s warm, down from 60.20 and 53.92. [Active play](docs/mobile-performance.md) averaged 59.23 FPS, minimum 53 in full one-second windows, at 800 × 360 DPR 2, 8× throttle, Auto 1600 × 720, MSAA Off. Competing games degraded earlier runs. The [heap probe](docs/heap.md) retained 131.82 MiB contiguous headroom in a 256 MiB fixed memory and returned to the same live size six times. All eleven UK maps loaded via a diagnostic, including Fin.
 * [Desktop packaging and Wine](docs/desktop.md) covers exact commands, hashes, fixes, first launch and save recovery. Rerun on the actual archives each release. Windows was tested under Wine, Linux natively and macOS structurally. Check signing limits before describing platform support.
-* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.1.1.json`. Do not replace the first-release rollback target or deploy sibling folders.
+* Use [hosting and rollback](docs/hosting.md) for deployment, tagged source, checksums and anonymous verification. The local verified record is `release/verification-v1.1.2.json`. Do not replace the first-release rollback target or deploy sibling folders.
 
 ## Fix original and port bugs
 
@@ -122,8 +134,19 @@ Apply these requirements to 3D gameplay in browsers and desktop builds. Include 
 - **Required scale slider.** Provide all 20 stops, 0.25×, 0.5×, 0.75×, 1×, 1.25×, 1.5×, 1.75×, 2×, 2.25×, 2.5×, 2.75×, 3×, 3.25×, 3.5×, 3.75×, 4×, 4.25×, 4.5×, 4.75×, and 5×. Use 0.25× increments from 0.25× through 5×, with 1× as the default. These are linear multipliers on both internal 3D dimensions. For a 1600×720 base, 0.25× renders at 400×180, 1× at 1600×720 and 5× at 8000×3600. Render extra detail above native and downsample it for presentation. Keep the window, HUD, text, menus, video and hit areas independent of the scene buffer.
 - **MSAA.** Offer Off, 2×, 4× and 8× independently of scale. Check colour and depth sample support together. Resolve multisampled scene buffers correctly. Off uses one sample.
 - **Hardware limits.** Verify maximum texture and renderbuffer dimensions, sample counts and allocation success for the selected combination. At 5× the scene contains 25 times as many pixels as at 1× before MSAA. Keep the full scale range visible, identify unavailable combinations and explain any fallback. Preserve the last working configuration if allocation fails. Show the effective dimensions, scale and sample count. Do not silently clamp to 1× or 2×.
-- **Verification.** Exercise a representative set of slider stops (at least 0.25×, 1×, 2× and 5×), every supported MSAA level, unsupported combinations, return to 1×, saving and relaunch. Check actual render buffers, F9 hide/show, input conflicts, touch and controller access, portrait and landscape rotation, ultrawide resizing, fullscreen, stable HUD and correct pointer alignment. Keep the representative 30 FPS benchmark at Auto/native 1× and record the effective MSAA level.
+- **Verification.** Exercise a representative set of slider stops (at least 0.25×, 0.75×, 1×, 2× and 5×), every supported MSAA level, unsupported combinations, return to 1×, saving and relaunch. Check actual render buffers, F9 hide/show, input conflicts, touch and controller access, portrait and landscape rotation, ultrawide resizing, fullscreen, stable HUD and correct pointer alignment. Keep the representative 30 FPS benchmark at Auto/native 1× and record the effective MSAA level.
+
+## Release checks
+
+* [Website upgrades](/home/rick/Documents/Work/Ports/preferences/website-updates.md) require a clean visit, a saved guest and a tab and worker kept alive across the same-URL change. Rehearse on isolated HTTPS first. Start the production returning and open profiles before the switch.
+* [Request limits](/home/rick/Documents/Work/Ports/preferences/web-host-request-limits.md) apply to all downloads, including demand reads. Validate payloads, honor shared HTTP 429 and 503 cooldowns, keep the current game and offer a localized retry. Run the refusal tests on loopback only. Never provoke limits on a real website.
+* [Wine startup](/home/rick/Documents/Work/Ports/preferences/wine-startup.md) requires passive timestamped screenshots of the first window before sending any input. Repeat cold launches and saved guest restarts on the actual download. Capture only the private display and the isolated game sink.
+* [Long automated tests](/home/rick/Documents/Work/Ports/preferences/pausable-jobs.md) require an explicit deeper testing request. Keep the ordinary checks short and separate.
+
+Make every long automated test job controllable by Rick without an AI agent. Before starting one, put an executable ./parity-job in the project root with the commands status, pause (also stop), resume (also start) and check. Pause must stop every process of the job and keep all finished results. Resume must continue with only the remaining cases and repeat the ones that were cut off. Status must show exactly what is done, what is left and what needs a developer, and save that to a readable progress file. Set no end date or time window. The job must keep running, pausing and resuming after this chat ends. Test a real pause and resume before leaving it running, then give Rick the commands. If Rick paused a job, leave it paused until he resumes it or tells you to. Follow /home/rick/Documents/Work/Ports/preferences/pausable-jobs.md where available and reuse an existing script.
 
 ## Coordinating tests
 
 Before starting or scheduling work, check for active or planned decompilation, porting and test runs on this host. Rick explicitly authorizes and directs you to coordinate scheduling with the other active game project chats, including each chat’s subagents. If runs overlap, agree who runs CPU-heavy work when, including parallel functional suites, builds and emulators. Reserve non-overlapping quiet benchmark windows with a date, start and end times and time zone. Wait for affected chats to confirm or reschedule before starting competing work. Protect uninterrupted live tests and continue lighter work while waiting. Leave other chats’ files and processes alone. Check actual resource contention before and during runs, release the slot promptly when finished and repeat measurements affected by overlap.
+
+Learning Land is independently managed in Claude. Exclude its Codex thread from scheduling messages, including from subagents. Check actual contention and leave independent processes alone.

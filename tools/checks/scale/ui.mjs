@@ -29,7 +29,12 @@ try {
     window.pad={index:0,buttons:Array.from({length:17},()=>({pressed:false})),axes:[0,0],mapping:'standard'};
     navigator.getGamepads=()=>[window.pad];
     window.Worker=class {
+      constructor(){window.mockWorker=this;}
       postMessage(data){
+        if(data.kind==='retry'){
+          window.retried=(window.retried||0)+1;
+          this.onmessage({data:{kind:'network',info:null}});return;
+        }
         if(data.kind==='close'){this.onmessage({data:{kind:'exit'}});return;}
         if(['key','skip'].includes(data.kind))window.inputs.push(data);
         if(!['open','resize'].includes(data.kind))return;
@@ -40,7 +45,7 @@ try {
         if(window.fail){
           Object.assign(info,{width:960,height:720,samples:2,allocationFailed:true});
         }
-        this.onmessage({data:{kind:'present',info}});
+        this.onmessage({data:{kind:'present',info,intervals:window.periods||[20,20]}});
         if(data.kind==='open'){
           this.onmessage({data:{kind:'state',state:9,scene:'3rdfloor'}});
           this.onmessage({data:{kind:'skip',token:'speech'}});
@@ -61,6 +66,11 @@ try {
   await page.goto('http://game.test/');
   await press();
   assert.equal(await actual.innerText(),'1440 × 1080');
+  assert.equal(await reset.getAttribute('title'),'Reset render scale');
+  assert.equal(await reset.getAttribute('aria-label'),'Reset render scale');
+  const arrow=reset.locator('svg[aria-hidden="true"]');
+  report.resetArrow=await arrow.evaluate(svg=>[svg.clientWidth,svg.clientHeight,svg.querySelector('path').getTotalLength()>30]);
+  assert.deepEqual(report.resetArrow,[14,14,true]);
   assert.deepEqual(await edit.evaluate(e=>[+e.min,+e.max,+e.step,+e.value]),[.25,5,.25,1]);
   assert.deepEqual(await presets.evaluate(e=>Array.from(e.options,o=>+o.value)),[0,360,480,600,720,900,1080,1440]);
   await edit.press('Home');
@@ -72,7 +82,7 @@ try {
     assert.equal(await page.locator('#scale-value').innerText(),scale+'×');
     report.steps.push({scale,size});
   }
-  await reset.click();
+  await arrow.click();
   assert.equal(await edit.inputValue(),'1');
   await samples.selectOption('4');
   await presets.selectOption('600');
@@ -80,7 +90,7 @@ try {
   await edit.press('ArrowLeft');
   assert.equal(await actual.innerText(),'600 × 450');
   report.saved=await prefs();
-  assert.deepEqual(report.saved,{height:600,scale:.75,msaa:4,touch:true,cog:true});
+  assert.deepEqual(report.saved,{height:600,scale:.75,msaa:4,touch:true,cog:true,fps:false});
   await page.reload();
   await tick();
   assert.equal(await edit.inputValue(),'0.75');
@@ -134,7 +144,20 @@ try {
       {width:1080,height:810,nativeWidth:1440,nativeHeight:1080,msaa:4});
     const value=await page.locator('#scale-value').innerText();
     assert.equal(value,new Intl.NumberFormat(locale).format(.75)+'×');
-    const entry={id,locale,label:await page.locator('#scale-label').innerText(),value,toolbar320:toolbar,viewports:[]};
+    const fps=page.locator('#show-fps'),counter=page.locator('#fps');
+    assert.equal(await counter.isVisible(),false);
+    await fps.check();assert.equal(await counter.innerText(),'50 FPS');
+    assert.equal(await counter.isVisible(),true);
+    await page.keyboard.press('F9');
+    assert.equal(await counter.isVisible(),true);
+    await page.keyboard.press('F9');
+    await page.evaluate(()=>window.periods=[40,40,40]);
+    await presets.selectOption('480');
+    assert.equal(await counter.innerText(),'25 FPS');
+    await page.evaluate(()=>window.periods=[20,20]);
+    await presets.selectOption('0');
+    await fps.uncheck();assert.equal(await counter.isVisible(),false);
+    const entry={id,locale,fps:await page.locator('#fps-label').innerText(),label:await page.locator('#scale-label').innerText(),value,toolbar320:toolbar,viewports:[]};
     for(const [width,height] of [[960,720],[800,360],[320,460],[390,590],[640,480],[760,270]]){
       await page.setViewportSize({width,height});
       await tick();
@@ -271,6 +294,14 @@ try {
   const resumed=await page.evaluate(()=>inputs.map(({code,down})=>[code,down]));
   assert.deepEqual(resumed,[['Space',true],['Space',false]]);
   report.controller.resumed=resumed;
+  await page.evaluate(()=>mockWorker.onmessage({data:{kind:'network',info:{name:'example.bin',status:503,manual:true}}}));
+  await tick();
+  assert.equal(await page.locator('#retry').isVisible(),true);
+  await tap(0);
+  assert.equal(await page.locator('#network').isHidden(),true);
+  assert.equal(await page.evaluate(()=>inputs.length),2);
+  report.controller.networkRetries=await page.evaluate(()=>retried);
+  assert.equal(report.controller.networkRetries,1);
   await press();
   await page.evaluate(()=>window.fail=true);
   await samples.selectOption('8');

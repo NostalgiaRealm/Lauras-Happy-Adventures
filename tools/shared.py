@@ -10,6 +10,7 @@ dest=out/'packs'
 catalog=root/'original-game-decompiled/resources'
 PAGE=131072
 MAX_BLOCK=2*1024*1024
+SMALL_BLOCK=16*1024
 stages=['menu','intro','room','other']
 def sha(b):return hashlib.sha256(b).hexdigest()
 def xor(a,b):
@@ -142,13 +143,28 @@ def run(read_profile=None, report=None):
         phase=tuple(obj.users[l] for l in members)
         groups[(members,phase)].append(obj)
     tasks=[]
+    # Tiny tails often have exactly the same set of consumers, but a
+    # different first-use scene. Put just those tails together. This keeps
+    # all language boundaries and shares one download across the scenes.
+    tails={}
+    def finish(block,size):
+        if size>SMALL_BLOCK:
+            tasks.append(block)
+            return
+        key=tuple(sorted(block[0].users))
+        target,used=tails.get(key,(None,0))
+        if target is None or used+size>MAX_BLOCK:
+            target,used=[],0
+            tasks.append(target)
+        target.extend(block)
+        tails[key]=target,used+size
     for (_,phase),items in sorted(groups.items()):
         block=[];size=0
         for obj in items:
             if block and size+len(obj.data)>MAX_BLOCK:
-                tasks.append(block);block=[];size=0
+                finish(block,size);block=[];size=0
             block.append(obj);size+=len(obj.data)
-        if block:tasks.append(block)
+        if block:finish(block,size)
     print(len(pool),'unique sections',len(tasks),'bundles',flush=True)
     def encode(block):
         b=b''.join(obj.data for obj in block)

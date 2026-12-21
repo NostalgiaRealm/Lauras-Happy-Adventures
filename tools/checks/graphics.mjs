@@ -169,7 +169,36 @@ try{
    await inspect('scale-restart');
    assert.equal(await page.locator('#scale').inputValue(),'0.75');
  }
- await page.evaluate(()=>localStorage.setItem('laura.display.v1',JSON.stringify({height:480,msaa:8})));
- await page.reload();await choose();await inspect('fallback');
+ // A saved choice can come from a different GPU. Keep the requested
+ // setting, expose the limit in the open dialog, and use the best available
+ // sample count no higher than requested for both actual attachments.
+ for(const requested of [2,4,8]){
+   await page.evaluate(msaa=>localStorage.setItem('laura.display.v1',JSON.stringify({height:480,msaa})),requested);
+   await page.reload();await choose();
+   await page.locator('#graphics').click();
+   const row=await inspect(requested===8?'fallback':'persisted-'+requested,true);
+   const fields=await page.evaluate(()=>{
+     const samples=document.querySelector('#samples'),limit=document.querySelector('#scale-limit');
+     return {selected:+samples.value,disabled:samples.selectedOptions[0].disabled,
+       persisted:JSON.parse(localStorage.getItem('laura.display.v1')).msaa,off:samples.options[0].textContent,
+       limit:limit.hidden?null:limit.textContent,actual:document.querySelector('#actual').value};
+   });
+   report.frames.at(-1).selection=fields;
+   const effective=Math.max(...row.supportedSamples.filter(s=>s<=requested));
+   const label=effective?effective+'×':fields.off;
+   assert.equal(fields.selected,requested);
+   assert.equal(fields.persisted,requested);
+   assert.equal(fields.disabled,requested!==effective);
+   assert.ok(fields.actual.endsWith('MSAA '+label));
+   if(requested!==effective)assert.ok(fields.limit?.includes('MSAA '+requested+'× → '+label));
+   else assert.equal(fields.limit,null);
+   assert.equal(row.color[2],effective);assert.equal(row.depth[2],effective);
+   await page.locator('#samples').selectOption('0');
+   await until(()=>document.querySelector('#scale-limit').hidden);
+   await page.locator('#settings .close').click();
+   const cleared=await inspect('cleared-'+requested);
+   assert.equal(cleared.samples,0);
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('laura.display.v1')).msaa),0);
+ }
  assert.deepEqual(errors,[]);report.pass=true;
 }finally{fs.writeFileSync(out+'/results.json',JSON.stringify(report,null,1));await browser.close();}

@@ -86,7 +86,11 @@ export function installAudio(m,h) {
     // A delayed callback does not pause the device. Recover missed mixer
     // time instead of pushing the remaining samples back at every frame.
     // Rebase after scene loads or suspended tabs, without a burst on open.
-    const cursor=playbackRate===1 && d.end && lag<650 ? Math.max(d.end,now-300) : Math.max(d.end,now);
+    // Only the opening movie can need a longer recovery after a missed
+    // frame. Refill it with actual overdue samples, without inserting a
+    // waiting period. Skipping clears those sources and ends this policy.
+    const catchup=h.cinematic==='intro'?420:300;
+    const cursor=playbackRate===1 && d.end && lag<650 ? Math.max(d.end,now-catchup) : Math.max(d.end,now);
     d.end=cursor+1000*frames/(d.rate*playbackRate);
     schedule(id,d,p,d.end,now);return 0;
   });

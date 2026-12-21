@@ -1,5 +1,30 @@
 # Android touch route
 
+## 1.1.2 UK Pentium III check
+
+On a disposable Android 16 AVD, Chrome 134.0.6998.135 ran the Asyncify build. This test used two virtual CPUs, 4 GiB RAM and the host Radeon GPU. The [capture records](../evidence/checks/v1.1.2/android/) include the visible control rectangles, hit tests at their centers and actual render sizes. Run `python3 tools/checks/android-scale.py evidence/checks/v1.1.2/android` to audit them.
+
+All twelve choices fit in portrait and landscape. I selected UK Pentium III, skipped notebook speech, entered AVA with the touch keyboard and rotated before confirming the name. The intro advanced to the bedroom. Show FPS counter started off and could be enabled from the settings panel. Raising the scale from 1× to 1.5× left Laura and the touch controls in place. The viewport and 3D buffers changed as follows.
+
+| Chrome window | At 1× | Actual at 1.5× |
+| --- | --- | --- |
+| Portrait | 720 × 1440 | 1080 × 2160 |
+| Landscape | 1600 × 560 | 2400 × 840 |
+| [Fullscreen landscape](../evidence/checks/v1.1.2/android/room-full.png) | 1600 × 720 | 2400 × 1080 |
+| [Fullscreen portrait](../evidence/checks/v1.1.2/android/room-full-portrait.png) | 720 × 1600 | 1080 × 2400 |
+
+The stick moved Laura, the bag opened in state 37 and closed in state 9, and holding Run and the stick together sent scan codes 42 and 200. Neither remained held after release. Pause and Back moved between states 15 and 9. Returning to the chooser and reloading kept the counter and scale. The cogwheel could be hidden and recovered with a long fullscreen press. Reset restored 720 × 1440 and the counter could be turned off separately.
+
+### Why Pause waited for Lumina
+
+After running towards the chalkboard and rotating, a pause tap left the game in state 9. Both Android trials showed the diamond approaching Laura. The [pre-speech image](../evidence/checks/v1.1.2/android/room-full-portrait.png) has no skip button yet. The [repeat tap](../evidence/checks/v1.1.2/android/pause-confirmed.json) worked after the conversation.
+
+The [input replay](../tools/checks/diamond-pause.mjs) starts a new UK Pentium III player, walks towards Lumina, rotates and taps the same controls. It records player behavior and the original program's two permission flags without changing the guest. The [Chrome replay trace](../evidence/checks/v1.1.2/diamond-pause/result.json) shows that the Pause tap reached the worker at 21,337 ms. Laura's automatic conversation rule 49 had already switched off both Escape and saving, even though speech only started at 23,265 ms. This is the `DisableSaveGameAndEscMenu` call at `fix:1100+01b144`. The P3 program stores the Escape flag at `0x5df610` and the separate save flag at `0x5e013c`.
+
+The original program restored both flags when the conversation ended at 30,696 ms. The same Pause tap arrived at 31,252 ms, entered state 15 and Back returned to 9. No pending pause or other action fired on release. The game retains this deliberate lock during the sequence.
+
+## Earlier standard edition check
+
 ## Reproduction
 
 The touch run used Android Emulator 37.2.13.0 with a fresh Medium Phone API 36.1 Play Store x86_64 device, 4 cores, 4 GiB, host graphics, Vulkan disabled, 720 × 1600 at 320 dpi. It ran Android Chrome 134.0.6998.135 on the WebAssembly Asyncify path. This covers touch handling and the browser UI on an emulator. It does not measure phone hardware or speaker output. The emulator ran with audio output disabled.

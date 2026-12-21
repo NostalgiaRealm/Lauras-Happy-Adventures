@@ -15,7 +15,7 @@ Choose one of twelve profiles. The standard editions offer Nederlands, English (
 
 Open the cogwheel for display and control settings. Pick automatic resolution or a fixed height, then use the slider to multiply that base size by 0.25× to 5×. The reset button restores 1× and keeps the selected base. MSAA offers Off, 2×, 4× and 8× where the graphics driver supports them. During play the panel reports the actual render size and sample count.
 
-F9 hides or shows the cogwheel. If it is hidden, hold the fullscreen button for just over half a second or press R3 on a controller to open settings. The controller's directions select and change options. A activates a selection and B closes the panel. The cogwheel preference is remembered on the device.
+The optional FPS counter measures game presentations and is saved independently. F9 hides or shows the cogwheel. If it is hidden, hold the fullscreen button for just over half a second or press R3 on a controller to open settings. The controller's directions select and change options. A activates a selection and B closes the panel. The cogwheel preference is remembered on the device.
 
 Windows is unsigned. Both macOS builds are signed ad hoc and declare macOS 13.0 as their minimum version. They lack Developer ID signing and notarization. OS security checks may warn or block opening a download. Linux retains the Chromium sandbox and needs a desktop system with its usual libraries and sandbox support. Native Windows and macOS hardware were unavailable for testing.
 
@@ -25,15 +25,16 @@ Use a restored checkout and the main project's normal compilation prerequisites.
 
 ```bash
 npm ci
+bash tools/recomp/setup.sh
 npm run build
 npm --prefix desktop ci --prefer-offline --no-audit --no-fund
 npm --prefix desktop test
 npm --prefix desktop run package
-(cd release/1.1.1 && sha256sum --check SHA256SUMS.txt)
+(cd release/1.1.2 && sha256sum --check SHA256SUMS.txt)
 python3 tools/desktop/archives.py --release
 ```
 
-If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.1. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
+If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.2. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
 
 The [build script](../tools/desktop/build.mjs) follows the local Barbie Paardrijclub packaging approach. It freezes the browser output in work/desktop-runtime, hashes every file and checks that all twelve language profiles resolve to the right [WebAssembly families](engines.md), compressed game blocks and virtual file ranges. It verifies the byte ranges and compares dist before staging the release. The wrapper is packaged in app.asar. Its only code is main.mjs, protocol.mjs and wine.mjs. The runtime sits outside that archive in resources/game/playmobil_laura. Icons are sampled from the original Laura icon.
 
@@ -46,6 +47,40 @@ Each afterPack check verifies the wrapper against its source and every game file
 Electron opens the chooser at laura://game/playmobil_laura/ using a standard secure local scheme. [The handler](../desktop/protocol.mjs) supports GET, HEAD and byte ranges, including 206 and 416 responses. MIME types include application/wasm. The game performs its own gzip decoding of prefetch bundles, so the handler delivers those bytes unchanged. The renderer is sandboxed with context isolation and no Node integration. Remote browsing, new windows, file access through the protocol, traversal outside the game path and arbitrary downloads are blocked.
 
 On Wine the wrapper detects the Wine environment automatically and serves the same responses on 127.0.0.1 port 39741. Only loopback requests to the expected host and local game tree are accepted. The fixed origin keeps saves stable across launches. This port needs to be free while a Wine session starts. Native Linux does not open a listening socket. Local storage and IndexedDB live in the per-user Laura's Happy Adventures application data directory. Closing the window requests the game's regular save and flush sequence before shutdown. Saves belong to the selected language and profile.
+
+## Release 1.1.2
+
+The [archive audit](../evidence/desktop/v1.1.2/archives.json) verified the same [804 runtime files](../evidence/desktop/v1.1.2/runtime.json) and app.asar in each package. A [clean rebuild](../evidence/desktop/v1.1.2/clean.json) matched all 764,115,190 bytes. Both Mac packages preserve fourteen framework links and fourteen signed Mach-O binaries each.
+
+| Target | Archive bytes | SHA-256 |
+| --- | ---: | --- |
+| win-x64 | 921,360,043 | `543754b6db608e8d40a18f9f4db6886d0ebb29ab51d20f8efef61c5273c2db9a` |
+| linux-x64 | 884,291,465 | `1767ec7c0c24be7144be5bc29b08d64c7df8ffd23adbdfecc562fd02de6a7907` |
+| mac-x64 | 886,957,400 | `e8ad8ed6fdd3cdd289b1abc97a4160b05da7bd77a79f76b7957f9f8ced356e95` |
+| mac-arm64 | 881,873,594 | `07d7dbe3953d5ed2c2d825b8f3b9ee6349e989734381aebfe8b0cbb81ec3fd85` |
+
+### Local play and launch checks
+
+The [offline runs](../evidence/desktop/v1.1.2/launches.json) used newly extracted archives on Fedora, isolated user directories, only loopback networking, software graphics and two logical CPUs at reduced priority. No game files outside the package were available to the player. The timer starts with the application command after extraction and Wine prefix creation. The first complete chooser in the sequence gives an upper bound. No key, click, focus change or resize was needed to display the twelve editions.
+
+| Test | Fresh chooser | Same profile on restart | Recorded intro | Outcome |
+| --- | ---: | ---: | ---: | --- |
+| [Wine, German Pentium III](../evidence/desktop/v1.1.2/launches/win/chooser.webp) | 3.205 s | 3.203 s | 15.92 s | [Restored Liv#1 and walked](../evidence/desktop/v1.1.2/launches/win/continued.webp) |
+| [Wine, second clean German Pentium III profile](../evidence/desktop/v1.1.2/launches/win-2/chooser.webp) | 3.204 s | 2.107 s | 11.92 s | [Saved game selected](../evidence/desktop/v1.1.2/launches/win-2/selected.webp), [play resumed](../evidence/desktop/v1.1.2/launches/win-2/continued.webp) |
+| [Wine, Brazilian Portuguese](../evidence/desktop/v1.1.2/launches/win-3/chooser.webp) | 3.204 s | 2.607 s | 11.92 s | [Caps Lock and Down](../evidence/desktop/v1.1.2/launches/win-3/running.webp), [W jump](../evidence/desktop/v1.1.2/launches/win-3/jump-repeat.webp), [load and move](../evidence/desktop/v1.1.2/launches/win-3/continued.webp) |
+| [Native Linux, UK Pentium III](../evidence/desktop/v1.1.2/launches/linux/chooser.webp) | 0.503 s | 0.503 s | 15.92 s | [Movement after reload](../evidence/desktop/v1.1.2/launches/linux/again-walk.webp), [pause](../evidence/desktop/v1.1.2/launches/linux/pause-reload.webp), [resume](../evidence/desktop/v1.1.2/launches/linux/resumed-reload.webp) |
+
+One earlier [restart attempt](../evidence/desktop/v1.1.2/interrupt.json) in the first Wine profile showed the chooser, then black captures. The shell session ended with SIGTERM (143), leaving no application exit status. The sender is unknown. The same saved profile reopened on retry. Another clean copy completed the same route. Only completed launches are timed in the table. All eight closed with status zero. The [missing reset icon](../evidence/desktop/v1.1.2/pre-icon/settings.webp) in an earlier build was replaced with [an SVG arrow](../evidence/desktop/v1.1.2/launches/win/reset.webp). Reset, FPS, F9, pause, movement and restoring the saved game worked in the extracted applications.
+
+The recorder used the application's private output monitor. Across the three Windows samples there were no runs of 220 or more consecutive silent stereo frames. Linux had 21.1 ms of initial silence and a 12.1 ms run at 5.51 seconds. The Linux sandbox had no hardware display device or desktop bus. Electron logged GPU initialization errors before falling back to software. At 1152 × 768 the bedroom sometimes showed 3 FPS on this constrained setup. Allow time for the camera to arrive before moving or pausing. The [audio report](audio-1.1.2.md) describes the separate stall and recovery checks.
+
+Use `python3 tools/desktop/offline.py win fresh` in one terminal. Wait for passive observation to finish, inspect the captures under work/parity/editions/v1.1.2/win, then replay each session's listed actions with `python3 tools/desktop/offline.py win play` and space-separated key, wait, click and shot arguments. For recording use `win audio opening 16` or `win audio opening 12`. End with `win close` and wait for the process to finish. Run `win resume` and repeat the recorded restart inputs. Add `--trial 2` or `--trial 3` before win in both terminals for separate extractions. Use linux for the fourth run. Select the first visible frame from each pair manually for [startup-report.py](../tools/desktop/startup-report.py). For the captures above the command was `python3 -B tools/desktop/startup-report.py --first win:10:10 --first win-2:10:8 --first win-3:10:9 --first linux:3:3`. Frame numbers can change on each run.
+
+### Independent source rebuild
+
+Before tagging, I repeated the documented browser and desktop builds in a [separate clean source tree](../evidence/desktop/v1.1.2/rebuild/results.json) with no original media, prebuilt applications or publishing credentials. All 804 game files and app.asar matched the release on each platform. The rebuilt archive checksums differ because the archives include build timestamps. Use SHA256SUMS.txt from the release for the distributed files.
+
+The independent Windows ZIP displayed the [chooser](../evidence/desktop/v1.1.2/rebuild/win-first.webp) within 2.604 s in a new Wine prefix. The Linux tarball did so within [0.754 s](../evidence/desktop/v1.1.2/rebuild/linux-first.webp). Both opened a new notebook, played an intro with measurable audio and reached the bedroom. I verified movement, pause and resume in [German Pentium III on Wine](../evidence/desktop/v1.1.2/rebuild/win-pause.webp) and [UK Pentium III on Linux](../evidence/desktop/v1.1.2/rebuild/linux-paused.webp). The first Linux movement and pause inputs came during camera entry. Once control returned, [movement](../evidence/desktop/v1.1.2/rebuild/linux-walking.webp) and the pause menu worked. Both applications exited with status zero.
 
 ## Release 1.1.1 inventory
 

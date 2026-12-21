@@ -4,7 +4,9 @@ import { GAME_DIR, GAME_EXE } from './kernel32.js';
 export function installFiles(m, h) {
   const { vfs, handles } = h;
   const { u32, u8 } = m;
-  const api = (name, n, fn) => m.api('KERNEL32.DLL!' + name, n, fn);
+  const disk=new Set(['GetVolumeInformationA','ReadFile','WriteFile','GetPrivateProfileStringA','WritePrivateProfileStringA']);
+  const api=(name,n,fn)=>m.api('KERNEL32.DLL!'+name,n,disk.has(name)
+    ? (...args)=>vfs.withBlocks(()=>fn(...args)) : fn);
   const str = p => m.cstr(p);
   const invalid = 0xffffffff;
   const fail = (error, ret) => { h.lastError = error; return ret; };

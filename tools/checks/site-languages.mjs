@@ -24,7 +24,7 @@ const expected={
 for(const id of ['en-GB','fr','de'])expected[id+'-p3']=[expected[id][0]+' · Pentium III','p3',expected[id][2]];
 const ids=Object.keys(expected);
 const buttons=ids.map(id=>({id,lang:id.replace(/-p3$/,'-x-p3'),label:expected[id][0]}));
-const expectedFiles=['index.html','source/web/main.js','source/web/display.js','source/web/worker.js','source/render/d3d.js','source/render/queue.js','source/web/playback.js','source/host/audio.js','source/host/threads.js','source/host/basket.js','game/engines.json'];
+const expectedFiles=['index.html','source/web/main.js','source/web/worker.js','source/web/game.css','game/engines.json'];
 const hashes=Object.fromEntries(expectedFiles.map(f=>[f,sha(read(f))]));
 const manifest={};
 assert.match(read('index.html').toString(),/id="languages"[^>]+data-p3/);
@@ -149,7 +149,7 @@ async function exercise(id){
   await choice.click();
   await state('marelle_4',9,180000);
   await until(()=>audit.present>0 && audit.peak>0.01);
-  const worker=page.workers().find(w=>w.url()===new URL('source/web/worker.js',url).href);
+  const worker=page.workers().find(w=>w.url().endsWith('/source/web/worker.js')||w.url().startsWith('blob:'));
   assert.ok(worker,'No game worker');
   run.language=await worker.evaluate(activeLanguage);
   const {locale,family,actual,requested}=run.language;
@@ -162,15 +162,22 @@ async function exercise(id){
     const el=id=>document.getElementById(id);
     return {locale:el('settings').lang,scale:el('scale-label').textContent,resolution:el('resolution-label').textContent,
       samples:[...el('samples').options].map(o=>+o.value),steps:[+el('scale').min,+el('scale').max,+el('scale').step],
-      actual:el('actual').value};
+      actual:el('actual').value,fps:el('fps-label').textContent,enabled:el('show-fps').checked};
   });
   const localeId=id.replace(/-p3$/,'');
   const labelByLanguage={nl:'Renderschaal',en:'Render scale',fr:'Échelle du rendu',de:'Skalierung',it:'Scala di rendering',es:'Escala',pt:'Escala de imagem'};
   assert.equal(run.settings.locale,localeId);
   assert.equal(run.settings.scale,labelByLanguage[localeId.split('-')[0]]);
+  assert.equal(run.settings.enabled,false);
+  assert.equal(run.settings.fps,({nl:'FPS-teller tonen',en:'Show FPS counter',fr:'Afficher les FPS',
+    de:'FPS-Zähler anzeigen',it:'Mostra contatore FPS',es:'Mostrar contador de FPS',pt:'Mostrar contador de FPS'})[localeId.split('-')[0]]);
   assert.deepEqual(run.settings.samples,[0,2,4,8]);assert.deepEqual(run.settings.steps,[.25,5,.25]);
+  await page.locator('#show-fps').check();
   await shot('settings');await page.locator('#settings .close').click();
   await key('F9');assert.ok(await page.locator('#graphics').isHidden());
+  await page.waitForFunction(()=>/^[1-9]\d* FPS$/.test(document.getElementById('fps').value));
+  assert.ok(await page.locator('#fps').isVisible());
+  run.fps=await page.locator('#fps').textContent();
   await key('F9');assert.ok(await page.locator('#graphics').isVisible());
   await key('Enter');await state('marelle_4',19);
   await until(()=>audit.token?.startsWith('dialogue-')&&audit.bookPeak>0.01);
@@ -214,9 +221,12 @@ async function exercise(id){
  }
 }
 try{
- for(const id of ids)await exercise(id);
+ const selected=process.env.PROFILES?.split(',')||ids;
+ assert.ok(selected.length && new Set(selected).size===selected.length && selected.every(id=>ids.includes(id)));
+ report.selected=selected;
+ for(const id of selected)await exercise(id);
  report.finished=new Date().toISOString();
  save('results.json',report);
- assert.equal(report.passed,ids.length);
- console.log('All 12 choices passed.',out+'/results.json');
+ assert.equal(report.passed,selected.length);
+ console.log(selected.length,'choices passed.',out+'/results.json');
 }finally{await browser.close();}

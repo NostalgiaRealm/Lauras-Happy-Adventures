@@ -1,0 +1,386 @@
+{
+  "extended": false,
+  "profile": "en-GB-p3",
+  "viewport": {
+    "width": 1152,
+    "height": 768
+  },
+  "limits": {
+    "windowMs": 10500,
+    "gapMs": 1,
+    "maxClockDriftMs": 250,
+    "minFramesPerSecond": 2
+  },
+  "windows": [
+    {
+      "label": "first",
+      "wallMs": 10501.7,
+      "audioMs": 10496,
+      "clockDriftMs": -5.7,
+      "frames": 25,
+      "fps": 2.38,
+      "received": 1052,
+      "priorPackets": 25,
+      "receivedPcmMs": 10496.145,
+      "coveredMs": 10496,
+      "uncoveredMs": 0,
+      "leadingMs": 0,
+      "trailingMs": 0,
+      "gaps": [],
+      "stats": {
+        "fast": 0,
+        "late": 12,
+        "expired": 14,
+        "failed": 0
+      },
+      "render": [
+        1152,
+        768,
+        0
+      ]
+    },
+    {
+      "label": "middle",
+      "wallMs": 10500.5,
+      "audioMs": 10496,
+      "clockDriftMs": -4.5,
+      "frames": 39,
+      "fps": 3.71,
+      "received": 1053,
+      "priorPackets": 24,
+      "receivedPcmMs": 10506.122,
+      "coveredMs": 10496,
+      "uncoveredMs": 0,
+      "leadingMs": 0,
+      "trailingMs": 0,
+      "gaps": [],
+      "stats": {
+        "fast": 0,
+        "late": 40,
+        "expired": 1,
+        "failed": 0
+      },
+      "render": [
+        1152,
+        768,
+        0
+      ]
+    },
+    {
+      "label": "last",
+      "wallMs": 10501.5,
+      "audioMs": 10506.667,
+      "clockDriftMs": 5.167,
+      "frames": 37,
+      "fps": 3.52,
+      "received": 1052,
+      "priorPackets": 26,
+      "receivedPcmMs": 10496.145,
+      "coveredMs": 10506.667,
+      "uncoveredMs": 0,
+      "leadingMs": 0,
+      "trailingMs": 0,
+      "gaps": [],
+      "stats": {
+        "fast": 0,
+        "late": 36,
+        "expired": 0,
+        "failed": 0
+      },
+      "render": [
+        1152,
+        768,
+        0
+      ]
+    }
+  ],
+  "bedroom": {
+    "arrival": {
+      "wallMs": 58698.09999999404,
+      "audioTime": 58.31466666666667,
+      "audioState": "running",
+      "frames": 348,
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        3.9484000205993652,
+        0.5083000063896179,
+        0.008200000040233135
+      ]
+    },
+    "confirmed": {
+      "wallMs": 59603.80000001192,
+      "audioTime": 59.221333333333334,
+      "audioState": "running",
+      "frames": 354,
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        3.9484000205993652,
+        0.5083000063896179,
+        -0.10563546419143677
+      ]
+    },
+    "failure": null
+  },
+  "errors": [],
+  "passed": true,
+  "timing": {
+    "wallMs": "Elapsed performance clock between page-side markers. Each requested delay is 10500 ms.",
+    "audioMs": "Elapsed AudioContext playback clock between those markers.",
+    "receivedPcmMs": "Sum of native mixer packet durations submitted within this window, including sound queued beyond its end.",
+    "coveredMs": "Union of scheduled playback intervals clipped to the audio clock window. Includes already queued sound at time zero and excludes stopped portions.",
+    "frames": "Difference in last-reported presentation counters at the markers. Reports are throttled to approximately 700 ms.",
+    "gaps": "Uncovered intervals from the start to the end of the audio window, measured relative to its start. Whole-window silence counts once."
+  },
+  "browser": "159.0.8154.112",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "transition": [
+    {
+      "event": "skip-key",
+      "wallMs": 47930.69999998808,
+      "audioTime": 47.541333333333334,
+      "audioState": "running",
+      "frames": 263,
+      "scene": "intro",
+      "state": 9,
+      "position": [
+        107.63903045654297,
+        12.776172637939453,
+        -3.279737949371338
+      ]
+    },
+    {
+      "event": "skip",
+      "token": null,
+      "wallMs": 48178,
+      "audioTime": 47.797333333333334,
+      "audioState": "running",
+      "frames": 266,
+      "scene": "intro",
+      "state": 9,
+      "position": [
+        107.63903045654297,
+        12.776172637939453,
+        -3.279737949371338
+      ]
+    },
+    {
+      "event": "state",
+      "wallMs": 58603.80000001192,
+      "audioTime": 58.218666666666664,
+      "audioState": "running",
+      "frames": 348,
+      "scene": "3rdfloor",
+      "state": 9,
+      "position": [
+        3.9484000205993652,
+        0.5083000063896179,
+        0.008200000040233135
+      ]
+    }
+  ],
+  "cuts": [
+    {
+      "token": "dialogue-8",
+      "requestedToClearMs": 162.6,
+      "pending": 12,
+      "unstopped": 0
+    },
+    {
+      "token": "intro",
+      "requestedToClearMs": 247.3,
+      "pending": 26,
+      "unstopped": 0
+    }
+  ],
+  "readbacks": [
+    {
+      "start": 6979.899999976158,
+      "durationMs": 228,
+      "frame": 61,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7217.0999999940395,
+      "durationMs": 103.40000000596046,
+      "frame": 62,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7326.0999999940395,
+      "durationMs": 107.69999998807907,
+      "frame": 63,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7441.299999982119,
+      "durationMs": 112.09999999403954,
+      "frame": 64,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7558.699999988079,
+      "durationMs": 103.09999999403954,
+      "frame": 65,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7667.5,
+      "durationMs": 101,
+      "frame": 66,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7773.899999976158,
+      "durationMs": 103.60000002384186,
+      "frame": 67,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7882.699999988079,
+      "durationMs": 104.19999998807907,
+      "frame": 68,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 7992.5,
+      "durationMs": 101.69999998807907,
+      "frame": 69,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8100.0999999940395,
+      "durationMs": 102.59999999403954,
+      "frame": 70,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8208.09999999404,
+      "durationMs": 103.69999998807907,
+      "frame": 71,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8317,
+      "durationMs": 102.19999998807907,
+      "frame": 72,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8424.59999999404,
+      "durationMs": 103.19999998807907,
+      "frame": 73,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8533.399999976158,
+      "durationMs": 102.2000000178814,
+      "frame": 74,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8641.199999988079,
+      "durationMs": 106.40000000596046,
+      "frame": 75,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8752.899999976158,
+      "durationMs": 110.7000000178814,
+      "frame": 76,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8869,
+      "durationMs": 106.39999997615814,
+      "frame": 77,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 8981,
+      "durationMs": 101.2999999821186,
+      "frame": 78,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9088.09999999404,
+      "durationMs": 105.19999998807907,
+      "frame": 79,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9199.399999976158,
+      "durationMs": 104.60000002384186,
+      "frame": 80,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9309.299999982119,
+      "durationMs": 99.7000000178814,
+      "frame": 81,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9414.399999976158,
+      "durationMs": 104.80000001192093,
+      "frame": 82,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9524.5,
+      "durationMs": 104.69999998807907,
+      "frame": 83,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9634.899999976158,
+      "durationMs": 105.2000000178814,
+      "frame": 84,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9745.5,
+      "durationMs": 104.5,
+      "frame": 85,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9855.699999988079,
+      "durationMs": 102.09999999403954,
+      "frame": 86,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 9963,
+      "durationMs": 102.09999999403954,
+      "frame": 87,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 10070.399999976158,
+      "durationMs": 106.10000002384186,
+      "frame": 88,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 10182.299999982119,
+      "durationMs": 104.7000000178814,
+      "frame": 89,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 10305.59999999404,
+      "durationMs": 95.5,
+      "frame": 90,
+      "scene": "marelle_4"
+    },
+    {
+      "start": 56321.79999998212,
+      "durationMs": 402.59999999403954,
+      "frame": 294,
+      "scene": "intro"
+    }
+  ],
+  "skipToBedroomMs": 10767.4
+}

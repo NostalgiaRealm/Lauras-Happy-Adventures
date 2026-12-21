@@ -12,6 +12,8 @@
   </section>
   <div id="surface"></div>
   <div id="caption" role="status" hidden></div>
+  <output id="fps" aria-live="off" hidden></output>
+  <div id="network" role="status" hidden><span></span><button id="retry" hidden></button></div>
   <div id="status" role="status" hidden></div>
   <nav id="toolbar" aria-label="Game controls">
     <button id="graphics" aria-controls="settings" aria-haspopup="dialog" aria-label="Settings" title="Settings">⚙</button>
@@ -33,7 +35,7 @@
         <div class="scale-row">
           <label for="scale" id="scale-label">Render scale</label>
           <output id="scale-value" for="scale">1×</output>
-          <button type="button" id="scale-reset">↺ 1×</button>
+          <button type="button" id="scale-reset"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2v4h4 M2 6a6 6 0 1 1 0 4"/></svg> 1×</button>
         </div>
         <div class="scale-row">
           <span id="scale-min">0.25×</span>
@@ -48,13 +50,14 @@
       <div id="display-options">
         <label><input id="mobile" type="checkbox"> <span id="touch-label">Touch controls</span></label>
         <label><input id="show-cog" type="checkbox" checked aria-keyshortcuts="F9"> <span id="cog-label">Show ⚙ (F9)</span></label>
+        <label><input id="show-fps" type="checkbox"> <span id="fps-label">Show FPS counter</span></label>
       </div>
       <small id="settings-help"></small>
     </section>
     <section>
       <h2 id="controls-heading">Controls</h2>
-      <dl><dt>Move</dt><dd id="directions">Arrows / stick</dd><dt>Run</dt><dd>Shift / RB</dd>
-      <dt>Jump</dt><dd>Z / LB</dd><dt>Talk or use</dt><dd id="use-key">Space / A</dd>
+      <dl><dt>Move</dt><dd id="directions">Arrows / stick</dd><dt>Run</dt><dd id="run-key">Shift / RB</dd>
+      <dt>Jump</dt><dd id="jump-key">Z / LB</dd><dt>Talk or use</dt><dd id="use-key">Space / A</dd>
       <dt>Bag</dt><dd>Tab / Y</dd><dt>Confirm</dt><dd>Enter / A</dd>
       <dt>Pause or back</dt><dd>Esc / B</dd><dt>Skip</dt><dd id="skip-key">E / Square / tap</dd></dl>
     </section>

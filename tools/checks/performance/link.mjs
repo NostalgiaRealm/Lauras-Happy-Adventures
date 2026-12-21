@@ -20,7 +20,8 @@ async function send(){
 const server=http.createServer(async(req,res)=>{
  if(req.url==='/metrics'){res.end(JSON.stringify({bodyBytes,requests,rate,latency}));return;}
  const start=performance.now();requests++;
- const response=await fetch('http://127.0.0.1:4209'+req.url,{headers:req.headers.range?{range:req.headers.range}:{}});
+ const response=await fetch('http://127.0.0.1:'+(Number(process.env.UPSTREAM)||4209)+req.url,
+   {headers:req.headers.range?{range:req.headers.range}:{}});
  const headers=Object.fromEntries(response.headers);
  delete headers['keep-alive'];delete headers.connection;
  let buf=Buffer.from(await response.arrayBuffer());

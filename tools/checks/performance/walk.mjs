@@ -62,7 +62,7 @@ try{
  await page.goto(url+'?debug');
  await page.locator('#languages [lang="'+locale+'"]').tap();
  await state('marelle_4');await wait(950);
- const worker=page.workers().find(w=>w.url().endsWith('/worker.js'));
+ const worker=page.workers().find(w=>w.url().endsWith('/worker.js')||w.url().startsWith('blob:'));
  await key('Enter');await state('marelle_4',19);await wait(420);await key('Enter');await wait(450);
  for(const k of 'rick')await key(k);
  await key('Enter');await state('intro');await wait(850);
@@ -118,7 +118,7 @@ try{
  assert.equal(report.renderer.dimensions.samples,0);
  console.log('Graphics',report.renderer);
  await cdp.send('Emulation.setCPUThrottlingRate',{rate});
- controller=await startWorkerThrottle(browser,{rate:measured.controllerRate,runUs,expectedWorkerUrl:'/source/web/worker.js'});
+ controller=await startWorkerThrottle(browser,{rate:measured.controllerRate,runUs,expectedWorkerUrl:worker.url().split('#')[0]});
  await wait(2500);
  const move=async steps=>{
    for(const [keys,ms] of steps){

@@ -19,6 +19,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
@@ -72,6 +73,47 @@ class Package(qa.Package):
             current = self.package_info()
             expect(all(original[k] == current[k] for k in current), 'Changed extracted package')
         super().launch(mode)
+
+    def run_application(self, command, log, mode):
+        # Capture the actual private X11 root, including the empty desktop,
+        # before the process starts. Never activate, resize or click a window.
+        from PIL import ImageGrab
+        out = self.base / ('startup-'+mode)
+        out.mkdir()
+        samples = []
+        def capture():
+            expect(self.active()==mode, 'Wrong isolated display')
+            stamp = qa.now()
+            image = ImageGrab.grab(xdisplay=self.display)
+            elapsed = None if not samples else round((time.monotonic()-start)*1000)
+            expect(image.size==(1280,900), 'Unexpected display')
+            path = out / ('frame-%02d.webp' % len(samples))
+            thumb = image.resize((160,112))
+            # Keep full frames for visual review. Record intermediate solid
+            # and blank frames too, even if they look identical.
+            image.save(path,quality=84,method=1)
+            samples.append(dict(at=stamp,ms=elapsed,file=path.name,sha256=qa.digest(path),
+                                tones=len(thumb.getcolors(160*112))))
+            qa.put(out/'observations.json',samples)
+        capture()
+        start = time.monotonic()
+        with subprocess.Popen(command, stdout=log, stderr=subprocess.STDOUT) as app:
+            for delay in (.1,.25,.5,.75,1,1.3,1.7,2.1,2.6,3.2,4,5,6.5,8,10,13,16,20,25,30,40):
+                time.sleep(max(0,start+delay-time.monotonic()))
+                capture()
+                if app.poll() is not None:
+                    break
+                if delay>=5 and min(row['tones'] for row in samples[-3:])>1500:
+                    break
+            qa.put(out/'finished.json',dict(at=qa.now(),frames=len(samples)))
+            print('Passive desktop observation complete. Inspect',out,flush=True)
+            return app.wait()
+
+    def play(self, commands):
+        mode = self.active()
+        expect((self.base / ('startup-'+mode) / 'finished.json').exists(),
+               'Wait for passive startup observation')
+        super().play(commands)
 
     def audio_results(self, full_test=True):
         from pcm_audit import analyze, compare_horse, compare_gaps
@@ -202,10 +244,15 @@ def plan(target, repeat=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--repeat', action='store_true', help='Separate default playback under a fresh home')
+    parser.add_argument('--trial', type=int, choices=range(1,10), help='Separate cold and returning guest pair')
     parser.add_argument('target', choices=['win', 'linux', 'report'])
     parser.add_argument('operation', nargs='?', choices=['plan','route','fresh','resume','play','close','audio','measure'])
     parser.add_argument('args', nargs='*')
     args = parser.parse_args()
+    if args.trial:
+        expect(not args.repeat and args.target!='report' and args.operation not in ('route','plan'),
+               'Use individual commands for an additional startup trial')
+        qa.QA=qa.QA.with_name(qa.QA.name+'-trial-'+str(args.trial))
     if args.target != 'report' and args.operation == 'plan':
         plan(args.target, args.repeat)
         return

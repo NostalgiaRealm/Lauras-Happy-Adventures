@@ -84,6 +84,53 @@ try{
     gl.result=gl.ALREADY_SIGNALED;q.submitted();ready();
     assert.equal(count(),3);assert.deepEqual(gl.deleted,[1,2]);
   });
+  test('repeated timeouts apply bounded backpressure, then recover immediately',()=>{
+    const {gl,q,ready,count}=setup();
+    function frame(result,expected){
+      const start=now,completed=count();
+      gl.result=result;
+      ready();
+      for(let i=0;i<165&&timers.length;i++)advance();
+      assert.equal(now-start,expected);
+      assert.equal(count(),completed+1);
+      assert.equal(gl.live.size,1);
+      assert.equal(gl.deleted.length,gl.created-1);
+      q.submitted();
+    }
+    for(const ms of [160,320,480,480])frame(gl.TIMEOUT_EXPIRED,ms);
+    frame(gl.ALREADY_SIGNALED,0);
+    frame(gl.TIMEOUT_EXPIRED,160);
+    frame(gl.ALREADY_SIGNALED,0);
+  });
+  test('slow device finishes before enlarged deadline without holding up audio',()=>{
+    const {gl,q,ready,count}=setup();
+    let presented=0,due=0;
+    gl.clientWaitSync=sync=>now<due?gl.TIMEOUT_EXPIRED:gl.CONDITION_SATISFIED;
+    let turns=0;
+    for(let i=0;i<12;i++){
+      const before=now;
+      due=presented;presented=Math.max(before,presented)+360;
+      ready();
+      while(timers.length){advance();turns++;}
+      assert.equal(count(),i+2);
+      assert.equal(gl.live.size,1);
+      q.submitted();
+    }
+    assert.ok(turns>1000);
+    assert.ok(presented-now<=370,'more than one unfinished frame accumulated');
+  });
+  test('context loss after repeated timeouts resets the deadline and releases both fences',()=>{
+    const {gl,q,ready,count}=setup();
+    gl.result=gl.TIMEOUT_EXPIRED;ready();
+    while(timers.length)advance();
+    q.submitted();ready();advance();gl.lost=true;advance();
+    assert.equal(gl.live.size,0);
+    assert.equal(count(),3);
+    gl.lost=false;q.submitted();q.submitted();
+    const start=now;
+    ready();while(timers.length)advance();
+    assert.equal(now-start,160);
+  });
   test('timer oversleep skips further retries',()=>{
     const {gl,ready,count}=setup();
     gl.result=gl.TIMEOUT_EXPIRED;ready();now+=250;advance();

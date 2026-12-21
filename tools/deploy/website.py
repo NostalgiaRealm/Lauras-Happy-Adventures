@@ -1,23 +1,27 @@
 """Install only the frozen runtime under the dedicated Laura releases directory."""
 import argparse
 import hashlib
+import inspect
 import json
 import re
 import subprocess
 import tempfile
 from pathlib import Path
 
-from compatibility import TARGETS, coverage, prior_payloads, release_version, root, runtime, validate_deployment
+from compatibility import (PREVIOUS, PREVIOUS_BASE, TARGETS, coverage, preserve_validators,
+                           prior_payloads, release_version, root, runtime, validate_deployment)
 
 version = release_version()
 entries, digest = runtime(version)
 legacy = prior_payloads(entries)
 key = f'v{version}-{digest[:12]}'
 base = '/var/www/games.nostalgiarealm.com/playmobil_laura'
-latest, original = TARGETS['1.1.0'], TARGETS['1.0.0']
+latest = TARGETS[PREVIOUS]
+old = json.loads((root / f'evidence/desktop/v{PREVIOUS}/runtime.json').read_text())['tree']
+rollback_files = old | prior_payloads(old)
 lock = 'exec 9>.laura-deploy.lock\nflock -x 9'
 predecessor = f'''test "$(readlink current)" = {latest}
-for path in {latest} {original}; do
+for path in {" ".join(TARGETS.values())}; do
     test ! -L "$path"
     test -d "$path/playmobil_laura"
     test ! -L "$path/playmobil_laura"
@@ -78,8 +82,8 @@ def verify():
 
 def stage():
     verify()
-    # A private per-attempt directory avoids overwriting a previous stage, a
-    # published release or hard-linked blocks when retrying after interruption.
+    # A private per-attempt directory protects previous stages and published
+    # releases when retrying after interruption.
     staging = remote(f'''{predecessor}
 test ! -e releases/{key}
 test ! -L releases/{key}
@@ -94,15 +98,16 @@ mktemp -d staging/{key}.XXXXXXXX''')
         sums.write_bytes(listing(files))
         subprocess.run(['scp', '-q', '-B', sums, destination + '/SHA256SUMS'], check=True)
     # Copy only content-addressed binaries absent from the current upload.
-    # The predecessor already includes old blocks, but allow direct retrieval
-    # from 1.0.0 as well. Never relink mutable manifests or JS across releases.
+    # The verified predecessor includes all older payloads. Stage independent
+    # copies so timestamp preservation can never mutate a rollback target.
     fingerprint = hashlib.sha256(listing(files)).hexdigest()
     remote(f'''{lock}
 {predecessor}
 test ! -L {staging}
+{inspect_tree(latest, rollback_files)}
 (
+    umask 022
     previous="$PWD/{latest}"
-    first="$PWD/{original}"
     cd {staging}
     test ! -L SHA256SUMS
     test "$(sha256sum SHA256SUMS)" = "{fingerprint}  SHA256SUMS"
@@ -114,15 +119,18 @@ test ! -L {staging}
                 *) exit 1 ;;
             esac
             src="$previous/$file"
-            if test ! -f "$src"; then src="$first/$file"; fi
             test ! -L "$src"
             test -f "$src"
             mkdir -p "$(dirname "$file")"
-            ln "$src" "$file" || cp --reflink=auto "$src" "$file"
+            cp --reflink=auto --preserve=timestamps "$src" "$file"
         fi
     done < SHA256SUMS
 )
 {inspect_tree(staging, files)}
+python3 - <<'LAURA_PY'
+{inspect.getsource(preserve_validators)}
+preserve_validators('{latest}', '{staging}')
+LAURA_PY
 test ! -e releases/{key}
 test ! -L releases/{key}
 chmod 755 {staging}
@@ -135,6 +143,7 @@ def publish():
     result = remote(f'''{lock}
 {predecessor}
 {inspect_tree('releases/' + key, entries | legacy)}
+test -z "$(find releases/{key}/playmobil_laura -type f -links +1 -print -quit)"
 ln -s {latest} ".previous.$$"
 mv -Tf ".previous.$$" previous
 ln -s releases/{key} ".current.$$"
@@ -154,15 +163,13 @@ readlink previous''')
 
 
 def rollback():
-    # 1.1.0 used the same sorted SHA256SUMS format, with 1.0.0-only files.
-    old = json.loads((root / 'evidence/desktop/v1.1.0/runtime.json').read_text())['tree']
     print(remote(f'''{lock}
 test "$(readlink current)" = releases/{key}
 test "$(readlink previous)" = {latest}
-{inspect_tree(latest, old | prior_payloads(old))}
+{inspect_tree(latest, rollback_files)}
 ln -s {latest} ".rollback.$$"
 mv -Tf ".rollback.$$" current
-ln -s {original} ".previous.$$"
+ln -s {TARGETS[PREVIOUS_BASE]} ".previous.$$"
 mv -Tf ".previous.$$" previous
 echo "Restored $(readlink current)"'''))
 

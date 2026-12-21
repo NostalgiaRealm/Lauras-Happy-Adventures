@@ -48,3 +48,27 @@ The browser selects four Direct3D program families. The standard European langua
 The [new read check](../evidence/storage/verified-1.1.1.json) exercised 7,549 virtual paths, 1,851 distinct payloads and 12,228 partial reads across twelve profiles. All matched their original files before the [runtime language corrections](dialogue-audio.md). The [release inventory](../evidence/desktop/v1.1.1/runtime.json) still contains 846 compressed bundles. The additional Portuguese hint reuses the Brazilian sample already in the game. It adds no new bundle.
 
 For a fresh comparison from the current build, run `LAURA_VERIFIED=work/reads.json node tools/checks/shared.mjs --p3`. The output path keeps the earlier nine-profile results intact.
+
+## Twelve profiles in 1.1.2
+
+The complete browser export and the game directory in each desktop package use **764,115,190 bytes**. Using twelve separate self-contained exports with the same compressed blocks, manifests, shared engine base and both WebAssembly variants would take 2,898,822,113 bytes. Keeping one export saves **2,134,706,923 bytes (73.6%)**. These measurements exclude the Electron shell and the research checkout.
+
+| Measure | 1.1.1 | 1.1.2 |
+| --- | ---: | ---: |
+| Whole export, bytes | 764,082,941 | 764,115,190 |
+| Files | 912 | 804 |
+| Compressed game bundles | 846 | 774 |
+| Compressed game bytes | 737,478,318 | 737,484,537 |
+| UK menu preloads | 64 | 45 |
+| UK introduction preloads | 45 | 33 |
+| UK bedroom preloads | 28 | 22 |
+
+The [packer](../tools/shared.py) groups small tails of up to 16 KiB with identical edition membership. They sometimes span two loading stages. This trades an extra 117,461 bytes at the UK menu for 19 fewer menu requests. The [stage comparison](../evidence/storage/v1.1.2/export.json) lists requests and bytes per profile, independently of HTTP cache behavior. The [browser checks](downloads.md) measure which requests actually left the browser.
+
+The original files total 3,955,001,125 bytes across the twelve virtual installations. The [packing report](../evidence/storage/v1.1.2/packing.json) accounts for 1,210,563,009 bytes after content sharing and before gzip. Lossless compression saves a further 473,078,472 bytes. The final compressed bundles would consume 2,731,082,676 bytes if copied separately into every edition that needs them. Of the 737,484,537 bytes stored once, 338,509,544 are unique to one profile and 89,346,175 are common to all twelve. Other bundles cover subsets. Four executable families use a shared base and [binary differences](engines.md).
+
+A 65-block sample included the smallest, median and largest block for each preload stage of each profile, counting shared blocks once. On these 58,651,741 raw bytes, gzip level 7 produced 49,786,839 bytes. Level 9 saved only 79,174 more bytes and cost 132.7 ms of total decode CPU time versus 128.7 ms in this Python sample. Levels 1 and 5 produced 50,054,507 and 49,846,115 bytes. The release keeps level 7. Recompressing all stable packs would also change cache keys for returning users. Browser and Android timing are separate measurements.
+
+[The byte comparison](../evidence/storage/verified-1.1.2.json) passed 7,549 virtual paths, 1,851 unique payloads and 12,228 partial reads on the new 774-block layout. It checks disc content before deliberate corrections at run time.
+
+After a complete build, repeat the read check above. For sizes and compression, run `python3 tools/checks/storage-release.py --sample`. Add `--previous path/to/previous/dist` to compare another unmodified export.

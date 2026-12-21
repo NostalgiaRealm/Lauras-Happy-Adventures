@@ -43,7 +43,7 @@ def main():
     include = b'    include /etc/nginx/snippets/playmobil_laura.conf;\n\n'
     candidate = original.replace(marker, include + marker)
     snippet = Path(__file__).with_name('playmobil_laura.conf').read_bytes()
-    if sha(snippet) != '6f90760a7eb5012542639fb86a09ca7607b3236e2e2e99b19038da9e982b69f6':
+    if sha(snippet) != 'cb3408a7271992cace5a7a42d91425ec4b47c09947be3fec3bd542b9507a3a6b':
         raise SystemExit('Unexpected snippet input.')
     timestamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
     backup = SITE.with_name(SITE.name + '.bak-' + timestamp + '-playmobil_laura')

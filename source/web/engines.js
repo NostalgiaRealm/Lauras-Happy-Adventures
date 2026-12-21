@@ -1,35 +1,29 @@
+import {downloads as defaults} from './downloads.js';
 // Exact inverse of tools/engine-pack.py. No code generation is performed here.
 function check(ok) {
   if (!ok) throw Error('Damaged engine data');
 }
 
-async function request(root, name) {
-  const result = await fetch(new URL(name, root),name.endsWith('.bin')?{cache:'force-cache'}:{});
-  if (!result.ok) throw Error(name+' returned '+result.status);
-  return result;
-}
-
-async function unpack(root, [name, stored, length]) {
-  const response = await request(root, name);
-  if (!globalThis.DecompressionStream) {
-    const {gunzipSync} = await import('../host/inflate.js');
-    const data = new Uint8Array(await response.arrayBuffer());
-    check(data.length === stored);
-    const result = gunzipSync(data);
-    check(result.length === length);
+async function unpack(root, [name, stored, length],downloads) {
+  return downloads.get(new URL(name,root),{size:stored,decode:async data=>{
+    if (!globalThis.DecompressionStream) {
+      const {gunzipSync} = await import('../host/inflate.js');
+      const result = gunzipSync(data);
+      check(result.length === length);
+      return result;
+    }
+    const reader = new Response(data).body.pipeThrough(new DecompressionStream('gzip')).getReader();
+    const result = new Uint8Array(length);
+    let position = 0;
+    for (;;) {
+      const {done, value} = await reader.read();
+      if (done) break;
+      result.set(value, position);
+      position += value.byteLength;
+    }
+    check(position === length);
     return result;
-  }
-  const reader = response.body.pipeThrough(new DecompressionStream('gzip')).getReader();
-  const result = new Uint8Array(length);
-  let position = 0;
-  for (;;) {
-    const {done, value} = await reader.read();
-    if (done) break;
-    result.set(value, position);
-    position += value.byteLength;
-  }
-  check(position === length);
-  return result;
+  }});
 }
 
 // Reverse the byte filter for the Asyncify baseline before applying patches.
@@ -92,9 +86,9 @@ async function verify(data, expected) {
   check(Array.from(bytes, b=>b.toString(16).padStart(2,'0')).join('') === expected);
 }
 
-export async function decodeEngine(base, family, fallback) {
+export async function decodeEngine(base, family, fallback, downloads=defaults) {
   const root = new URL('game/', base);
-  const index = await (await request(root, 'engines.json')).json();
+  const index = await downloads.json(new URL('engines.json',root),i=>i?.version===1 && i.families?.[family]);
   check(index.version === 1 && Object.hasOwn(index.families, family));
   const baseline = index.families[index.baseline];
   const selected = index.families[family];
@@ -102,8 +96,8 @@ export async function decodeEngine(base, family, fallback) {
   async function part(key) {
     const source = baseline[key], item = selected[key];
     const [bytes, patch] = await Promise.all([
-      unpack(root, source.blob),
-      family !== index.baseline && item.blob ? unpack(root, item.blob) : null
+      unpack(root, source.blob, downloads),
+      family !== index.baseline && item.blob ? unpack(root, item.blob, downloads) : null
     ]);
     const origin = source.split ? joinLocals(bytes, source.split) : bytes;
     const result = patch ? applyPatch(origin, patch, item.size) : origin;
@@ -121,8 +115,8 @@ export async function decodeEngine(base, family, fallback) {
   return {bytes, metadata: shared.subarray(0, metaSize), map: shared.slice(metaSize, metaSize + mapSize)};
 }
 
-export async function loadEngine(base, family, fallback) {
-  const {bytes, metadata, map} = await decodeEngine(base, family, fallback);
+export async function loadEngine(base, family, fallback, downloads) {
+  const {bytes, metadata, map} = await decodeEngine(base, family, fallback, downloads);
   const meta = JSON.parse(new TextDecoder().decode(metadata));
   return {meta, map, wasm: await WebAssembly.compile(bytes)};
 }

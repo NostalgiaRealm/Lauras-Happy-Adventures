@@ -34,9 +34,24 @@ for check in (base,scaled,walk):
 assert scaled['visible']==base['visible']
 assert base['state']['position']==scaled['state']['position']
 assert abs(walk['state']['position'][1]-base['state']['position'][1])>.4
-assert 'graphics' not in read('reopened')['visible']
-assert 'show-cog' in read('recovery-panel')['visible']
-assert 'graphics' in read('cog-recovered')['visible']
+if (root/'room-counter.json').is_file():
+    assert not base.get('fps')
+    for name in ['room-counter','scaled-portrait','room-walk','room-full','post-title','post-reset']:
+        value=read(name)['fps']
+        assert value.endswith(' FPS') and int(value[:-4])>0
+    assert not read('fps-off').get('fps')
+    assert size('room-full',[1600,720],1.5)['fullscreen']
+    assert size('room-full-portrait',[720,1600],1.5)['fullscreen']
+    assert read('inventory')['state']['state']==37 and read('close-bag')['state']['state']==9
+    assert sorted(read('multi')['state']['keys'])==[42,200] and not read('release')['state']['keys']
+    assert read('pause-confirmed')['state']['state']==15 and read('resumed')['state']['state']==9
+    assert not read('bars-restored')['fullscreen']
+    for item in root.glob('*.json'):
+        read(item.stem)
+else:
+    assert 'graphics' not in read('reopened')['visible']
+    assert 'show-cog' in read('recovery-panel')['visible']
+    assert 'graphics' in read('cog-recovered')['visible']
 before=size('post-title',[720,1440],1.5)
 after=size('post-reset',[720,1440],1)
 assert before['state']['scene']==after['state']['scene']=='marelle_4'

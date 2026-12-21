@@ -46,6 +46,15 @@ function context(frame) {
   return 'menu';
 }
 
+// Printed alternatives on the localized Controls pictures in Vignette.cnt.
+// The native action programs only recognize the physical US Z and Shift scans.
+export function alternateKey(code,locale,letter) {
+  // On QWERTZ and AZERTY the key marked Z is at US Y and W respectively.
+  if ((code === 'KeyY' || code === 'KeyW') && letter?.toLowerCase() === 'z') return 'KeyZ';
+  if (code === 'CapsLock' && ['pt-BR','pt-PT','de'].includes(locale)) return 'ShiftLeft';
+  if (locale !== 'nl' && code === (locale === 'de-p3' ? 'KeyY' : 'KeyW')) return 'KeyZ';
+}
+
 export function controls({key,skip,home,settings}) {
   const panel = document.querySelector('#touch');
   const stick = panel.querySelector('#stick');
@@ -291,6 +300,12 @@ export function controls({key,skip,home,settings}) {
       muted = down.some(Boolean) || Math.hypot(x,y) > .3;
       return;
     }
+    // Acknowledge the loader without passing the same button to Laura.
+    const retry=document.getElementById('retry');
+    if(!dialog && retry && !retry.hidden){
+      if(edge(0)||edge(9)){muted=true;retry.click();}
+      return;
+    }
     // R3 has no retail binding. Use it even at the chooser and while the
     // cogwheel is hidden. Require a release before returning input to play.
     if (settings && edge(11)) {
@@ -359,6 +374,7 @@ export function controls({key,skip,home,settings}) {
   window.addEventListener('resize',releaseTouch);
   return {
     reset,
+    get playing(){ return mode === 'play'; },
     update(frame,enabled,locale) {
       const next = context(frame);
       if (mode !== next || touch !== enabled) {

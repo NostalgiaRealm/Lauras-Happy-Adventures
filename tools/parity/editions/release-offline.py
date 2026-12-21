@@ -212,8 +212,7 @@ class Package:
                      'test -r /game/resources/app.asar; test ! -e /mnt/Storage; '
                      'test ! -e /home/rick; test ! -e /game/package.json; exec "$@"')
             with logfile.open('wb') as log:
-                status = sp.call(args + ['bash','-c',inner,'launch'] + self.command,
-                                 stdout=log, stderr=sp.STDOUT)
+                status = self.run_application(args + ['bash','-c',inner,'launch'] + self.command, log, mode)
             network = (self.home/'interfaces').read_text().splitlines()
             launch.update(end=now(), status=status, interfaces=network, logSha256=digest(logfile))
             put(report, launch)
@@ -228,6 +227,9 @@ class Package:
             screen.wait()
             if module:
                 sp.run(['pactl','unload-module',module], check=True)
+
+    def run_application(self, command, log, mode):
+        return sp.call(command, stdout=log, stderr=sp.STDOUT)
 
     def active(self):
         session = read(self.session)

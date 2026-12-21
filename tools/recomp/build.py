@@ -676,6 +676,12 @@ def compile_build(args):
         can_wait = names.get(tid) in {
             'KERNEL32.DLL!WaitForSingleObject', 'KERNEL32.DLL!WaitForMultipleObjects',
             'KERNEL32.DLL!Sleep', 'KERNEL32.DLL!EnterCriticalSection', 'USER32.DLL!GetMessageA',
+            # A cache miss can park a native file call while the host retries.
+            # Keep cached reads on the synchronous host_try_wait fast path.
+            'KERNEL32.DLL!ReadFile', 'KERNEL32.DLL!WriteFile', 'KERNEL32.DLL!GetVolumeInformationA',
+            'KERNEL32.DLL!GetPrivateProfileStringA', 'KERNEL32.DLL!WritePrivateProfileStringA',
+            'MSVCRT.DLL!fread', 'MSVCRT.DLL!_read', 'MSVCRT.DLL!getc', 'MSVCRT.DLL!fgets',
+            'MSVCRT.DLL!fwrite', 'MSVCRT.DLL!_write', 'MSVCRT.DLL!putc', 'MSVCRT.DLL!rename',
         }
         def invoke(index):
             c.i32(tid)

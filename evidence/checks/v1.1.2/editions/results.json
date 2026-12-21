@@ -1,0 +1,2247 @@
+{
+  "url": "http://127.0.0.1:18931/playmobil_laura/",
+  "hashes": {
+    "index.html": "63dc086d9a4d351c9f00c7909a4bbbe9019ce07b0c330969eec7f231df247de7",
+    "source/web/main.js": "4be04b3a8ffee733cbcd438aecdf1b6eea2a9da65f0cfd5da8a1b406d9c26c2d",
+    "source/web/worker.js": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "source/web/game.css": "59d12d985f0df2e8416710fd565b174f4809a016761f160193d9e1d88d7e4024",
+    "game/engines.json": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+  },
+  "manifest": {
+    "nl": {
+      "label": "Nederlands",
+      "family": "nlit",
+      "language": "Dutch",
+      "sha256": "9546b1e089fe9eb177283c1052758301905e9ac0d82445d53fd7b2baca4145ca",
+      "parsedSha256": "fd728984c71d17219a83c23edd07c1f1b37c9108ab7b16c826103c53535cd5cf"
+    },
+    "en-GB": {
+      "label": "English (UK)",
+      "family": "efg",
+      "language": "English",
+      "sha256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "parsedSha256": "84f27a4334a0864592f9991c1252ac7b2cc2f26e4dc8692ecf95712bd13a9e7a"
+    },
+    "en-US": {
+      "label": "English (US)",
+      "family": "esus",
+      "language": "US",
+      "sha256": "fb1dd37908dc2eb1e80fd8be1caa20422a3f0820d9cfbb363e60dad7bb2619db",
+      "parsedSha256": "51e272563ac0d4400788eefd2fd526889ee167311f569da347f433a7920e4d0b"
+    },
+    "fr": {
+      "label": "Français",
+      "family": "efg",
+      "language": "French",
+      "sha256": "b367f80fcc3ff3c2c1cb66b9bb13f2395fbfa4890f5bd75a534f4bae75b1f256",
+      "parsedSha256": "b04b4b13252b4affe81485d5b0e2b332e4500e32c5251d3bfb2da677d289b55c"
+    },
+    "de": {
+      "label": "Deutsch",
+      "family": "efg",
+      "language": "German",
+      "sha256": "3e46a501dad1a99ff13bcf2bfb12775dc37a67eb5e515f94392f0d4c3bd147e3",
+      "parsedSha256": "ee1ba0c392e5fb47d3cb6a74f8c16393648e7ab92b2265d18f3051f4ced57597"
+    },
+    "it": {
+      "label": "Italiano",
+      "family": "nlit",
+      "language": "Italian",
+      "sha256": "0e9ec8965c1ffd38842d38e598b64af9fdf77034dcf25ed8fe8936358cd6c614",
+      "parsedSha256": "ac4776bc7e6e0145b6f5465b629a88bc7702072e91ba3b6ea671afdac9601c13"
+    },
+    "es": {
+      "label": "Español",
+      "family": "esus",
+      "language": "Spanish",
+      "sha256": "9e1ad4b27077a74180774655eadb7dd392861c2d571b038cf3de50a4b7b67494",
+      "parsedSha256": "8f962962e701003dfd20d5255ffaacf677f1b307162113923e961c55bd7d06d6"
+    },
+    "pt-BR": {
+      "label": "Português (Brasil)",
+      "family": "nlit",
+      "language": "Portuguese",
+      "sha256": "9a852b2d3ef821f9b1526cf039aa32fdd744631f60b0b49bebd864b79fffe6ca",
+      "parsedSha256": "ad49a1c0a46bf6dd89d1f3e3dd7d37e14b7487aed02e67ec84183823143d4f8e"
+    },
+    "pt-PT": {
+      "label": "Português (Portugal)",
+      "family": "nlit",
+      "language": "Greek",
+      "sha256": "3653e139529c6942edbf1d646f2f516e77282baae67fe5a17b76a4dd8776716b",
+      "parsedSha256": "11c4c99eea4077c7887daf39dc4817f2cef261800a649e9ddc76a1243320e1e5"
+    },
+    "en-GB-p3": {
+      "label": "English (UK) · Pentium III",
+      "family": "p3",
+      "language": "English",
+      "sha256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "parsedSha256": "8e6752893d4a5350b8fe4e5641da2d4071e540bcc98bbaa38e6eafacc419aac7"
+    },
+    "fr-p3": {
+      "label": "Français · Pentium III",
+      "family": "p3",
+      "language": "French",
+      "sha256": "6a7cd9317a90d32d8b958b5936da37e7241431b1272301a5b535af9c1be583e8",
+      "parsedSha256": "3960723216d347a57088c0c8a10f2f5bbc3c1e7d05059accae8568ae839a3e7d"
+    },
+    "de-p3": {
+      "label": "Deutsch · Pentium III",
+      "family": "p3",
+      "language": "German",
+      "sha256": "76136a2a4e3a1b70b7aa7b51cf15a1fe39ce66825a88d3bca4aab1492ef3a5cb",
+      "parsedSha256": "a423e0e4200876768378e551c6818648d92fb239c87bd83a02061e104d52c03e"
+    }
+  },
+  "browser": "159.0.8154.112",
+  "choices": [
+    {
+      "id": "nl",
+      "lang": "nl",
+      "label": "Nederlands"
+    },
+    {
+      "id": "en-GB",
+      "lang": "en-GB",
+      "label": "English (UK)"
+    },
+    {
+      "id": "en-US",
+      "lang": "en-US",
+      "label": "English (US)"
+    },
+    {
+      "id": "fr",
+      "lang": "fr",
+      "label": "Français"
+    },
+    {
+      "id": "de",
+      "lang": "de",
+      "label": "Deutsch"
+    },
+    {
+      "id": "it",
+      "lang": "it",
+      "label": "Italiano"
+    },
+    {
+      "id": "es",
+      "lang": "es",
+      "label": "Español"
+    },
+    {
+      "id": "pt-BR",
+      "lang": "pt-BR",
+      "label": "Português (Brasil)"
+    },
+    {
+      "id": "pt-PT",
+      "lang": "pt-PT",
+      "label": "Português (Portugal)"
+    },
+    {
+      "id": "en-GB-p3",
+      "lang": "en-GB-x-p3",
+      "label": "English (UK) · Pentium III"
+    },
+    {
+      "id": "fr-p3",
+      "lang": "fr-x-p3",
+      "label": "Français · Pentium III"
+    },
+    {
+      "id": "de-p3",
+      "lang": "de-x-p3",
+      "label": "Deutsch · Pentium III"
+    }
+  ],
+  "scope": "All gameplay comes from the requested origin. Each choice starts in a fresh Chrome context. WebAudio samples are observed before muted output.",
+  "runs": [
+    {
+      "id": "nl",
+      "errors": [],
+      "started": "2026-12-21T22:21:19.101Z",
+      "images": [
+        "nl/settings.jpg",
+        "nl/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "nlit",
+        "locale": "nl",
+        "requested": "Dutch",
+        "address": "7356a0",
+        "actual": "Dutch"
+      },
+      "loadedManifest": "fd728984c71d17219a83c23edd07c1f1b37c9108ab7b16c826103c53535cd5cf",
+      "settings": {
+        "locale": "nl",
+        "scale": "Renderschaal",
+        "resolution": "Basisresolutie",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Uit",
+        "fps": "FPS-teller tonen",
+        "enabled": false
+      },
+      "fps": "34 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 14,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 15,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 5138,
+            "token": null
+          },
+          {
+            "ms": 5140,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 5179,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 7097,
+            "token": null
+          },
+          {
+            "ms": 7825,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 168,
+            "audio": 340560
+          },
+          {
+            "ms": 7845,
+            "token": "dialogue-15"
+          },
+          {
+            "ms": 8822,
+            "token": null
+          },
+          {
+            "ms": 9147,
+            "token": "dialogue-17"
+          },
+          {
+            "ms": 9147,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 249,
+            "audio": 457600
+          },
+          {
+            "ms": 14198,
+            "token": "intro"
+          },
+          {
+            "ms": 14198,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 378,
+            "audio": 569360
+          },
+          {
+            "ms": 15635,
+            "token": null
+          },
+          {
+            "ms": 18291,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 567,
+            "audio": 831600
+          },
+          {
+            "ms": 25441,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 984,
+            "audio": 1475760
+          },
+          {
+            "ms": 26130,
+            "token": "dialogue-33"
+          },
+          {
+            "ms": 26203,
+            "token": null
+          },
+          {
+            "ms": 26203,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1029,
+            "audio": 1548800
+          }
+        ],
+        "errors": [],
+        "peak": 0.337158203125,
+        "buffers": 1831,
+        "bookPeak": 0.22222900390625,
+        "bookBuffers": 260,
+        "engine": "jspi",
+        "present": 1061,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1066,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:21:46.249Z"
+    },
+    {
+      "id": "en-GB",
+      "errors": [],
+      "started": "2026-12-21T22:20:06.888Z",
+      "images": [
+        "en-GB/chooser.jpg",
+        "en-GB/settings.jpg",
+        "en-GB/book.jpg",
+        "en-GB/intro.jpg",
+        "en-GB/bedroom.jpg",
+        "en-GB/resumed.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "efg",
+        "locale": "en-GB",
+        "requested": "English",
+        "address": "7356a0",
+        "actual": "English"
+      },
+      "loadedManifest": "84f27a4334a0864592f9991c1252ac7b2cc2f26e4dc8692ecf95712bd13a9e7a",
+      "settings": {
+        "locale": "en-GB",
+        "scale": "Render scale",
+        "resolution": "Base resolution",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Off",
+        "fps": "Show FPS counter",
+        "enabled": false
+      },
+      "fps": "30 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 10,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 11,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 4013,
+            "token": null
+          },
+          {
+            "ms": 4013,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 55,
+            "audio": 88000
+          },
+          {
+            "ms": 4049,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 5179,
+            "token": null
+          },
+          {
+            "ms": 6582,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 165,
+            "audio": 330000
+          },
+          {
+            "ms": 6600,
+            "token": "dialogue-11"
+          },
+          {
+            "ms": 7568,
+            "token": null
+          },
+          {
+            "ms": 7882,
+            "token": "dialogue-13"
+          },
+          {
+            "ms": 7882,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 244,
+            "audio": 445280
+          },
+          {
+            "ms": 11979,
+            "token": "intro"
+          },
+          {
+            "ms": 11979,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 372,
+            "audio": 557040
+          },
+          {
+            "ms": 13389,
+            "token": null
+          },
+          {
+            "ms": 15741,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 581,
+            "audio": 819280
+          },
+          {
+            "ms": 22869,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 997,
+            "audio": 1462560
+          },
+          {
+            "ms": 23570,
+            "token": "dialogue-29"
+          },
+          {
+            "ms": 23625,
+            "token": null
+          },
+          {
+            "ms": 23626,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1043,
+            "audio": 1534720
+          }
+        ],
+        "errors": [],
+        "peak": 0.27789306640625,
+        "buffers": 1784,
+        "bookPeak": 0.24737548828125,
+        "bookBuffers": 258,
+        "engine": "jspi",
+        "present": 1067,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1062,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:20:31.167Z"
+    },
+    {
+      "id": "en-US",
+      "errors": [],
+      "started": "2026-12-21T22:23:01.566Z",
+      "images": [
+        "en-US/settings.jpg",
+        "en-US/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "esus",
+        "locale": "en-US",
+        "requested": "US",
+        "address": "7356a0",
+        "actual": "US"
+      },
+      "loadedManifest": "51e272563ac0d4400788eefd2fd526889ee167311f569da347f433a7920e4d0b",
+      "settings": {
+        "locale": "en-US",
+        "scale": "Render scale",
+        "resolution": "Base resolution",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Off",
+        "fps": "Show FPS counter",
+        "enabled": false
+      },
+      "fps": "29 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 10,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 11,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 4202,
+            "token": null
+          },
+          {
+            "ms": 4202,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 4249,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 5382,
+            "token": null
+          },
+          {
+            "ms": 6842,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 175,
+            "audio": 335280
+          },
+          {
+            "ms": 6860,
+            "token": "dialogue-11"
+          },
+          {
+            "ms": 7823,
+            "token": null
+          },
+          {
+            "ms": 8128,
+            "token": "dialogue-13"
+          },
+          {
+            "ms": 8128,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 254,
+            "audio": 449680
+          },
+          {
+            "ms": 12384,
+            "token": "intro"
+          },
+          {
+            "ms": 12384,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 383,
+            "audio": 561440
+          },
+          {
+            "ms": 13813,
+            "token": null
+          },
+          {
+            "ms": 16329,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 581,
+            "audio": 822800
+          },
+          {
+            "ms": 23493,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 968,
+            "audio": 1469600
+          },
+          {
+            "ms": 24190,
+            "token": "dialogue-29"
+          },
+          {
+            "ms": 24266,
+            "token": null
+          },
+          {
+            "ms": 24267,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1015,
+            "audio": 1542640
+          }
+        ],
+        "errors": [],
+        "peak": 0.24945068359375,
+        "buffers": 1799,
+        "bookPeak": 0.20562744140625,
+        "bookBuffers": 257,
+        "engine": "jspi",
+        "present": 1016,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1034,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:23:26.538Z"
+    },
+    {
+      "id": "fr",
+      "errors": [],
+      "started": "2026-12-21T22:22:11.220Z",
+      "images": [
+        "fr/settings.jpg",
+        "fr/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "efg",
+        "locale": "fr",
+        "requested": "French",
+        "address": "7356a0",
+        "actual": "French"
+      },
+      "loadedManifest": "b04b4b13252b4affe81485d5b0e2b332e4500e32c5251d3bfb2da677d289b55c",
+      "settings": {
+        "locale": "fr",
+        "scale": "Échelle du rendu",
+        "resolution": "Résolution de base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Désactivé",
+        "fps": "Afficher les FPS",
+        "enabled": false
+      },
+      "fps": "54 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 4,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 2782,
+            "token": null
+          },
+          {
+            "ms": 2782,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 55,
+            "audio": 88000
+          },
+          {
+            "ms": 2818,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 3950,
+            "token": null
+          },
+          {
+            "ms": 5014,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 167,
+            "audio": 300080
+          },
+          {
+            "ms": 5045,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 6002,
+            "token": null
+          },
+          {
+            "ms": 6303,
+            "token": "dialogue-7"
+          },
+          {
+            "ms": 6303,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 245,
+            "audio": 414480
+          },
+          {
+            "ms": 10582,
+            "token": "intro"
+          },
+          {
+            "ms": 10582,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 374,
+            "audio": 527120
+          },
+          {
+            "ms": 11985,
+            "token": null
+          },
+          {
+            "ms": 14306,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 581,
+            "audio": 784960
+          },
+          {
+            "ms": 21423,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 995,
+            "audio": 1426480
+          },
+          {
+            "ms": 22123,
+            "token": "dialogue-23"
+          },
+          {
+            "ms": 22185,
+            "token": null
+          },
+          {
+            "ms": 22185,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1041,
+            "audio": 1499520
+          }
+        ],
+        "errors": [],
+        "peak": 0.25933837890625,
+        "buffers": 1778,
+        "bookPeak": 0.25933837890625,
+        "bookBuffers": 258,
+        "engine": "jspi",
+        "present": 1065,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1079,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:22:34.287Z"
+    },
+    {
+      "id": "de",
+      "errors": [],
+      "started": "2026-12-21T22:23:50.760Z",
+      "images": [
+        "de/settings.jpg",
+        "de/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "efg",
+        "locale": "de",
+        "requested": "German",
+        "address": "7356a0",
+        "actual": "German"
+      },
+      "loadedManifest": "ee1ba0c392e5fb47d3cb6a74f8c16393648e7ab92b2265d18f3051f4ced57597",
+      "settings": {
+        "locale": "de",
+        "scale": "Skalierung",
+        "resolution": "Basisauflösung",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Aus",
+        "fps": "FPS-Zähler anzeigen",
+        "enabled": false
+      },
+      "fps": "58 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 4,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 2729,
+            "token": null
+          },
+          {
+            "ms": 2730,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 55,
+            "audio": 88000
+          },
+          {
+            "ms": 2761,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 4034,
+            "token": null
+          },
+          {
+            "ms": 4931,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 174,
+            "audio": 298320
+          },
+          {
+            "ms": 4951,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 5928,
+            "token": null
+          },
+          {
+            "ms": 6253,
+            "token": "dialogue-7"
+          },
+          {
+            "ms": 6253,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 255,
+            "audio": 415360
+          },
+          {
+            "ms": 10572,
+            "token": "intro"
+          },
+          {
+            "ms": 10572,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 384,
+            "audio": 527120
+          },
+          {
+            "ms": 11980,
+            "token": null
+          },
+          {
+            "ms": 14296,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 597,
+            "audio": 786720
+          },
+          {
+            "ms": 21402,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 1027,
+            "audio": 1427360
+          },
+          {
+            "ms": 22101,
+            "token": "dialogue-23"
+          },
+          {
+            "ms": 22151,
+            "token": null
+          },
+          {
+            "ms": 22151,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1073,
+            "audio": 1498640
+          }
+        ],
+        "errors": [],
+        "peak": 0.2978515625,
+        "buffers": 1743,
+        "bookPeak": 0.2978515625,
+        "bookBuffers": 260,
+        "engine": "jspi",
+        "present": 1082,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1092,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:24:13.471Z"
+    },
+    {
+      "id": "it",
+      "errors": [],
+      "started": "2026-12-21T22:21:46.253Z",
+      "images": [
+        "it/settings.jpg",
+        "it/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "nlit",
+        "locale": "it",
+        "requested": "Italian",
+        "address": "7356a0",
+        "actual": "Italian"
+      },
+      "loadedManifest": "ac4776bc7e6e0145b6f5465b629a88bc7702072e91ba3b6ea671afdac9601c13",
+      "settings": {
+        "locale": "it",
+        "scale": "Scala di rendering",
+        "resolution": "Risoluzione base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Disattivato",
+        "fps": "Mostra contatore FPS",
+        "enabled": false
+      },
+      "fps": "51 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 4,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 3547,
+            "token": null
+          },
+          {
+            "ms": 3547,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 3599,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 4810,
+            "token": null
+          },
+          {
+            "ms": 5911,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 170,
+            "audio": 310640
+          },
+          {
+            "ms": 5949,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 6913,
+            "token": null
+          },
+          {
+            "ms": 7224,
+            "token": "dialogue-7"
+          },
+          {
+            "ms": 7224,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 249,
+            "audio": 426800
+          },
+          {
+            "ms": 12058,
+            "token": "intro"
+          },
+          {
+            "ms": 12058,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 376,
+            "audio": 536800
+          },
+          {
+            "ms": 13488,
+            "token": null
+          },
+          {
+            "ms": 16146,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 571,
+            "audio": 799920
+          },
+          {
+            "ms": 23265,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 972,
+            "audio": 1442320
+          },
+          {
+            "ms": 23970,
+            "token": "dialogue-23"
+          },
+          {
+            "ms": 24034,
+            "token": null
+          },
+          {
+            "ms": 24034,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1018,
+            "audio": 1514480
+          }
+        ],
+        "errors": [],
+        "peak": 0.30291748046875,
+        "buffers": 1797,
+        "bookPeak": 0.2781982421875,
+        "bookBuffers": 257,
+        "engine": "jspi",
+        "present": 1054,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1056,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:22:11.219Z"
+    },
+    {
+      "id": "es",
+      "errors": [],
+      "started": "2026-12-21T22:22:34.300Z",
+      "images": [
+        "es/settings.jpg",
+        "es/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "esus",
+        "locale": "es",
+        "requested": "Spanish",
+        "address": "7356a0",
+        "actual": "Spanish"
+      },
+      "loadedManifest": "8f962962e701003dfd20d5255ffaacf677f1b307162113923e961c55bd7d06d6",
+      "settings": {
+        "locale": "es",
+        "scale": "Escala",
+        "resolution": "Resolución base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Desactivado",
+        "fps": "Mostrar contador de FPS",
+        "enabled": false
+      },
+      "fps": "54 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 4,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 2913,
+            "token": null
+          },
+          {
+            "ms": 2913,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 2958,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 4079,
+            "token": null
+          },
+          {
+            "ms": 5242,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 185,
+            "audio": 308000
+          },
+          {
+            "ms": 5271,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 6222,
+            "token": null
+          },
+          {
+            "ms": 6541,
+            "token": "dialogue-7"
+          },
+          {
+            "ms": 6541,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 264,
+            "audio": 423280
+          },
+          {
+            "ms": 10945,
+            "token": "intro"
+          },
+          {
+            "ms": 10945,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 392,
+            "audio": 535040
+          },
+          {
+            "ms": 12367,
+            "token": null
+          },
+          {
+            "ms": 14772,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 600,
+            "audio": 791120
+          },
+          {
+            "ms": 21890,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 1018,
+            "audio": 1433520
+          },
+          {
+            "ms": 22579,
+            "token": "dialogue-23"
+          },
+          {
+            "ms": 22659,
+            "token": null
+          },
+          {
+            "ms": 22659,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1064,
+            "audio": 1506560
+          }
+        ],
+        "errors": [],
+        "peak": 0.351806640625,
+        "buffers": 1782,
+        "bookPeak": 0.21551513671875,
+        "bookBuffers": 258,
+        "engine": "jspi",
+        "present": 1079,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1100,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:22:57.829Z"
+    },
+    {
+      "id": "pt-BR",
+      "errors": [],
+      "started": "2026-12-21T22:20:51.089Z",
+      "images": [
+        "pt-BR/settings.jpg",
+        "pt-BR/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "nlit",
+        "locale": "pt-BR",
+        "requested": "Portuguese",
+        "address": "7356a0",
+        "actual": "Portuguese"
+      },
+      "loadedManifest": "ad49a1c0a46bf6dd89d1f3e3dd7d37e14b7487aed02e67ec84183823143d4f8e",
+      "settings": {
+        "locale": "pt-BR",
+        "scale": "Escala de imagem",
+        "resolution": "Resolução base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Desligado",
+        "fps": "Mostrar contador de FPS",
+        "enabled": false
+      },
+      "fps": "58 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 6,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 3317,
+            "token": null
+          },
+          {
+            "ms": 3317,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 3353,
+            "token": "dialogue-4"
+          },
+          {
+            "ms": 4736,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 5230,
+            "token": null
+          },
+          {
+            "ms": 5561,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 182,
+            "audio": 300960
+          },
+          {
+            "ms": 5581,
+            "token": "dialogue-6"
+          },
+          {
+            "ms": 6540,
+            "token": null
+          },
+          {
+            "ms": 6857,
+            "token": "dialogue-8"
+          },
+          {
+            "ms": 6857,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 261,
+            "audio": 415360
+          },
+          {
+            "ms": 11637,
+            "token": "intro"
+          },
+          {
+            "ms": 11637,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 390,
+            "audio": 528000
+          },
+          {
+            "ms": 13048,
+            "token": null
+          },
+          {
+            "ms": 15535,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 590,
+            "audio": 784080
+          },
+          {
+            "ms": 22660,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 1001,
+            "audio": 1426480
+          },
+          {
+            "ms": 23361,
+            "token": "dialogue-24"
+          },
+          {
+            "ms": 23396,
+            "token": null
+          },
+          {
+            "ms": 23396,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1046,
+            "audio": 1496880
+          }
+        ],
+        "errors": [],
+        "peak": 0.4263916015625,
+        "buffers": 1773,
+        "bookPeak": 0.2694091796875,
+        "bookBuffers": 258,
+        "engine": "jspi",
+        "present": 1088,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1083,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:21:15.351Z"
+    },
+    {
+      "id": "pt-PT",
+      "errors": [],
+      "started": "2026-12-21T22:23:26.538Z",
+      "images": [
+        "pt-PT/settings.jpg",
+        "pt-PT/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "nlit",
+        "locale": "pt-PT",
+        "requested": "Greek",
+        "address": "7356a0",
+        "actual": "Greek"
+      },
+      "loadedManifest": "11c4c99eea4077c7887daf39dc4817f2cef261800a649e9ddc76a1243320e1e5",
+      "settings": {
+        "locale": "pt-PT",
+        "scale": "Escala de imagem",
+        "resolution": "Resolução base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Desligado",
+        "fps": "Mostrar contador de FPS",
+        "enabled": false
+      },
+      "fps": "58 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 4,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 3243,
+            "token": null
+          },
+          {
+            "ms": 3244,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 65,
+            "audio": 88000
+          },
+          {
+            "ms": 3281,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 4372,
+            "token": null
+          },
+          {
+            "ms": 5466,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 182,
+            "audio": 299200
+          },
+          {
+            "ms": 5484,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 6438,
+            "token": null
+          },
+          {
+            "ms": 6750,
+            "token": "dialogue-7"
+          },
+          {
+            "ms": 6750,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 261,
+            "audio": 413600
+          },
+          {
+            "ms": 11565,
+            "token": "intro"
+          },
+          {
+            "ms": 11565,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 389,
+            "audio": 524480
+          },
+          {
+            "ms": 12977,
+            "token": null
+          },
+          {
+            "ms": 15523,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 601,
+            "audio": 783200
+          },
+          {
+            "ms": 22646,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 1031,
+            "audio": 1424720
+          },
+          {
+            "ms": 23351,
+            "token": "dialogue-23"
+          },
+          {
+            "ms": 23377,
+            "token": null
+          },
+          {
+            "ms": 23377,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1075,
+            "audio": 1493360
+          }
+        ],
+        "errors": [],
+        "peak": 0.27996826171875,
+        "buffers": 1769,
+        "bookPeak": 0.25115966796875,
+        "bookBuffers": 256,
+        "engine": "jspi",
+        "present": 1118,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1113,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:23:50.758Z"
+    },
+    {
+      "id": "en-GB-p3",
+      "errors": [],
+      "started": "2026-12-21T22:24:17.349Z",
+      "images": [
+        "en-GB-p3/chooser.jpg",
+        "en-GB-p3/settings.jpg",
+        "en-GB-p3/book.jpg",
+        "en-GB-p3/intro.jpg",
+        "en-GB-p3/bedroom.jpg",
+        "en-GB-p3/resumed.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "p3",
+        "locale": "en-GB-p3",
+        "requested": "English",
+        "address": "815540",
+        "actual": "English"
+      },
+      "loadedManifest": "8e6752893d4a5350b8fe4e5641da2d4071e540bcc98bbaa38e6eafacc419aac7",
+      "settings": {
+        "locale": "en-GB",
+        "scale": "Render scale",
+        "resolution": "Base resolution",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Off",
+        "fps": "Show FPS counter",
+        "enabled": false
+      },
+      "fps": "30 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 7,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 8,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 2801,
+            "token": null
+          },
+          {
+            "ms": 2801,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 52,
+            "audio": 88000
+          },
+          {
+            "ms": 3218,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 4559,
+            "token": null
+          },
+          {
+            "ms": 5357,
+            "token": "dialogue-5"
+          },
+          {
+            "ms": 5849,
+            "token": null
+          },
+          {
+            "ms": 5850,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 177,
+            "audio": 348480
+          },
+          {
+            "ms": 5880,
+            "token": "dialogue-8"
+          },
+          {
+            "ms": 6843,
+            "token": null
+          },
+          {
+            "ms": 7143,
+            "token": "dialogue-10"
+          },
+          {
+            "ms": 7143,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 252,
+            "audio": 462880
+          },
+          {
+            "ms": 9290,
+            "token": "intro"
+          },
+          {
+            "ms": 9290,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 387,
+            "audio": 573760
+          },
+          {
+            "ms": 10731,
+            "token": null
+          },
+          {
+            "ms": 13295,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 602,
+            "audio": 837760
+          },
+          {
+            "ms": 20445,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 973,
+            "audio": 1481920
+          },
+          {
+            "ms": 21151,
+            "token": "dialogue-28"
+          },
+          {
+            "ms": 21216,
+            "token": null
+          },
+          {
+            "ms": 21216,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1015,
+            "audio": 1555840
+          }
+        ],
+        "errors": [],
+        "peak": 0.2391357421875,
+        "buffers": 1810,
+        "bookPeak": 0.2391357421875,
+        "bookBuffers": 256,
+        "engine": "jspi",
+        "present": 1032,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1032,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:24:39.269Z"
+    },
+    {
+      "id": "fr-p3",
+      "errors": [],
+      "started": "2026-12-21T22:24:39.270Z",
+      "images": [
+        "fr-p3/settings.jpg",
+        "fr-p3/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "p3",
+        "locale": "fr-p3",
+        "requested": "French",
+        "address": "815540",
+        "actual": "French"
+      },
+      "loadedManifest": "3960723216d347a57088c0c8a10f2f5bbc3c1e7d05059accae8568ae839a3e7d",
+      "settings": {
+        "locale": "fr",
+        "scale": "Échelle du rendu",
+        "resolution": "Résolution de base",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Désactivé",
+        "fps": "Afficher les FPS",
+        "enabled": false
+      },
+      "fps": "57 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 5,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 6,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 1288,
+            "token": null
+          },
+          {
+            "ms": 1288,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 52,
+            "audio": 88000
+          },
+          {
+            "ms": 1714,
+            "token": "dialogue-3"
+          },
+          {
+            "ms": 3064,
+            "token": null
+          },
+          {
+            "ms": 3925,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 194,
+            "audio": 309760
+          },
+          {
+            "ms": 3943,
+            "token": "dialogue-6"
+          },
+          {
+            "ms": 4906,
+            "token": null
+          },
+          {
+            "ms": 5226,
+            "token": "dialogue-8"
+          },
+          {
+            "ms": 5226,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 274,
+            "audio": 425040
+          },
+          {
+            "ms": 7341,
+            "token": "intro"
+          },
+          {
+            "ms": 7341,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 408,
+            "audio": 535040
+          },
+          {
+            "ms": 8789,
+            "token": null
+          },
+          {
+            "ms": 11307,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 629,
+            "audio": 800800
+          },
+          {
+            "ms": 18470,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 1019,
+            "audio": 1445840
+          },
+          {
+            "ms": 19155,
+            "token": "dialogue-26"
+          },
+          {
+            "ms": 19234,
+            "token": null
+          },
+          {
+            "ms": 19234,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 1062,
+            "audio": 1519760
+          }
+        ],
+        "errors": [],
+        "peak": 0.2607421875,
+        "buffers": 1768,
+        "bookPeak": 0.2607421875,
+        "bookBuffers": 256,
+        "engine": "jspi",
+        "present": 1049,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1079,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:24:59.060Z"
+    },
+    {
+      "id": "de-p3",
+      "errors": [],
+      "started": "2026-12-21T22:20:31.169Z",
+      "images": [
+        "de-p3/settings.jpg",
+        "de-p3/intro.jpg"
+      ],
+      "passed": true,
+      "crossOriginIsolated": false,
+      "language": {
+        "family": "p3",
+        "locale": "de-p3",
+        "requested": "German",
+        "address": "815540",
+        "actual": "German"
+      },
+      "loadedManifest": "a423e0e4200876768378e551c6818648d92fb239c87bd83a02061e104d52c03e",
+      "settings": {
+        "locale": "de",
+        "scale": "Skalierung",
+        "resolution": "Basisauflösung",
+        "samples": [
+          0,
+          2,
+          4,
+          8
+        ],
+        "steps": [
+          0.25,
+          5,
+          0.25
+        ],
+        "actual": "800 × 600 · 1× · MSAA Aus",
+        "fps": "FPS-Zähler anzeigen",
+        "enabled": false
+      },
+      "fps": "52 FPS",
+      "notebook": [
+        {
+          "serial": 1,
+          "channel": 3,
+          "id": "00390012"
+        },
+        {
+          "serial": 11,
+          "channel": 4,
+          "id": "00170002"
+        },
+        {
+          "serial": 12,
+          "channel": 4,
+          "id": "002f0009"
+        }
+      ],
+      "returned": true,
+      "audit": {
+        "events": [
+          {
+            "ms": 1365,
+            "token": null
+          },
+          {
+            "ms": 1365,
+            "scene": "marelle_4",
+            "mode": 9,
+            "editing": false,
+            "frames": 52,
+            "audio": 88000
+          },
+          {
+            "ms": 1791,
+            "token": "dialogue-4"
+          },
+          {
+            "ms": 3268,
+            "token": null
+          },
+          {
+            "ms": 4030,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": false,
+            "frames": 180,
+            "audio": 314160
+          },
+          {
+            "ms": 4060,
+            "token": "dialogue-12"
+          },
+          {
+            "ms": 5031,
+            "token": null
+          },
+          {
+            "ms": 5340,
+            "token": "dialogue-14"
+          },
+          {
+            "ms": 5340,
+            "scene": "marelle_4",
+            "mode": 19,
+            "editing": true,
+            "frames": 259,
+            "audio": 430320
+          },
+          {
+            "ms": 7538,
+            "token": "intro"
+          },
+          {
+            "ms": 7538,
+            "scene": "intro",
+            "mode": 9,
+            "editing": false,
+            "frames": 394,
+            "audio": 542960
+          },
+          {
+            "ms": 8966,
+            "token": null
+          },
+          {
+            "ms": 11480,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 602,
+            "audio": 805200
+          },
+          {
+            "ms": 18635,
+            "scene": "3rdfloor",
+            "mode": 15,
+            "editing": false,
+            "frames": 947,
+            "audio": 1449360
+          },
+          {
+            "ms": 19312,
+            "token": "dialogue-32"
+          },
+          {
+            "ms": 19366,
+            "token": null
+          },
+          {
+            "ms": 19366,
+            "scene": "3rdfloor",
+            "mode": 9,
+            "editing": false,
+            "frames": 984,
+            "audio": 1520640
+          }
+        ],
+        "errors": [],
+        "peak": 0.29083251953125,
+        "buffers": 1769,
+        "bookPeak": 0.29083251953125,
+        "bookBuffers": 260,
+        "engine": "jspi",
+        "present": 969,
+        "token": null,
+        "scene": "3rdfloor",
+        "mode": 9,
+        "editing": false,
+        "name": "",
+        "frames": 1001,
+        "exit": true
+      },
+      "finished": "2026-12-21T22:20:51.088Z"
+    }
+  ],
+  "passed": 12
+}

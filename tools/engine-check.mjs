@@ -28,7 +28,7 @@ try {
     await page.goto(url);
     const decoded=await page.evaluate(async({family,fallback,softwareGzip})=>{
       if(softwareGzip) window.DecompressionStream=undefined;
-      const {decodeEngine}=await import('./source/web/engines.js');
+      const {decodeEngine}=await import('./source/web/worker.js');
       const hex=async data=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),
         b=>b.toString(16).padStart(2,'0')).join('');
       const start=performance.now();

@@ -30,4 +30,11 @@ assert.equal(await first, nativeReturn);
 assert.equal(callbacks.length,2);
 m.api(wait,2,()=>0);
 assert.equal(m.call(entry),nativeReturn);
+for(const name of ['KERNEL32.DLL!ReadFile','MSVCRT.DLL!fread','MSVCRT.DLL!_read']){
+  let calls=0;
+  m.bindRaw(name,0,async()=>{calls++;await Promise.resolve();return 123;});
+  const result=await m.asyncCall(m.layout.THUNK_BASE+m.thunkId(name),m.layout.STACK_TOP-4096,0,0,0);
+  assert.equal(result,123,name);
+  assert.equal(calls,1,name+' must resume the original read exactly once');
+}
 console.log(JSON.stringify({ file, parked: 2, completionOrder: [2,1], nativeReturn, synchronousWaitSucceeded: true }));

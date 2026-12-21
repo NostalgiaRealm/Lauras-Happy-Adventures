@@ -10,6 +10,8 @@ const out=process.env.OUT||'work/slow-render';
 fs.mkdirSync(out,{recursive:true});
 const save=(name,data,indent=0)=>fs.writeFileSync(out+'/'+name+'.json',JSON.stringify(data,null,indent)+'\n');
 const extended=process.argv.includes('--extended');
+const stall=process.argv.includes('--stall-audio');
+const shots=process.argv.includes('--screenshots');
 const viewport={width:1152,height:768};
 const limits={windowMs:10500,gapMs:1,maxClockDriftMs:250,minFramesPerSecond:2};
 const summary={extended,profile:'en-GB-p3',viewport,limits,windows:[],bedroom:null,errors:[],passed:false,
@@ -24,7 +26,7 @@ const summary={extended,profile:'en-GB-p3',viewport,limits,windows:[],bedroom:nu
 const check=(condition,message)=>{if(!condition)summary.errors.push(message);};
 const ms=seconds=>Math.round(seconds*1e6)/1000;
 
-function measure(label,{begin,end,packets,stats}) {
+function measure(label,{begin,end,packets,stats,stalls}) {
   const wallMs=end.wallMs-begin.wallMs, audioMs=ms(end.audioTime-begin.audioTime);
   const frames=end.frames-begin.frames;
   const gaps=[];
@@ -55,8 +57,12 @@ function measure(label,{begin,end,packets,stats}) {
   expect(wallMs>=limits.windowMs-20,'recording ended early');
   expect(begin.audioState==='running'&&end.audioState==='running'&&audioMs>0&&
     Math.abs(audioMs-wallMs)<=limits.maxClockDriftMs,'audio clock stalled or drifted');
-  expect(received>0&&covered>0&&!result.gaps.length,'uncovered audio interval');
-  expect(frames>=limits.minFramesPerSecond*wallMs/1000,'insufficient frame progress');
+  expect(received>0&&covered>0&&(stall||!result.gaps.length),'uncovered audio interval');
+  // A deliberately suspended worker cannot submit any frames during
+  // its injected waits. Retain the raw whole-window FPS in both tests.
+  const activeMs=wallMs-(stalls??[]).reduce((sum,s)=>sum+s.elapsedMs,0);
+  if(stalls)result.unblockedMs=+activeMs.toFixed(3);
+  expect(activeMs>=wallMs/2&&frames>=limits.minFramesPerSecond*activeMs/1000,'insufficient frame progress');
   expect(begin.scene==='intro'&&end.scene==='intro'&&begin.state===9&&end.state===9,'outside intro');
   expect(stats.failed===0,'GL fence failure');
   return result;
@@ -69,10 +75,17 @@ try{
       '--disable-dev-shm-usage','--ozone-platform=x11','--autoplay-policy=no-user-gesture-required']});
   summary.browser=browser.version();
   const page=await browser.newPage({viewport});
+  // Select the package audio hint for this isolated scheduling comparison.
+  if(stall)await page.addInitScript(()=>{
+    const userAgent=navigator.userAgent+' Electron/QA';
+    Object.defineProperty(navigator,'userAgent',{value:userAgent});
+  });
   page.on('pageerror',e=>summary.errors.push(e.message));
   await page.addInitScript(()=>{
-    const probe=window.slowTest={frame:null,info:null,token:null,packets:[],transition:[],failure:null};
+    const probe=window.slowTest={frame:null,info:null,token:null,packets:[],transition:[],failure:null,cuts:[]};
     addEventListener('keydown',e=>{
+      if(e.code==='KeyE'&&probe.token&&!e.repeat)
+        probe.request={token:probe.token,wallMs:performance.now()};
       if(e.code==='KeyE'&&probe.frame?.scene==='intro'&&!e.repeat)
         probe.transition.push({event:'skip-key',...probe.mark()});
     },true);
@@ -86,6 +99,17 @@ try{
         probe.token=d.token;
         if(probe.transition.length)probe.transition.push({event:'skip',token:d.token,...probe.mark()});
       }
+      if(d.kind==='clearAudio'&&probe.request){
+        const {token,wallMs}=probe.request;
+        probe.request=null;
+        const now=context?.currentTime??0;
+        const pending=probe.packets.filter(([,received,at,duration,,,stop])=>
+          stop==null&&Math.max(received,at)+duration>now);
+        const row={token,requestedToClearMs:+(performance.now()-wallMs).toFixed(2),pending:pending.length};
+        probe.cuts.push(row);
+        // main.js cancels all sources immediately after the debug event.
+        queueMicrotask(()=>row.unstopped=pending.filter(p=>p[6]==null).length);
+      }
       if(d.kind==='present')probe.info=d.info;
       if(d.kind==='error')probe.failure=d.message;
     });
@@ -97,7 +121,7 @@ try{
       const entry=[performance.now(),ctx.currentTime,at,this.buffer.duration,
         probe.frame?.scene,probe.info?.frames,null];
       const result=start.apply(this,args);
-      context=ctx;probe.packets.push(entry);nodes.set(this,entry);
+      context=probe.context=ctx;probe.packets.push(entry);nodes.set(this,entry);
       return result;
     };
     proto.stop=function(...args){
@@ -116,7 +140,9 @@ try{
   await page.goto(url.href);
   await page.locator('[data-profile="en-GB-p3"]').click();
   await until(()=>slowTest.frame?.scene==='marelle_4'&&slowTest.info?.draws>0);
-  const worker=page.workers().at(-1);
+  // Both the original module URL and the single-file worker's blob
+  // fragment end in /worker.js. Exclude unrelated decoding workers.
+  const worker=page.workers().find(w=>/\/worker\.js(?:[?#]|$)/.test(w.url()))??page.workers().at(-1);
   summary.renderer=await worker.evaluate(()=>{
     const graphics=self.laura.h.graphics,gl=graphics.gl;
     const read=graphics.readPixels.bind(graphics);
@@ -152,13 +178,15 @@ try{
   for(const k of ['l','i','v','Enter'])await key(k);
   await until(()=>slowTest.frame?.scene==='intro'&&slowTest.token==='intro');
   await wait(1300);
-  const labels=['first','middle','last'];
-  if(extended)labels.push('speech','later');
+  const stress=stall?await import('./stalled-audio.mjs'):null;
+  const inject=stall?await stress.armStalls(page,url):null;
+  const labels=stall?['stalls']:['first','middle','last'];
+  if(!stall&&extended)labels.push('speech','later');
   for(const label of labels){
     await wait(1000);
     const initial=await worker.evaluate(()=>self.queueTest);
     await page.evaluate(()=>{slowTest.begin=slowTest.mark();});
-    await wait(limits.windowMs);
+    const [,stalls]=await Promise.all([wait(limits.windowMs),inject?.(worker)]);
     const report=await page.evaluate(()=>{
       const end=slowTest.mark(),{begin,info,failure}=slowTest;
       const packets=slowTest.packets.filter(([sent,now,at,dur,,,stop])=>
@@ -170,6 +198,11 @@ try{
     report.packetFields=['performanceMs','contextSeconds','scheduledSeconds','durationSeconds',
       'scene','lastReportedFrame','stoppedSeconds'];
     if(report.failure)summary.errors.push(report.failure);
+    if(stall){
+      report.stalls=stalls;
+      summary.recovery=await stress.checkRecovery(page,report,check);
+      console.log(summary.recovery);
+    }
     const result=measure(label,report);
     result.render=[report.info.width,report.info.height,report.info.samples];
     check(report.info.width===viewport.width&&report.info.height===viewport.height&&report.info.samples===0,
@@ -179,13 +212,20 @@ try{
     console.log(label,result.wallMs,'ms',result.frames,'frames',result.received,'packets',
       result.uncoveredMs,'ms uncovered',result.stats);
   }
+  if(shots)await page.screenshot({path:out+'/intro.png'});
   await key('e');
   await until(()=>slowTest.frame?.scene==='3rdfloor'&&slowTest.frame.state===9);
   await page.evaluate(()=>{slowTest.arrival=slowTest.mark();});
   await until(()=>slowTest.frame?.scene==='3rdfloor'&&slowTest.info.frames>slowTest.arrival.frames);
   summary.transition=await page.evaluate(()=>slowTest.transition);
+  summary.cuts=await page.evaluate(()=>slowTest.cuts);
+  for(const token of ['dialogue-','intro']){
+    const cut=summary.cuts.find(c=>c.token.startsWith(token));
+    check(cut?.unstopped===0,token+' skip left a pending source or received no clear');
+  }
   summary.readbacks=await worker.evaluate(()=>self.queueReads);
   summary.bedroom=await page.evaluate(()=>({arrival:slowTest.arrival,confirmed:slowTest.mark(),failure:slowTest.failure}));
+  if(shots)await page.screenshot({path:out+'/bedroom.png'});
   if(summary.bedroom.failure)summary.errors.push(summary.bedroom.failure);
   const skip=summary.transition.find(row=>row.event==='skip-key');
   check(!!skip,'missing skip key');

@@ -1,16 +1,21 @@
-// The translated mixer normally has about 240 ms of waveOut samples in
-// flight. Keep a small output lead on responsive systems. If a slow frame
-// drains the device, reserve a little more time for subsequent callbacks.
-export function createPlaybackClock() {
-  let head=0, reserve=0.022;
+// WAVMWBVR queues roughly 240 ms of waveOut samples. The worker catches up
+// as much as 300 ms of overdue audio in one burst. Do not add a second,
+// cumulative delay to every new burst when the device has already drained.
+export function createPlaybackClock(discardPending) {
+  let head=0;
+  function clear(){head=0;}
   return {
-    clear() { head=0; },
-    reset() { head=0; reserve=0.022; },
+    clear, reset:clear,
     schedule(now,duration) {
-      const gap=now-head;
-      if(head>0 && gap>0.005 && gap<0.65)
-        reserve=Math.min(0.31,reserve+Math.max(0.04,gap+0.025));
-      if(!head || gap>0 || head>now+0.85)head=now+reserve;
+      // A stalled output clock can leave much more than a full catch-up
+      // burst in flight. Cancel the stale stream before starting its
+      // replacement, otherwise they will play on top of each other.
+      if(head>now+0.85){
+        discardPending();
+        clear();
+      }
+      if(!head)head=now+0.022;
+      else if(head<now)head=now+0.006;
       const start=head;
       head+=duration;
       return start;

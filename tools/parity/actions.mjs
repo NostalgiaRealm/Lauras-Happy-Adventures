@@ -37,6 +37,21 @@ async function navigate(env,action,x,y,radius,follow){
 export async function run(env,cmd){
  const {press,wait,skip,shot}=env;
  const [action,a,b,c]=cmd.split(':');
+ if(action==='counter'){
+  const {page,log}=env,field=page.locator('#show-fps');
+  await page.locator('#graphics').click();
+  const before=await field.isChecked();
+  if(a==='enable')await field.check();
+  if(a==='disable')await field.uncheck();
+  const enabled=await field.isChecked();
+  await page.locator('#settings .close').click();
+  if(enabled)await page.waitForFunction(()=>/^[1-9]\d* FPS$/.test(document.querySelector('#fps:not([hidden])')?.value));
+  const reading=await page.locator('#fps').textContent();
+  log({fps:{before,enabled,reading}});
+  if((a==='restored'||a==='enable')&&!enabled)throw Error('Missing FPS setting');
+  if(a==='enable'&&before)throw Error('FPS should start off');
+  return;
+ }
  if(action==="arrival")return (await import("./arrival.mjs")).inspectArrival(env);
  if(action==='fortune')return (await import('./branch-index/fortune-route.mjs?rev='+Date.now())).fortune(env,a,b);
  if(action==='caption'){

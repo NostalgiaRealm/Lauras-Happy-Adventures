@@ -36,7 +36,7 @@ async function install(){
 }
 const selectors = {
  p3:'#languages [lang="en-GB-x-p3"]',
- en:'#languages [lang="en-GB"]', full:'#full', skip:'#skip', settings:'#graphics',
+ en:'#languages [lang="en-GB"]', full:'#full', skip:'#skip', settings:'#graphics',fps:'#show-fps',
  stick:'#stick', dismiss:'#settings .close', cogcheck:'#show-cog', resetScale:'#scale-reset', slider:'#scale', surface:'#surface canvas', home:'#home',
 };
 async function point(item,x=.5,y=.5,id=1){
@@ -84,6 +84,7 @@ async function report(name){
   }
   return {...route,css:[innerWidth,innerHeight],dpr:devicePixelRatio,fullscreen:!!document.fullscreenElement,
    canvas:document.querySelector('canvas')?.getBoundingClientRect().toJSON(),
+   fps:document.querySelector('#fps:not([hidden])')?.value,
    status:document.querySelector('#status:not([hidden])')?.textContent,visible,errors};
  });
  r.browser=browser.version();
@@ -120,6 +121,14 @@ try {
    await waitForScale();
    assert.notEqual(await page.locator('#scale').inputValue(),'1');
    await tap('dismiss');
+  } else if(action==='counter'){
+   await tap('settings');
+   const checkbox=page.locator('#show-fps'),enabled=!(await checkbox.isChecked());
+   await checkbox.scrollIntoViewIfNeeded();
+   await tap('fps');await tap('dismiss');
+   assert.equal(await checkbox.isChecked(),enabled);
+   await page.waitForFunction(on=>on?/^[1-9]\d* FPS$/.test(document.querySelector('#fps:not([hidden])')?.value):
+     document.querySelector('#fps').hidden,enabled);
   } else if(action==='restoreCog'){
    await tap('settings');
    const checkbox=page.locator('#show-cog');

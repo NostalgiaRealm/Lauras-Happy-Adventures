@@ -1,0 +1,159 @@
+{
+  "locale": "pt-BR",
+  "browser": "159.0.8154.112",
+  "records": [
+    {
+      "label": "name entry",
+      "running": 0
+    },
+    {
+      "label": "typed wya",
+      "value": "Wya"
+    },
+    {
+      "label": "bedroom",
+      "scene": "3rdfloor",
+      "mode": 9,
+      "rule": 1,
+      "p": [
+        4.8058,
+        -1.3223,
+        -0.088,
+        0
+      ]
+    },
+    {
+      "label": "autorepeat",
+      "expected": [
+        42
+      ],
+      "actual": [
+        42
+      ]
+    },
+    {
+      "label": "lock survives Shift release",
+      "expected": [
+        42
+      ],
+      "actual": [
+        42
+      ]
+    },
+    {
+      "label": "Shift survives lock release",
+      "expected": [
+        42
+      ],
+      "actual": [
+        42
+      ]
+    },
+    {
+      "label": "both released",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "settings clear lock",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "settings ignore lock",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "text focus",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "focus loss",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "W alone",
+      "expected": [
+        44
+      ],
+      "actual": [
+        44
+      ]
+    },
+    {
+      "label": "Z survives W release",
+      "expected": [
+        44
+      ],
+      "actual": [
+        44
+      ]
+    },
+    {
+      "label": "jump released",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "label": "running",
+      "expected": [
+        42
+      ],
+      "actual": [
+        42
+      ]
+    },
+    {
+      "label": "walking",
+      "expected": [],
+      "actual": []
+    },
+    {
+      "distance": 1.4546,
+      "start": {
+        "s": "3rdfloor",
+        "k": 9,
+        "t": null,
+        "r": 1,
+        "p": [
+          4.8058,
+          -1.3046,
+          -0.088,
+          0
+        ]
+      },
+      "after": {
+        "s": "3rdfloor",
+        "k": 9,
+        "t": null,
+        "r": 49,
+        "p": [
+          4.8058,
+          -2.7592,
+          -0.0885,
+          0
+        ]
+      },
+      "rules": [
+        1,
+        4,
+        49
+      ]
+    },
+    {
+      "label": "run",
+      "scene": "3rdfloor",
+      "mode": 9,
+      "rule": 49,
+      "p": [
+        4.8058,
+        -2.7592,
+        -0.0885,
+        0
+      ]
+    }
+  ]
+}

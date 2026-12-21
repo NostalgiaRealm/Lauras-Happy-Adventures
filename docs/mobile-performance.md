@@ -1,5 +1,17 @@
 # Mobile CPU and frame timing
 
+## 1.1.2 walking under CPU load
+
+The [new bedroom run](../evidence/performance/v1.1.2/walk/walk.json) averaged **60.25 FPS** over 16.779 seconds. The lowest of 951 full sliding one-second windows contained **53 frames**. Median frame time was 16.5 ms, p95 was 20.0 ms and p99 was 21.1 ms. The longest interval was 128.1 ms. A one-second minimum can hide an isolated long frame.
+
+On 21 December 2026 Chrome 159.0.8154.112 ran in mobile emulation on Fedora with the AMD Radeon RX 6700 XT and a private headless display. At launch the host reported 99.5% CPU idle. The game used JSPI, Auto, 1×, MSAA Off and an 800 × 360 CSS viewport with DPR 2. The actual drawing buffer and scene were both 1600 × 720. The run covered the first UK bedroom, after the camera entry and diamond tutorial. It measured desktop Chrome under a reduced CPU budget. [Android loading](loading.md) and [touch](android-touch.md) use a separate emulator.
+
+The page and worker were set to nominal 8×. Several trial worker budgets failed the narrow 7.6–8.4× calibration range on one or more loops. The [stress calibration](../evidence/performance/v1.1.2/calibration-500-rate8.json) measured 9.52× JavaScript, 9.69× WebAssembly and 9.31× short WebAssembly workloads while both timer ratios were 1.00. This qualified for the existing stress test, where every workload must slow by at least 8×. It did not qualify for the narrower calibration. The [frame trace](../evidence/performance/v1.1.2/walk/frames.json) measured a worker budget ratio of 8.83 during play.
+
+Between the [warm-up](../evidence/performance/v1.1.2/walk/warmed.png) and the [last frame](../evidence/performance/v1.1.2/walk/end.png), Laura walked and turned through 30.45 game units without a new line of dialogue. The longest period with no observed motion was 205.6 ms. The guest submitted 1,494,240 PCM bytes, representing 1.010 times wall duration. This checks audio progress. The [sound tests](audio-1.1.2.md) check playback separately. Audit this trace with `node tools/checks/performance/verify-walk.mjs evidence/performance/v1.1.2/walk`. To repeat the stress setup use the commands below with THROTTLE_RATE=8 and the corresponding rate8 file. Check each workload and timer before launching the walk.
+
+## Earlier calibrated walk
+
 **The opening bedroom averaged 59.23 FPS during uninterrupted walking and turning under an 8× CPU slowdown.** The game submitted 995 frames in 16.78 seconds. All 938 full sliding one-second windows contained at least 53 frames. The median interval was 16.7 ms, the 95th percentile 20.3 ms, the 99th percentile 24.9 ms and the longest 39.3 ms. This cleared the 30 FPS target. [Result](../evidence/performance/walk/walk.json) and [frame samples](../evidence/performance/walk/frames.json).
 
 The [warm-up](../evidence/performance/walk/warmed.png) and [final capture](../evidence/performance/walk/end.png) show the 800 × 360 CSS viewport at DPR 2, Auto resolution, 100% render scale and **MSAA Off**. WebGL reported an actual 1600 × 720 drawing buffer. Every frame used the same target and zero samples. The native camera reported a horizontal projection scale of 1.6667. The test exercised the local staged JSPI build.
