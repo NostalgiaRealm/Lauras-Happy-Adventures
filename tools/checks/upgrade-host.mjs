@@ -17,6 +17,11 @@ const mime = {
   '.wasm':'application/wasm', '.png':'image/png', '.webp':'image/webp',
   '.jpg':'image/jpeg', '.svg':'image/svg+xml', '.bin':'application/octet-stream',
 };
+const isolation = {
+  'Cross-Origin-Opener-Policy':'same-origin',
+  'Cross-Origin-Embedder-Policy':'require-corp',
+  'Cross-Origin-Resource-Policy':'same-origin',
+};
 const immutable = /^(?:game|assets\/(?:packs|prefetch))\/([0-9a-f]{64})\.bin$/;
 
 // Use the same sorted inventory and digest as the frozen desktop runtime.
@@ -90,11 +95,9 @@ export async function serve({before,after,folder,port,base}) {
     const longCache = 'public, max-age=31536000, immutable';
     const h = req.headers;
     if (!u.pathname.startsWith(base) || u.search || !meta || req.method !== 'GET') {
-      const headers = {};
-      // Reproduce the old Nginx "always" setting only on the old side
-      // of the local switch. Never make this synthetic request in --live.
+      // Error handling belongs to the HTTPS host and survives the release switch.
+      const headers = {...isolation,'Cache-Control':'no-store'};
       if (u.pathname.startsWith(base) && immutablePack) {
-        if (files===old) headers['Cache-Control']=longCache;
         fs.appendFileSync(log,JSON.stringify({version,name,status:404,range:h.range??null,
           ifRange:h['if-range']??null,contentRange:null,etag:null,modified:null,bodyBytes:0,
           cacheControl:headers['Cache-Control']??null})+'\n');
@@ -106,14 +109,14 @@ export async function serve({before,after,folder,port,base}) {
     assert.equal(sha256(body),meta.sha256,name);
     const etag = '"'+meta.modified.toString(16)+'-'+body.length.toString(16)+'"';
     const modified = new Date(meta.modified*1000).toUTCString();
+    const compressible = /\.(?:html|css|js|json|wasm|svg)$/.test(name) && body.length >= 1024;
     const headers = {
-      'Cross-Origin-Opener-Policy':'same-origin',
-      'Cross-Origin-Embedder-Policy':'require-corp',
-      'Cross-Origin-Resource-Policy':'same-origin',
+      ...isolation,
       'Content-Type':mime[path.extname(name)] || 'application/octet-stream',
       'Cache-Control':immutablePack ? longCache : 'no-cache',
       'Accept-Ranges':'bytes','ETag':etag,'Last-Modified':modified,
     };
+    if (compressible) headers.Vary='Accept-Encoding';
     let status = 200, bytes = body;
     if (h['if-none-match'] ? h['if-none-match'].replace(/^W\//,'')===etag : h['if-modified-since']===modified) {
       status = 304;
@@ -124,18 +127,18 @@ export async function serve({before,after,folder,port,base}) {
       const end = match?.[2] ? Math.min(+match[2],body.length-1) : body.length-1;
       if (start>end) {
         status = 416;
-        if (files!==old) delete headers['Cache-Control'];
+        headers['Cache-Control']='no-store';
         headers['Content-Range'] = 'bytes */'+body.length;
         bytes = Buffer.alloc(0);
       } else {
         status = 206;
+        headers['Cache-Control']='no-cache';
         headers['Content-Range'] = 'bytes '+start+'-'+end+'/'+body.length;
         bytes = body.subarray(start,end+1);
       }
-    } else if (/\.(?:html|css|js|json|wasm|svg)$/.test(name) && body.length >= 1024 && /\bgzip\b/.test(h['accept-encoding']||'')) {
+    } else if (compressible && /\bgzip\b/.test(h['accept-encoding']||'')) {
       bytes = gzipSync(body,{level:5});
       headers['Content-Encoding'] = 'gzip';
-      headers.Vary = 'Accept-Encoding';
       headers.ETag = 'W/'+etag;
     }
     if (status !== 304) headers['Content-Length'] = bytes.length;
@@ -167,8 +170,8 @@ export async function serve({before,after,folder,port,base}) {
   };
 }
 
-// Exercise the independent Nginx example's response policy. These probes
-// deliberately request errors on loopback only, outside the player's cache.
+// Exercise the shared error policy on both sides of the simulated switch.
+// The separate deployment checker also probes the actual public endpoints.
 export async function errorCaching(host,build,pack) {
   assert(host.cert && new URL(host.url).hostname==='127.0.0.1');
   const missing='assets/packs/'+'0'.repeat(64)+'.bin';
@@ -181,7 +184,10 @@ export async function errorCaching(host,build,pack) {
     const policy=response.headers['cache-control']??null;
     assert.equal(response.status,status);
     assert.equal(response.headers['content-range'],status===416?'bytes */'+beyond:undefined);
-    assert.equal(policy,build.version==='1.1.1'?'public, max-age=31536000, immutable':null);
+    assert.equal(policy,'no-store');
+    assert.equal(response.headers.expires,undefined);
+    assert.equal(response.headers['content-encoding'],undefined);
+    for(const [key,value] of Object.entries(isolation))assert.equal(response.headers[key.toLowerCase()],value);
     checks.push({version:build.version,name,status,range:headers.Range??null,cacheControl:policy});
   }
   return checks;

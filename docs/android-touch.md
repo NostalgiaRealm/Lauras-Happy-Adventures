@@ -1,5 +1,24 @@
 # Android touch route
 
+## 1.1.3 UK Pentium III check
+
+The [Android records](../evidence/checks/v1.1.3/android/) come from two disposable devices running Android 16 and Chrome 134.0.6998.135 with two virtual CPUs, 4 GiB RAM, host graphics and audio disabled. The driver used Chrome touch events at measured DOM targets and injected the F9 key. All twelve choices fit in portrait and landscape. All saved reports passed checks for overlap and clipping. These runs cover controls on an emulator. They exclude loading comparisons.
+
+In the first profile I disabled **Show skip button**. One tap dismissed the first notebook line with F9 active. Typing AVA, rotating, hiding the keyboard and showing it again [preserved the text](../evidence/checks/v1.1.3/android/name-restored.png). Holding two fingers through the [intro](../evidence/checks/v1.1.3/android/clean-intro.json) [restored the toolbar](../evidence/checks/v1.1.3/android/controls-restored.json) while the same intro was still playing. A separate tap skipped to the bedroom. F9 hid the enabled counter and controls. The hold restored them again.
+
+| Screen | CSS pixels | Internal 3D dimensions at 1.5× |
+| --- | --- | --- |
+| Portrait | 360 × 696 | 1080 × 2088 |
+| Landscape | 800 × 256 | 2400 × 768 |
+| Fullscreen portrait | 360 × 800 | 1080 × 2400 |
+| Fullscreen landscape | 800 × 360 | 2400 × 1080 |
+
+The scale change preserved the position and control rectangles. Walking changed Y from −1.355 to −2.008. The bag opened and closed. The simultaneous Run and stick inputs released both keys. As in the [earlier Lumina check](#why-pause-waited-for-lumina), the first pause during her sequence stayed in state 9. The next press entered state 15 and Back resumed play. Returning Home, reloading and choosing the same edition kept the counter on, the [skip button off and the scale at 1.5×](../evidence/checks/v1.1.3/android/post-title.json). A long press on fullscreen recovered the hidden cog. Reset returned to 720 × 1392.
+
+The first emulator process terminated after these checks, before the next button test completed. The cause was undetermined. In a separate fresh device I checked the initial on state, turned the setting off and on, then tapped the [visible button](../evidence/checks/v1.1.3/android/skip-enabled.png). The [notebook remained open with the line dismissed](../evidence/checks/v1.1.3/android/skip-tapped.json). The second device recorded no Android crash log.
+
+Use the [driver](../tools/checks/android-touch.mjs) with the private environment below. Apply `skip-option:off` in the menu, use `F9` to hide or restore the controls and use `restore-controls` while hidden to exercise the two-finger hold. Repeat with `skip-option:on`, `ok until:19 until:voice` and `skip until:silent`. Audit the retained reports with `python3 tools/checks/android-scale.py evidence/checks/v1.1.3/android`.
+
 ## 1.1.2 UK Pentium III check
 
 On a disposable Android 16 AVD, Chrome 134.0.6998.135 ran the Asyncify build. This test used two virtual CPUs, 4 GiB RAM and the host Radeon GPU. The [capture records](../evidence/checks/v1.1.2/android/) include the visible control rectangles, hit tests at their centers and actual render sizes. Run `python3 tools/checks/android-scale.py evidence/checks/v1.1.2/android` to audit them.

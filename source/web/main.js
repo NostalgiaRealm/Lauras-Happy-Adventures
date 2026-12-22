@@ -1,6 +1,7 @@
 import {Downloads} from './downloads.js';
 import {createPlaybackClock} from './playback.js';
 import {CutsceneSkipInput} from './skip-input.js';
+import {overlays} from './overlays.js';
 import {controls,alternateKey} from './controls.js';
 import {displaySettings} from './display.js';
 const $=id=>document.getElementById(id);
@@ -83,16 +84,30 @@ function home(){
   setTimeout(()=>{if(worker===current && closing)closeSession();},3000);
 }
 const input=controls({key,home,skip:down=>skipper.update('pad',down,token),
-  settings:action=>action==='open'?openSettings(true):display.navigate(action)});
+  settings:action=>action==='restore'?view.restore():action==='open'?openSettings(true):display.navigate(action)});
+const view=overlays({
+  skipToken:()=>$('retry').hidden?token:null,
+  tap:t=>{context?.resume();skipper.click(t);},
+  changed:visible=>{
+    clearTimeout(fullTimer);
+    if(!visible)input.hideTouch();
+    sync();
+    if(worker)$('surface').querySelector('canvas')?.focus({preventScroll:true});
+  }
+});
 function sync(){
   const active=!settings.open&&$('retry').hidden;
-  input.update(active?frame:null,mobile.checked&&active,locale);
+  input.update(active?frame:null,mobile.checked&&active&&!view.hidden(),locale);
+  syncSkip();
   if(!input.playing){
     for(const code of ['CapsLock','KeyW','KeyY']){
       const target=code==='CapsLock'?'ShiftLeft':'KeyZ';
       if(held.get(target)?.has(code))key(target,false,code);
     }
   }
+}
+function syncSkip(){
+  $('skip').hidden=!token||!$('show-skip').checked||view.hidden();
 }
 function reset(){held.clear();skipper.blur();send('reset');input.reset();}
 const display=displaySettings(sync,d=>{
@@ -101,7 +116,7 @@ const display=displaySettings(sync,d=>{
   return true;
 });
 function openSettings(pad=false){
-  if(settings.open)return;
+  if(settings.open||view.hidden())return;
   reset();settings.showModal();sync();
   settings.scrollTop=0;
   if(pad)display.navigate('first');
@@ -134,15 +149,7 @@ full.onclick=async e=>{
 };
 $('home').onclick=home;
 $('skip').onclick=()=>skipper.click(token);
-let f9Held=false;
-window.addEventListener('blur',()=>{f9Held=false;clearTimeout(fullTimer);reset();});
-for(const type of ['keydown','keyup'])window.addEventListener(type,e=>{
-  if(e.code!=='F9'&&e.key!=='F9')return;
-  e.preventDefault();e.stopImmediatePropagation();
-  const down=type==='keydown';
-  if(down&&!f9Held&&!e.repeat)display.toggleCog();
-  f9Held=down;
-},true);
+window.addEventListener('blur',()=>{clearTimeout(fullTimer);reset();});
 window.addEventListener('pointerdown',e=>{
   context?.resume();
   if(!worker||settings.open||!$('retry').hidden||!token||e.target.closest('nav,dialog,#network'))return;
@@ -258,7 +265,7 @@ async function launch(id){
         break;
       case 'state':frame=d;sync();break;
       case 'caption':$('caption').textContent=d.text;$('caption').lang=id;$('caption').hidden=!d.text;break;
-      case 'skip':token=d.token;$('skip').hidden=!token;break;
+      case 'skip':token=d.token;syncSkip();break;
       case 'present':$('status').hidden=true;display.reportFPS(d.intervals);display.showGraphics(d.info);break;
       case 'graphics':display.showGraphics(d.info);break;
       case 'audio':audio(d);break;

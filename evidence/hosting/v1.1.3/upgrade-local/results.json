@@ -1,0 +1,1161 @@
+{
+  "ranges": {
+    "environment": "isolated HTTPS",
+    "url": "https://127.0.0.1:18935/playmobil_laura/",
+    "before": "302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b",
+    "after": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "status": "passed",
+    "errorCaching": [
+      {
+        "version": "1.1.2",
+        "name": "assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+        "status": 404,
+        "range": null,
+        "cacheControl": "no-store"
+      },
+      {
+        "version": "1.1.2",
+        "name": "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin",
+        "status": 416,
+        "range": "bytes=1936735-",
+        "cacheControl": "no-store"
+      },
+      {
+        "version": "1.1.3",
+        "name": "assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+        "status": 404,
+        "range": null,
+        "cacheControl": "no-store"
+      },
+      {
+        "version": "1.1.3",
+        "name": "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin",
+        "status": 416,
+        "range": "bytes=1936735-",
+        "cacheControl": "no-store"
+      }
+    ],
+    "probes": [
+      {
+        "name": "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin",
+        "firstRequested": "bytes=19-514",
+        "firstETag": "\"6b2134a8-1d8d5f\"",
+        "firstModified": "Tue, 15 Dec 2026 12:38:00 GMT",
+        "firstStatus": 206,
+        "firstRange": "bytes 19-514/1936735",
+        "firstBytes": 496,
+        "first": "1fa7e63ff0ba8ecddced6d9e1733017c2ed6266adab2ccf53f6761c742e87a7d",
+        "control": "stable",
+        "secondRequested": "bytes=515-1010",
+        "ifRange": "\"6b2134a8-1d8d5f\"",
+        "secondRange": "bytes 515-1010/1936735",
+        "secondETag": "\"6b2134a8-1d8d5f\"",
+        "secondModified": "Tue, 15 Dec 2026 12:38:00 GMT",
+        "second": "0e06f75cc8e959d7bf7fa438128b0ce3eaa7207d96012a05aa9c104f0edea270",
+        "status": 206,
+        "received": 496,
+        "conditional": 304,
+        "conditionalBytes": 0
+      },
+      {
+        "name": "assets/packs/00827e00319e5b5fe82a499edbf0f2336501ea3ced9475ad0edb2c416f5ffd07.bin",
+        "firstRequested": "bytes=19-514",
+        "firstETag": "\"6b215603-b9a95\"",
+        "firstModified": "Tue, 15 Dec 2026 15:00:19 GMT",
+        "firstStatus": 206,
+        "firstRange": "bytes 19-514/760469",
+        "firstBytes": 496,
+        "first": "c2d990fdcce91614fcfdc59aad2e036af7b6e36c787064946b6fb5ed97bcfca1",
+        "control": "new validator, same bytes",
+        "secondRequested": "bytes=515-1010",
+        "ifRange": "\"6b215603-b9a95\"",
+        "secondRange": null,
+        "secondETag": "\"6b215621-b9a95\"",
+        "secondModified": "Tue, 15 Dec 2026 15:00:49 GMT",
+        "second": "58e7b48afc5e17c98c69d2f010e214a7ab0a088fd26b2416d026e66c664471b0",
+        "status": 200,
+        "received": 760469,
+        "conditional": 200,
+        "conditionalBytes": 760469
+      },
+      {
+        "name": "source/web/main.js",
+        "firstRequested": "bytes=19-514",
+        "firstETag": "\"6b29a421-91cf\"",
+        "firstModified": "Mon, 21 Dec 2026 22:11:45 GMT",
+        "firstStatus": 206,
+        "firstRange": "bytes 19-514/37327",
+        "firstBytes": 496,
+        "first": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26",
+        "control": "changed code",
+        "secondRequested": "bytes=515-1010",
+        "ifRange": "\"6b29a421-91cf\"",
+        "secondRange": null,
+        "secondETag": "\"6b29c53a-9e60\"",
+        "secondModified": "Tue, 22 Dec 2026 00:32:58 GMT",
+        "second": "411bf05b7ad423b9f7fc74aa32206cb7f40fe8c64ded6f68cbc799b5d523d318",
+        "status": 200,
+        "received": 40544,
+        "conditional": 200,
+        "conditionalBytes": 40544
+      }
+    ],
+    "splitProbes": true,
+    "sessions": [],
+    "server": {
+      "responses": 19,
+      "bytes": 1686586,
+      "revalidations": 2
+    },
+    "trace": "ranges.json.gz"
+  },
+  "returning": {
+    "environment": "isolated HTTPS",
+    "url": "https://127.0.0.1:18935/playmobil_laura/",
+    "before": "302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b",
+    "after": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "status": "passed",
+    "validatorChange": {
+      "name": "assets/packs/b1df74e1026941ddf8be1a62c75f24b8bbede53fa9c7db14d8bf72569b778e21.bin",
+      "sha256": "b1df74e1026941ddf8be1a62c75f24b8bbede53fa9c7db14d8bf72569b778e21",
+      "old": 1797360862,
+      "current": 1797360892
+    },
+    "sessions": [
+      {
+        "version": "1.1.2",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": false
+        },
+        "summary": {
+          "durationMs": 47263,
+          "responses": 111,
+          "blocks": 103,
+          "transferred": 43432725,
+          "content": 43854108,
+          "cachedBlocks": 0,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 6239,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 57
+          },
+          {
+            "ms": 41086,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.507,
+                0.301,
+                -0.088,
+                89.89
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 47263,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-new-bottle.jpg"
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 43585,
+          "responses": 152,
+          "blocks": 145,
+          "transferred": 38054459,
+          "content": 84011031,
+          "cachedBlocks": 108,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 943,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 4993,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 68
+          },
+          {
+            "ms": 16306,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 266,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 279,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 292,
+                "expected": "17 FPS",
+                "actual": "17 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 16309,
+            "action": "resumed",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.81,
+                -1.263,
+                -0.088,
+                0
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 37475,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.859,
+                3.663,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 0
+            },
+            "from": [
+              5.365,
+              4.015,
+              -2.648,
+              -45
+            ],
+            "soundBuffers": 1808,
+            "frames": 372,
+            "newPayloads": 38,
+            "firstRequest": 109
+          },
+          {
+            "ms": 43585,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-return-scale-reset.jpg",
+          "returning-return-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 23454,
+          "responses": 148,
+          "blocks": 141,
+          "transferred": 2869,
+          "content": 80492259,
+          "cachedBlocks": 141,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 4657,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 68
+          },
+          {
+            "ms": 15677,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 239,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 251,
+                "expected": "17 FPS",
+                "actual": "17 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 265,
+                "expected": "19 FPS",
+                "actual": "19 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 15680,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 23318,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 23454,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-restart-bag.jpg"
+        ]
+      }
+    ],
+    "server": {
+      "responses": 162,
+      "bytes": 81419348,
+      "revalidations": 12,
+      "downloadedBlocks": 140,
+      "blockBytes": 80941920
+    },
+    "trace": "returning.json.gz"
+  },
+  "open": {
+    "environment": "isolated HTTPS",
+    "url": "https://127.0.0.1:18935/playmobil_laura/",
+    "before": "302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b",
+    "after": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "status": "passed",
+    "validatorChange": {
+      "name": "assets/packs/b1df74e1026941ddf8be1a62c75f24b8bbede53fa9c7db14d8bf72569b778e21.bin",
+      "sha256": "b1df74e1026941ddf8be1a62c75f24b8bbede53fa9c7db14d8bf72569b778e21",
+      "old": 1797360862,
+      "current": 1797360892
+    },
+    "oldWorkerFetched": {
+      "newPacks": 37,
+      "bytes": 37885685
+    },
+    "sessions": [
+      {
+        "version": "1.1.2",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": false
+        },
+        "summary": {
+          "durationMs": 94676,
+          "responses": 149,
+          "blocks": 141,
+          "transferred": 81334680,
+          "content": 81755798,
+          "cachedBlocks": 1,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 5621,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 58
+          },
+          {
+            "ms": 46538,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.433,
+                0.195,
+                -0.088,
+                97.07
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 65452,
+            "action": "resumed",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.876,
+                -1.455,
+                -0.088,
+                0
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 88085,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.528,
+                3.453,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 0
+            },
+            "from": [
+              5.009,
+              3.934,
+              -2.647,
+              -45
+            ],
+            "soundBuffers": 1943,
+            "frames": 225,
+            "newPayloads": 37,
+            "firstRequest": 111
+          },
+          {
+            "ms": 94676,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "open-new-bottle.jpg",
+          "open-new-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 23103,
+          "responses": 148,
+          "blocks": 141,
+          "transferred": 152504,
+          "content": 80492259,
+          "cachedBlocks": 141,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 856,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 4732,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 68
+          },
+          {
+            "ms": 14976,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 242,
+                "expected": "19 FPS",
+                "actual": "19 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 256,
+                "expected": "19 FPS",
+                "actual": "19 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 270,
+                "expected": "20 FPS",
+                "actual": "20 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 14980,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 22934,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 23104,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "open-restart-scale-reset.jpg",
+          "open-restart-bag.jpg"
+        ]
+      }
+    ],
+    "server": {
+      "responses": 155,
+      "bytes": 81419348,
+      "revalidations": 5,
+      "downloadedBlocks": 140,
+      "blockBytes": 80941920
+    },
+    "trace": "open.json.gz"
+  },
+  "clean": {
+    "environment": "isolated HTTPS",
+    "url": "https://127.0.0.1:18935/playmobil_laura/",
+    "before": null,
+    "after": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "status": "passed",
+    "sessions": [
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 78897,
+          "responses": 154,
+          "blocks": 146,
+          "transferred": 83399473,
+          "content": 86075000,
+          "cachedBlocks": 5,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 1292,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 5360,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 58
+          },
+          {
+            "ms": 47805,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 507,
+                "expected": "9 FPS",
+                "actual": "9 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 513,
+                "expected": "8 FPS",
+                "actual": "8 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 519,
+                "expected": "8 FPS",
+                "actual": "8 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 48051,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.512,
+                0.397,
+                -0.088,
+                82.59
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 72699,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.844,
+                3.656,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 1
+            },
+            "from": [
+              5.287,
+              3.99,
+              -2.648,
+              -45
+            ],
+            "soundBuffers": 2187,
+            "frames": 391,
+            "newPayloads": 38,
+            "firstRequest": 111
+          },
+          {
+            "ms": 78897,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "clean-new-scale-reset.jpg",
+          "clean-new-bottle.jpg",
+          "clean-new-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 22942,
+          "responses": 149,
+          "blocks": 142,
+          "transferred": 2869,
+          "content": 81877389,
+          "cachedBlocks": 142,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 4881,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 67
+          },
+          {
+            "ms": 15048,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 237,
+                "expected": "19 FPS",
+                "actual": "19 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 251,
+                "expected": "20 FPS",
+                "actual": "20 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 265,
+                "expected": "19 FPS",
+                "actual": "19 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 15085,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 22799,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 22942,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "clean-restart-bag.jpg"
+        ]
+      }
+    ],
+    "server": {
+      "responses": 156,
+      "bytes": 83334182,
+      "revalidations": 8,
+      "downloadedBlocks": 141,
+      "blockBytes": 83005123
+    },
+    "trace": "clean.json.gz"
+  },
+  "root": {
+    "environment": "isolated HTTPS",
+    "url": "https://127.0.0.1:18935/",
+    "before": null,
+    "after": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "status": "passed",
+    "sessions": [
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 44796,
+          "responses": 111,
+          "blocks": 103,
+          "transferred": 43433874,
+          "content": 43857660,
+          "cachedBlocks": 0,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 1023,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 4921,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 59
+          },
+          {
+            "ms": 38586,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 638,
+                "expected": "20 FPS",
+                "actual": "20 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 653,
+                "expected": "20 FPS",
+                "actual": "20 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 667,
+                "expected": "20 FPS",
+                "actual": "20 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 38685,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.506,
+                0.27,
+                -0.088,
+                92.64
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 44796,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "root-new-scale-reset.jpg",
+          "root-new-bottle.jpg"
+        ]
+      },
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://127.0.0.1:18935/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 23772,
+          "responses": 110,
+          "blocks": 103,
+          "transferred": 1122925,
+          "content": 44383941,
+          "cachedBlocks": 102,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 4664,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 68
+          },
+          {
+            "ms": 15761,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 273,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 286,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 299,
+                "expected": "18 FPS",
+                "actual": "18 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 15763,
+            "action": "resumed",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.818,
+                -1.287,
+                -0.088,
+                0
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 23607,
+            "action": "selected original bottle",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.818,
+                -1.287,
+                -0.088,
+                0
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 23772,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "root-restart-bag.jpg"
+        ]
+      }
+    ],
+    "server": {
+      "responses": 119,
+      "bytes": 44504909,
+      "revalidations": 8,
+      "downloadedBlocks": 104,
+      "blockBytes": 44175850
+    },
+    "trace": "root.json.gz"
+  }
+}

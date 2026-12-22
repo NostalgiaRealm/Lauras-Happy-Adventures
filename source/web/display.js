@@ -2,6 +2,7 @@ import {alternateKey,labels} from './controls.js';
 
 const strings={
   en:{
+    skip:'Show skip button',overlays:'F9 hides the controls. To restore them, press F9 or R3 or hold two fingers on the screen.',
     fps:'Show FPS counter',waiting:'Waiting for the server…',failedLoad:'Could not load',retry:'Retry',
     settings:'Settings',close:'Close',display:'Display',resolution:'Base resolution',native:'Auto · native',
     cog:'Show ⚙',help:'Settings via R3 or hold ⛶',full:'Fullscreen',
@@ -9,6 +10,7 @@ const strings={
     limit:'Device limit',failed:'Allocation failed. Previous settings kept.',off:'Off',touch:'Touch controls',controls:'Controls',directions:'Arrows / stick',space:'Space',tap:'tap',
   },
   de:{
+    skip:'Überspringen-Taste anzeigen',overlays:'F9 blendet die Bedienelemente aus. Zum Einblenden F9 oder R3 drücken oder zwei Finger auf dem Bildschirm halten.',
     fps:'FPS-Zähler anzeigen',waiting:'Warten auf den Server…',failedLoad:'Laden fehlgeschlagen',retry:'Erneut versuchen',
     settings:'Einstellungen',close:'Schließen',display:'Anzeige',resolution:'Basisauflösung',native:'Auto · nativ',
     cog:'⚙ anzeigen',help:'Einstellungen mit R3 oder ⛶ gedrückt halten',full:'Vollbild',
@@ -16,6 +18,7 @@ const strings={
     limit:'Gerätegrenze',failed:'Speicher reicht nicht aus. Bisherige Einstellungen beibehalten.',off:'Aus',touch:'Touchsteuerung',controls:'Steuerung',directions:'Pfeiltasten / Stick',space:'Leertaste',tap:'Tippen',
   },
   es:{
+    skip:'Mostrar botón de saltar',overlays:'F9 oculta los controles. Para recuperarlos, pulsa F9 o R3 o mantén dos dedos en la pantalla.',
     fps:'Mostrar contador de FPS',waiting:'Esperando al servidor…',failedLoad:'No se pudo cargar',retry:'Reintentar',
     settings:'Ajustes',close:'Cerrar',display:'Pantalla',resolution:'Resolución base',native:'Auto · nativa',
     cog:'Mostrar ⚙',help:'Ajustes con R3 o mantén pulsado ⛶',full:'Pantalla completa',
@@ -23,6 +26,7 @@ const strings={
     limit:'Límite del dispositivo',failed:'Memoria insuficiente. Se mantienen los ajustes anteriores.',off:'Desactivado',touch:'Controles táctiles',controls:'Controles',directions:'Flechas / palanca',space:'Espacio',tap:'tocar',
   },
   fr:{
+    skip:'Afficher le bouton « Passer »',overlays:'F9 masque les commandes. Pour les réafficher, appuyez sur F9 ou R3 ou maintenez deux doigts sur l’écran.',
     fps:'Afficher les FPS',waiting:'En attente du serveur…',failedLoad:'Échec du chargement',retry:'Réessayer',
     settings:'Paramètres',close:'Fermer',display:'Affichage',resolution:'Résolution de base',native:'Auto · native',
     cog:'Afficher ⚙',help:'Réglages avec R3 ou appui long sur ⛶',full:'Plein écran',
@@ -30,6 +34,7 @@ const strings={
     limit:'Limite de l’appareil',failed:'Mémoire insuffisante. Réglages précédents conservés.',off:'Désactivé',touch:'Commandes tactiles',controls:'Commandes',directions:'Flèches / stick',space:'Espace',tap:'toucher',
   },
   it:{
+    skip:'Mostra il pulsante Salta',overlays:'F9 nasconde i comandi. Per ripristinarli premi F9 o R3 oppure tieni due dita sullo schermo.',
     fps:'Mostra contatore FPS',waiting:'In attesa del server…',failedLoad:'Caricamento non riuscito',retry:'Riprova',
     settings:'Impostazioni',close:'Chiudi',display:'Schermo',resolution:'Risoluzione base',native:'Auto · nativa',
     cog:'Mostra ⚙',help:'Impostazioni con R3 o tieni premuto ⛶',full:'Schermo intero',
@@ -37,6 +42,7 @@ const strings={
     limit:'Limite del dispositivo',failed:'Memoria insufficiente. Impostazioni precedenti mantenute.',off:'Disattivato',touch:'Comandi touch',controls:'Comandi',directions:'Frecce / levetta',space:'Spazio',tap:'tocco',
   },
   nl:{
+    skip:'Knop ‘Overslaan’ tonen',overlays:'F9 verbergt de bediening. Druk op F9 of R3 of houd twee vingers op het scherm om de bediening weer te tonen.',
     fps:'FPS-teller tonen',waiting:'Wachten op de server…',failedLoad:'Laden mislukt',retry:'Opnieuw proberen',
     settings:'Instellingen',close:'Sluiten',display:'Beeld',resolution:'Basisresolutie',native:'Auto · scherm',
     cog:'Toon ⚙',help:'Instellingen via R3 of houd ⛶ ingedrukt',full:'Volledig scherm',
@@ -44,6 +50,7 @@ const strings={
     limit:'Apparaatlimiet',failed:'Onvoldoende geheugen. Vorige instellingen behouden.',off:'Uit',touch:'Aanraakbediening',controls:'Bediening',directions:'Pijltjes / stick',space:'Spatie',tap:'tikken',
   },
   pt:{
+    skip:'Mostrar botão Saltar',overlays:'F9 oculta os controlos. Para voltar a vê-los, prime F9 ou R3 ou mantém dois dedos no ecrã.',
     fps:'Mostrar contador de FPS',waiting:'A aguardar o servidor…',failedLoad:'Não foi possível carregar',retry:'Tentar novamente',
     settings:'Definições',close:'Fechar',display:'Ecrã',resolution:'Resolução base',native:'Auto · nativa',
     cog:'Mostrar ⚙',help:'Definições com R3 ou toque longo em ⛶',full:'Ecrã inteiro',
@@ -51,7 +58,9 @@ const strings={
     limit:'Limite do dispositivo',failed:'Memória insuficiente. Mantiveram-se as definições anteriores.',off:'Desligado',touch:'Controlos táteis',controls:'Controlos',directions:'Setas / manípulo',space:'Espaço',tap:'toque',
   },
 };
-strings['pt-BR']={...strings.pt,waiting:'Aguardando o servidor…',settings:'Configurações',display:'Tela',reset:'Restaurar escala',
+strings['pt-BR']={...strings.pt,
+  skip:'Mostrar botão Pular',overlays:'F9 oculta os controles. Para exibi-los de novo, pressione F9 ou R3 ou mantenha dois dedos na tela.',
+  waiting:'Aguardando o servidor…',settings:'Configurações',display:'Tela',reset:'Restaurar escala',
   failed:'Memória insuficiente. Configurações anteriores mantidas.',
   help:'Configurações via R3 ou mantenha ⛶ pressionado',full:'Tela cheia',
   touch:'Controles de toque',controls:'Controles',directions:'Setas / analógico'};
@@ -68,6 +77,8 @@ export function displaySettings(sync,sendResize){
   let saved;
   try{saved=JSON.parse(localStorage.getItem(prefs));}catch{}
   const cog=$('show-cog'),fps=$('show-fps'),counter=$('fps');
+  const showSkip=$('show-skip');
+  showSkip.checked=saved?.showSkip!==false;
   fps.checked=saved?.fps===true;
   let reading='';
   function reportFPS(intervals) {
@@ -108,8 +119,9 @@ export function displaySettings(sync,sendResize){
     $('full').title=words.full+' · '+words.help;
     $('full').setAttribute('aria-label',$('full').title);
     $('fps-label').textContent=words.fps;
-    $('cog-label').textContent=words.cog+' (F9)';
-    $('settings-help').textContent=words.help;
+    $('cog-label').textContent=words.cog;
+    $('skip-label').textContent=words.skip;
+    $('settings-help').textContent=words.help+' · '+words.overlays;
     $('graphics').setAttribute('aria-label',words.settings);
     $('settings').querySelector('.close').setAttribute('aria-label',words.close);
     $('display-heading').textContent=words.display;
@@ -175,7 +187,7 @@ export function displaySettings(sync,sendResize){
     }
   }
   function save(){
-    try{localStorage.setItem(prefs,JSON.stringify({height:+resolution.value,scale:+scale.value,msaa:+samples.value,touch:mobile.checked,cog:cog.checked,fps:fps.checked}));}catch{}
+    try{localStorage.setItem(prefs,JSON.stringify({height:+resolution.value,scale:+scale.value,msaa:+samples.value,touch:mobile.checked,cog:cog.checked,fps:fps.checked,showSkip:showSkip.checked}));}catch{}
   }
   function applyScale(event){
     save();
@@ -193,13 +205,10 @@ export function displaySettings(sync,sendResize){
   mobile.onchange=()=>{save();sync();};
   fps.onchange=()=>{save();reportFPS();};
   cog.onchange=()=>{$('graphics').hidden=!cog.checked;save();};
-  function toggleCog(){
-    cog.checked=!cog.checked;
-    cog.onchange();
-  }
+  showSkip.onchange=()=>{save();sync();};
   // Focus the actual form controls, so switching devices does not create
   // a second selection. Use the same change handlers as touch and mouse.
-  const fields=[resolution,scale,$('scale-reset'),samples,mobile,cog,fps,$('settings').querySelector('.close')];
+  const fields=[resolution,scale,$('scale-reset'),samples,mobile,cog,showSkip,fps,$('settings').querySelector('.close')];
   function clearFocus(){
     for(const el of fields)el.removeAttribute('data-pad-focus');
   }
@@ -235,5 +244,5 @@ export function displaySettings(sync,sendResize){
   new ResizeObserver(resize).observe($('stage'));
   window.addEventListener('resize',resize);
   document.addEventListener('fullscreenchange',resize);
-  return {dimensions,resize,network,reportFPS,showGraphics,localize,toggleCog,navigate,clearFocus};
+  return {dimensions,resize,network,reportFPS,showGraphics,localize,navigate,clearFocus};
 }

@@ -3,6 +3,7 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import os
+import subprocess
 import threading
 import time
 
@@ -90,6 +91,35 @@ def verify_group(executor, files, ranges, validators):
     return total
 
 
+def cache_checks():
+    # Keep both observations tied to the exact export under verification.
+    # Retained samples use content hashes from prior release manifests.
+    stage_raw = (output / 'cache-stage.json').read_bytes()
+    stage = json.loads(stage_raw)
+    assert stage['stage'] and stage['ok'] and stage['protocols'] == ['1.1']
+    assert stage['version'] == version and stage['manifest'] == digest
+    target = output / 'cache-live.json'
+    subprocess.run(['node', 'tools/deploy/check-cache.mjs', '--url', url, '--http2',
+                    '--manifest', f'evidence/desktop/v{version}/runtime.json',
+                    '--retained-stdin', '--output', str(target)],
+                   check=True, input=json.dumps(legacy).encode(), cwd=root)
+    live_raw = target.read_bytes()
+    live = json.loads(live_raw)
+    assert not live['stage'] and live['ok'] and live['url'] == url
+    assert live['version'] == version and live['manifest'] == digest
+    assert stage['samples'] == [sample for sample in live['samples'] if not sample['legacy']]
+    assert live['protocols'] == ['1.1', '2']
+    for report in (stage, live):
+        for protocol in report['protocols']:
+            observed = {(row['accept'], row['status']) for row in report['requests']
+                        if row['protocol'] == protocol}
+            assert all((mode, code) in observed for mode in ('identity', 'gzip')
+                       for code in (200, 206, 404, 416))
+    return dict(ok=True, protocols=live['protocols'], samples=len(live['samples']),
+                requests=len(live['requests']), stageSha256=hashlib.sha256(stage_raw).hexdigest(),
+                sha256=hashlib.sha256(live_raw).hexdigest())
+
+
 def main():
     record = json.loads((output / 'deployment.json').read_text())
     validate_deployment(record, version, digest, tree)
@@ -101,14 +131,11 @@ def main():
     assert redirect.status_code in (301, 308) and redirect.headers['Location'] == url + '?laura=1'
     for private in ['.git/config', 'docs/request.txt', 'original-game-decompiled/README.md',
                     'tools/build.py', 'release/', 'missing.laura']:
-        assert request(url + private).status_code == 404, private
-    absent = 'assets/packs/' + '0' * 64 + '.bin'
-    assert absent not in served
-    missing = request(url + absent)
-    assert missing.status_code == 404
-    missing_cache = missing.headers.get('Cache-Control', '')
-    if 'immutable' in missing_cache:
-        print('Site still caches missing packs. Verify automatic reload with the loopback stale test.')
+        response = request(url + private)
+        assert response.status_code == 404, private
+        assert response.headers.get('Cache-Control') == 'no-store', private
+        assert 'Expires' not in response.headers, private
+    checks = cache_checks()
     ranges, validators = {}, {}
     with ThreadPoolExecutor(max_workers=workers) as executor:
         total = verify_group(executor, tree, ranges, validators)
@@ -118,7 +145,7 @@ def main():
                 compatibility=coverage(tree), all_match=True, headers=headers,
                 redirect=redirect.headers['Location'], range=next(iter(ranges.values())),
                 ranges=ranges, validators=validators, private_paths=404,
-                missingPack=dict(status=missing.status_code, cacheControl=missing_cache))
+                cacheChecks=checks)
     print(data)
     (output / 'public-integrity.json').write_text(json.dumps(data, indent=2) + '\n')
 

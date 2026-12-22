@@ -19,6 +19,8 @@ for path in args.paths:
     data = json.loads((path/'results.json').read_text())
     assert data['url'] == target if args.live else re.fullmatch(r'http://127\.0\.0\.1:[0-9]+/playmobil_laura/', data['url'])
     assert data['finished'] >= data['started'] and data['passed'] == len(data['selected'])
+    first = data['selected'][0]
+    assert first + '/chooser.jpg' in next(r['images'] for r in data['runs'] if r['id']==first)
     assert sorted(data['selected']) == sorted(r['id'] for r in data['runs'])
     for k in ('url','hashes','manifest','browser','choices','scope'):
         assert combined.setdefault(k, data[k]) == data[k], (path, k)
@@ -36,6 +38,8 @@ for path in args.paths:
         assert row['settings']['fps'] and row['settings']['enabled'] is False
         assert re.fullmatch('[1-9][0-9]* FPS',row['fps'])
         audit = row['audit']
+        assert row['settings']['showSkip'] and len(audit['skips']) == 2
+        assert audit['skips'][0].startswith('dialogue-') and audit['skips'][1] == 'intro'
         assert audit['bookPeak'] > .01 and audit['exit'] and not audit['errors']
         visits = [(e['scene'],e['mode']) for e in audit['events'] if 'scene' in e]
         for expected in [('marelle_4',9),('marelle_4',19),('intro',9),('3rdfloor',9),
@@ -48,12 +52,20 @@ for path in args.paths:
 
 order = [r['id'] for r in combined['choices']]
 assert len(order)==len(runs)==12 and set(order)==set(runs)
+assert {(r['control'], r['hidden'], r['showSkip']) for _,r in runs.values()} == {
+    (device, hidden, button) for device in ('Square', 'E', 'tap')
+    for hidden in (True, False) for button in (True, False)
+}
 combined['runs'] = []
 for lang in order:
     path,row = runs[lang]
     keep = {'settings.jpg','intro.jpg'}
     if lang in ('en-GB','en-GB-p3'):
-        keep.update(['chooser.jpg','book.jpg','bedroom.jpg','resumed.jpg'])
+        keep.update(['book.jpg','bedroom.jpg','resumed.jpg'])
+    # The chooser is shared and photographed once per invocation before
+    # selecting an edition. A batch can start with any of the twelve.
+    if lang+'/chooser.jpg' in row['images']:
+        keep.add('chooser.jpg')
     row['images'] = [name for name in row['images'] if Path(name).name in keep]
     assert keep == {Path(name).name for name in row['images']}
     (output/lang).mkdir(parents=True,exist_ok=True)

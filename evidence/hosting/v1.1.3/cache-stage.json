@@ -1,0 +1,3259 @@
+{
+  "version": "1.1.3",
+  "manifest": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+  "utc": "2026-12-22T00:37:49.909Z",
+  "stage": true,
+  "protocols": [
+    "1.1"
+  ],
+  "samples": [
+    {
+      "name": "index.html",
+      "missing": "laura-missing.html",
+      "legacy": false,
+      "size": 3744,
+      "sha256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "name": "source/web/main.js",
+      "missing": "source/web/laura-missing.js",
+      "legacy": false,
+      "size": 40544,
+      "sha256": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253"
+    },
+    {
+      "name": "source/web/worker.js",
+      "missing": "source/web/laura-missing.js",
+      "legacy": false,
+      "size": 212428,
+      "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+    },
+    {
+      "name": "source/web/game.css",
+      "missing": "source/web/laura-missing.css",
+      "legacy": false,
+      "size": 183036,
+      "sha256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "name": "game/engines.json",
+      "missing": "game/laura-missing.json",
+      "legacy": false,
+      "size": 2770,
+      "sha256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "name": "assets/editions/en-GB.json",
+      "missing": "assets/editions/zz-ZZ.json",
+      "legacy": false,
+      "size": 357371,
+      "sha256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "name": "assets/editions/en-GB-p3.json",
+      "missing": "assets/editions/zz-ZZ-p3.json",
+      "legacy": false,
+      "size": 471325,
+      "sha256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "name": "media/laura.ico",
+      "missing": "media/laura-missing.ico",
+      "legacy": false,
+      "size": 766,
+      "sha256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "name": "assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "missing": "assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": false,
+      "size": 597,
+      "sha256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "name": "game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "missing": "game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": false,
+      "size": 11844,
+      "sha256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "3744"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/3744"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "74914b782c2b67eec38811bec0edbebe5cb18695d8a91748c02e45eb8c397489",
+      "decodedBytes": 496,
+      "decodedSHA256": "74914b782c2b67eec38811bec0edbebe5cb18695d8a91748c02e45eb8c397489"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/laura-missing.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=3744-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */3744"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "1417"
+        ]
+      },
+      "wireBytes": 1417,
+      "wireSHA256": "f5ab80de7ee012d946e083b128f21c09970e84ce6c04552c0025a55c737eb9dc",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/laura-missing.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=1417-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 1417-3743/3744"
+        ],
+        "content-length": [
+          "2327"
+        ]
+      },
+      "wireBytes": 2327,
+      "wireSHA256": "1318454974d343eee04dcb29b3aa15e143de21f0dee496b4648b10e7a6bef5a5",
+      "decodedBytes": 2327,
+      "decodedSHA256": "1318454974d343eee04dcb29b3aa15e143de21f0dee496b4648b10e7a6bef5a5",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=3744-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/html; charset=utf-8"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ea0\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */3744"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "40544"
+        ]
+      },
+      "wireBytes": 40544,
+      "wireSHA256": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+      "decodedBytes": 40544,
+      "decodedSHA256": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/40544"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26",
+      "decodedBytes": 496,
+      "decodedSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=40544-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */40544"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "15097"
+        ]
+      },
+      "wireBytes": 15097,
+      "wireSHA256": "29b82b1b7e2356007fb20a4350056f41511ade70d0ec270ceb6684b76658b8b3",
+      "decodedBytes": 40544,
+      "decodedSHA256": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=15097-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 15097-40543/40544"
+        ],
+        "content-length": [
+          "25447"
+        ]
+      },
+      "wireBytes": 25447,
+      "wireSHA256": "c87691b672e18cb7eca3f64bdd83f78b29f0359c1964e720acd37e2324c5cecf",
+      "decodedBytes": 25447,
+      "decodedSHA256": "c87691b672e18cb7eca3f64bdd83f78b29f0359c1964e720acd37e2324c5cecf",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=40544-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-9e60\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */40544"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "212428"
+        ]
+      },
+      "wireBytes": 212428,
+      "wireSHA256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+      "decodedBytes": 212428,
+      "decodedSHA256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/212428"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba",
+      "decodedBytes": 496,
+      "decodedSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=212428-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */212428"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "74661"
+        ]
+      },
+      "wireBytes": 74661,
+      "wireSHA256": "21ade510a843f926787b9677b7f3a12398f614536f0e238f1e6e4cdc8a872a62",
+      "decodedBytes": 212428,
+      "decodedSHA256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=74661-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 74661-212427/212428"
+        ],
+        "content-length": [
+          "137767"
+        ]
+      },
+      "wireBytes": 137767,
+      "wireSHA256": "f9d572fef4c443a26245b20a3608cb1274fcd459d23912549e01953aefe9b25f",
+      "decodedBytes": 137767,
+      "decodedSHA256": "f9d572fef4c443a26245b20a3608cb1274fcd459d23912549e01953aefe9b25f",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=212428-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/javascript"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-33dcc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */212428"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "183036"
+        ]
+      },
+      "wireBytes": 183036,
+      "wireSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/183036"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5",
+      "decodedBytes": 496,
+      "decodedSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=183036-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */183036"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "133004"
+        ]
+      },
+      "wireBytes": 133004,
+      "wireSHA256": "b02ef0704215acbe2a216e39673e19b88d8c234a16f0064ed273f516aada6bb2",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=133004-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 133004-183035/183036"
+        ],
+        "content-length": [
+          "50032"
+        ]
+      },
+      "wireBytes": 50032,
+      "wireSHA256": "5b8a014c45398733a0cbbe381e9d9c312c1295936a0e033bb3333c4c4cd297e7",
+      "decodedBytes": 50032,
+      "decodedSHA256": "5b8a014c45398733a0cbbe381e9d9c312c1295936a0e033bb3333c4c4cd297e7",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=183036-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "text/css"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */183036"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "2770"
+        ]
+      },
+      "wireBytes": 2770,
+      "wireSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/2770"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f",
+      "decodedBytes": 496,
+      "decodedSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/laura-missing.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=2770-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */2770"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "1324"
+        ]
+      },
+      "wireBytes": 1324,
+      "wireSHA256": "bdcd6b56678f964f543136bcc5f9a6df713259e0e9c085ad0b09aaa534cff257",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/laura-missing.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=1324-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 1324-2769/2770"
+        ],
+        "content-length": [
+          "1446"
+        ]
+      },
+      "wireBytes": 1446,
+      "wireSHA256": "780abf09a3850631d4541c176ca760c5c8cf526209ef784c751f4926d874a128",
+      "decodedBytes": 1446,
+      "decodedSHA256": "780abf09a3850631d4541c176ca760c5c8cf526209ef784c751f4926d874a128",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=2770-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-ad2\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */2770"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "357371"
+        ]
+      },
+      "wireBytes": 357371,
+      "wireSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/357371"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17",
+      "decodedBytes": 496,
+      "decodedSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=357371-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */357371"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "102790"
+        ]
+      },
+      "wireBytes": 102790,
+      "wireSHA256": "78eaccf6de7c2699f618342ca46b9f4f751e053f5c1fdda181d3e64afa2af9f0",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=102790-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 102790-357370/357371"
+        ],
+        "content-length": [
+          "254581"
+        ]
+      },
+      "wireBytes": 254581,
+      "wireSHA256": "8b3f29ace5103d0a0631f518abd2e7b369f192baca850be9f2c0a5e0589768cb",
+      "decodedBytes": 254581,
+      "decodedSHA256": "8b3f29ace5103d0a0631f518abd2e7b369f192baca850be9f2c0a5e0589768cb",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=357371-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-573fb\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */357371"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-length": [
+          "471325"
+        ]
+      },
+      "wireBytes": 471325,
+      "wireSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 19-514/471325"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4",
+      "decodedBytes": 496,
+      "decodedSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=471325-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */471325"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "W/\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-encoding": [
+          "gzip"
+        ],
+        "content-length": [
+          "139933"
+        ]
+      },
+      "wireBytes": 139933,
+      "wireSHA256": "f245c7a0b7d0f24b10ed0843072971bfb1e34c9e9a05ad6d31302baea8c73aa3",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=139933-",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes 139933-471324/471325"
+        ],
+        "content-length": [
+          "331392"
+        ]
+      },
+      "wireBytes": 331392,
+      "wireSHA256": "dc6370d1ca7283f83b23ce7f595f709230aed4e1a2a28ee8049ab09705ce9f8a",
+      "decodedBytes": 331392,
+      "decodedSHA256": "dc6370d1ca7283f83b23ce7f595f709230aed4e1a2a28ee8049ab09705ce9f8a",
+      "fallback": "selected identity, retried at identity EOF"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=471325-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/json"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-7311d\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "content-range": [
+          "bytes */471325"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-length": [
+          "766"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura-missing.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-length": [
+          "766"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura-missing.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "image/x-icon"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2fe\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-length": [
+          "597"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-length": [
+          "597"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-length": [
+          "11844"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-length": [
+          "11844"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ],
+        "content-length": [
+          "496"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://127.0.0.1:36009/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ],
+        "etag": [
+          "\"6b29c53a-2e44\""
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "content-length": [
+          "0"
+        ]
+      },
+      "wireBytes": 0,
+      "wireSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "decodedBytes": 0,
+      "decodedSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "ok": true,
+  "url": "https://127.0.0.1:36009/playmobil_laura/"
+}

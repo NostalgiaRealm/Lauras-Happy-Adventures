@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {chromium} from 'playwright';
 import {scanCodes} from '../../../source/host/window.js';
+import {checkSkipLabel,checkOverlays} from '../overlays.mjs';
 
 const out=process.env.OUT||'work/scale';
 await fs.mkdir(out,{recursive:true});
@@ -26,6 +27,12 @@ try {
   });
   await page.addInitScript(()=>{
     window.inputs=[];
+    for(const kind of ['keydown','keyup'])window.addEventListener(kind,e=>{
+      if(e.key==='F9')inputs.push(kind);
+    });
+    window.AudioContext=class extends AudioContext {
+      constructor(options){super(options);window.testContext=this;}
+    };
     window.pad={index:0,buttons:Array.from({length:17},()=>({pressed:false})),axes:[0,0],mapping:'standard'};
     navigator.getGamepads=()=>[window.pad];
     window.Worker=class {
@@ -37,6 +44,10 @@ try {
         }
         if(data.kind==='close'){this.onmessage({data:{kind:'exit'}});return;}
         if(['key','skip'].includes(data.kind))window.inputs.push(data);
+        if(data.kind==='skip'&&window.nextToken){
+          this.onmessage({data:{kind:'skip',token:window.nextToken}});
+          window.nextToken=null;
+        }
         if(!['open','resize'].includes(data.kind))return;
         const {width,height,msaa,nativeWidth,nativeHeight}=data;
         window.lastSize={width,height,nativeWidth,nativeHeight,msaa};
@@ -90,7 +101,7 @@ try {
   await edit.press('ArrowLeft');
   assert.equal(await actual.innerText(),'600 × 450');
   report.saved=await prefs();
-  assert.deepEqual(report.saved,{height:600,scale:.75,msaa:4,touch:true,cog:true,fps:false});
+  assert.deepEqual(report.saved,{height:600,scale:.75,msaa:4,touch:true,cog:true,fps:false,showSkip:true});
   await page.reload();
   await tick();
   assert.equal(await edit.inputValue(),'0.75');
@@ -145,19 +156,32 @@ try {
     const value=await page.locator('#scale-value').innerText();
     assert.equal(value,new Intl.NumberFormat(locale).format(.75)+'×');
     const fps=page.locator('#show-fps'),counter=page.locator('#fps');
+    const showSkip=page.locator('#show-skip'),skip=page.locator('#skip');
+    const skipLabel=await page.locator('#skip-label').innerText();
+    checkSkipLabel(locale,skipLabel);
+    assert.ok(await showSkip.isChecked());
+    await showSkip.uncheck();
+    assert.ok(await skip.isHidden());
+    assert.equal((await prefs()).showSkip,false);
     assert.equal(await counter.isVisible(),false);
     await fps.check();assert.equal(await counter.innerText(),'50 FPS');
     assert.equal(await counter.isVisible(),true);
     await page.keyboard.press('F9');
-    assert.equal(await counter.isVisible(),true);
+    assert.ok(await dialog.isHidden());
+    assert.ok(await counter.isHidden());
     await page.keyboard.press('F9');
+    assert.ok(await counter.isVisible());
+    assert.ok(await skip.isHidden());
+    await press();
+    await showSkip.check();
+    assert.ok(await skip.isVisible());
     await page.evaluate(()=>window.periods=[40,40,40]);
     await presets.selectOption('480');
     assert.equal(await counter.innerText(),'25 FPS');
     await page.evaluate(()=>window.periods=[20,20]);
     await presets.selectOption('0');
     await fps.uncheck();assert.equal(await counter.isVisible(),false);
-    const entry={id,locale,fps:await page.locator('#fps-label').innerText(),label:await page.locator('#scale-label').innerText(),value,toolbar320:toolbar,viewports:[]};
+    const entry={id,locale,skipLabel,fps:await page.locator('#fps-label').innerText(),label:await page.locator('#scale-label').innerText(),value,toolbar320:toolbar,viewports:[]};
     for(const [width,height] of [[960,720],[800,360],[320,460],[390,590],[640,480],[760,270]]){
       await page.setViewportSize({width,height});
       await tick();
@@ -165,14 +189,16 @@ try {
         const close=s.querySelector('.close').getBoundingClientRect();
         const selector=s.querySelector('#resolution').getBoundingClientRect();
         const slider=s.querySelector('#scale').getBoundingClientRect();
+        const shortcut=s.querySelector('#directions').getBoundingClientRect();
         const bounds=s.getBoundingClientRect();
         return {
           overflow:s.scrollWidth-s.clientWidth,
           covered:close.bottom>selector.top&&close.left<selector.right,
+          shortcutCovered:close.bottom>shortcut.top&&close.left<shortcut.right,
           visible:slider.top>=bounds.top&&slider.bottom<=bounds.bottom,
         };
       });
-      assert.deepEqual(bounds,{overflow:0,covered:false,visible:true},id+' '+width+'×'+height);
+      assert.deepEqual(bounds,{overflow:0,covered:false,shortcutCovered:false,visible:true},id+' '+width+'×'+height);
       entry.viewports.push([width,height]);
       if(id==='de-p3'&&width===320)await shot('phone');
       if(id==='fr'&&width===800)await shot('landscape');
@@ -193,6 +219,7 @@ try {
     await page.evaluate(v=>localStorage.setItem('laura.display.v1',JSON.stringify(v)),stored);
     await page.reload();await tick();
     assert.deepEqual([+await presets.inputValue(),+await edit.inputValue(),+await samples.inputValue()],[height,scale,msaa]);
+    assert.ok(await page.locator('#show-skip').isChecked());
   }
   report.preferenceMigration=true;
   await press();
@@ -205,35 +232,26 @@ try {
   await page.locator('[data-profile="en-GB"]').tap();
   await tick();
   const cog=page.locator('#graphics'),toggle=page.locator('#show-cog');
-  const rect=await cog.boundingBox();
-  await page.evaluate(()=>{
-    for(const kind of ['keydown','keyup'])window.addEventListener(kind,e=>{
-      if(e.key==='F9')inputs.push(kind);
-    });
-  });
-  await page.keyboard.down('F9');
-  for(let i=0;i<5;i++){
-    await page.keyboard.down('F9');
-    assert.equal(await cog.isHidden(),true);
-  }
-  await page.keyboard.up('F9');
-  assert.equal(await cog.isHidden(),true);
-  assert.equal(await dialog.isVisible(),false);
-  assert.equal(await page.evaluate(b=>document.elementFromPoint(b.x+b.width/2,b.y+b.height/2).tagName,rect),'CANVAS');
-  assert.equal((await prefs()).cog,false);
-  await page.keyboard.press('F9');
-  assert.equal(await cog.isVisible(),true);
+  const cdp=await page.context().newCDPSession(page);
+  const key=async(i,down)=>{
+    await page.evaluate(([i,v])=>pad.buttons[i].pressed=v,[i,down]);
+    await tick();
+  };
+  report.overlays=await checkOverlays(page,{tick,prefs,press,close,key,cdp});
+  // The separate, persistent cogwheel preference still works after F9.
   await cog.tap();
-  assert.equal(await dialog.isVisible(),true);
+  await toggle.uncheck();
   await page.keyboard.press('F9');
   assert.equal(await toggle.isChecked(),false);
-  assert.equal(await dialog.isVisible(),true);
-  await close();await tick();
+  assert.equal(await dialog.isVisible(),false);
+  await page.keyboard.press('F9');await tick();
+  assert.equal(await cog.isVisible(),false);
+  assert.equal((await prefs()).cog,false);
   assert.equal(await page.evaluate(()=>document.activeElement.tagName),'CANVAS');
   assert.deepEqual(await page.evaluate(()=>inputs),[]);
   await page.reload();await tick();
   assert.equal(await cog.isHidden(),true);
-  report.f9={repeatEvents:5,surfaceAtHiddenCog:'CANVAS',persisted:true,modalKeptOpen:true};
+  report.f9={repeatEvents:5,surfaceAtHiddenCog:'CANVAS',persisted:false,modalKeptOpen:false};
   const inputs=JSON.parse(await fs.readFile('original-game-decompiled/openspace/controls.json','utf8'));
   const scan=scanCodes.F9;
   assert.equal(scan,0x43);
@@ -247,7 +265,6 @@ try {
   await page.locator('[data-profile="en-GB"]').tap();
   await tick();
   const full=await page.locator('#full').boundingBox();
-  const cdp=await page.context().newCDPSession(page);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:full.x+10,y:full.y+10}]});
   await page.waitForTimeout(730);
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
@@ -259,15 +276,14 @@ try {
   report.touchRestore=true;
   await page.keyboard.press('F9');
   await tick();
-  const key=async(i,down)=>{
-    await page.evaluate(([i,v])=>pad.buttons[i].pressed=v,[i,down]);
-    await tick();
-  };
   const tap=async i=>{await key(i,true);await key(i,false);};
   const focus=()=>page.evaluate(()=>document.activeElement.id);
   await key(11,true);await tick();await tick();
-  assert.equal(await dialog.isVisible(),true);
+  assert.ok(await cog.isVisible());
+  assert.ok(await dialog.isHidden());
   await key(11,false);
+  await tap(11);
+  assert.ok(await dialog.isVisible());
   assert.equal(await focus(),'resolution');
   await tap(15);
   assert.equal(await presets.inputValue(),'360');
@@ -282,14 +298,20 @@ try {
   await tap(13);await tap(0);
   assert.equal(await page.locator('#mobile').isChecked(),false);
   await tap(13);await tap(0);
+  assert.equal(await toggle.isChecked(),false);
+  await tap(0);
   assert.equal(await toggle.isChecked(),true);
+  await tap(13);await tap(0);
+  assert.equal(await focus(),'show-skip');
+  assert.equal(await page.locator('#show-skip').isChecked(),false);
+  assert.ok(await page.locator('#skip').isHidden());
   await tap(1);
   assert.equal(await dialog.isVisible(),false);
   assert.equal(await cog.isVisible(),true);
   await tap(11);await tap(11);
   assert.equal(await dialog.isVisible(),false);
   assert.deepEqual(await page.evaluate(()=>inputs),[]);
-  report.controller={openWhileHidden:true,heldR3:true,closeViaBAndR3:true,preferences:await prefs(),strayInputs:0};
+  report.controller={restoreThenOpen:true,heldR3:true,closeViaBAndR3:true,preferences:await prefs(),strayInputs:0};
   await tap(0);
   const resumed=await page.evaluate(()=>inputs.map(({code,down})=>[code,down]));
   assert.deepEqual(resumed,[['Space',true],['Space',false]]);

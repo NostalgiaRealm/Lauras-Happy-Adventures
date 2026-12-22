@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check planner paths and command dispatch without app, display, audio or filesystem writes."""
 from pathlib import Path
+import os
 import runpy
 import sys
 import unittest
@@ -13,6 +14,17 @@ qa = entry['qa']
 
 
 class TestOffline(unittest.TestCase):
+    def test_recorder_isolation(self):
+        package = Package('win')
+        with patch.dict(os.environ, PULSE_PROP='application.name=outside'):
+            def observe(stage, duration):
+                self.assertEqual((stage, duration), ('opening', 12))
+                self.assertIn('module-stream-restore.id='+package.sink+'_recorder',
+                              os.environ['PULSE_PROP'])
+            with patch.object(qa.Package, 'audio', side_effect=observe):
+                package.audio('opening', 12)
+            self.assertEqual(os.environ['PULSE_PROP'], 'application.name=outside')
+
     def test_isolation(self):
         for target in ('win', 'linux'):
             package = Package(target)
@@ -66,13 +78,25 @@ class TestOffline(unittest.TestCase):
             for name in ('chooser','menu','name','intro','bedroom','walk','pause','resume',
                          'settings','preset','scale','scale-actual','scale-reset','render','saved',
                          'loaded','cog-hidden','cog-persisted','cog-shown','hidden-settings',
+                         'before-prefs','changed-prefs','skip-off','hidden-intro',
+                         'after-opening','restored-overlays','toolbar-restored','prefs-persisted',
                          'standard-menu','standard-room' if target=='win' else 'standard-bedroom'):
                 self.assertIn(name, labels)
+            # F9 does not change the cog or skip preferences. Fullscreen
+            # must be visible again before long-pressing it for Settings.
+            hidden = False
             for op in commands:
+                if op.startswith('F9:'):
+                    hidden = not hidden
+                if op in ('shot:hidden-intro','shot:after-opening','shot:cog-hidden'):
+                    self.assertTrue(hidden)
+                if op.startswith('click:') or op in ('shot:restored-overlays','shot:toolbar-restored'):
+                    self.assertFalse(hidden)
                 if op.startswith('click:'):
                     x, y, *_ = map(int, op.split(':')[1:])
                     self.assertIn(x, range(1280))
                     self.assertIn(y, range(900))
+            self.assertFalse(hidden)
 
 
 if __name__ == '__main__':

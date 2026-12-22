@@ -12,6 +12,7 @@ HISTORY = {
     '1.0.0': 'da493372a67c9eeaa3c3c55efd7dc44a1cabfabf94c6fc003cfdf2c023ec01d2',
     '1.1.0': '1babb4b899d999d7ac42496b2686a4165959eb5beb4395ad0e45886b5b60776e',
     '1.1.1': 'ddbc26938b44b51e028cacf755bb0aa1706ed6310cb8d8c5ae0adbd12dbcb250',
+    '1.1.2': '302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b',
 }
 TARGETS = {v: 'releases/v' + v + '-' + digest[:12] for v, digest in HISTORY.items()}
 PREVIOUS_BASE, PREVIOUS = list(HISTORY)[-2:]
@@ -22,7 +23,7 @@ def release_version():
     if not __debug__:
         raise RuntimeError('Release checks require Python assertions')
     version = json.loads((root / 'package.json').read_text())['version']
-    if version != '1.1.2':
+    if version != '1.1.3':
         raise ValueError('Set package.json to the new release version first')
     return version
 

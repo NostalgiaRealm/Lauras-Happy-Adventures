@@ -1,0 +1,81 @@
+{
+  "url": "https://games.nostalgiarealm.com/playmobil_laura/",
+  "version": "1.1.2",
+  "runtime_manifest_sha256": "302826a82feaecf1d26bdab7fcf7e65e96907ef5816138f31de677496758001b",
+  "hashes_checked": 804,
+  "bytes": 764115190,
+  "retained_hashes_checked": 322,
+  "retained_bytes": 251822345,
+  "compatibility": {
+    "1.0.0": {
+      "target": "releases/v1.0.0-da493372a67c",
+      "total": 664,
+      "reused": 391,
+      "retained": 273,
+      "bytes": 629363626
+    },
+    "1.1.0": {
+      "target": "releases/v1.1.0-1babb4b899d9",
+      "total": 858,
+      "reused": 759,
+      "retained": 99,
+      "bytes": 758738279
+    },
+    "1.1.1": {
+      "target": "releases/v1.1.1-ddbc26938b44",
+      "total": 858,
+      "reused": 759,
+      "retained": 99,
+      "bytes": 758738279
+    }
+  },
+  "all_match": true,
+  "headers": {
+    "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Embedder-Policy": "require-corp",
+    "Cross-Origin-Resource-Policy": "same-origin"
+  },
+  "redirect": "https://games.nostalgiarealm.com/playmobil_laura/?laura=1",
+  "range": "bytes 19-514/1936735",
+  "ranges": {
+    "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin": "bytes 19-514/1936735",
+    "game/4bfc46ae234d022070c0094496d8ccc4375edd41f75f63e4673caa4b09bc4495.bin": "bytes 19-514/1826703",
+    "assets/packs/000029107ff88946e49d4450471d3c04cd708a8797eb3f082b7076c2d9a7c3cf.bin": "bytes 19-514/1917",
+    "game/095ec758ee1b922230e1093d4e9cb0ff064b51c587a0aaaf72a56eb979ccc08d.bin": "bytes 19-514/483975"
+  },
+  "validators": {
+    "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin": {
+      "etag": "\"6b2134a8-1d8d5f\"",
+      "modified": "Tue, 15 Dec 2026 12:38:00 GMT",
+      "match": 206,
+      "stale": 200,
+      "fullBytes": 1936735
+    },
+    "game/4bfc46ae234d022070c0094496d8ccc4375edd41f75f63e4673caa4b09bc4495.bin": {
+      "etag": "\"6b29a420-1bdf8f\"",
+      "modified": "Mon, 21 Dec 2026 22:11:44 GMT",
+      "match": 206,
+      "stale": 200,
+      "fullBytes": 1826703
+    },
+    "assets/packs/000029107ff88946e49d4450471d3c04cd708a8797eb3f082b7076c2d9a7c3cf.bin": {
+      "etag": "\"6b2134a7-77d\"",
+      "modified": "Tue, 15 Dec 2026 12:37:59 GMT",
+      "match": 206,
+      "stale": 200,
+      "fullBytes": 1917
+    },
+    "game/095ec758ee1b922230e1093d4e9cb0ff064b51c587a0aaaf72a56eb979ccc08d.bin": {
+      "etag": "\"6b21dc98-76287\"",
+      "modified": "Wed, 16 Dec 2026 00:34:32 GMT",
+      "match": 206,
+      "stale": 200,
+      "fullBytes": 483975
+    }
+  },
+  "private_paths": 404,
+  "missingPack": {
+    "status": 404,
+    "cacheControl": "public, max-age=31536000, immutable"
+  }
+}

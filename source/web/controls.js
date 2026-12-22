@@ -142,8 +142,9 @@ export function controls({key,skip,home,settings}) {
   const surface = document.querySelector('#surface');
   const stage = document.querySelector('#stage');
   const toolbar = document.querySelector('#toolbar');
+  const overlayHidden = () => document.documentElement.classList.contains('overlays-hidden');
   function fitBook() {
-    if (mode !== 'book') {
+    if (mode !== 'book' || overlayHidden()) {
       surface.style.removeProperty('transform');
       return;
     }
@@ -300,6 +301,10 @@ export function controls({key,skip,home,settings}) {
       muted = down.some(Boolean) || Math.hypot(x,y) > .3;
       return;
     }
+    if (settings && edge(11) && overlayHidden()) {
+      settings('restore');
+      return;
+    }
     // Acknowledge the loader without passing the same button to Laura.
     const retry=document.getElementById('retry');
     if(!dialog && retry && !retry.hidden){
@@ -362,7 +367,7 @@ export function controls({key,skip,home,settings}) {
       return;
     }
     if (mode === 'intro' || mode === 'ending') return;
-    if (mode === 'book' && edge(3)) { setTyping(true); return; }
+    if (mode === 'book' && edge(3) && !overlayHidden()) { setTyping(true); return; }
     direction('pad-dir-',x,y,false);
     const codes = {0:'Enter',1:'Escape',9:'Enter'};
     if (mode === 'inventory') Object.assign(codes,{0:'Space',1:'Tab',3:'Tab'});
@@ -374,9 +379,14 @@ export function controls({key,skip,home,settings}) {
   window.addEventListener('resize',releaseTouch);
   return {
     reset,
+    hideTouch(){
+      releaseTouch();
+      keyboard.hidden=true;
+      show();
+    },
     get playing(){ return mode === 'play'; },
     update(frame,enabled,locale) {
-      const next = context(frame);
+      const next = context(frame), wasTouch=touch;
       if (mode !== next || touch !== enabled) {
         mode = next;
         touch = enabled;
@@ -385,7 +395,7 @@ export function controls({key,skip,home,settings}) {
       const entry = mode === 'book' && frame.editing;
       value.textContent = entry ? frame.name || '…' : '';
       value.hidden = !entry;
-      if (editing !== entry) {
+      if (editing !== entry || (entry && touch && !wasTouch)) {
         editing = entry;
         if (entry && touch) setTyping(true);
         if (!entry && !keyboard.hidden) setTyping(false);

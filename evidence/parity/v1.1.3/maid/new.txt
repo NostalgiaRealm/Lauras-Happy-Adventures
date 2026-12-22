@@ -1,0 +1,40 @@
+counter:enable shot:bedroom go:5.5:-2.77 go:7.98:-3.5 go:9.94:-3.63 go:10.1:0.65 skip:4000 wait:3300 settle:5500 shot:stairs1
+go:4:2.86 go:4.29:-3.66 go:6.96:-3.71 go:6.92:-0.47 skip:4000 wait:4000 settle:6400 shot:stairs2
+go:7.84:3.72 go:6.11:3.87 look:iCabinet shot:near-drawer Space settle:12000 shot:drawer
+go:6.11:3.87 look:iCabinet Space:145:910 settle:7200 shot:drawer-open look:iOs Space:145:900 settle:8500 shot:bone-taken Tab:165:1200 shot:bone skip:2000
+Tab:125:850 go:7.84:3.72 go:7.84:-1.43 go:6.16:-1.64 look:DS3_Maid settle:5600 shot:maid-near Space skip:5500 shot:offer
+go:7.84:-1.43 go:6.16:-1.64 look:DS3_Maid shot:maid-near2 Space skip:5300 shot:maid-offer
+ArrowRight ArrowRight wait:450 shot:ask-hint Space skip:4200 shot:after-hint ArrowRight wait:550 shot:decline Enter settle:7200 shot:declined
+look:DS3_Maid Space skip:4200 shot:maid-again Space skip:5500 shot:maid-yes
+bag:0 settle:4300 look:DS3_Maid shot:wrong-bone Space skip:1600 shot:wrong-reply settle:9000 shot:wrong-return
+look:DS3_Maid Space settle:7500 shot:wrong-repeat bag:0 settle:3400 shot:bone-return
+go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 shot:first-garden go:-2.36:4.89 face:-1.16:4.95 shot:gate-in Space settle:5700 shot:gate-open
+run:15.9:4.96 shot:outbound run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27
+run:56:-21 run:63:-18.5 run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:market
+run:273:-58 run:279:-53 run:279:-46 run:295:-46 run:297:-56 run:300:-60 near:iFruitiere:1.55 shot:seller
+Space skip:2400 shot:nut-query settle:14800 shot:nut-received near:iFruitiere:1.55 Space settle:13000 shot:repeat-seller Tab wait:750 ArrowLeft wait:650 shot:nuts-check
+Tab wait:830 run:299:-60:0.6 run:297.7:-56:0.5 run:296.8:-46.8:0.55 run:280:-46.8:0.5 run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90
+Space skip:5200 wait:4200 shot:leaving-village settle:18500 shot:theft
+run:75:-27.4 run:74:-19 run:63:-18.55 run:56.44:-18.64 run:56.59:-2 run:56.24:6.67 run:43:6.52 settle:7600 near:iVagabond:1.55 shot:find-bench
+Space skip:3000 shot:nut-reply settle:16000 shot:nut-back Tab wait:750 ArrowLeft wait:630 shot:recovered Tab wait:750
+go:40.76:10.78 run:41:13 run:39.6:18 run:27.5:18 run:17:18 run:16:5 go:4:4.7 go:.21:4.84:.075 turn:-90 shot:return-gate
+Space settle:5700 run:-7.9:4.9 shot:gate-cross go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:home-with-nuts
+go:6.16:-1.64 look:DS3_Maid bag:-1 settle:4300 look:DS3_Maid shot:nuts-offer Space skip:3000 shot:nuts-pass settle:15900 shot:nuts-given
+go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 go:-2.36:4.89 face:-1.16:4.95 Space settle:5700 run:15.9:4.96 shot:milk-trip
+run:16:-8 run:26:-9 run:39:-10 run:37:-22 run:41:-28 run:56:-27 run:56:-21 run:63:-18.5
+run:70:-19 run:75:-27 run:88:-27.8 turn:90 Space skip:3200 wait:4000 settle:6500 shot:milk-village run:273:-58 run:279:-53 run:279:-46 go:275.38:-43.02 look:iLaitier shot:adclose
+Space skip:2700 shot:ask-job settle:16500 shot:received-job Tab wait:750 ArrowLeft wait:630 shot:ad-check Tab wait:800
+look:iLaitier Space settle:9600 shot:maid-askedtwice go:277.1:-44.1 go:274:-44.15 go:274:-45.59 look:iBottleOfMilk shot:recheckmilk Space settle:7600 shot:takemilk
+turn:-13 KeyZ:125 ArrowUp:1150 wait:800 shot:jumptruck2 go:273.56:-46.74 look:iBottleOfMilk shot:reached2 Space settle:8800 shot:liftmilkbottle2 Tab wait:850 ArrowLeft wait:750 shot:prejob-milk2 Tab wait:830
+turn:-13 KeyZ:125 ArrowUp:1150 wait:800 shot:jumptruck3 go:273.56:-46.74 look:iBottleOfMilk shot:reached3 Space settle:8800 shot:liftmilkbottle3 Tab wait:850 ArrowLeft wait:750 shot:prejob-milk3 Tab wait:830
+go:273.58:-46.01 turn:170 KeyZ:125 ArrowUp:1260 wait:880 shot:job-leap go:274.24:-43.45 shot:job-retreat
+run:279:-45 run:279:-58.3:0.5 run:263:-58.36:0.5 turn:-90 Space skip:5200 wait:4200 shot:milk-head-home settle:18500 shot:milk-garden
+run:75:-27.4 run:74:-19 run:63:-18.55 run:56.44:-18.64 run:56:-27 run:38:-27 run:37:-9
+run:16:-8 run:16:5 go:4:4.7 go:.21:4.84:.075 turn:-90 Space settle:5700 run:-7.9:4.9 shot:milk-home
+go:-10.32:5.15 turn:-90 Space skip:4100 wait:3600 settle:6600 shot:entered-kitchen go:6.16:-1.64 look:DS3_Maid bag:-1 settle:4300 look:DS3_Maid shot:offer-milk
+Space skip:3000 shot:give-milk settle:23000 shot:gave-milk settle:10500 remaining shot:first-reward Tab wait:850 ArrowLeft wait:750 shot:post-maid-item Tab wait:830
+go:6.5:-4.21 turn:0 Space skip:4700 wait:4000 settle:5500 shot:ad-garden go:-2.36:4.42 face:-1.16:4.42 Space settle:6700 shot:goutbench run:15.9:4.96 run:16:17.75
+run:27.5:18 run:39.6:18 go:40.747:9.664:.055 settle:7300 bag:-1 settle:4300 go:39.9605:9.0247:.032 turn:-49.07 shot:tightad
+Space skip:4600 shot:tightspeech settle:24800 shot:tightafter Tab wait:820 shot:postad ArrowRight wait:650 shot:postad-next Tab wait:830
+ArrowUp:1400 wait:950 shot:backincontrol go:40.76:10.78 run:40.25:14.5 shot:departed Escape wait:900 shot:beforepause
+ArrowDown:125:800 ArrowDown:125:800 shot:save-action Enter wait:4900 shot:returnmenu

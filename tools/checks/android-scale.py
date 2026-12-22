@@ -25,9 +25,15 @@ for angle in ('portrait','landscape'):
     name=read('name-'+angle)['state']
     assert name['state']==19 and name['editing'] and name['name']=='AVA'
 assert read('intro-portrait')['state']['scene']=='intro'
-base=size('room-portrait',[720,1440],1)
-scaled=size('scaled-portrait',[720,1440],1.5)
-walk=size('room-walk',[1600,560],1.5)
+# Android may reserve an additional 24 CSS pixels for the system bar.
+# Require a consistent non-fullscreen viewport before and after the reload.
+portrait=[x*2 for x in read('room-portrait')['css']]
+landscape=[x*2 for x in read('room-walk')['css']]
+assert portrait in ([720,1440],[720,1392])
+assert landscape in ([1600,560],[1600,512])
+base=size('room-portrait',portrait,1)
+scaled=size('scaled-portrait',portrait,1.5)
+walk=size('room-walk',landscape,1.5)
 for check in (base,scaled,walk):
     assert check['state']['scene']=='3rdfloor' and check['state']['state']==9
     assert check['state']['actor']==base['state']['actor']
@@ -52,8 +58,28 @@ else:
     assert 'graphics' not in read('reopened')['visible']
     assert 'show-cog' in read('recovery-panel')['visible']
     assert 'graphics' in read('cog-recovered')['visible']
-before=size('post-title',[720,1440],1.5)
-after=size('post-reset',[720,1440],1)
+before=size('post-title',portrait,1.5)
+after=size('post-reset',portrait,1)
 assert before['state']['scene']==after['state']['scene']=='marelle_4'
 assert 'graphics' in after['visible'] and not after['fullscreen']
 print('Android Chrome',after['browser'],'passed name, touch, rotation, 1.5x, walk, restart, cog and reset')
+
+if 'showSkip' in base:
+    assert read('choose-portrait')['showSkip'] and read('menu-landscape')['showSkip']
+    for name in ['menu-clear','book-clear','name-hidden','clean-intro','room-hidden']:
+        row=read(name)
+        assert row['overlaysHidden'] and not row['visible'] and not row['fps']
+        assert not row['showSkip']
+    assert read('book-clear')['token'].startswith('dialogue-')
+    assert not read('book-quiet')['token'] and not read('edit-skip')['token']
+    assert read('name-restored')['state']['name']=='AVA' and '✓' in read('name-restored')['visible']
+    for name in ['clean-intro','controls-restored']:
+        row=read(name)
+        assert row['token']=='intro' and not row['showSkip'] and 'skip' not in row['visible']
+    assert 'graphics' in read('controls-restored')['visible']
+    assert not read('post-title')['showSkip'] and not read('chooser-reloaded')['showSkip']
+    assert read('second-choice')['showSkip'] and not read('second-off')['showSkip']
+    assert read('second-on')['showSkip'] and read('skip-enabled')['showSkip']
+    assert 'skip' in read('skip-enabled')['visible'] and read('skip-enabled')['token']
+    assert not read('skip-tapped')['token']
+    print('Passed F9, two-finger recovery, hidden skip, persisted choice and visible skip')

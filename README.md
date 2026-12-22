@@ -1,10 +1,10 @@
 # Laura’s Happy Adventures
 
-Version **1.1.2** recovers from interrupted downloads, groups small files to reduce requests and adds an optional FPS counter. It also fixes [crystals reappearing after an autosave](docs/gameplay-1.1.2.md) and [sound delays after a slow frame](docs/audio-1.1.2.md).
+Version **1.1.3** adds a saved **Show skip button** setting. Press **F9** for a clear view of Laura’s world. Her original menus, dialogue, captions and inventory stay available. The [previous update](docs/release-1.1.2.md) fixed crystal pickups during saves, improved sound recovery and added automatic download retries.
 
-The [release notes](docs/release-1.1.2.md) describe this update. The [functional report](docs/functional-parity.md) separates representative play in this version from earlier comparisons with the original. Those comparisons included all eleven locations across twelve editions, six fresh playthroughs, six continuations from earned saves and 14 ending comparisons. Some lines could only be tested directly. Native Windows and macOS launches and physical controllers and phones remain unverified.
+The [release notes](docs/release-1.1.3.md) describe this update. The [functional report](docs/functional-parity.md) separates representative play in this version from earlier comparisons with the original. Those comparisons included all eleven locations across twelve editions, six fresh playthroughs, six continuations from earned saves and 14 ending comparisons. Some lines could only be tested directly. Native Windows and macOS launches and physical controllers and phones remain unverified.
 
-[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.2) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.2)
+[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.3) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.3)
 
 This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
 
@@ -26,11 +26,17 @@ Select a language. Press Enter or tap the check mark to open the notebook. Choos
 
 The [controls shown in the help pictures](docs/gameplay-1.1.2.md) also work during play. W jumps in editions that list it. German Pentium III uses Y as the alternative. In standard German and both Portuguese editions, Caps Lock toggles running. Shift remains available everywhere.
 
-On touchscreens use the stick and the actions beside it. Tap the game once to skip a line or the introduction. While entering a name, E types a letter. Use the visible skip button there. A held skip does not advance through the next choice.
+On touchscreens use the stick and the actions beside it. Tap the game once to skip a line or the introduction. While entering a name, E types a letter. To skip while entering a name, tap the game or use the Skip button if it is visible. A held skip does not advance through the next choice.
 
 Open **⚙ Settings** to choose Auto or a fixed base height from 360p through 1440p. Drag the [render scale slider](docs/scale.md) from **0.25× through 5×** in 0.25× steps. At 1×, Auto uses the physical screen pixels of the play area. A fixed height keeps its chosen size. At 2× each dimension doubles, so the game draws four times as many pixels. If the game slows down on a device with software rendering, reduce the scale or choose a lower base height. MSAA can be Off, 2×, 4× or 8× where supported. The panel shows the actual dimensions, effective scale and sample count. It remembers your choices.
 
-Turn on **Show FPS counter** to display how many frames the game presents per second. It starts off. **F9** hides or restores the cogwheel. If it is hidden, hold the fullscreen button for 0.6 seconds or press the right stick (R3) on a controller. Use the directional pad to move between controls and change values. Press B to close. Use a current browser with WebGL 2, WebAssembly and sound enabled. If the browser only supports WebGL 2 on a normal page canvas, the game runs there.
+In Settings, turn off **Show skip button** to hide the button during speech and the intro. E, Square (X on an Xbox layout) or a tap still skips the current line or introduction. The button starts enabled. **Show FPS counter** starts off and shows the number of frames presented per second. Both choices are saved.
+
+**F9** hides the controls added by the port, including the settings panel, toolbar, skip button, FPS counter and touch controls. The game and sound continue. To bring back the controls, press **F9**, press the right stick (**R3**) or hold two fingers on the screen for just over half a second. Your individual settings stay the same.
+
+If you switched off the cogwheel in Settings, hold the fullscreen button for 0.6 seconds or press **R3** with the toolbar visible to reopen Settings. On a controller, move through the options with the directional pad, press A to toggle a choice and B to close.
+
+Use a current browser with WebGL 2, WebAssembly and sound enabled. If the browser only supports WebGL 2 on a normal page canvas, the game runs there.
 
 ## Conversations
 
@@ -39,6 +45,8 @@ Move left or right to choose an answer. Press Space, Enter or numeric keypad Ent
 [Version 1.1.1](docs/release-1.1.1.md) fixes the German Pentium III clue crash, the fortune teller’s choice of errands and a confirmation timing problem. The US and Spanish editions show a short caption where Laura’s gift reply has no recording. See the [dialogue tests](docs/dialogue-parity.md) for all 49 choices, the language checks and the distinction between ordinary play and direct tests of unused lines.
 
 ## Editions and checks
+
+In 1.1.3, [all twelve editions](evidence/checks/v1.1.3/editions/results.json) reached the notebook and intro. A new UK English player completed [the maid’s errand and reopened the save](docs/maid-1.1.3.md). The [test record](docs/functional-parity.md#version-113) distinguishes that playthrough from diagnostic visits to other locations. It covers the [Android controls](docs/android-touch.md#113-uk-pentium-iii-check), [browser upgrades](docs/self-hosting.md#rehearsal-from-112-to-113) and [offline play](docs/desktop.md#release-113). The Windows package ran under Wine and the Linux package ran natively. Both Mac packages passed archive checks. Native Windows and macOS launches are unverified.
 
 The 1.1.2 checks covered [all twelve openings](evidence/checks/v1.1.2/editions/results.json), [the maid's errand and save recovery](docs/maid-1.1.2.md), [interrupted downloads](docs/downloads.md) and [an upgrade with an older game still open](docs/self-hosting.md). On the desktop, the [extracted packages](docs/desktop.md) reopened an existing player under Wine and on Linux with external networking disabled. Both Mac packages passed file, architecture and signature checks on Linux.
 

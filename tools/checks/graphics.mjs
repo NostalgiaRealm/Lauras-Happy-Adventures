@@ -102,10 +102,16 @@ try{
    await settings(0,0);
    await page.keyboard.down('F9');await page.keyboard.down('F9');
    assert.equal(await page.locator('#graphics').isVisible(),false);await page.keyboard.up('F9');
-   assert.equal(await page.locator('#graphics').evaluate(e=>e.getClientRects().length),0);
+   assert.equal(await page.locator('#toolbar button:visible').count(),0);
+   await shot('bedroom-no-overlays');
+   await key('F9');
+   assert.ok(await page.locator('#graphics').isVisible());
    await page.locator('#full').click({delay:750});
    assert.ok(await page.locator('#settings').isVisible());assert.equal(await page.evaluate(()=>!!document.fullscreenElement),false);
-   await page.locator('#settings .close').click();await key('F9');
+   await key('F9');
+   assert.ok(await page.locator('#settings').isHidden());
+   assert.equal(await page.evaluate(()=>document.activeElement.tagName),'CANVAS');
+   await key('F9');
    assert.ok(await page.locator('#graphics').isVisible());
    await page.locator('#graphics').click();
    const slider=page.locator('#scale');

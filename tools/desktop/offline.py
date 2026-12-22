@@ -78,6 +78,10 @@ class Package(qa.Package):
         # Capture the actual private X11 root, including the empty desktop,
         # before the process starts. Never activate, resize or click a window.
         from PIL import ImageGrab
+        # PipeWire can restore an old mute state even for a newly created
+        # null sink. Only adjust the device created for this isolated run.
+        self.active()
+        subprocess.run(['pactl', 'set-sink-mute', self.sink, '0'], check=True)
         out = self.base / ('startup-'+mode)
         out.mkdir()
         samples = []
@@ -114,6 +118,20 @@ class Package(qa.Package):
         expect((self.base / ('startup-'+mode) / 'finished.json').exists(),
                'Wait for passive startup observation')
         super().play(commands)
+
+    def audio(self, stage, duration):
+        # Use a private recorder identity so parec does not inherit another
+        # application's saved channel balance.
+        previous = os.environ.get('PULSE_PROP')
+        recorder = self.sink + '_recorder'
+        os.environ['PULSE_PROP'] = f'application.name={recorder} module-stream-restore.id={recorder}'
+        try:
+            super().audio(stage, duration)
+        finally:
+            if previous is None:
+                os.environ.pop('PULSE_PROP', None)
+            else:
+                os.environ['PULSE_PROP'] = previous
 
     def audio_results(self, full_test=True):
         from pcm_audit import analyze, compare_horse, compare_gaps
@@ -184,14 +202,36 @@ class Package(qa.Package):
                 self.play(commands.split())
 
 
+def overlay_steps(target):
+    """Navigate the localized dialog by keyboard from its close button.
+
+    The full-screen button opens Settings by long press even when the cog
+    preference is off. F9 temporarily hides that button as well.
+    """
+    settings = 'click:1183:123:925' if target == 'win' else 'click:1188:94:925'
+    cog = 'Tab:95 ' * 6
+    return {
+        'settings': settings,
+        'preferences': (f'{settings} wait:900 shot:before-prefs {cog}space:125 '
+                        'Tab:110 space:125 Tab:110 space:125 wait:600 shot:changed-prefs '
+                        'Escape:260 wait:660 shot:skip-off'),
+        'skip': ('F9:750 wait:600 shot:hidden-intro e:610'),
+        'restore': ('F9:245 wait:660 shot:restored-overlays'),
+        'reopen': (f'shot:cog-persisted {settings} wait:900 shot:prefs-persisted '
+                   f'{cog}space:125 wait:440 Escape:270 wait:690 shot:cog-shown'),
+    }
+
+
 def routes(target):
     # These coordinates apply to the dedicated 1280x900 Xvfb screens only.
     # Split the runs at visible checkpoints to accommodate slow scene loads.
     win = target == 'win'
     first = 'Down:260 wait:350 Up:260' if win else 'Down Up Up Up'
     choose = ('click:658:604 wait:19000' if win else 'click:667:550 wait:16000')
-    settings = 'click:1183:123:925' if win else 'click:1188:94:925'
-    reset = 'click:781:287' if win else 'click:782:270'
+    overlays = overlay_steps(target)
+    settings = overlays['settings']
+    # The additional checkbox can move the reset button vertically.
+    reset = 'Shift_L+Tab:145 space:150'
     home = ('click:1130:123' if win else
             'Escape:490 wait:1320 Down:275 wait:730 Down:275 wait:760 Return:430 wait:9300 '
             'shot:main click:1138:94')
@@ -206,16 +246,18 @@ def routes(target):
                     'shot:preset Tab:170 Tab:170 Left:170 wait:2050 shot:scale wait:630 '
                     f'shot:scale-actual {reset} wait:1900 shot:scale-reset Tab:175 Tab:175 '
                     'Down:175 wait:2480 shot:render Up:180 wait:850 Escape:430 wait:900 '
-                    'e:610 wait:14000 shot:after-opening', None),
+                    f"{overlays['preferences']} {overlays['skip']} wait:14000 "
+                    f"shot:after-opening {overlays['restore']}", None),
         'bedroom': ('fresh', 'Return:520 wait:4700 Return:480 wait:2230 l:405 i:405 v:405 '
                     'wait:1230 shot:name Return:580 wait:18000 shot:intro e:750 wait:16600 '
                     'shot:bedroom wait:4000 shot:bedroom-ready', None),
         'walk': ('fresh', 'Down:1670 wait:1450 shot:walk F9:170 wait:1280 shot:cog-hidden '
                  'Escape:380 wait:1800 shot:pause Return:405 wait:1900 shot:resume '
+                 'F9:230 wait:620 shot:toolbar-restored '
                  f'{settings} wait:1400 shot:hidden-settings Tab:155 Tab:155 Tab:155 '
                  'Left:145 Left:145 wait:1740 shot:audio-base Escape:425 wait:1400 shot:ready-close',
                  'bedroom 14'),
-        'relaunch': ('resume', f'shot:cog-persisted F9:200 wait:1270 shot:cog-shown {choose} '
+        'relaunch': ('resume', f"{overlays['reopen']} {choose} "
                      'shot:relaunched', None),
         'reduced': ('resume', 'Return:480 wait:47000 shot:intro-solo', 'intro-solo 76'),
         'end-replay': ('resume', 'e:610 wait:14000 shot:after-replay', None),

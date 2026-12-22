@@ -11,8 +11,8 @@ const args=process.argv.slice(2);
 const live=args.includes('--live'), [scenario,...extra]=args.filter(v=>v!=='--live');
 const allowed=live ? ['prepare','open','return','clean'] : ['ranges','open','returning','clean','root'];
 assert(!extra.length && allowed.includes(scenario),'Choose one of '+allowed.join(', '));
-const old='1.1.1', next='1.1.2', base=scenario==='root'?'/':'/playmobil_laura/';
-const out=process.env.OUT || 'work/v112/upgrade-'+(live?'live':'local');
+const old='1.1.2', next='1.1.3', base=scenario==='root'?'/':'/playmobil_laura/';
+const out=process.env.OUT || 'work/v113/upgrade-'+(live?'live':'local');
 assert(/^work\/[\w/-]+$/.test(out),'Use a new private output under work/');
 fs.mkdirSync(out,{recursive:true});
 assert.equal(fs.realpathSync(out),path.resolve(out));
@@ -26,7 +26,7 @@ if (prior) {
 }
 const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const reload=!['clean','root'].includes(scenario);
-const before=reload?inventory(old,process.env.BASELINE||'work/v112/baseline/dist'):null;
+const before=reload?inventory(old,process.env.BASELINE||'work/v113/baseline/dist'):null;
 const after=inventory(next,process.env.LAURA_DIST||'dist',live);
 const host=live?null:await serve({before,after,folder,port:+(process.env.PORT||18935),base});
 const url=host?.url || 'https://games.nostalgiarealm.com/playmobil_laura/';

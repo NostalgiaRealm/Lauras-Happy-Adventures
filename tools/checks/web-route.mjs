@@ -1,5 +1,5 @@
 // One short player route per invocation. All refusal tests are loopback-only.
-// node tools/checks/web-route.mjs chromium normal [work/v112/baseline/dist]
+// node tools/checks/web-route.mjs chromium normal [work/v113/stale-111/dist]
 import {chromium,firefox,webkit} from 'playwright';
 import fs from 'node:fs';
 import {extname,join} from 'node:path';
@@ -13,7 +13,7 @@ const [platform='chromium',scenario='normal',old]=process.argv.slice(2);
 const previous=!!old,root=old||process.env.LAURA_DIST||'dist';
 assert.ok(['normal','clean','rate','seconds','date','manual','damaged','switch','worker','deferred','stale'].includes(scenario));
 assert.ok(['chrome','chromium','firefox','webkit'].includes(platform));
-const dir=process.env.OUT||'work/v112/'+(previous?'old-':'')+platform+'-'+scenario;
+const dir=process.env.OUT||'work/v113/'+(previous?'old-':'')+platform+'-'+scenario;
 fs.mkdirSync(dir,{recursive:true});
 const sha=b=>createHash('sha256').update(b).digest('hex');
 const read=p=>fs.readFileSync(join(root,p));
@@ -68,7 +68,7 @@ const server=createServer((req,res)=>{
       if(problem&&!faults.has(problem)){
         faults.add(problem);
         if(name.endsWith('.json')){
-          const obsolete=fs.readFileSync(join(process.env.PREVIOUS_DIST||'work/v112/baseline/dist',name));
+          const obsolete=fs.readFileSync(join(process.env.PREVIOUS_DIST||'work/v113/stale-111/dist',name));
           assert.notEqual(sha(obsolete),sha(read(name)));
           row.stale=sha(obsolete);row.bytes=obsolete.length;
           res.writeHead(200,headers);res.end(obsolete);return;

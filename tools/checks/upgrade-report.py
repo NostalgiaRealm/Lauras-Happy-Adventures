@@ -11,14 +11,14 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('source', type=Path, help='Private OUT folder from upgrade.mjs')
 mode = parser.add_mutually_exclusive_group()
 mode.add_argument('--live', action='store_true', help='Use the real three-case switch records')
-mode.add_argument('--rehearsal', action='store_true', help='Keep the preliminary WebKit build evidence separately')
+mode.add_argument('--rehearsal', action='store_true', help='Keep the preliminary build evidence separately')
 args = parser.parse_args()
 assert args.source.resolve().is_relative_to(Path('work').resolve())
 side = 'live' if args.live else 'rehearsal' if args.rehearsal else 'local'
-folder = Path('evidence/hosting/v1.1.2') / ('upgrade-' + side)
+folder = Path('evidence/hosting/v1.1.3') / ('upgrade-' + side)
 folder.mkdir(parents=True, exist_ok=True)
-baseline = Path('evidence/desktop/v1.1.1/runtime.json')
-candidate = Path('evidence/desktop/v1.1.2/runtime.json')
+baseline = Path('evidence/desktop/v1.1.2/runtime.json')
+candidate = Path('evidence/desktop/v1.1.3/runtime.json')
 summary = {}
 digests = set()
 
@@ -45,10 +45,13 @@ for case in (['prepare', 'open', 'clean'] if args.live else ['ranges', 'returnin
     if case not in ('clean', 'root'):
         assert report['before'] == sha(baseline.read_bytes())
     digests.add(report['after'])
-    if args.rehearsal:
-        assert report['after'] == '51ccde17e024aa7557cdda75d8d6ef38c60cdd41e42869a9073b1e2432b77b0c'
-    elif candidate.exists() or args.live:
+    if not args.rehearsal:
         assert report['after'] == sha(candidate.read_bytes()), 'Different runtime. Re-run the affected checks.'
+    if case == 'ranges':
+        errors = report['errorCaching']
+        assert [(r['version'], r['status']) for r in errors] == [
+            (v, code) for v in ('1.1.2', '1.1.3') for code in (404, 416)]
+        assert all(r['cacheControl'] == 'no-store' for r in errors)
     name = 'returning' if case == 'prepare' else case
     row = summary[name] = {k: v for k, v in report.items()
                            if k in ('url', 'status', 'before', 'after', 'environment',
@@ -56,6 +59,22 @@ for case in (['prepare', 'open', 'clean'] if args.live else ['ranges', 'returnin
                                     'errorCaching')}
     row['sessions'] = []
     for session in report['sessions']:
+        assert session['version'] in ('1.1.2', '1.1.3')
+        current = session['version'] == '1.1.3'
+        source = candidate if current else baseline
+        # The worker may come from disk on either side. Match actual bytes
+        # to both manifests even when a release only changes the UI bundle.
+        if not (current and args.rehearsal):
+            tree = json.loads(source.read_text())['tree']
+            for asset in ('source/web/main.js', 'source/web/worker.js'):
+                assert {r['sha256'] for r in session['net'] if r['name'] == asset} == {tree[asset]['sha256']}
+            assert session['worker']['sha256'] == tree['source/web/worker.js']['sha256']
+        if current:
+            counters = [step['readings'] for step in session['steps'] if step.get('action') == 'FPS with F9 twice']
+            assert counters and session['setting']['fps'] and session['setting']['showSkip'] is False
+            for readings in counters:
+                assert [r['hidden'] for r in readings] == [False, True, False]
+                assert all(r['cogHidden'] == r['hidden'] and r['actual'] == r['expected'] for r in readings)
         assert not session['errors'] and not session['summary']['repeatTransfers']
         assert session['summary']['responses'] == len(session['net'])
         assert all(r['status'] == 200 and r['sha256'] for r in session['net'])

@@ -38,7 +38,16 @@ def check(name, fresh, resume):
     for mode, visible in [('fresh', int(fresh)), ('resume', int(resume))]:
         launch = qa.read(src/(mode+'.json'))
         assert launch['status'] == 0 and [s.split()[0] for s in launch['interfaces']] == ['lo']
-        assert qa.digest(src/(mode+'-app.log')) == launch['logSha256']
+        log = src/(mode+'-app.log')
+        assert qa.digest(log) == launch['logSha256']
+        # Record failed GPU launches separately from the visible app result.
+        # The isolated Linux X server can fall back to software successfully.
+        log_text = log.read_text(errors='replace')
+        launch['gpuLog'] = {
+            'initializationExits': log_text.count('Exiting GPU process due to errors during initialization'),
+            'unexpectedExits': log_text.count('GPU process exited unexpectedly'),
+            'fatalLines': log_text.count(':FATAL:'),
+        }
         steps = [e for e in actions if e['mode'] == mode]
         source = src / ('startup-'+mode)
         rows = qa.read(source/'observations.json')

@@ -2,6 +2,8 @@
 :root{color-scheme:dark;--cream:#fff8de;--ink:#112b31;--gold:#ffdf75;font-family:system-ui,sans-serif;background:#06151a;color:var(--cream)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
+/* Keep the original game, captions and language chooser interactive. */
+.overlays-hidden :is(#toolbar,#touch,#fps,#network,#status){display:none!important}
 body,html,#stage,#surface,#choose{width:100%;height:100%;margin:0;overflow:hidden}
 #stage,#surface,#choose,canvas{position:absolute;inset:0;touch-action:none;user-select:none;-webkit-user-select:none}
 #choose{z-index:2;display:grid;place-items:center;isolation:isolate;background:#06151a}
@@ -51,7 +53,7 @@ output{display:block;color:#175457;font-weight:bold;font-variant-numeric:tabular
 #display-options{display:flex;flex-wrap:wrap;column-gap:12px;margin:6px 0}
 #settings #display-options label{margin:0;gap:4px;min-height:32px;font-size:.94em}
 #display-options input{width:18px;height:18px;margin:0}
-#settings-help{display:block;color:#175457}
+#settings-help{display:block;color:#175457;margin-top:8px;line-height:1.3}
 #settings [data-pad-focus]{outline:3px solid #177d79;outline-offset:3px}
 #settings .close[data-pad-focus]{outline-color:#bb6400}
 .resolution-row{flex-wrap:wrap;row-gap:4px}
@@ -60,10 +62,11 @@ output{display:block;color:#175457;font-weight:bold;font-variant-numeric:tabular
  #resolution{display:block;width:100%;max-width:none;margin:4px 0 0}
  #scaling{font-size:14px;padding-inline:8px}
 }
-@media(min-width:740px) and (max-height:680px){
+@media(min-width:740px) and (max-height:810px){
  #settings[open]{display:grid;width:min(850px,96vw);grid-template-columns:1.12fr 1fr;gap:24px;padding:12px 18px;font-size:15px}
  #settings form{grid-area:1/2;align-self:start}
  #settings section:last-child{grid-area:1/2}
+ #controls-heading{min-height:40px}
  #settings label{margin:6px 0}
  #settings .scale-row label{margin:0}
  #settings h2{margin:3px 0 8px}
@@ -77,6 +80,7 @@ output{display:block;color:#175457;font-weight:bold;font-variant-numeric:tabular
  #settings #display-options{margin:0}
  #scaling{padding-block:3px}
  #settings-help{font-size:12px}
+ #settings dl{gap:4px}
 }
 @media(max-width:385px) and (max-height:540px){
  #settings[open]{max-height:96dvh;font-size:15px}

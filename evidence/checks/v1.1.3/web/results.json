@@ -1,0 +1,1798 @@
+{
+  "chromium-seconds": {
+    "platform": "chromium",
+    "scenario": "seconds",
+    "version": "1.1.3",
+    "worker": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "steps": [
+      {
+        "label": "chooser",
+        "ms": 462,
+        "requests": 3,
+        "accepted": 3,
+        "refused": 0,
+        "bytes": 227324,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 5504,
+        "requests": 55,
+        "accepted": 53,
+        "refused": 2,
+        "bytes": 21075298,
+        "uniquePacks": 47,
+        "packRequests": 47,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.2783203125,
+        "frames": 57
+      },
+      {
+        "label": "intro",
+        "ms": 13576,
+        "requests": 110,
+        "accepted": 108,
+        "refused": 2,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "intro",
+        "state": 9,
+        "p": [
+          107.63903045654297,
+          12.776172637939453,
+          -3.158742904663086
+        ],
+        "peak": 0.2783203125,
+        "frames": 193
+      },
+      {
+        "label": "bedroom",
+        "ms": 24641,
+        "requests": 110,
+        "accepted": 108,
+        "refused": 2,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.816335201263428,
+          -1.344780445098877,
+          -0.08799844980239868
+        ],
+        "peak": 0.2783203125,
+        "frames": 328
+      },
+      {
+        "label": "moved",
+        "ms": 26153,
+        "requests": 110,
+        "accepted": 108,
+        "refused": 2,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.749367713928223,
+          0.03310961648821831,
+          -0.08799916505813599
+        ],
+        "peak": 0.2783203125,
+        "frames": 346
+      },
+      {
+        "label": "portrait-pause",
+        "ms": 27161,
+        "requests": 110,
+        "accepted": 108,
+        "refused": 2,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 15,
+        "p": [
+          4.771427631378174,
+          0.044644515961408615,
+          -0.08799916505813599
+        ],
+        "peak": 0.32049560546875,
+        "frames": 354
+      },
+      {
+        "label": "downstairs",
+        "ms": 50523,
+        "requests": 149,
+        "accepted": 146,
+        "refused": 3,
+        "bytes": 81741813,
+        "uniquePacks": 140,
+        "packRequests": 140,
+        "demands": 39,
+        "scene": "2etage",
+        "state": 9,
+        "p": [
+          5.3594889640808105,
+          4.016875267028809,
+          -2.6476662158966064
+        ],
+        "peak": 0.32049560546875,
+        "frames": 642
+      },
+      {
+        "label": "saved",
+        "ms": 56169,
+        "requests": 149,
+        "accepted": 146,
+        "refused": 3,
+        "bytes": 81741813,
+        "uniquePacks": 140,
+        "packRequests": 140,
+        "demands": 43,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.34893798828125,
+        "frames": 721
+      }
+    ],
+    "errors": [],
+    "notices": [
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 647
+      },
+      {
+        "name": "138f48c9be1add29e074930b18426eada7df6a5c731627c871888cfe7a73869a.bin",
+        "status": 429,
+        "background": true,
+        "manual": false,
+        "at": 4670
+      },
+      {
+        "name": "91d8c79c1c63d7fad69fe188f59499442450d266db22688ac488a2095b33a7b0.bin",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 36982
+      }
+    ],
+    "demands": [
+      {
+        "bytes": 592568,
+        "id": 58,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1027172,
+        "id": 152,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1385130,
+        "id": 76,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1294195,
+        "id": 78,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 895085,
+        "id": 64,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 523773,
+        "id": 109,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1869353,
+        "id": 102,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 290162,
+        "id": 177,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1817666,
+        "id": 228,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2018566,
+        "id": 208,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2011808,
+        "id": 209,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2061537,
+        "id": 210,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1739136,
+        "id": 211,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1962789,
+        "id": 212,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 106731,
+        "id": 223,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2004604,
+        "id": 213,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1958693,
+        "id": 229,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 43196,
+        "id": 205,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 892760,
+        "id": 121,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 541120,
+        "id": 153,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 500,
+        "id": 144,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 869182,
+        "id": 154,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 12139,
+        "id": 145,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 775527,
+        "id": 231,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1243273,
+        "id": 146,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1162236,
+        "id": 70,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119615,
+        "id": 74,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 322920,
+        "id": 54,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 535514,
+        "id": 57,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 4478,
+        "id": 2,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119396,
+        "id": 73,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1177295,
+        "id": 71,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 16005,
+        "id": 27,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1393626,
+        "id": 149,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1076907,
+        "id": 147,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 167684,
+        "id": 56,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 298410,
+        "id": 61,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 976681,
+        "id": 72,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1186826,
+        "id": 148,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 971061,
+        "id": 126,
+        "step": "save"
+      },
+      {
+        "bytes": 579971,
+        "id": 128,
+        "step": "save"
+      },
+      {
+        "bytes": 144528,
+        "id": 118,
+        "step": "save"
+      },
+      {
+        "bytes": 556887,
+        "id": 127,
+        "step": "save"
+      }
+    ],
+    "status": "passed",
+    "profile": "disposable persistent",
+    "browser": "145.0.7632.6",
+    "screenshots": true,
+    "policyWarnings": [],
+    "backend": "JSPI",
+    "host": "worker",
+    "entry": {
+      "initial": 1,
+      "rule": 1,
+      "extraMs": 4
+    },
+    "slots": {
+      "liv#1/2etage.sav": "2eddeff107a469934e745900ed1d4b4fa0f882aecf5aa6eb08adaaf9eba4f061",
+      "liv#1/3rdfloor.sav": "ba345146b4a007e39b426300abcf839f7155f1fba865da87f64599f3b110cc3e",
+      "liv#1/general.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "liv#1/general000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+      "liv#1/intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "liv#1/level000.sav": "867aad4511276b557adea162159c1ad30bf66f85c75b68def3a53d877bf14c06",
+      "liv#1/liv#1.ubi": "91fd01794d2b873a082caf2c073e5a0c3e3a5150c8d88abb7c04975552d2c9e7"
+    },
+    "inFlight": [],
+    "waitViolations": [],
+    "total": {
+      "ms": 56499,
+      "requests": 149,
+      "accepted": 146,
+      "refused": 3,
+      "bytes": 81741813,
+      "uniquePacks": 140,
+      "packRequests": 140,
+      "demands": 43
+    },
+    "successfulResponsesVerified": 146,
+    "launcher": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+    "repeatedBinaryRequests": 0,
+    "damaged": [],
+    "trace": "chromium-seconds.json.gz"
+  },
+  "chromium-stale": {
+    "platform": "chromium",
+    "scenario": "stale",
+    "version": "1.1.3",
+    "worker": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "steps": [
+      {
+        "label": "chooser",
+        "ms": 225,
+        "requests": 3,
+        "accepted": 3,
+        "refused": 0,
+        "bytes": 227324,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "recovered-chooser",
+        "ms": 426,
+        "requests": 4,
+        "accepted": 4,
+        "refused": 0,
+        "bytes": 439752,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 5003,
+        "requests": 111,
+        "accepted": 110,
+        "refused": 1,
+        "bytes": 43628041,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.27789306640625,
+        "frames": 57
+      },
+      {
+        "label": "intro",
+        "ms": 14659,
+        "requests": 112,
+        "accepted": 111,
+        "refused": 1,
+        "bytes": 44163555,
+        "uniquePacks": 103,
+        "packRequests": 103,
+        "demands": 1,
+        "scene": "intro",
+        "state": 9,
+        "p": [
+          107.63903045654297,
+          12.776172637939453,
+          -3.158742904663086
+        ],
+        "peak": 0.27789306640625,
+        "frames": 150
+      },
+      {
+        "label": "bedroom",
+        "ms": 35395,
+        "requests": 112,
+        "accepted": 111,
+        "refused": 1,
+        "bytes": 44163555,
+        "uniquePacks": 103,
+        "packRequests": 103,
+        "demands": 1,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.845459461212158,
+          -1.4069613218307495,
+          -0.0879984050989151
+        ],
+        "peak": 0.27789306640625,
+        "frames": 279
+      },
+      {
+        "label": "moved",
+        "ms": 37064,
+        "requests": 112,
+        "accepted": 111,
+        "refused": 1,
+        "bytes": 44163555,
+        "uniquePacks": 103,
+        "packRequests": 103,
+        "demands": 1,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.815160274505615,
+          -0.7916123270988464,
+          -0.08799871802330017
+        ],
+        "peak": 0.27789306640625,
+        "frames": 289
+      },
+      {
+        "label": "portrait-pause",
+        "ms": 38071,
+        "requests": 112,
+        "accepted": 111,
+        "refused": 1,
+        "bytes": 44163555,
+        "uniquePacks": 103,
+        "packRequests": 103,
+        "demands": 1,
+        "scene": "3rdfloor",
+        "state": 15,
+        "p": [
+          4.778491973876953,
+          -0.20553526282310486,
+          -0.08799904584884644
+        ],
+        "peak": 0.320556640625,
+        "frames": 296
+      },
+      {
+        "label": "downstairs",
+        "ms": 77352,
+        "requests": 151,
+        "accepted": 149,
+        "refused": 2,
+        "bytes": 84169497,
+        "uniquePacks": 141,
+        "packRequests": 141,
+        "demands": 40,
+        "scene": "2etage",
+        "state": 9,
+        "p": [
+          5.215474605560303,
+          3.9738683700561523,
+          -2.647507905960083
+        ],
+        "peak": 0.320556640625,
+        "frames": 723
+      },
+      {
+        "label": "saved",
+        "ms": 83042,
+        "requests": 151,
+        "accepted": 149,
+        "refused": 2,
+        "bytes": 84169497,
+        "uniquePacks": 141,
+        "packRequests": 141,
+        "demands": 44,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.32562255859375,
+        "frames": 799
+      }
+    ],
+    "errors": [],
+    "notices": [],
+    "demands": [
+      {
+        "bytes": 535514,
+        "id": 57,
+        "step": "notebook"
+      },
+      {
+        "bytes": 592568,
+        "id": 58,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2063203,
+        "id": 79,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1027172,
+        "id": 152,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1385130,
+        "id": 76,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1294195,
+        "id": 78,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 895085,
+        "id": 64,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 523773,
+        "id": 109,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1869353,
+        "id": 102,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 290162,
+        "id": 177,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1817666,
+        "id": 228,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2018566,
+        "id": 208,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2011808,
+        "id": 209,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2061537,
+        "id": 210,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1739136,
+        "id": 211,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1962789,
+        "id": 212,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 106731,
+        "id": 223,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2004604,
+        "id": 213,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1958693,
+        "id": 229,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 43196,
+        "id": 205,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 892760,
+        "id": 121,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 541120,
+        "id": 153,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 500,
+        "id": 144,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 869182,
+        "id": 154,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 12139,
+        "id": 145,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 775527,
+        "id": 231,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1243273,
+        "id": 146,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1162236,
+        "id": 70,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119615,
+        "id": 74,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 322920,
+        "id": 54,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 4478,
+        "id": 2,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119396,
+        "id": 73,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1177295,
+        "id": 71,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 16005,
+        "id": 27,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1393626,
+        "id": 149,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1076907,
+        "id": 147,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 167684,
+        "id": 56,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 298410,
+        "id": 61,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 976681,
+        "id": 72,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1186826,
+        "id": 148,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 971061,
+        "id": 126,
+        "step": "save"
+      },
+      {
+        "bytes": 579971,
+        "id": 128,
+        "step": "save"
+      },
+      {
+        "bytes": 144528,
+        "id": 118,
+        "step": "save"
+      },
+      {
+        "bytes": 556887,
+        "id": 127,
+        "step": "save"
+      }
+    ],
+    "status": "passed",
+    "profile": "disposable persistent",
+    "browser": "145.0.7632.6",
+    "screenshots": true,
+    "policyWarnings": [],
+    "policy": "default-src 'self'; img-src 'self' data:; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:",
+    "backend": "JSPI",
+    "host": "worker",
+    "entry": {
+      "initial": 10,
+      "rule": 1,
+      "extraMs": 4924
+    },
+    "slots": {
+      "liv#1/2etage.sav": "a89b4c4ce7045c011b4e88a2cc5385e99499943da4b241b78d9aa1efd4262f49",
+      "liv#1/3rdfloor.sav": "ba345146b4a007e39b426300abcf839f7155f1fba865da87f64599f3b110cc3e",
+      "liv#1/general.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "liv#1/general000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+      "liv#1/intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "liv#1/level000.sav": "eab3eef26b726d842bd6c906b5fc2a3798c14b9fb3e5a74c63aa960b33629978",
+      "liv#1/liv#1.ubi": "d55cbe6d5c2c49e57c0f52494db9bffa9e28730e3e92e32ee762531b84e1b98a"
+    },
+    "total": {
+      "ms": 83360,
+      "requests": 151,
+      "accepted": 149,
+      "refused": 2,
+      "bytes": 84169497,
+      "uniquePacks": 141,
+      "packRequests": 141,
+      "demands": 44
+    },
+    "successfulResponsesVerified": 147,
+    "launcher": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+    "repeatedBinaryRequests": 0,
+    "damaged": [
+      "assets/editions/en-GB.json",
+      "game/engines.json"
+    ],
+    "trace": "chromium-stale.json.gz"
+  },
+  "chromium-manual": {
+    "platform": "chromium",
+    "scenario": "manual",
+    "version": "1.1.3",
+    "worker": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "steps": [
+      {
+        "label": "chooser",
+        "ms": 329,
+        "requests": 3,
+        "accepted": 3,
+        "refused": 0,
+        "bytes": 227324,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "waiting",
+        "ms": 1287,
+        "requests": 11,
+        "accepted": 4,
+        "refused": 7,
+        "bytes": 439752,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 5503,
+        "requests": 115,
+        "accepted": 108,
+        "refused": 7,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.2783203125,
+        "frames": 57
+      },
+      {
+        "label": "intro",
+        "ms": 13310,
+        "requests": 115,
+        "accepted": 108,
+        "refused": 7,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "intro",
+        "state": 9,
+        "p": [
+          107.63903045654297,
+          12.776172637939453,
+          -3.158742904663086
+        ],
+        "peak": 0.2783203125,
+        "frames": 187
+      },
+      {
+        "label": "bedroom",
+        "ms": 27048,
+        "requests": 115,
+        "accepted": 108,
+        "refused": 7,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.884914875030518,
+          -1.4912012815475464,
+          -0.08799834549427032
+        ],
+        "peak": 0.2783203125,
+        "frames": 317
+      },
+      {
+        "label": "moved",
+        "ms": 28712,
+        "requests": 115,
+        "accepted": 108,
+        "refused": 7,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.846383571624756,
+          -0.5973080396652222,
+          -0.08799882978200912
+        ],
+        "peak": 0.2783203125,
+        "frames": 327
+      },
+      {
+        "label": "portrait-pause",
+        "ms": 29918,
+        "requests": 115,
+        "accepted": 108,
+        "refused": 7,
+        "bytes": 43263560,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 15,
+        "p": [
+          4.830330848693848,
+          -0.2331020087003708,
+          -0.08799901604652405
+        ],
+        "peak": 0.32049560546875,
+        "frames": 332
+      },
+      {
+        "label": "downstairs",
+        "ms": 59557,
+        "requests": 154,
+        "accepted": 147,
+        "refused": 7,
+        "bytes": 83805016,
+        "uniquePacks": 141,
+        "packRequests": 141,
+        "demands": 40,
+        "scene": "2etage",
+        "state": 9,
+        "p": [
+          5.252835273742676,
+          3.9795944690704346,
+          -2.6475284099578857
+        ],
+        "peak": 0.32049560546875,
+        "frames": 540
+      },
+      {
+        "label": "saved",
+        "ms": 66068,
+        "requests": 154,
+        "accepted": 147,
+        "refused": 7,
+        "bytes": 83805016,
+        "uniquePacks": 141,
+        "packRequests": 141,
+        "demands": 44,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.34893798828125,
+        "frames": 599
+      }
+    ],
+    "errors": [],
+    "notices": [
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 518
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 623
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 727
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 830
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 935
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": false,
+        "at": 1037
+      },
+      {
+        "name": "en-GB.json",
+        "status": 429,
+        "background": false,
+        "manual": true,
+        "at": 1139
+      }
+    ],
+    "demands": [
+      {
+        "bytes": 592568,
+        "id": 58,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1027172,
+        "id": 152,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1385130,
+        "id": 76,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1294195,
+        "id": 78,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 895085,
+        "id": 64,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 523773,
+        "id": 109,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1869353,
+        "id": 102,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 290162,
+        "id": 177,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1817666,
+        "id": 228,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2018566,
+        "id": 208,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2011808,
+        "id": 209,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2061537,
+        "id": 210,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1739136,
+        "id": 211,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1962789,
+        "id": 212,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 106731,
+        "id": 223,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2004604,
+        "id": 213,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1958693,
+        "id": 229,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 43196,
+        "id": 205,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 892760,
+        "id": 121,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 541120,
+        "id": 153,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 500,
+        "id": 144,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 869182,
+        "id": 154,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 12139,
+        "id": 145,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 775527,
+        "id": 231,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1243273,
+        "id": 146,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1162236,
+        "id": 70,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119615,
+        "id": 74,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 322920,
+        "id": 54,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 535514,
+        "id": 57,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 4478,
+        "id": 2,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1119396,
+        "id": 73,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1177295,
+        "id": 71,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 16005,
+        "id": 27,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1393626,
+        "id": 149,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1076907,
+        "id": 147,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 167684,
+        "id": 56,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 298410,
+        "id": 61,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 976681,
+        "id": 72,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 1186826,
+        "id": 148,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 2063203,
+        "id": 79,
+        "step": "downstairs"
+      },
+      {
+        "bytes": 971061,
+        "id": 126,
+        "step": "save"
+      },
+      {
+        "bytes": 579971,
+        "id": 128,
+        "step": "save"
+      },
+      {
+        "bytes": 144528,
+        "id": 118,
+        "step": "save"
+      },
+      {
+        "bytes": 556887,
+        "id": 127,
+        "step": "save"
+      },
+      {
+        "bytes": 1538960,
+        "id": 34,
+        "step": "save"
+      }
+    ],
+    "status": "passed",
+    "profile": "disposable persistent",
+    "browser": "145.0.7632.6",
+    "screenshots": true,
+    "policyWarnings": [],
+    "retryText": "Could not load · en-GB.json (HTTP 429)Retry",
+    "backend": "JSPI",
+    "entry": {
+      "initial": 10,
+      "rule": 1,
+      "extraMs": 1588
+    },
+    "slots": {
+      "liv#1/2etage.sav": "8c73e56f2352d68383108a8039ea100a69e644c54061c63d07e870be725a251d",
+      "liv#1/3rdfloor.sav": "ba345146b4a007e39b426300abcf839f7155f1fba865da87f64599f3b110cc3e",
+      "liv#1/general.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "liv#1/general000.sav": "23645033b1003eeb1686c623670a6b194a7fbf0e99a3b36dcf48a7829724f979",
+      "liv#1/intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "liv#1/level000.sav": "f43380b7c9a409fefded244f2f70114dd12c8c4d61d68971dd6d9292bff97117",
+      "liv#1/liv#1.ubi": "84d3946ce531ffe55b45384561b4afad7e52c3a07c7dd1bcf49a230ee8f4a12f"
+    },
+    "inFlight": [],
+    "waitViolations": [],
+    "total": {
+      "ms": 67223,
+      "requests": 154,
+      "accepted": 147,
+      "refused": 7,
+      "bytes": 83805016,
+      "uniquePacks": 141,
+      "packRequests": 141,
+      "demands": 45
+    },
+    "successfulResponsesVerified": 147,
+    "launcher": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+    "repeatedBinaryRequests": 0,
+    "damaged": [],
+    "trace": "chromium-manual.json.gz"
+  },
+  "firefox-normal": {
+    "platform": "firefox",
+    "scenario": "normal",
+    "version": "1.1.3",
+    "worker": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "steps": [
+      {
+        "label": "chooser",
+        "ms": 1642,
+        "requests": 4,
+        "accepted": 4,
+        "refused": 0,
+        "bytes": 228090,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 7796,
+        "requests": 55,
+        "accepted": 55,
+        "refused": 0,
+        "bytes": 28535699,
+        "uniquePacks": 48,
+        "packRequests": 48,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.2783203125,
+        "frames": 58
+      },
+      {
+        "label": "intro",
+        "ms": 17627,
+        "requests": 109,
+        "accepted": 109,
+        "refused": 0,
+        "bytes": 48928659,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "intro",
+        "state": 9,
+        "p": [
+          107.63903045654297,
+          12.776172637939453,
+          -3.175290107727051
+        ],
+        "peak": 0.29718017578125,
+        "frames": 351
+      },
+      {
+        "label": "bedroom",
+        "ms": 28644,
+        "requests": 109,
+        "accepted": 109,
+        "refused": 0,
+        "bytes": 48928659,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.773252964019775,
+          -1.25279700756073,
+          -0.08799850940704346
+        ],
+        "peak": 0.29718017578125,
+        "frames": 682
+      },
+      {
+        "label": "moved",
+        "ms": 29961,
+        "requests": 109,
+        "accepted": 109,
+        "refused": 0,
+        "bytes": 48928659,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.740931987762451,
+          -0.2525807321071625,
+          -0.08799903094768524
+        ],
+        "peak": 0.29718017578125,
+        "frames": 729
+      },
+      {
+        "label": "portrait-pause",
+        "ms": 30985,
+        "requests": 109,
+        "accepted": 109,
+        "refused": 0,
+        "bytes": 48928659,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 15,
+        "p": [
+          4.734360694885254,
+          0.0643930584192276,
+          -0.08799920976161957
+        ],
+        "peak": 0.32855224609375,
+        "frames": 745
+      },
+      {
+        "label": "saved",
+        "ms": 38067,
+        "requests": 109,
+        "accepted": 109,
+        "refused": 0,
+        "bytes": 48928659,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.32855224609375,
+        "frames": 1001
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 44118,
+        "requests": 115,
+        "accepted": 115,
+        "refused": 0,
+        "bytes": 49728552,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.27789306640625,
+        "frames": 74
+      },
+      {
+        "label": "restored",
+        "ms": 54565,
+        "requests": 115,
+        "accepted": 115,
+        "refused": 0,
+        "bytes": 49728552,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.8205976486206055,
+          -1.2946622371673584,
+          -0.08799846470355988
+        ],
+        "peak": 0.2974853515625,
+        "frames": 441
+      }
+    ],
+    "errors": [],
+    "notices": [],
+    "demands": [],
+    "status": "passed",
+    "profile": "disposable persistent",
+    "browser": "146.0.1",
+    "screenshots": true,
+    "policyWarnings": [],
+    "backend": "Asyncify",
+    "host": "worker",
+    "slots": {
+      "liv#1/general.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "liv#1/general000.sav": "1e43b5ac429187c3ff0b4a9355988a57a7aa19953819074f748d05176e9786d1",
+      "liv#1/intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "liv#1/level000.sav": "adb4800e1a0852a79e62692e3730c937d1ef3fda415983fad4a7fd0320bde5c6",
+      "liv#1/liv#1.ubi": "02e6a7bb6cd8de43001e74b4011c25958c66cb7ed5959058d7609084a8d1ef6e"
+    },
+    "total": {
+      "ms": 54652,
+      "requests": 115,
+      "accepted": 115,
+      "refused": 0,
+      "bytes": 49728552,
+      "uniquePacks": 102,
+      "packRequests": 102,
+      "demands": 0
+    },
+    "successfulResponsesVerified": 115,
+    "launcher": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+    "repeatedBinaryRequests": 0,
+    "damaged": [],
+    "trace": "firefox-normal.json.gz"
+  },
+  "webkit-normal-no-shots": {
+    "platform": "webkit",
+    "scenario": "normal",
+    "version": "1.1.3",
+    "worker": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d",
+    "steps": [
+      {
+        "label": "chooser",
+        "ms": 2049,
+        "requests": 3,
+        "accepted": 3,
+        "refused": 0,
+        "bytes": 227324,
+        "uniquePacks": 0,
+        "packRequests": 0,
+        "demands": 0,
+        "peak": 0,
+        "frames": 0
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 8838,
+        "requests": 55,
+        "accepted": 55,
+        "refused": 0,
+        "bytes": 30184312,
+        "uniquePacks": 49,
+        "packRequests": 49,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.2783203125,
+        "frames": 57
+      },
+      {
+        "label": "intro",
+        "ms": 17243,
+        "requests": 108,
+        "accepted": 108,
+        "refused": 0,
+        "bytes": 48927893,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "intro",
+        "state": 9,
+        "p": [
+          107.63903045654297,
+          12.776172637939453,
+          -3.158742904663086
+        ],
+        "peak": 0.2943115234375,
+        "frames": 312
+      },
+      {
+        "label": "bedroom",
+        "ms": 27443,
+        "requests": 108,
+        "accepted": 108,
+        "refused": 0,
+        "bytes": 48927893,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.807308197021484,
+          -1.325506329536438,
+          -0.08799844980239868
+        ],
+        "peak": 0.2943115234375,
+        "frames": 661
+      },
+      {
+        "label": "moved",
+        "ms": 28738,
+        "requests": 108,
+        "accepted": 108,
+        "refused": 0,
+        "bytes": 48927893,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.761104583740234,
+          0.11897072941064835,
+          -0.08799922466278076
+        ],
+        "peak": 0.2943115234375,
+        "frames": 731
+      },
+      {
+        "label": "portrait-pause",
+        "ms": 29792,
+        "requests": 108,
+        "accepted": 108,
+        "refused": 0,
+        "bytes": 48927893,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 15,
+        "p": [
+          4.761104583740234,
+          0.11897072941064835,
+          -0.08799920976161957
+        ],
+        "peak": 0.33770751953125,
+        "frames": 763
+      },
+      {
+        "label": "saved",
+        "ms": 36386,
+        "requests": 108,
+        "accepted": 108,
+        "refused": 0,
+        "bytes": 48927893,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.34234619140625,
+        "frames": 1031
+      },
+      {
+        "label": "menu-en-GB",
+        "ms": 43650,
+        "requests": 114,
+        "accepted": 114,
+        "refused": 0,
+        "bytes": 49727786,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "marelle_4",
+        "state": 9,
+        "p": [
+          -8.140741348266602,
+          -36.098384857177734,
+          10.864630699157715
+        ],
+        "peak": 0.2783203125,
+        "frames": 67
+      },
+      {
+        "label": "restored",
+        "ms": 53216,
+        "requests": 114,
+        "accepted": 114,
+        "refused": 0,
+        "bytes": 49727786,
+        "uniquePacks": 102,
+        "packRequests": 102,
+        "demands": 0,
+        "scene": "3rdfloor",
+        "state": 9,
+        "p": [
+          4.804841995239258,
+          -1.2491538524627686,
+          -0.08799850940704346
+        ],
+        "peak": 0.28936767578125,
+        "frames": 381
+      }
+    ],
+    "errors": [],
+    "notices": [],
+    "demands": [],
+    "status": "passed",
+    "profile": "disposable persistent",
+    "browser": "26.0",
+    "screenshots": false,
+    "policyWarnings": [],
+    "policy": "default-src 'self'; img-src 'self' data:; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:",
+    "backend": "Asyncify",
+    "host": "page",
+    "slots": {
+      "liv#1/general.sav": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "liv#1/general000.sav": "1e43b5ac429187c3ff0b4a9355988a57a7aa19953819074f748d05176e9786d1",
+      "liv#1/intro.sav": "79585b38568f26761599daf68ebc5d273dc0cd43b47350bed6bfd9b7068a59bc",
+      "liv#1/level000.sav": "1d17ce9405e5e6bd8a8eadeadfb34598a5208e4d8deabab50d6cd86ebbb16c70",
+      "liv#1/liv#1.ubi": "0db006ed7e084e6947e8d13da03f2f8b12cda73951b6b6d0096d0527a3446208"
+    },
+    "total": {
+      "ms": 53231,
+      "requests": 114,
+      "accepted": 114,
+      "refused": 0,
+      "bytes": 49727786,
+      "uniquePacks": 102,
+      "packRequests": 102,
+      "demands": 0
+    },
+    "successfulResponsesVerified": 114,
+    "launcher": "6dd97786acd793bf380601e1054e498ae2f11c69abb60fd04e060f42efd19253",
+    "repeatedBinaryRequests": 0,
+    "damaged": [],
+    "trace": "webkit-normal-no-shots.json.gz"
+  }
+}

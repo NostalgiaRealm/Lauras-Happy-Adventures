@@ -200,6 +200,9 @@ def site_evidence(hosting):
     assert integrity['retained_hashes_checked'] == len(retained)
     assert integrity['retained_bytes'] == sum(meta['size'] for meta in retained.values())
     assert integrity['compatibility'] == coverage(tree)
+    cache = integrity['cacheChecks']
+    assert cache['ok'] and set(cache['protocols']) == {'1.1', '2'}
+    assert cache['sha256'] == hashlib.sha256((root / hosting / 'cache-live.json').read_bytes()).hexdigest()
     return website, integrity
 
 

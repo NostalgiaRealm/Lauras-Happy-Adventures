@@ -6,6 +6,7 @@ import {resolve,dirname,join} from 'node:path';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 import {activeLanguage} from '../parity/language.mjs';
+import {checkSkipLabel} from './overlays.mjs';
 
 const mode=process.argv[2]||'--preflight';
 const production='https://games.nostalgiarealm.com/playmobil_laura/';
@@ -64,8 +65,19 @@ const short=e=>String(e?.message||e).split('\n')[0].replaceAll(process.cwd(),'.'
 
 // Inspect telemetry already exposed by ?debug. Capture peak samples without
 // retaining PCM and pass each scheduled buffer to the actual AudioContext.
-function observe(){
- const q=window.audit={events:[],errors:[],peak:0,buffers:0,bookPeak:0,bookBuffers:0};
+function observe(control){
+ const q=window.audit={events:[],errors:[],peak:0,buffers:0,bookPeak:0,bookBuffers:0,skips:[]};
+ if(control==='Square'){
+  const pad={index:0,buttons:Array.from({length:17},()=>({pressed:false})),axes:[0,0],mapping:'standard'};
+  navigator.getGamepads=()=>[pad];
+ }
+ // Count actual requests at the boundary with the real worker. Observing the
+ // next scene alone would also pass if the line simply ran to completion.
+ const post=Worker.prototype.postMessage;
+ Worker.prototype.postMessage=function(message,...args){
+  if(message?.kind==='skip')q.skips.push(message.token);
+  return post.call(this,message,...args);
+ };
  const start=AudioBufferSourceNode.prototype.start;
  AudioBufferSourceNode.prototype.start=function(...args){
   if(this.buffer && this.context.state==='running'){
@@ -104,10 +116,15 @@ function sounds(){
 }
 
 async function exercise(id){
- const run={id,errors:[],started:new Date().toISOString(),images:[],passed:false};
+ // Spread 2 preferences × 2 F9 states × 3 input methods over the twelve
+ // openings. Keep the same case for the notebook and the intro in each.
+ const index=ids.indexOf(id);
+ const control=['Square','E','tap'][index%3],hidden=!!(Math.floor(index/3)%2),showSkip=index<6;
+ const run={id,control,hidden,showSkip,errors:[],started:new Date().toISOString(),images:[],passed:false};
  report.runs.push(run);
  fs.mkdirSync(join(out,id));
- const context=await browser.newContext({viewport:{width:800,height:600},serviceWorkers:'block',acceptDownloads:false});
+ const context=await browser.newContext({viewport:{width:800,height:600},hasTouch:control==='tap',
+  serviceWorkers:'block',acceptDownloads:false});
  const page=await context.newPage();
  const wait=ms=>page.waitForTimeout(ms);
  const key=async k=>{await page.keyboard.press(k,{delay:120});await wait(190);};
@@ -124,6 +141,23 @@ async function exercise(id){
   assert.deepEqual(await page.evaluate(()=>audit.errors),[]);
   assert.deepEqual(run.errors,[]);
  };
+ const skip=async expected=>{
+  assert.equal(await page.locator('#skip').isVisible(),showSkip&&!hidden);
+  assert.equal(await page.locator('#graphics').isVisible(),!hidden);
+  const before=await page.evaluate(()=>audit.skips.length);
+  if(control==='E')await key('e');
+  else if(control==='tap')await page.touchscreen.tap(400,300);
+  else{
+   const square=down=>page.evaluate(pressed=>navigator.getGamepads()[0].buttons[2].pressed=pressed,down);
+   await square(true);
+   try{await page.waitForFunction(n=>audit.skips.length>n,before,{timeout:4000});}
+   finally{await square(false);}
+  }
+  await wait(100);
+  const sent=await page.evaluate(n=>audit.skips.slice(n),before);
+  assert.equal(sent.length,1,control+' must skip once');
+  assert.match(sent[0],expected);
+ };
  const chooser=async()=>{
   await page.locator('#languages button').first().waitFor({state:'visible'});
   const choices=await page.locator('#languages button').evaluateAll(bs=>bs.map(b=>({id:b.dataset.profile,lang:b.lang,label:b.textContent})));
@@ -135,7 +169,7 @@ async function exercise(id){
  page.on('requestfailed',r=>run.errors.push((r.failure()?.errorText||'Request failed')+' '+r.url()));
  page.on('crash',()=>run.errors.push('Page crashed'));
  try{
-  await page.addInitScript(observe);
+  await page.addInitScript(observe,control);
   const response=await page.goto(url+'?debug',{timeout:90000});
   assert.equal(response.status(),200);
   assert.equal(page.url(),url+'?debug');
@@ -162,37 +196,49 @@ async function exercise(id){
     const el=id=>document.getElementById(id);
     return {locale:el('settings').lang,scale:el('scale-label').textContent,resolution:el('resolution-label').textContent,
       samples:[...el('samples').options].map(o=>+o.value),steps:[+el('scale').min,+el('scale').max,+el('scale').step],
-      actual:el('actual').value,fps:el('fps-label').textContent,enabled:el('show-fps').checked};
+      actual:el('actual').value,fps:el('fps-label').textContent,enabled:el('show-fps').checked,
+      skip:el('skip-label').textContent,showSkip:el('show-skip').checked};
   });
   const localeId=id.replace(/-p3$/,'');
   const labelByLanguage={nl:'Renderschaal',en:'Render scale',fr:'Échelle du rendu',de:'Skalierung',it:'Scala di rendering',es:'Escala',pt:'Escala de imagem'};
   assert.equal(run.settings.locale,localeId);
   assert.equal(run.settings.scale,labelByLanguage[localeId.split('-')[0]]);
   assert.equal(run.settings.enabled,false);
+  assert.equal(run.settings.showSkip,true);
+  checkSkipLabel(localeId,run.settings.skip);
   assert.equal(run.settings.fps,({nl:'FPS-teller tonen',en:'Show FPS counter',fr:'Afficher les FPS',
     de:'FPS-Zähler anzeigen',it:'Mostra contatore FPS',es:'Mostrar contador de FPS',pt:'Mostrar contador de FPS'})[localeId.split('-')[0]]);
   assert.deepEqual(run.settings.samples,[0,2,4,8]);assert.deepEqual(run.settings.steps,[.25,5,.25]);
   await page.locator('#show-fps').check();
+  await page.locator('#show-skip').setChecked(showSkip);
   await shot('settings');await page.locator('#settings .close').click();
-  await key('F9');assert.ok(await page.locator('#graphics').isHidden());
   await page.waitForFunction(()=>/^[1-9]\d* FPS$/.test(document.getElementById('fps').value));
   assert.ok(await page.locator('#fps').isVisible());
   run.fps=await page.locator('#fps').textContent();
-  await key('F9');assert.ok(await page.locator('#graphics').isVisible());
+  await key('F9');assert.ok(await page.locator('#graphics').isHidden());
+  assert.ok(await page.locator('#fps').isHidden());
+  if(!hidden)await key('F9');
+  assert.equal(await page.locator('#fps').isVisible(),!hidden);
   await key('Enter');await state('marelle_4',19);
   await until(()=>audit.token?.startsWith('dialogue-')&&audit.bookPeak>0.01);
   run.notebook=await worker.evaluate(sounds);
   assert.ok(run.notebook.some(c=>c.id==='002f0009'&&c.channel===4),'No spoken notebook cue');
   await wait(640);await shot('book');
-  await key('e');await until(()=>!audit.token);
+  await skip(/^dialogue-/);await until(()=>!audit.token);
   await key('Enter');await until(()=>audit.editing);
   for(const letter of 'liv')await key(letter);
   await until(()=>audit.name?.toLowerCase()==='liv');
   await key('Enter');await state('intro',9);
   await until(()=>audit.token==='intro');
   await wait(1350);await shot('intro');
-  await key('e');await state('3rdfloor',9);
+  await skip(/^intro$/);await state('3rdfloor',9);
   await wait(7000);await shot('bedroom');
+  assert.equal(await page.locator('#fps').isVisible(),!hidden);
+  if(hidden)await key('F9');
+  assert.ok(await page.locator('#fps').isVisible());
+  assert.ok(await page.locator('#graphics').isVisible());
+  assert.ok(await page.evaluate(show=>!!document.querySelector('#skip').getClientRects().length===(show&&!!audit.token),showSkip));
+  assert.equal(await page.locator('#show-skip').isChecked(),showSkip);
   await key('Escape');await state('3rdfloor',15,18000);
   await wait(450);await shot('pause');
   await key('Enter');await state('3rdfloor',9,18000);
@@ -202,6 +248,7 @@ async function exercise(id){
   await page.locator('#home').click();await chooser();
   run.returned=true;
   const final=await page.evaluate(()=>window.audit);
+  assert.equal(final.skips.length,2);
   assert.ok(final.exit,'Home returned without a normal worker exit');
   assert.ok(final.engine && final.bookBuffers>0 && final.bookPeak>0.01);
   assert.deepEqual(final.errors,[]);assert.deepEqual(run.errors,[]);

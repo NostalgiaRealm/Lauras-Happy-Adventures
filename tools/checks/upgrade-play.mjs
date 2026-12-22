@@ -74,7 +74,7 @@ function observe() {
       if(duration>0)queueMicrotask(()=>{
         const fps=document.querySelector('#fps');
         window.readings.push({frames:d.frames,expected:Math.round(d.intervals.length*1000/duration)+' FPS',
-          actual:fps.value,hidden:fps.hidden,cogHidden:document.querySelector('#graphics').hidden});
+          actual:fps.value,hidden:!fps.getClientRects().length,cogHidden:!document.querySelector('#graphics').getClientRects().length});
       });
     }
     if(['state','skip','ready','error'].includes(d.kind)) {
@@ -222,8 +222,8 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
       await page.locator('#resolution').selectOption('360');
       await page.locator('#settings .close').click();
     }
-    if (build.version==='1.1.2') {
-      const expected=report.sessions.at(-2)?.version==='1.1.2';
+    if (build.version==='1.1.3') {
+      const expected=report.sessions.at(-2)?.version==='1.1.3';
       await page.locator('#graphics').click();
       if(!expected) {
         const slider=page.locator('#scale'), reset=page.locator('#scale-reset');
@@ -242,6 +242,9 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
         assert.equal(await slider.inputValue(),'1');
         trace('scale reset',{box,setting:await slider.inputValue()});
       }
+      const showSkip=page.locator('#show-skip');
+      assert.equal(await showSkip.isChecked(),!expected,'Skip preference on launch');
+      if(!expected)await showSkip.uncheck();
       const toggle=page.locator('#show-fps');
       assert.equal(await toggle.isChecked(),expected,'FPS preference on launch');
       if(!expected)await toggle.check();
@@ -249,7 +252,10 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
       result.counter=expected?'restored':'enabled';
     }
     result.setting=await page.evaluate(()=>JSON.parse(localStorage.getItem('laura.display.v1')));
-    if(result.counter)assert.equal(result.setting.fps,true);
+    if(result.counter){
+      assert.equal(result.setting.fps,true);
+      assert.equal(result.setting.showSkip,false);
+    }
     assert.equal(result.setting?.height,360);
     await page.locator('#languages [data-profile="en-GB"]').click();
     await scene('marelle_4');
@@ -274,9 +280,9 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
         return window.readings.length>current && latest?.cogHidden===hidden;
       },{current,hidden},{timeout:6500});
       const sample=await page.evaluate(()=>window.readings.at(-1));
-      assert.equal(sample.hidden,false);
+      assert.equal(sample.hidden,hidden);
       assert.equal(sample.actual,sample.expected);
-      assert.equal(await page.locator('#fps').isVisible(),true);
+      assert.equal(await page.locator('#fps').isVisible(),!hidden);
       assert.equal(await page.locator('#graphics').isVisible(),!hidden);
       if(readings.length)assert(sample.frames>readings.at(-1).frames);
       readings.push(sample);
@@ -305,6 +311,7 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
     await press('Enter');
     await scene('intro');
     await until(()=>token==='intro','intro starts',8000);
+    if(result.counter)assert.ok(await page.locator('#skip').isHidden());
     await wait(1200);await press('e');
     await scene('3rdfloor');
     await skip(3100);await action('settle:21000');

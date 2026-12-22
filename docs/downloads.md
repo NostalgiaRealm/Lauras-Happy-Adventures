@@ -10,7 +10,13 @@ The game prints a waiting message in the current language on HTTP 429 or 503, re
 
 The application fetches whole objects. An unsolicited partial response, HTML in place of data, inconsistent length or invalid gzip data fails validation. In secure contexts it also checks the worker digest, SHA-256 names of binary objects and the decoded engine hashes. A stale or damaged success response gets a fresh request. The separate range fixture checks start, end, object size and returned byte count. Browser caching is allowed for validated content-addressed binaries. Disk access and cache retention remain under browser control.
 
-## Loopback results
+## 1.1.3 loopback retest
+
+The [request traces](../evidence/checks/v1.1.3/web/results.json) cover five disposable persistent profiles. Three Chromium runs reached the next floor and saved. The first recovered automatically after three refusals. The second needed [Retry](../evidence/checks/v1.1.3/web/chromium-manual-waiting.png) after seven refusals. The third recovered from a failed worker launch, two obsolete indexes, a missing pack and a rejected range. Together they verified 440 successful responses against the release files. Firefox verified 115 responses and WebKit verified 114. Both reopened the saved game. None of these five sessions transferred a successful pack twice. The WebKit test used event and storage assertions with screenshots disabled. The refusal cases ran only on a local server.
+
+F9 can hide the waiting notice and the Retry prompt. Press F9 or R3 or hold two fingers on the screen to see the prompt again. The [overlay test](../tools/checks/overlays.mjs) exercises this state separately from the real network runs.
+
+## 1.1.2 loopback results
 
 The [stale-response route](../tools/checks/web-route.mjs) starts with a rejected Worker constructor. Home returned to all twelve choices. Selecting UK English again loaded a 1.1.1 edition index and an outdated engine index from the test server. The game rejected both valid JSON files because their content differed from the hashes built into the new worker. It requested current indexes and bypassed an HTTP 404 and 416 marked immutable. The player reached the second floor and saved. The server recorded 151 requests, including 141 different successful binary transfers and no duplicate successful pack. To repeat, set `PREVIOUS_DIST` to a 1.1.1 export and run `PERSISTENT=1 node tools/checks/web-route.mjs chromium stale`.
 
@@ -51,6 +57,6 @@ One Chromium disk-cache attempt sent Down after 6.2 seconds while the bedroom ca
 
 ## Reproduction
 
-Run `node tools/checks/web-route.mjs chromium clean` from the project root with a built export, Playwright and an isolated display and audio sink. The script starts a private loopback server and a new test profile. Replace clean with rate, seconds, date, damaged, deferred, worker or manual to test one fault scenario. Use switch for the sequence of editions. Set PERSISTENT=1 to use a disposable profile with a disk cache. Set OUT to a separate local results directory for each run. Pass a third argument pointing to an unmodified 1.1.1 dist directory for the older comparison. Use the normal scenario with chromium, firefox and webkit for pause, save, return and restore.
+Run `node tools/checks/web-route.mjs chromium clean` from the project root with a built export, Playwright and an isolated display and audio sink. The script starts a private loopback server and a new test profile. Replace clean with rate, seconds, date, damaged, deferred, worker or manual to test one fault scenario. Use switch for the sequence of editions. Set PERSISTENT=1 to use a disposable profile with a disk cache. Set OUT to a separate local results directory for each run. Pass a third argument pointing to an unmodified 1.1.1 dist directory for the historical failure comparison. For the stale index regression, put this export at `work/v113/stale-111/dist` or set `PREVIOUS_DIST` and the report’s `--previous` option. Only this negative control uses an older manifest. The ordinary upgrade checks use the immediately previous release. The 1.1.2 and 1.1.3 engine and edition indexes are byte-identical. Use the normal scenario with chromium, firefox and webkit for pause, save, return and restore.
 
 Keep any real player profile closed to these tools. For the release tests a private Xvfb screen, null audio sink, software graphics and two logical CPUs were used. Match the WebKit system libraries to the Playwright browser revision. The script runs under stock Node and the locked Playwright version.

@@ -1,6 +1,6 @@
 """Audit loopback traces and keep only release checks and measurements.
 
-Usage: python3 tools/checks/web-report.py work/v112/{old-chromium-*,chromium-*,firefox-normal,webkit-normal}
+Usage: python3 tools/checks/web-report.py work/v113/{old-chromium-*,chromium-*,firefox-normal,webkit-normal}
 Each directory must contain the result.json and requests.json from web-route.mjs.
 No profile or save is copied.
 """
@@ -14,7 +14,7 @@ import shutil
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('paths', nargs='+', type=Path)
-parser.add_argument('--previous', type=Path, default=Path('work/v112/baseline/dist'))
+parser.add_argument('--previous', type=Path, default=Path('work/v113/stale-111/dist'))
 parser.add_argument('--candidate', type=Path, default=Path('dist'))
 args = parser.parse_args()
 version = json.loads(Path('package.json').read_text())['version']

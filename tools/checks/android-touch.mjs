@@ -36,7 +36,7 @@ async function install(){
 }
 const selectors = {
  p3:'#languages [lang="en-GB-x-p3"]',
- en:'#languages [lang="en-GB"]', full:'#full', skip:'#skip', settings:'#graphics',fps:'#show-fps',
+ en:'#languages [lang="en-GB"]', full:'#full', skip:'#skip', settings:'#graphics',fps:'#show-fps',showSkip:'#show-skip',
  stick:'#stick', dismiss:'#settings .close', cogcheck:'#show-cog', resetScale:'#scale-reset', slider:'#scale', surface:'#surface canvas', home:'#home',
 };
 async function point(item,x=.5,y=.5,id=1){
@@ -84,7 +84,9 @@ async function report(name){
   }
   return {...route,css:[innerWidth,innerHeight],dpr:devicePixelRatio,fullscreen:!!document.fullscreenElement,
    canvas:document.querySelector('canvas')?.getBoundingClientRect().toJSON(),
-   fps:document.querySelector('#fps:not([hidden])')?.value,
+   overlaysHidden:document.documentElement.classList.contains('overlays-hidden'),
+   showSkip:document.querySelector('#show-skip').checked,
+   fps:document.querySelector('#fps').getClientRects().length?document.querySelector('#fps').value:null,
    status:document.querySelector('#status:not([hidden])')?.textContent,visible,errors};
  });
  r.browser=browser.version();
@@ -121,6 +123,38 @@ try {
    await waitForScale();
    assert.notEqual(await page.locator('#scale').inputValue(),'1');
    await tap('dismiss');
+  } else if(action==='skip-option'){
+   await tap('settings');
+   const field=page.locator('#show-skip');
+   const enabled=arg==='on';
+   if(await field.isChecked()!==enabled){
+    await field.scrollIntoViewIfNeeded();
+    await tap('showSkip');
+   }
+   assert.equal(await field.isChecked(),enabled);
+   await tap('dismiss');
+   assert.equal(await page.evaluate(()=>JSON.parse(localStorage['laura.display.v1']).showSkip),enabled);
+   assert.equal(await page.locator('#skip').isVisible(),enabled&&await page.evaluate(()=>!!route.token));
+  } else if(action==='F9'){
+   const hidden=await page.evaluate(()=>document.documentElement.classList.contains('overlays-hidden'));
+   await page.keyboard.press('F9');
+   await wait(200);
+   assert.equal(await page.locator('#toolbar').isVisible(),hidden);
+   if(!hidden)for(const id of ['fps','skip','touch','settings','network','status']){
+    assert.ok(await page.locator('#'+id).isHidden(),id);
+   }
+  } else if(action==='restore-controls'){
+   assert.ok(await page.locator('#toolbar').isHidden());
+   const before=await page.evaluate(()=>route.token);
+   const p=await point('surface',.3,.5,1),q=await point('surface',.7,.5,2);
+   await touch('touchStart',p);
+   await wait(70);
+   await touch('touchStart',p,q);
+   await wait(800);
+   await touch('touchEnd');
+   await wait(250);
+   assert.ok(await page.locator('#toolbar').isVisible());
+   if(before==='intro')assert.equal(await page.evaluate(()=>route.token),before);
   } else if(action==='counter'){
    await tap('settings');
    const checkbox=page.locator('#show-fps'),enabled=!(await checkbox.isChecked());
