@@ -26,6 +26,10 @@ export function payload(response, bytes, size, offset=0, length=size) {
   return size==null || length===size ? bytes : bytes.subarray(offset,offset+length);
 }
 
+// A body that ends early, or a connection that breaks while it arrives, waits
+// and is requested again like a refusal.
+class CutShort extends Error {}
+
 export class Downloads {
   constructor(report, {clock=Date.now, delay=sleep, request=(url,options)=>fetch(url,options)}={}) {
     this.report=report;
@@ -81,7 +85,12 @@ export class Downloads {
           response.body?.cancel().catch(()=>{});
           throw Error('HTTP '+response.status);
         }
-        const data=payload(response,new Uint8Array(await response.arrayBuffer()),size);
+        const body=new Uint8Array(await response.arrayBuffer().catch(error=>{
+          throw error instanceof TypeError ? new CutShort(error.message) : error;
+        }));
+        const announced=response.headers.get('Content-Encoding') ? null : response.headers.get('Content-Length');
+        if(body.length<(size??Number(announced)))throw new CutShort('Incomplete download');
+        const data=payload(response,body,size);
         if (digest && globalThis.crypto?.subtle) {
           const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',data));
           if (Array.from(hash,n=>n.toString(16).padStart(2,'0')).join('')!==digest)
@@ -91,7 +100,7 @@ export class Downloads {
       } catch(error) {
         if(!this.report)throw error;
         const status=response?.status||0;
-        const transient=!status || error.name==='TimeoutError' || [429,503,502,504,408].includes(status);
+        const transient=!status || error instanceof CutShort || error.name==='TimeoutError' || [429,503,502,504,408].includes(status);
         const info={name,status,background,manual:false};
         // A burst of refusals counts as one cooldown. All callers wait for
         // the latest Retry-After, including a foreground read during prefetch.
