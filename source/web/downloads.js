@@ -94,7 +94,8 @@ export class Downloads {
         if (digest && globalThis.crypto?.subtle) {
           const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',data));
           if (Array.from(hash,n=>n.toString(16).padStart(2,'0')).join('')!==digest)
-            throw Error('Digest mismatch');
+            // Without a known length a body that ended early only shows here.
+            throw size==null && !announced ? new CutShort('Incomplete download') : Error('Digest mismatch');
         }
         return await decode(data);
       } catch(error) {
