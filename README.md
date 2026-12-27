@@ -1,10 +1,10 @@
 # Laura’s Happy Adventures
 
-Version **1.1.3** adds a saved **Show skip button** setting. Press **F9** for a clear view of Laura’s world. Her original menus, dialogue, captions and inventory stay available. The [previous update](docs/release-1.1.2.md) fixed crystal pickups during saves, improved sound recovery and added automatic download retries.
+Version **1.1.4** waits and asks again by itself when a download ends early. The game itself is the same as in 1.1.3, which added a saved **Show skip button** setting. Press **F9** for a clear view of Laura’s world. Her original menus, dialogue, captions and inventory stay available. [Version 1.1.2](docs/release-1.1.2.md) fixed crystal pickups during saves, improved sound recovery and added automatic download retries.
 
-The [release notes](docs/release-1.1.3.md) describe this update. The [functional report](docs/functional-parity.md) separates representative play in this version from earlier comparisons with the original. Those comparisons included all eleven locations across twelve editions, six fresh playthroughs, six continuations from earned saves and 14 ending comparisons. Some lines could only be tested directly. Native Windows and macOS launches and physical controllers and phones remain unverified.
+The [release notes](docs/release-1.1.4.md) describe this update. The [functional report](docs/functional-parity.md) separates representative play in this version from earlier comparisons with the original. Those comparisons included all eleven locations across twelve editions, six fresh playthroughs, six continuations from earned saves and 14 ending comparisons. Some lines could only be tested directly. Native Windows and macOS launches and physical controllers and phones remain unverified.
 
-[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.3) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.3)
+[Play in your browser](https://games.nostalgiarealm.com/playmobil_laura/) · [Download from GitHub](https://github.com/NostalgiaRealm/Lauras-Happy-Adventures/releases/tag/v1.1.4) · [Download from GitLab](https://gitlab.com/Nostalgia_Realm/Lauras-Happy-Adventures/-/releases/v1.1.4)
 
 This port runs the 1999 Playmobil PC adventure in a browser and in offline applications for Windows, Linux and macOS. Find the diamond, explore the house and help Laura’s family. The original OpenSpace scripts, character movement, conversations, puzzles, sound, inventory, saves and eleven locations are included.
 

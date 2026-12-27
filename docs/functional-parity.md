@@ -1038,4 +1038,4 @@ The observer initially tried to attach to a stale worker while the game was reop
 - Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
 - In the game: `tools/checks/web-route.mjs chromium normal` with every fifth data answer cut in half (25 answers, local server) played, saved and restored. The `rate` route passed as well.
 - Second round, start-up files: The first check used one data file only and missed this. A file without a known length whose hash is wrong now counts as cut and is asked for again. Check: the first answer of every whole data file was cut half-way without a length, or refused with 429 or 503 (Chromium), or the connection was broken (Chromium and Firefox). The port asked for each again by itself and started. Cut answers were tested in Playwright Chromium, Firefox and WebKit. Local server. Desktop, Android and an update from the released version were not tested.
-- Not released yet.
+- Released in 1.1.4.

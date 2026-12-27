@@ -222,8 +222,8 @@ export async function play({url,pin,build,folder,profile,label,report,flush,stag
       await page.locator('#resolution').selectOption('360');
       await page.locator('#settings .close').click();
     }
-    if (build.version==='1.1.3') {
-      const expected=report.sessions.at(-2)?.version==='1.1.3';
+    if (build.version==='1.1.4') {
+      const expected=report.sessions.at(-2)?.version==='1.1.4';
       await page.locator('#graphics').click();
       if(!expected) {
         const slider=page.locator('#scale'), reset=page.locator('#scale-reset');

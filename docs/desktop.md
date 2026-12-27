@@ -32,11 +32,11 @@ npm run build
 npm --prefix desktop ci --prefer-offline --no-audit --no-fund
 npm --prefix desktop test
 npm --prefix desktop run package
-(cd release/1.1.3 && sha256sum --check SHA256SUMS.txt)
+(cd release/1.1.4 && sha256sum --check SHA256SUMS.txt)
 python3 tools/desktop/archives.py --release
 ```
 
-If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.3. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
+If the browser release candidate already exists in dist, run only the desktop commands and checksum check against that exact build. To inspect unpacked outputs without creating release archives, append `-- --dir` to the package command. To rebuild one platform privately, append `-- --win`, `-- --linux`, `-- --mac --x64` or `-- --mac --arm64`. Only a full build stages all four archives together under release/1.1.4. The optional `--reuse` argument verifies and reuses an existing frozen runtime. No command here publishes to a remote.
 
 The [build script](../tools/desktop/build.mjs) follows the local Barbie Paardrijclub packaging approach. It freezes the browser output in work/desktop-runtime, hashes every file and checks that all twelve language profiles resolve to the right [WebAssembly families](engines.md), compressed game blocks and virtual file ranges. It verifies the byte ranges and compares dist before staging the release. The wrapper is packaged in app.asar. Its only code is main.mjs, protocol.mjs and wine.mjs. The runtime sits outside that archive in resources/game/playmobil_laura. Icons are sampled from the original Laura icon.
 

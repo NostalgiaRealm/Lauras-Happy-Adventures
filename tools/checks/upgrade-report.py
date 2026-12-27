@@ -15,10 +15,10 @@ mode.add_argument('--rehearsal', action='store_true', help='Keep the preliminary
 args = parser.parse_args()
 assert args.source.resolve().is_relative_to(Path('work').resolve())
 side = 'live' if args.live else 'rehearsal' if args.rehearsal else 'local'
-folder = Path('evidence/hosting/v1.1.3') / ('upgrade-' + side)
+folder = Path('evidence/hosting/v1.1.4') / ('upgrade-' + side)
 folder.mkdir(parents=True, exist_ok=True)
-baseline = Path('evidence/desktop/v1.1.2/runtime.json')
-candidate = Path('evidence/desktop/v1.1.3/runtime.json')
+baseline = Path('evidence/desktop/v1.1.3/runtime.json')
+candidate = Path('evidence/desktop/v1.1.4/runtime.json')
 summary = {}
 digests = set()
 
@@ -50,7 +50,7 @@ for case in (['prepare', 'open', 'clean'] if args.live else ['ranges', 'returnin
     if case == 'ranges':
         errors = report['errorCaching']
         assert [(r['version'], r['status']) for r in errors] == [
-            (v, code) for v in ('1.1.2', '1.1.3') for code in (404, 416)]
+            (v, code) for v in ('1.1.3', '1.1.4') for code in (404, 416)]
         assert all(r['cacheControl'] == 'no-store' for r in errors)
     name = 'returning' if case == 'prepare' else case
     row = summary[name] = {k: v for k, v in report.items()
@@ -59,8 +59,8 @@ for case in (['prepare', 'open', 'clean'] if args.live else ['ranges', 'returnin
                                     'errorCaching')}
     row['sessions'] = []
     for session in report['sessions']:
-        assert session['version'] in ('1.1.2', '1.1.3')
-        current = session['version'] == '1.1.3'
+        assert session['version'] in ('1.1.3', '1.1.4')
+        current = session['version'] == '1.1.4'
         source = candidate if current else baseline
         # The worker may come from disk on either side. Match actual bytes
         # to both manifests even when a release only changes the UI bundle.
