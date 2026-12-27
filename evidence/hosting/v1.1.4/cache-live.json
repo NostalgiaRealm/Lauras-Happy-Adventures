@@ -1,0 +1,6438 @@
+{
+  "version": "1.1.4",
+  "manifest": "d2cd7ec92eba29d97a6bb85e77a3282f3eadee10b6b7bed72a8e37386f0ff8e4",
+  "utc": "2026-12-27T05:40:17.085Z",
+  "stage": false,
+  "protocols": [
+    "1.1",
+    "2"
+  ],
+  "samples": [
+    {
+      "name": "index.html",
+      "missing": "laura-missing.html",
+      "legacy": false,
+      "size": 3744,
+      "sha256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "name": "source/web/main.js",
+      "missing": "source/web/laura-missing.js",
+      "legacy": false,
+      "size": 40938,
+      "sha256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5"
+    },
+    {
+      "name": "source/web/worker.js",
+      "missing": "source/web/laura-missing.js",
+      "legacy": false,
+      "size": 212820,
+      "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+    },
+    {
+      "name": "source/web/game.css",
+      "missing": "source/web/laura-missing.css",
+      "legacy": false,
+      "size": 183036,
+      "sha256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "name": "game/engines.json",
+      "missing": "game/laura-missing.json",
+      "legacy": false,
+      "size": 2770,
+      "sha256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "name": "assets/editions/en-GB.json",
+      "missing": "assets/editions/zz-ZZ.json",
+      "legacy": false,
+      "size": 357371,
+      "sha256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "name": "assets/editions/en-GB-p3.json",
+      "missing": "assets/editions/zz-ZZ-p3.json",
+      "legacy": false,
+      "size": 471325,
+      "sha256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "name": "media/laura.ico",
+      "missing": "media/laura-missing.ico",
+      "legacy": false,
+      "size": 766,
+      "sha256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "name": "assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "missing": "assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": false,
+      "size": 597,
+      "sha256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "name": "game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "missing": "game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": false,
+      "size": 11844,
+      "sha256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "name": "assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "missing": "assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": true,
+      "size": 578,
+      "sha256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f"
+    },
+    {
+      "name": "game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "missing": "game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "legacy": true,
+      "size": 11778,
+      "sha256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/laura-missing.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=3744-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1407,
+      "wireSHA256": "9a0942c4e28699aa55aeec30658e78ce9c9db1da0acc44719f7e3a0e0c2eed96",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/laura-missing.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=1407-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1407,
+      "wireSHA256": "9a0942c4e28699aa55aeec30658e78ce9c9db1da0acc44719f7e3a0e0c2eed96",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "40938"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 40938,
+      "wireSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/40938"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26",
+      "decodedBytes": 496,
+      "decodedSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=40938-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */40938"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 15119,
+      "wireSHA256": "7fe813ea6f297aaf0f88baefb9021682e037b1c5e95fa39705ff2169482205b0",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=15119-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 15119,
+      "wireSHA256": "7fe813ea6f297aaf0f88baefb9021682e037b1c5e95fa39705ff2169482205b0",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "212820"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 212820,
+      "wireSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/212820"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba",
+      "decodedBytes": 496,
+      "decodedSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=212820-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */212820"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 74400,
+      "wireSHA256": "2b4fe443b59a53933f3ab51593766b4e738f07d847a5d28dbaee56023ac7c86e",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=74400-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 74400,
+      "wireSHA256": "2b4fe443b59a53933f3ab51593766b4e738f07d847a5d28dbaee56023ac7c86e",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "content-length": [
+          "183036"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 183036,
+      "wireSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/183036"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5",
+      "decodedBytes": 496,
+      "decodedSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=183036-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */183036"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 133331,
+      "wireSHA256": "4cff6b0f7373a249e8672e87fc81560d7554c096b7a461fa051f02e0638b4d6f",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=133331-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 133331,
+      "wireSHA256": "4cff6b0f7373a249e8672e87fc81560d7554c096b7a461fa051f02e0638b4d6f",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "2770"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 2770,
+      "wireSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/2770"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f",
+      "decodedBytes": 496,
+      "decodedSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/laura-missing.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=2770-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */2770"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1384,
+      "wireSHA256": "96c456ef76dbc05d0f4cf0e9638599c76f29dcfafeb10c52869e9e70f86cdcc2",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/laura-missing.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=1384-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1384,
+      "wireSHA256": "96c456ef76dbc05d0f4cf0e9638599c76f29dcfafeb10c52869e9e70f86cdcc2",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "357371"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 357371,
+      "wireSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/357371"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17",
+      "decodedBytes": 496,
+      "decodedSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=357371-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */357371"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 105264,
+      "wireSHA256": "d279cccad32589e652ba75612e028984728df5b944cb5206090503ee9e9ec934",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=105264-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 105264,
+      "wireSHA256": "d279cccad32589e652ba75612e028984728df5b944cb5206090503ee9e9ec934",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "471325"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 471325,
+      "wireSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/471325"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4",
+      "decodedBytes": 496,
+      "decodedSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=471325-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */471325"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 143443,
+      "wireSHA256": "8741b49988671ad52333b1d824c57dddc5a93cd8c33e559535f3648c7ac1d86b",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=143443-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 143443,
+      "wireSHA256": "8741b49988671ad52333b1d824c57dddc5a93cd8c33e559535f3648c7ac1d86b",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "766"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura-missing.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "766"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura-missing.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "597"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "597"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11844"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11844"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "578"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 578,
+      "wireSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f",
+      "decodedBytes": 578,
+      "decodedSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/578"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6",
+      "decodedBytes": 496,
+      "decodedSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=578-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */578"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "578"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 578,
+      "wireSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f",
+      "decodedBytes": 578,
+      "decodedSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/578"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6",
+      "decodedBytes": 496,
+      "decodedSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=578-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */578"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11778"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11778,
+      "wireSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a",
+      "decodedBytes": 11778,
+      "decodedSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11778"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2",
+      "decodedBytes": 496,
+      "decodedSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "identity",
+      "range": "bytes=11778-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11778"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11778"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11778,
+      "wireSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a",
+      "decodedBytes": 11778,
+      "decodedSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11778"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2",
+      "decodedBytes": 496,
+      "decodedSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "1.1",
+      "accept": "gzip",
+      "range": "bytes=11778-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11778"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/laura-missing.html",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=3744-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 3744,
+      "wireSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1407,
+      "wireSHA256": "9a0942c4e28699aa55aeec30658e78ce9c9db1da0acc44719f7e3a0e0c2eed96",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/laura-missing.html",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/index.html",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=1407-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1407,
+      "wireSHA256": "9a0942c4e28699aa55aeec30658e78ce9c9db1da0acc44719f7e3a0e0c2eed96",
+      "decodedBytes": 3744,
+      "decodedSHA256": "c534353b63272cd6fbeff0d5eeafc583a04f6657d817fc72cd4aec85f5b388b5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "40938"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 40938,
+      "wireSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/40938"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26",
+      "decodedBytes": 496,
+      "decodedSHA256": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=40938-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */40938"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 15119,
+      "wireSHA256": "7fe813ea6f297aaf0f88baefb9021682e037b1c5e95fa39705ff2169482205b0",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/main.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=15119-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-9fea\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 15119,
+      "wireSHA256": "7fe813ea6f297aaf0f88baefb9021682e037b1c5e95fa39705ff2169482205b0",
+      "decodedBytes": 40938,
+      "decodedSHA256": "479f5cf489eacab9f19179deb46bbd569af79992f07118a0b3822c8554472fe5",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "212820"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 212820,
+      "wireSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/212820"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba",
+      "decodedBytes": 496,
+      "decodedSHA256": "3f9e911d3f50158a02991848491b8f418415db2948fe35315ee744e283f504ba"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=212820-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */212820"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 74400,
+      "wireSHA256": "2b4fe443b59a53933f3ab51593766b4e738f07d847a5d28dbaee56023ac7c86e",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/worker.js",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=74400-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/javascript"
+        ],
+        "last-modified": [
+          "Sun, 27 Dec 2026 05:04:45 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b309c6d-33f54\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 74400,
+      "wireSHA256": "2b4fe443b59a53933f3ab51593766b4e738f07d847a5d28dbaee56023ac7c86e",
+      "decodedBytes": 212820,
+      "decodedSHA256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "content-length": [
+          "183036"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 183036,
+      "wireSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/183036"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5",
+      "decodedBytes": 496,
+      "decodedSHA256": "cd3e33d8fb46fd849d0303ccd181c4c3e746b7017c22d24f8555ca8c64f962f5"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=183036-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */183036"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 133331,
+      "wireSHA256": "4cff6b0f7373a249e8672e87fc81560d7554c096b7a461fa051f02e0638b4d6f",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/laura-missing.css",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/source/web/game.css",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=133331-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "text/css"
+        ],
+        "last-modified": [
+          "Tue, 22 Dec 2026 00:32:58 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29c53a-2cafc\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 133331,
+      "wireSHA256": "4cff6b0f7373a249e8672e87fc81560d7554c096b7a461fa051f02e0638b4d6f",
+      "decodedBytes": 183036,
+      "decodedSHA256": "8d02526799ca14b7b8e512901bfa6ae946c5c74b2e2a08e8317f24d2920a7c5e",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "2770"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 2770,
+      "wireSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/2770"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f",
+      "decodedBytes": 496,
+      "decodedSHA256": "c8e5c58aa67a7bf1a141f5b264cb3a657c72c40e23893aa18b4c30e715528c9f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/laura-missing.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=2770-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */2770"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1384,
+      "wireSHA256": "96c456ef76dbc05d0f4cf0e9638599c76f29dcfafeb10c52869e9e70f86cdcc2",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/laura-missing.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/engines.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=1384-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-ad2\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 1384,
+      "wireSHA256": "96c456ef76dbc05d0f4cf0e9638599c76f29dcfafeb10c52869e9e70f86cdcc2",
+      "decodedBytes": 2770,
+      "decodedSHA256": "6cc8132384b57f6fcfc39ff67173640e4563af80ec9333e50ddbc783b4ef306e",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "357371"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 357371,
+      "wireSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/357371"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17",
+      "decodedBytes": 496,
+      "decodedSHA256": "24e0d7a049f5b7b6bb610e92c69f31cba8535645f740ad241a4437ff75588a17"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=357371-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */357371"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 105264,
+      "wireSHA256": "d279cccad32589e652ba75612e028984728df5b944cb5206090503ee9e9ec934",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=105264-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-573fb\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 105264,
+      "wireSHA256": "d279cccad32589e652ba75612e028984728df5b944cb5206090503ee9e9ec934",
+      "decodedBytes": 357371,
+      "decodedSHA256": "847a4f5f61252ce8e1776de073b007e014eac48fcb4d3e33505e9464d9714eec",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "471325"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 471325,
+      "wireSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/471325"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4",
+      "decodedBytes": 496,
+      "decodedSHA256": "02897f2c8d70d8dbac2d0fce9e87160d98e0200ca5491a550e1ca2f5082befc4"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=471325-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */471325"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 143443,
+      "wireSHA256": "8741b49988671ad52333b1d824c57dddc5a93cd8c33e559535f3648c7ac1d86b",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/zz-ZZ-p3.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/editions/en-GB-p3.json",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=143443-",
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/json"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "vary": [
+          "Accept-Encoding"
+        ],
+        "etag": [
+          "W/\"6b29a420-7311d\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 143443,
+      "wireSHA256": "8741b49988671ad52333b1d824c57dddc5a93cd8c33e559535f3648c7ac1d86b",
+      "decodedBytes": 471325,
+      "decodedSHA256": "ac2aa821bd22800385aa950c989da2c23c9759615120a1ce38ae6f6c05dc6e59",
+      "fallback": "complete response, range ignored"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "766"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura-missing.ico",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "766"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 766,
+      "wireSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb",
+      "decodedBytes": 766,
+      "decodedSHA256": "d2dda6dd07c8f8892b1dbf5486d8bc9b848aff5e4b61a61b41af4405231a7cdb"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "image/x-icon"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Wed, 16 Dec 2026 00:34:32 GMT"
+        ],
+        "etag": [
+          "\"6b21dc98-2fe\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/766"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2",
+      "decodedBytes": 496,
+      "decodedSHA256": "10b01d7112b1649adee1380062f5b1a8ea781735d1f3b2e6ff66c5e27538f3f2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura-missing.ico",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/media/laura.ico",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=766-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */766"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "597"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "597"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 597,
+      "wireSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976",
+      "decodedBytes": 597,
+      "decodedSHA256": "879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:33:28 GMT"
+        ],
+        "etag": [
+          "\"6b213398-255\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/597"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e",
+      "decodedBytes": 496,
+      "decodedSHA256": "604569f248659612cc9cd0509fdce5f533ae46bcabd0d89e5f96c3ca57dd498e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/879680ded6ce70a936f17e6dcb2d286a3db43596c61ceb9e25aea667137a2976.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=597-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */597"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11844"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11844"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11844,
+      "wireSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172",
+      "decodedBytes": 11844,
+      "decodedSHA256": "ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Mon, 21 Dec 2026 22:11:44 GMT"
+        ],
+        "etag": [
+          "\"6b29a420-2e44\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11844"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8",
+      "decodedBytes": 496,
+      "decodedSHA256": "57f8d9a3520e8c163b9364adfa72033dad76d68accb87aea50b6dc2edd6657d8"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/ca62046b6d3abea06c7cd5bed906a548c95ed58eeabdf7492d6e64821a06e172.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=11844-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11844"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "578"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 578,
+      "wireSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f",
+      "decodedBytes": 578,
+      "decodedSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/578"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6",
+      "decodedBytes": 496,
+      "decodedSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=578-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */578"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "578"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 578,
+      "wireSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f",
+      "decodedBytes": 578,
+      "decodedSHA256": "7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:37:59 GMT"
+        ],
+        "etag": [
+          "\"6b2134a7-242\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/578"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6",
+      "decodedBytes": 496,
+      "decodedSHA256": "ba497785af6bf437859766dacc55d6314620370712333b9896834d61e0967dc6"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/assets/packs/7aafbd399010e6754028bbd5130cd47b2f33328c3fe9ea559ba54c4dc354888f.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=578-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */578"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11778"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11778,
+      "wireSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a",
+      "decodedBytes": 11778,
+      "decodedSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11778"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2",
+      "decodedBytes": 496,
+      "decodedSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ]
+      },
+      "wireBytes": 153,
+      "wireSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "identity",
+      "range": "bytes=11778-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11778"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 200,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "11778"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "accept-ranges": [
+          "bytes"
+        ]
+      },
+      "wireBytes": 11778,
+      "wireSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a",
+      "decodedBytes": 11778,
+      "decodedSHA256": "86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=19-514",
+      "status": 206,
+      "headers": {
+        "content-type": [
+          "application/octet-stream"
+        ],
+        "content-length": [
+          "496"
+        ],
+        "last-modified": [
+          "Tue, 15 Dec 2026 12:40:18 GMT"
+        ],
+        "etag": [
+          "\"6b213532-2e02\""
+        ],
+        "cache-control": [
+          "no-cache"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes 19-514/11778"
+        ]
+      },
+      "wireBytes": 496,
+      "wireSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2",
+      "decodedBytes": 496,
+      "decodedSHA256": "f8b267c03b1ef1c4754f944d3be38f510f7509c57a85ab45aa9073fdaa8885b2"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/0000000000000000000000000000000000000000000000000000000000000000.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": null,
+      "status": 404,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cache-control": [
+          "no-store"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-encoding": [
+          "gzip"
+        ]
+      },
+      "wireBytes": 114,
+      "wireSHA256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decodedBytes": 153,
+      "decodedSHA256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/playmobil_laura/game/86ddcedfece7d1f25afe28bd676653d173250a69b5d4211a112454d271f89e6a.bin",
+      "protocol": "2",
+      "accept": "gzip",
+      "range": "bytes=11778-",
+      "status": 416,
+      "headers": {
+        "content-type": [
+          "text/html"
+        ],
+        "cross-origin-opener-policy": [
+          "same-origin"
+        ],
+        "cross-origin-embedder-policy": [
+          "require-corp"
+        ],
+        "cross-origin-resource-policy": [
+          "same-origin"
+        ],
+        "content-range": [
+          "bytes */11778"
+        ],
+        "cache-control": [
+          "no-store"
+        ]
+      },
+      "wireBytes": 197,
+      "wireSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decodedBytes": 197,
+      "decodedSHA256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    }
+  ],
+  "ok": true,
+  "url": "https://games.nostalgiarealm.com/playmobil_laura/"
+}

@@ -1,0 +1,839 @@
+{
+  "returning": {
+    "environment": "public HTTPS",
+    "url": "https://games.nostalgiarealm.com/playmobil_laura/",
+    "before": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "after": "d2cd7ec92eba29d97a6bb85e77a3282f3eadee10b6b7bed72a8e37386f0ff8e4",
+    "status": "passed",
+    "probes": [
+      {
+        "name": "assets/packs/0009d2b25a2ba1b549941327182c4e33b22279ddea455356e49434aa3e690d5e.bin",
+        "firstRequested": "bytes=19-514",
+        "firstETag": "\"6b2134a8-1d8d5f\"",
+        "firstModified": "Tue, 15 Dec 2026 12:38:00 GMT",
+        "firstStatus": 206,
+        "firstRange": "bytes 19-514/1936735",
+        "firstBytes": 496,
+        "first": "1fa7e63ff0ba8ecddced6d9e1733017c2ed6266adab2ccf53f6761c742e87a7d",
+        "control": "stable",
+        "secondRequested": "bytes=515-1010",
+        "ifRange": "\"6b2134a8-1d8d5f\"",
+        "secondRange": "bytes 515-1010/1936735",
+        "secondETag": "\"6b2134a8-1d8d5f\"",
+        "secondModified": "Tue, 15 Dec 2026 12:38:00 GMT",
+        "second": "0e06f75cc8e959d7bf7fa438128b0ce3eaa7207d96012a05aa9c104f0edea270",
+        "status": 206,
+        "received": 496,
+        "conditional": 304,
+        "conditionalBytes": 0
+      },
+      {
+        "name": "source/web/main.js",
+        "firstRequested": "bytes=19-514",
+        "firstETag": "\"6b29c53a-9e60\"",
+        "firstModified": "Tue, 22 Dec 2026 00:32:58 GMT",
+        "firstStatus": 206,
+        "firstRange": "bytes 19-514/40544",
+        "firstBytes": 496,
+        "first": "6577b7b6e13761ded81d9a65564da9c3f5eaf88cf8ed0ea1c949e848e7949e26",
+        "control": "changed code",
+        "secondRequested": "bytes=515-1010",
+        "ifRange": "\"6b29c53a-9e60\"",
+        "secondRange": null,
+        "secondETag": "\"6b309c6d-9fea\"",
+        "secondModified": "Sun, 27 Dec 2026 05:04:45 GMT",
+        "second": "965bad1f22a0e990c2ddb03f4b10e09b664f1dcecb37b3160d15afdb2c716472",
+        "status": 200,
+        "received": 40938,
+        "conditional": 200,
+        "conditionalBytes": 40938
+      }
+    ],
+    "sessions": [
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": false,
+          "showSkip": true
+        },
+        "summary": {
+          "durationMs": 43434,
+          "responses": 111,
+          "blocks": 103,
+          "transferred": 43488104,
+          "content": 43857660,
+          "cachedBlocks": 0,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 6227,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 84
+          },
+          {
+            "ms": 36453,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.507,
+                0.229,
+                -0.088,
+                95.85
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 43434,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-new-bottle.jpg"
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 45917,
+          "responses": 152,
+          "blocks": 145,
+          "transferred": 38039059,
+          "content": 84011817,
+          "cachedBlocks": 108,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 1648,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 7107,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 91
+          },
+          {
+            "ms": 18013,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 464,
+                "expected": "34 FPS",
+                "actual": "34 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 480,
+                "expected": "22 FPS",
+                "actual": "22 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 498,
+                "expected": "26 FPS",
+                "actual": "26 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 18016,
+            "action": "resumed",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.815,
+                -1.278,
+                -0.088,
+                0
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 39243,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.676,
+                3.474,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 0
+            },
+            "from": [
+              5.305,
+              3.987,
+              -2.648,
+              -45
+            ],
+            "soundBuffers": 1735,
+            "frames": 702,
+            "newPayloads": 38,
+            "firstRequest": 109
+          },
+          {
+            "ms": 45918,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-return-scale-reset.jpg",
+          "returning-return-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 25969,
+          "responses": 148,
+          "blocks": 141,
+          "transferred": 4292,
+          "content": 80493045,
+          "cachedBlocks": 141,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 6760,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 78
+          },
+          {
+            "ms": 18328,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 351,
+                "expected": "43 FPS",
+                "actual": "43 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 379,
+                "expected": "39 FPS",
+                "actual": "39 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 406,
+                "expected": "38 FPS",
+                "actual": "38 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 18332,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 25859,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 25969,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "returning-restart-bag.jpg"
+        ]
+      }
+    ],
+    "trace": "returning.json.gz"
+  },
+  "open": {
+    "environment": "public HTTPS",
+    "url": "https://games.nostalgiarealm.com/playmobil_laura/",
+    "before": "e173b28d6ec83ba21b4b26e705c33169a130a10df874e46c961103aec450e833",
+    "after": "d2cd7ec92eba29d97a6bb85e77a3282f3eadee10b6b7bed72a8e37386f0ff8e4",
+    "status": "passed",
+    "oldWorkerFetched": {
+      "newPacks": 36,
+      "bytes": 37408449
+    },
+    "sessions": [
+      {
+        "version": "1.1.3",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "97f5d98342bf4cf250bd6e1675255cbceaceaa8466207c1511be3c0cf140d84d"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": false,
+          "showSkip": true
+        },
+        "summary": {
+          "durationMs": 90064,
+          "responses": 154,
+          "blocks": 146,
+          "transferred": 83430479,
+          "content": 85483021,
+          "cachedBlocks": 5,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 7250,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 68
+          },
+          {
+            "ms": 39159,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.507,
+                0.323,
+                -0.088,
+                88.11
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 61606,
+            "action": "resumed",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.815,
+                -1.279,
+                -0.088,
+                0
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 82990,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.693,
+                3.484,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 0
+            },
+            "from": [
+              5.32,
+              3.987,
+              -2.648,
+              -45
+            ],
+            "soundBuffers": 1698,
+            "frames": 771,
+            "newPayloads": 36,
+            "firstRequest": 113
+          },
+          {
+            "ms": 90068,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "open-new-bottle.jpg",
+          "open-new-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 26477,
+          "responses": 148,
+          "blocks": 141,
+          "transferred": 94028,
+          "content": 80493045,
+          "cachedBlocks": 141,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 1507,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 7864,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 80
+          },
+          {
+            "ms": 18755,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 401,
+                "expected": "49 FPS",
+                "actual": "49 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 430,
+                "expected": "41 FPS",
+                "actual": "41 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 453,
+                "expected": "32 FPS",
+                "actual": "32 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 18761,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 26315,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 26477,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "open-restart-scale-reset.jpg",
+          "open-restart-bag.jpg"
+        ]
+      }
+    ],
+    "trace": "open.json.gz"
+  },
+  "clean": {
+    "environment": "public HTTPS",
+    "url": "https://games.nostalgiarealm.com/playmobil_laura/",
+    "before": null,
+    "after": "d2cd7ec92eba29d97a6bb85e77a3282f3eadee10b6b7bed72a8e37386f0ff8e4",
+    "status": "passed",
+    "sessions": [
+      {
+        "version": "1.1.4",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 72355,
+          "responses": 154,
+          "blocks": 146,
+          "transferred": 83499330,
+          "content": 86075786,
+          "cachedBlocks": 5,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 1236,
+            "action": "scale reset",
+            "box": {
+              "width": 11.656854629516602,
+              "height": 12
+            },
+            "setting": "1"
+          },
+          {
+            "ms": 5896,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 79
+          },
+          {
+            "ms": 41953,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 959,
+                "expected": "32 FPS",
+                "actual": "32 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 980,
+                "expected": "30 FPS",
+                "actual": "30 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 1000,
+                "expected": "28 FPS",
+                "actual": "28 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 42060,
+            "action": "bottle in inventory",
+            "location": {
+              "s": "3rdfloor",
+              "k": 9,
+              "r": 1,
+              "p": [
+                6.508,
+                0.38,
+                -0.088,
+                83.34
+              ],
+              "held": null,
+              "bottle": 1
+            }
+          },
+          {
+            "ms": 65586,
+            "action": "new room",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                4.817,
+                3.587,
+                -2.646,
+                -45
+              ],
+              "held": null,
+              "bottle": 1
+            },
+            "from": [
+              5.392,
+              4.003,
+              -2.648,
+              -45
+            ],
+            "soundBuffers": 1918,
+            "frames": 724,
+            "newPayloads": 38,
+            "firstRequest": 111
+          },
+          {
+            "ms": 72355,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "clean-new-scale-reset.jpg",
+          "clean-new-bottle.jpg",
+          "clean-new-downstairs.jpg"
+        ]
+      },
+      {
+        "version": "1.1.4",
+        "browser": "159.0.8154.112",
+        "worker": {
+          "url": "blob:https://games.nostalgiarealm.com/[id]#/source/web/worker.js",
+          "sha256": "93cd49ec5a4b717774d0d47e78077294fccd416d8576c7c32bf8a113b3f5a629"
+        },
+        "engine": "JSPI",
+        "setting": {
+          "height": 360,
+          "scale": 1,
+          "msaa": 0,
+          "touch": false,
+          "cog": true,
+          "fps": true,
+          "showSkip": false
+        },
+        "summary": {
+          "durationMs": 26066,
+          "responses": 148,
+          "blocks": 141,
+          "transferred": 4292,
+          "content": 80493045,
+          "cachedBlocks": 141,
+          "repeatTransfers": []
+        },
+        "ticks": [
+          {
+            "ms": 7524,
+            "action": "title",
+            "buffer": [
+              480,
+              360
+            ],
+            "frames": 79
+          },
+          {
+            "ms": 18537,
+            "action": "FPS with F9 twice",
+            "readings": [
+              {
+                "frames": 464,
+                "expected": "42 FPS",
+                "actual": "42 FPS",
+                "hidden": false,
+                "cogHidden": false
+              },
+              {
+                "frames": 474,
+                "expected": "14 FPS",
+                "actual": "14 FPS",
+                "hidden": true,
+                "cogHidden": true
+              },
+              {
+                "frames": 485,
+                "expected": "15 FPS",
+                "actual": "15 FPS",
+                "hidden": false,
+                "cogHidden": false
+              }
+            ]
+          },
+          {
+            "ms": 18545,
+            "action": "resumed",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": null,
+              "bottle": 0
+            }
+          },
+          {
+            "ms": 25989,
+            "action": "selected original bottle",
+            "location": {
+              "s": "2etage",
+              "k": 9,
+              "r": 1,
+              "p": [
+                -6.786,
+                0.145,
+                -2.628,
+                90
+              ],
+              "held": [
+                0,
+                29,
+                29
+              ]
+            }
+          },
+          {
+            "ms": 26066,
+            "action": "normal exit"
+          }
+        ],
+        "screens": [
+          "clean-restart-bag.jpg"
+        ]
+      }
+    ],
+    "trace": "clean.json.gz"
+  }
+}
